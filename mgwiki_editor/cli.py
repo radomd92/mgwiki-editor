@@ -38,6 +38,7 @@ from .native import compare as native_compare
 from .native import inventory as native_inventory
 from .native import search as native_search
 from .native import summary as native_summary
+from .publication import publication_candidates
 from .reporting import report_summary
 from .slicing import json_slice
 from .terminology import audit_mathematical_terms
@@ -66,6 +67,11 @@ def parser() -> argparse.ArgumentParser:
     read.add_argument("--title", required=True)
     read.add_argument("--sandbox", action="store_true")
     read.add_argument("--output", type=Path)
+    candidates = commands.add_parser(
+        "publication-candidates",
+        help="Read latest 250 Bot-Jagwar contributions; queue sandbox drafts, never publish",
+    )
+    candidates.add_argument("--output", type=Path, required=True)
     dictionary = commands.add_parser("lookup", help="Read-only English/Malagasy Wiktionary lookup")
     dictionary.add_argument("--edition", choices=("en", "mg"), required=True)
     dictionary.add_argument("--word", required=True)
@@ -381,6 +387,7 @@ def parser() -> argparse.ArgumentParser:
     verify.add_argument("--output", type=Path)
     for operation in (
         read,
+        candidates,
         dictionary,
         vocab,
         audit,
@@ -466,6 +473,7 @@ def main(argv: list[str] | None = None) -> int:
                 "evidence-pin",
                 "evidence-verify",
                 "json-slice",
+                "publication-candidates",
             }:
                 raise ValueError(f"{args.command} unsupported by configured broker; no fallback.")
             if args.command in {
@@ -489,7 +497,15 @@ def main(argv: list[str] | None = None) -> int:
                 "license-evidence",
             }:
                 return _broker_dispatch(args, Path(broker_socket), Path(capfile))
-        remote_commands = {"init", "read", "countries", "prepare", "publish", "license-evidence"}
+        remote_commands = {
+            "init",
+            "read",
+            "countries",
+            "prepare",
+            "publish",
+            "license-evidence",
+            "publication-candidates",
+        }
         wiki = Wiki() if args.command in remote_commands else None
         if args.command == "init":
             result = initialize(
@@ -508,6 +524,10 @@ def main(argv: list[str] | None = None) -> int:
             }
         elif args.command == "lookup":
             result = lookup(args.edition, args.word)
+        elif args.command == "publication-candidates":
+            if args.output.exists() or args.output.is_symlink():
+                raise ValueError(f"Output exists; preserve it: {args.output}")
+            result = publication_candidates(wiki)
         elif args.command == "countries":
             result = country_names(wiki, refresh=args.refresh)
         elif args.command == "vocab":

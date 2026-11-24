@@ -90,6 +90,18 @@ OpenCode discovers the project agent, command and skills automatically. Select
 Command arguments are prompt text, not shell interpolation. No model or provider
 is pinned by the repository.
 
+### Review recent drafts
+
+Select `mgwiki-publisher` or run `/mgpublish`: discover sandbox drafts within
+Bot-Jagwar's latest 250 contributions, then delegate evidence-backed quality
+reviews. Passing drafts receive readiness reports only; **mainspace promotion
+remains blocked by project policy**. No live writes during review/development.
+See [`docs/publication-review.md`](docs/publication-review.md).
+
+```bash
+python3 -m mgwiki_editor publication-candidates --output runs/review-001/candidates.json --summary
+```
+
 ## First job
 
 ```bash
@@ -113,8 +125,8 @@ approval flag is used.
 
 ```text
 .opencode/
-  agents/          coordinator, batch coordinator, section worker, issue solver
-  commands/        /mgtranslate entry point
+  agents/          coordinators, section worker, issue solver, readiness queue
+  commands/        /mgtranslate and /mgpublish entry points
   skills/          style, edition and vocabulary procedures + local references
 docs/              protocol, policy, recovery, workflow and usage documentation
 mgwiki_editor/     CLI, transport guards, evidence, validation, proposal, save

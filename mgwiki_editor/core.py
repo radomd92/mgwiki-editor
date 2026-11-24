@@ -448,6 +448,31 @@ class Wiki:
         pages = category.articles(namespaces=0, recurse=False)
         return [page.title() for page in pages if int(page.namespace()) == 0]
 
+    def bot_contributions(self, limit: int, continuation: dict[str, str]) -> dict[str, Any]:
+        """Read Bot-Jagwar's newest mgwiki edits across all namespaces, never write."""
+        if type(limit) is not int or not 1 <= limit <= 250:
+            raise GuardError("Contribution request needs a limit of 1..250.")
+        if (
+            not isinstance(continuation, dict)
+            or set(continuation) - {"continue", "uccontinue"}
+            or any(not isinstance(value, str) or not value for value in continuation.values())
+        ):
+            raise GuardError("Invalid contribution continuation; no request sent.")
+        return (
+            self.site("mg")
+            .simple_request(
+                action="query",
+                list="usercontribs",
+                ucuser=ACCOUNT,
+                ucdir="older",
+                uclimit=limit,
+                ucprop="ids|title|timestamp",
+                formatversion=2,
+                **continuation,
+            )
+            .submit()
+        )
+
     def link_targets(self, language: str, titles: list[str]) -> dict[str, Any]:
         """Bounded read-only langlink batch; namespace/topic verification remains explicit."""
         if not isinstance(titles, list) or not 1 <= len(titles) <= 50:

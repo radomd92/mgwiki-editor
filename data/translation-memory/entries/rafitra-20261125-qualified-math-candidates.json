@@ -1,0 +1,19 @@
+{
+  "domain": "mathematics",
+  "evidence": [
+    "rebase-01/intake/rebase-whole-article-review.md",
+    "rebase-01/receipt.json"
+  ],
+  "guidance": "Review complete qualifiers and source-context language bridge before selecting a candidate. Negated/opposite properties and specialized products are not equivalent to the unqualified concept. Prefer accurate reviewed explanation when no suitable label exists.",
+  "id": "rafitra-20261125-qualified-math-candidates",
+  "limits": "Advisory translation reminder; not dictionary authority or article fact.",
+  "problem": "Substring glossary matches can reverse or narrow intended compound sense.",
+  "promoted_at": "2026-11-25T11:06:16.601557+00:00",
+  "scope": "general",
+  "source_job": "rafitra-fangitra-rework-20261124",
+  "source_language": "en",
+  "source_memory_sha256": "9475fbba88fd1b8ee4ac66ae730c6cfac00ca5d0d661b7e5b3bd492ec70b995c",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

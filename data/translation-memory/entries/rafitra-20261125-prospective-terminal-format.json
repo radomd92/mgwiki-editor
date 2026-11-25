@@ -1,0 +1,19 @@
+{
+  "domain": "editorial-workflow",
+  "evidence": [
+    "rebase-01/prepared-review.md",
+    "rebase-01/receipt.json"
+  ],
+  "guidance": "Before first proposal, compare intended terminal whitespace with pinned server representation and review chosen draft formatting. Never normalize frozen/saved bytes or weaken exact read-back equality. Any uncertain save requires guarded reconciliation, not blind retry.",
+  "id": "rafitra-20261125-prospective-terminal-format",
+  "limits": "Observed successful exact save; no claim that every MediaWiki installation strips terminal LF.",
+  "problem": "Unreviewed terminal whitespace may differ from server-returned text and prevent exact receipt confirmation.",
+  "promoted_at": "2026-11-25T11:06:16.602032+00:00",
+  "scope": "general",
+  "source_job": "rafitra-fangitra-rework-20261124",
+  "source_language": "en",
+  "source_memory_sha256": "9475fbba88fd1b8ee4ac66ae730c6cfac00ca5d0d661b7e5b3bd492ec70b995c",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

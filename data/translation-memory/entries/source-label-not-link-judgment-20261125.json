@@ -1,0 +1,18 @@
+{
+  "domain": "translation-link-senses",
+  "evidence": [
+    "evidence/section-reviews.json",
+    "evidence/link-map.json"
+  ],
+  "guidance": "Translate displayed claim faithfully, not stronger linked-topic classification. Verify same-topic target by pinned evidence; noun/adjective identity may share verified target. Unexpected title alone neither proves wrong topic nor licenses invented replacement. Ordinary unknown targets plain with recorded fallback; related-article list retains live translated-title red links.",
+  "id": "source-label-not-link-judgment-20261125",
+  "problem": "Source link topic and displayed adjective may differ in evaluative strength; surprising local title can tempt unsupported link deletion.",
+  "promoted_at": "2026-11-25T12:57:39.346101+00:00",
+  "scope": "general",
+  "source_job": "dialektika-rework-20261124",
+  "source_language": "en",
+  "source_memory_sha256": "1d7221f3dbae36db5a9743ac3bd3fbdf0f19c44de04ad71580830f2dccdaab76",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

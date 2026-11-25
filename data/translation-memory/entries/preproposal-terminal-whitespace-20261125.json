@@ -1,0 +1,17 @@
+{
+  "domain": "guarded-publication",
+  "evidence": [
+    "evidence/terminal-whitespace-review-v2.json"
+  ],
+  "guidance": "Before first proposal inspect draft terminal whitespace against pinned server snapshot. If authorized, prospective terminal-LF removal is formatting-only before review/preparation. Never mutate prepared/frozen/save-attempt artifacts or waive exact equality; uncertain write requires paced receipt/destination reconciliation, never blind retry.",
+  "id": "preproposal-terminal-whitespace-20261125",
+  "problem": "Server readback can differ from intended terminal whitespace; exact receipt cannot use canonical equivalence.",
+  "promoted_at": "2026-11-25T12:57:39.345714+00:00",
+  "scope": "general",
+  "source_job": "dialektika-rework-20261124",
+  "source_language": "any",
+  "source_memory_sha256": "1d7221f3dbae36db5a9743ac3bd3fbdf0f19c44de04ad71580830f2dccdaab76",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

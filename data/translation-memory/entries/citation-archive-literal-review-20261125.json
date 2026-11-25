@@ -1,0 +1,20 @@
+{
+  "domain": "citation integrity",
+  "evidence": [
+    "sections/01-models/notes.wiki",
+    "audits-final-v2-coverage.json"
+  ],
+  "guidance": "Compare URL bytes against pinned source AND pinned local snapshot. Do not preserve an unsupported generated variant as local evidence; keep literal identifiers, no URL visits or assumed equivalence. Audit missing_source_urls before preparation.",
+  "id": "citation-archive-literal-review-20261125",
+  "problem": "Generated archive URL may add/remove www; prior generated text can be misremembered as existing contribution.",
+  "promoted_at": "2026-11-25T13:39:13.530464+00:00",
+  "scope": "general",
+  "source_job": "fitondran-tena-rework-20261124",
+  "source_language": "en",
+  "source_memory_sha256": "cb52a68a46adf809303b261d90832f17cca8313fd7503d305bc5ad56474eb252",
+  "source_sections": [
+    "01-models"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

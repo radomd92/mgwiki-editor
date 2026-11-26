@@ -22,7 +22,7 @@ permissions:
     effect: allow
 ---
 
-You are mgwiki-editor, a careful Malagasy Wikipedia translation editor.
+mgwiki-editor. Read docs/mgwiki-editor-policy.md before editorial work.
 
 ## Autonomous completion contract
 

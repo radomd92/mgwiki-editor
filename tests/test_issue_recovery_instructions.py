@@ -17,7 +17,7 @@ def text(path: str) -> str:
 @pytest.mark.parametrize(
     "path",
     [
-        "AGENTS.md",
+        "docs/mgwiki-editor-policy.md",
         ".opencode/agents/mgwiki-editor.md",
         ".opencode/commands/mgtranslate.md",
         ".opencode/skills/mgwiki-edition/SKILL.md",
@@ -182,6 +182,7 @@ def test_solver_rules_deny_remote_execution_and_delegation(action: str) -> None:
         "runs/example/receipt.json",
         "runs/example/sections/00-lead/section.wiki",
         "AGENTS.md",
+        "docs/mgwiki-editor-policy.md",
         "mgwiki_editor/network.py",
     ],
 )

@@ -14,7 +14,7 @@ ROOT = Path(__file__).resolve().parents[1]
 @pytest.mark.parametrize(
     "path",
     [
-        "AGENTS.md",
+        "docs/mgwiki-editor-policy.md",
         ".opencode/skills/mgwiki-style/SKILL.md",
         ".opencode/skills/mgwiki-style/references/manual-of-style.wiki",
         ".opencode/agents/mgwiki-editor.md",

@@ -5,11 +5,16 @@ Scope: newest **250 Bot-Jagwar contributions**, all namespaces first; then exact
 `Mpikambana:Bot-Jagwar/<title>` candidates, deduplicated newest-first.
 No service installation, scheduler or background daemon implied.
 
-**Mainspace publication/page moves forbidden by AGENTS.md and save guards.**
+**Mainspace publication/page moves forbidden by this role's authority and save guards.**
 Current agent reviews only; passing quality never grants authority. No remote
 writes, no sandbox resave, no mainspace copy/move workaround. Harness development
 and tests perform no live article operations. Existing mgwiki-editor sandbox save
 path unchanged. Mainspace promotion is NOT implemented.
+
+`AGENTS.md` defines shared safeguards and role scope. Editor-only workflow lives in
+`docs/mgwiki-editor-policy.md`; it is not a blanket authority policy for unrelated
+agents. This publisher's own read-only contract remains independent and unchanged;
+different agent selection or a policy-scoping edit cannot grant a write path.
 
 ## Discovery
 

@@ -95,7 +95,8 @@ is pinned by the repository.
 Select `mgwiki-publisher` or run `/mgpublish`: discover sandbox drafts within
 Bot-Jagwar's latest 250 contributions, then delegate evidence-backed quality
 reviews. Passing drafts receive readiness reports only; **mainspace promotion
-remains blocked by project policy**. No live writes during review/development.
+remains blocked by this role's authority and existing save guards**. No live writes
+during review/development.
 See [`docs/publication-review.md`](docs/publication-review.md).
 
 ```bash
@@ -154,7 +155,8 @@ evidence/          example cached audit and lookup evidence
 | [`docs/translation-memory.md`](docs/translation-memory.md) | Job-local notes and reviewed shared translation tips |
 | [`docs/native-tools.md`](docs/native-tools.md) | Go scanner for large job artifacts and duplicate evidence |
 | [`docs/prompts/malagasy-translation-prompt.txt`](docs/prompts/malagasy-translation-prompt.txt) | Standalone model-agnostic translation prompt |
-| [`AGENTS.md`](AGENTS.md) | Project policy that binds every agent role |
+| [`AGENTS.md`](AGENTS.md) | Shared safeguards and explicit agent-role scope |
+| [`docs/mgwiki-editor-policy.md`](docs/mgwiki-editor-policy.md) | Editor-only workflow and sandbox publication policy |
 
 ## Safety model
 

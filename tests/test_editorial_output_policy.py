@@ -6,7 +6,7 @@ import pytest
 
 ROOT = Path(__file__).resolve().parents[1]
 POLICIES = [
-    "AGENTS.md",
+    "docs/mgwiki-editor-policy.md",
     ".opencode/agents/mgwiki-editor.md",
     ".opencode/agents/mgwiki-section.md",
     ".opencode/commands/mgtranslate.md",

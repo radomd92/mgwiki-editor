@@ -29,7 +29,7 @@ SNIPPET = (
         ".opencode/skills/mgwiki-style/references/manual-of-style.wiki",
         ".opencode/agents/mgwiki-editor.md",
         ".opencode/agents/mgwiki-section.md",
-        "AGENTS.md",
+        "docs/mgwiki-editor-policy.md",
         "docs/edition-protocol.md",
     ],
 )

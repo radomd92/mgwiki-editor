@@ -44,7 +44,7 @@ def test_malagasy_transcription_spelling_rules_are_documented() -> None:
 @pytest.mark.parametrize(
     "path",
     [
-        "AGENTS.md",
+        "docs/mgwiki-editor-policy.md",
         ".opencode/agents/mgwiki-editor.md",
         "docs/edition-protocol.md",
         ".opencode/skills/mg-vocab/SKILL.md",
@@ -62,7 +62,7 @@ def test_roles_repeat_the_domain_and_transcription_rules(path: str) -> None:
     [
         ".opencode/skills/mgwiki-style/SKILL.md",
         ".opencode/skills/mg-vocab/SKILL.md",
-        "AGENTS.md",
+        "docs/mgwiki-editor-policy.md",
         ".opencode/agents/mgwiki-editor.md",
         "docs/edition-protocol.md",
         "docs/usage.md",

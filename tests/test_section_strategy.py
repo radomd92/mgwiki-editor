@@ -135,6 +135,8 @@ def test_worker_edit_rule_covers_each_section_artifact(name: str) -> None:
         "runs/offline-fixture/sections/00-lead/source.wiki",
         "runs/offline-fixture/sections/00-lead/lookup.json",
         "data/country-names.json",
+        "AGENTS.md",
+        "docs/mgwiki-editor-policy.md",
         ".opencode/agents/mgwiki-editor.md",
         "mgwiki_editor/core.py",
     ],
@@ -152,7 +154,7 @@ def test_worker_edit_rules_do_not_allow_shared_inputs_or_project_files(path: str
 @pytest.mark.parametrize(
     "path",
     [
-        "AGENTS.md",
+        "docs/mgwiki-editor-policy.md",
         "docs/edition-protocol.md",
         ".opencode/skills/mgwiki-edition/SKILL.md",
         ".opencode/commands/mgtranslate.md",

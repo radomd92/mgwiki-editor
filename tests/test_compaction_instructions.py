@@ -9,6 +9,7 @@ ROOT = Path(__file__).resolve().parents[1]
 # Every role file that can be compacted, plus the coordinator protocol document.
 ROLE_FILES = [
     "AGENTS.md",
+    "docs/mgwiki-editor-policy.md",
     ".opencode/agents/mgwiki-editor.md",
     ".opencode/agents/mgwiki-article.md",
     ".opencode/agents/mgwiki-section.md",

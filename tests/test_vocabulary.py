@@ -262,7 +262,7 @@ def test_cli_exact_query(capsys: pytest.CaptureFixture) -> None:
 @pytest.mark.parametrize(
     "path",
     [
-        "AGENTS.md",
+        "docs/mgwiki-editor-policy.md",
         ".opencode/agents/mgwiki-editor.md",
         ".opencode/agents/mgwiki-section.md",
         ".opencode/skills/mg-vocab/SKILL.md",

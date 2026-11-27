@@ -1,0 +1,21 @@
+{
+  "domain": "phonology",
+  "evidence": [
+    "sections/05-features/source.wiki",
+    "sections/05-features/notes.wiki",
+    "vocabulary-plan.json"
+  ],
+  "guidance": "Identify tongue-position sense before translating vowel height. Explain raised tongue position when descriptive wording could imply pitch. Preserve source IPA exactly; never infer pronunciation from spelling.",
+  "id": "phonology-vowel-height-not-pitch",
+  "problem": "High/close vowel confused with high pitch.",
+  "promoted_at": "2026-11-27T19:23:39.174301+00:00",
+  "scope": "general",
+  "source_job": "huizhou-chinese-en-20261127",
+  "source_language": "en",
+  "source_memory_sha256": "90258dd990e175f5e261a1c1a5c131701caf9e45487b75dbb1039da8334ce558",
+  "source_sections": [
+    "05-features"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

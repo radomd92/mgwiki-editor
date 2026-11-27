@@ -1,0 +1,21 @@
+{
+  "domain": "editorial evidence",
+  "evidence": [
+    "evidence/citation-byte-audit.json",
+    "evidence/whole-article-review.md"
+  ],
+  "guidance": "Decode/write explicitly UTF8; wrap Unicode code points, never implicitly decoded bytes. Supply full long-line tails, compare citation values with pinned originals before accepting worker fragments.",
+  "id": "pinghua-utf8-worker-evidence-20261127",
+  "problem": "Locale-dependent helper reads/wrapping can corrupt multibyte citation text although pinned UTF8 originals remain intact.",
+  "promoted_at": "2026-11-27T19:29:57.193847+00:00",
+  "scope": "general",
+  "source_job": "pinghua-en-20261127",
+  "source_language": "en",
+  "source_memory_sha256": "c5ddde4e07babab9d262a9bde290a8378eeef10a6d3af839319796cb719561cd",
+  "source_sections": [
+    "00-lead",
+    "05-potential-incorporation-of-xiangnan-tuhua-and-yuebei-tuhua"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

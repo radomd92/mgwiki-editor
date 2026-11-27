@@ -1,0 +1,18 @@
+{
+  "domain": "linguistics",
+  "evidence": [
+    "sections/07-grammar/source.wiki",
+    "sections/07-grammar/notes.wiki"
+  ],
+  "guidance": "Script forms discussed as linguistic examples are metalinguistic data, not untranscribed personal names. Preserve supplied romanizations; never invent pronunciation.",
+  "id": "linguistic-script-examples",
+  "problem": "Linguistic source data can be mistaken for ordinary prose or terminology from another domain.",
+  "promoted_at": "2026-11-27T18:52:40.500494+00:00",
+  "scope": "general",
+  "source_job": "gan-chinese-en-20261127",
+  "source_language": "en",
+  "source_memory_sha256": "57a5c4d4a2d799e2432511c1e8d8380c72d2ed9b58b6dcd8221254d067dfb1ea",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

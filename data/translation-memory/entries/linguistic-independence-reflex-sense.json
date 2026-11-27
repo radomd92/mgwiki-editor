@@ -1,0 +1,20 @@
+{
+  "domain": "historical linguistics",
+  "evidence": [
+    "sections/classification/notes.wiki",
+    "worker-source-review.md"
+  ],
+  "guidance": "Classification independence means separate linguistic grouping, not political sovereignty. Sound reflex means later resulting sound, not bodily reflex. Choose descriptive Malagasy by context.",
+  "id": "linguistic-independence-reflex-sense",
+  "problem": "Independence/reflex ambiguous outside linguistic context.",
+  "promoted_at": "2026-11-27T19:06:46.612055+00:00",
+  "scope": "general",
+  "source_job": "jin-chinese-en-20261127",
+  "source_language": "en",
+  "source_memory_sha256": "585dad693c2c35ed68094e49a5f877a946f4f1c211fba5d2537c3acceb798d39",
+  "source_sections": [
+    "Classification"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

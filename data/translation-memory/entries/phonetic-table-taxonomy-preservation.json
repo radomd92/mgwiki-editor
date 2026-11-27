@@ -1,0 +1,22 @@
+{
+  "domain": "phonetics",
+  "evidence": [
+    "sections/finals/notes.wiki",
+    "sections/initials/notes.wiki",
+    "worker-source-review.md"
+  ],
+  "guidance": "Preserve original IPA cells, empty cells, spans and ordering. Translate labels separately; record source taxonomy conflicts rather than move data without evidence.",
+  "id": "phonetic-table-taxonomy-preservation",
+  "problem": "Unusual source phonetic table classifications invite silent correction.",
+  "promoted_at": "2026-11-27T19:06:46.612421+00:00",
+  "scope": "general",
+  "source_job": "jin-chinese-en-20261127",
+  "source_language": "en",
+  "source_memory_sha256": "585dad693c2c35ed68094e49a5f877a946f4f1c211fba5d2537c3acceb798d39",
+  "source_sections": [
+    "Initials",
+    "Finals"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

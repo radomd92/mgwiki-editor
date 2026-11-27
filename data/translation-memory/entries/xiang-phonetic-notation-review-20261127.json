@@ -1,0 +1,19 @@
+{
+  "domain": "linguistics",
+  "evidence": [],
+  "evidence_files": [
+    "source.wiki",
+    "sections/02-languages-and-dialects/section.wiki"
+  ],
+  "guidance": "Compare every IPA symbol and tone superscript separately from prose translation; preserve original reconstruction strings and do not treat tone numerals as mathematical vocabulary.",
+  "id": "xiang-phonetic-notation-review-20261127",
+  "problem": "Template conversion can change phonetic tone notation.",
+  "promoted_at": "2026-11-27T18:50:27.416276+00:00",
+  "scope": "general",
+  "source_job": "xiang-chinese-en-20261127",
+  "source_language": "en",
+  "source_memory_sha256": "88dc524fd1f52d3d347e649df3fe05cb932b7e2ab1460ad178f3e63cf57482c0",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

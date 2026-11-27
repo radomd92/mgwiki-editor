@@ -1,0 +1,15 @@
+{
+  "domain": "job setup",
+  "evidence": [],
+  "guidance": "Use guarded Wiki.link_targets for bounded mg langlink evidence, then init with explicit verified --existing-title. Confirm semantic topic identity independently.",
+  "id": "chinese-language-explicit-existing-title",
+  "problem": "Unbounded langlinks enumeration costs unnecessary site requests.",
+  "promoted_at": "2026-11-27T13:43:12.186359+00:00",
+  "scope": "general",
+  "source_job": "chinese-language-zh-20261127",
+  "source_language": "zh",
+  "source_memory_sha256": "c8dcd34d25ab171060fe9337212a96f414b23685c88b367d3a91f2f76c0036e3",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

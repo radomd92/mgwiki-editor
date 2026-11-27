@@ -1,0 +1,15 @@
+{
+  "domain": "job setup",
+  "evidence": [],
+  "guidance": "Use explicit existing title plus bounded guarded language-link evidence; independently compare pinned topic scope before merging.",
+  "id": "cantonese-init-langlinks",
+  "problem": "Unbounded language-site enumeration wastes requests; language interlinks may map a broad local article to a narrower variety.",
+  "promoted_at": "2026-11-27T13:23:00.784196+00:00",
+  "scope": "general",
+  "source_job": "cantonese-zh-20261127",
+  "source_language": "zh",
+  "source_memory_sha256": "9828a7af184b16cd32eceabedad59efb81bbe768733824af4e4c5b443d522671",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

@@ -1,0 +1,20 @@
+{
+  "domain": "source-evidence",
+  "evidence": [
+    "evidence/source-line273.json",
+    "sections/02-history/notes.wiki"
+  ],
+  "guidance": "Export lossless bounded chunks with original line location/hash and explicit concatenation rule; preserve original snapshot. Resume same section worker with missing tail, then recheck complete coverage. A truncated display or conversation summary is never full-source evidence.",
+  "id": "wu-long-source-line-evidence-20261127",
+  "problem": "Per-line read truncation can hide reference tails despite a nominally complete line-range read.",
+  "promoted_at": "2026-11-27T18:02:25.154073+00:00",
+  "scope": "general",
+  "source_job": "wu-chinese-en-20261127",
+  "source_language": "en",
+  "source_memory_sha256": "b3d00cce3fa1dc34b00ebac66ce335574ab266c0b3203a514a5ea3f33c7a2033",
+  "source_sections": [
+    "02-history"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

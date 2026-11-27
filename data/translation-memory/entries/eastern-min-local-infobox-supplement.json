@@ -1,0 +1,15 @@
+{
+  "domain": "templates",
+  "evidence": [],
+  "guidance": "Keep the verified local infobox and exact supported parameter names; preserve remaining sourced information and images in a supplemental native table rather than inventing parameters or dropping facts.",
+  "id": "eastern-min-local-infobox-supplement",
+  "problem": "Verified local language infobox may support only a subset of source information.",
+  "promoted_at": "2026-11-27T18:01:18.724291+00:00",
+  "scope": "general",
+  "source_job": "eastern-min-en-20261127",
+  "source_language": "en",
+  "source_memory_sha256": "ef67dd969c12be11e59ac48737af019cedc8271c17a722046dd3d66ddf9c03dd",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

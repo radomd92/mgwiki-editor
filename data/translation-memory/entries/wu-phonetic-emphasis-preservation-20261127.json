@@ -1,0 +1,21 @@
+{
+  "domain": "linguistics",
+  "evidence": [
+    "source.wiki",
+    "sections/04-phonology/notes.wiki",
+    "sections/04-phonology/section.wiki"
+  ],
+  "guidance": "Preserve every sound symbol, tone numeral, superscript/subscript, bold and underline span when replacing unsupported wrappers. Explain changed-segment emphasis; do not normalize divergent source transcriptions without evidence.",
+  "id": "wu-phonetic-emphasis-preservation-20261127",
+  "problem": "IPA wrapper conversion can lose bold/underlined segments carrying analytical meaning.",
+  "promoted_at": "2026-11-27T18:02:25.153330+00:00",
+  "scope": "general",
+  "source_job": "wu-chinese-en-20261127",
+  "source_language": "en",
+  "source_memory_sha256": "b3d00cce3fa1dc34b00ebac66ce335574ab266c0b3203a514a5ea3f33c7a2033",
+  "source_sections": [
+    "04-phonology"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

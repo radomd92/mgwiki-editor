@@ -1,0 +1,17 @@
+{
+  "domain": "guarded-publication",
+  "evidence": [
+    "evidence/editorial-intake.md"
+  ],
+  "guidance": "Review terminal whitespace before first proposal; never change frozen artifacts or weaken exact read-back guards.",
+  "id": "southern-min-prospective-terminal-format",
+  "problem": "Server terminal-whitespace normalization can prevent exact receipt confirmation.",
+  "promoted_at": "2026-11-27T17:33:38.392388+00:00",
+  "scope": "general",
+  "source_job": "nfc-review",
+  "source_language": "en",
+  "source_memory_sha256": "763d4ef570d1ff9c1d2a35b83344424931aba9b3293b89ccbd5879e41b7285e1",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

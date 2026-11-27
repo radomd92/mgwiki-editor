@@ -1,0 +1,27 @@
+{
+  "domain": "citations",
+  "evidence": [
+    "issue-resolutions/WU-SRC-03.md",
+    "source-issues.md",
+    "evidence/source-shortrefs.json"
+  ],
+  "guidance": "Use native anchors only for demonstrated unique supplied-work correspondences. Preserve displayed author order/years/locators and full metadata. Anonymous work labels are not surnames; retain unbound source labels rather than inventing missing works or correcting identities by resemblance.",
+  "id": "wu-short-reference-identity-restraint-20261127",
+  "problem": "Short-reference keys can differ from bibliography author fields or label anonymous works.",
+  "promoted_at": "2026-11-27T18:02:25.154581+00:00",
+  "scope": "general",
+  "source_job": "wu-chinese-en-20261127",
+  "source_language": "en",
+  "source_memory_sha256": "b3d00cce3fa1dc34b00ebac66ce335574ab266c0b3203a514a5ea3f33c7a2033",
+  "source_sections": [
+    "01-names",
+    "02-history",
+    "04-phonology",
+    "05-grammar",
+    "06-vocabulary",
+    "07-orthography",
+    "11-references"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

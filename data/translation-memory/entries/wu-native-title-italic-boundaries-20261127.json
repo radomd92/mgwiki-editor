@@ -1,0 +1,21 @@
+{
+  "domain": "wikitext-presentation",
+  "evidence": [
+    "evidence/empty-title-format-review.json",
+    "evidence/final-title-span-review.json",
+    "native-integration.py"
+  ],
+  "guidance": "Keep source title values unchanged. Apply outer title formatting only in the native renderer, skip visibly empty comment-only values, and separate adjacent inner/outer italic delimiters with native spans when needed. Review raw markup and offline parsed output before freezing.",
+  "id": "wu-native-title-italic-boundaries-20261127",
+  "problem": "Native citation-title italics can merge with existing inner closing apostrophes; comment-only values can create empty delimiters.",
+  "promoted_at": "2026-11-27T18:02:25.155023+00:00",
+  "scope": "general",
+  "source_job": "wu-chinese-en-20261127",
+  "source_language": "en",
+  "source_memory_sha256": "b3d00cce3fa1dc34b00ebac66ce335574ab266c0b3203a514a5ea3f33c7a2033",
+  "source_sections": [
+    "11-references"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

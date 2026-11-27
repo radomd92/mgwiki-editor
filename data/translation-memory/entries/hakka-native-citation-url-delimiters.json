@@ -1,0 +1,22 @@
+{
+  "domain": "citation integration",
+  "evidence": [
+    "evidence/coverage-v1.json",
+    "evidence/coverage-v2.json",
+    "evidence/coverage-final.json",
+    "notes.wiki"
+  ],
+  "guidance": "Review native citation URL boundaries. Use explicit MediaWiki external-link brackets around unchanged URL values, then rerun coverage and inspect source-to-draft URL differences. Preserve exact metadata; never fetch citation hosts merely to validate them.",
+  "id": "hakka-native-citation-url-delimiters",
+  "problem": "Literal citation field conversion can leave punctuation attached to bare URLs; a populated field alone does not prove an unchanged usable link.",
+  "promoted_at": "2026-11-27T17:18:36.595303+00:00",
+  "scope": "general",
+  "source_job": "hakka-chinese-en-20261127",
+  "source_language": "en",
+  "source_memory_sha256": "9bc1c7093d37682c978e66985e87b034f791611a011616d843230d598d528aac",
+  "source_sections": [
+    "citation conversion and whole-article review"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

@@ -305,6 +305,8 @@ def lint_wikitext(text: str) -> list[str]:
         errors.append("Empty article.")
     if len(text.encode("utf-8")) > 1_000_000:
         errors.append("Article exceeds the 1 MB harness limit.")
+    if "⟦MGWIKI-CITE-" in text:
+        errors.append("Unrestored citation packet marker; restore and review the candidate first.")
     code = mwparserfromhell.parse(text)
     prose = text
     # Operators inside native math/chem tags are not Markdown emphasis.

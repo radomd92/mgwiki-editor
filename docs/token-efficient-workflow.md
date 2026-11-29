@@ -39,6 +39,90 @@ or reasoning downgrade. Article prose never shortened for token targets.
 
 ## Reusable local commands
 
+### Primary base + secondary additions (opt-in)
+
+For an authorized multi-source translation, choose one primary base. Read both
+complete pinned sources, compare overlapping claims once, assign distinct
+secondary facts/qualifications/sources to relevant sections. No automatic
+semantic deduplication or shortened article. Existing Malagasy/sandbox material
+still needs full preservation/merge review.
+
+```bash
+python3 -m mgwiki_editor sources-plan --job runs/JOB --secondary source-fr.wiki --output runs/JOB/alignment-v1
+python3 -m mgwiki_editor sections-plan --job runs/JOB --group-max-bytes 4000
+```
+
+`sources-plan`: new `alignment.json`, `primary-reader.jsonl`,
+`secondary-reader.jsonl`. `--primary` defaults to job-relative `source.wiki`;
+`--secondary` also job-relative. Inventories cover every section, including lead
+and appendices, with inclusive line ranges, byte sizes and exact hashes. Equal
+headings/text supply comparison hints only. Every secondary section starts
+`action: unreviewed`; coordinator records explicit additions, overlap decisions,
+conflicts and reasons in a separate editorial record. Generated alignment is not
+an accepted merge plan, section dispatch, review attestation or omission authority.
+Cross-language heading alignment remains editorial. No sources fetched here.
+
+### Lossless source readers
+
+New local `sections-plan` assignments automatically include `source-reader.jsonl` beside
+unchanged `source.wiki`; each plan row records its reader path/hash. Assembly
+recomputes readers from source and rejects altered views, even with edited hashes.
+Legacy plans without readers still work; no migration or old-job mutation.
+Configured broker retains its existing plan/worker contract and raw source inputs;
+this rollout does not add reader or packet operations to broker capabilities.
+
+Readers contain JSONL records `{ "line": N, "offset": N, "text": "..." }`.
+Read every record. Decode JSON and concatenate `text` values in order, with no
+separators, to reconstruct exact source UTF-8, including CRLF, trailing whitespace
+and absent final newline. Offsets count Unicode characters, not bytes. Escaped
+text chunks default to 600 characters (80–1200 via packet/source-plan
+`--chunk-chars`); record labels add overhead. These are complete views, not
+summaries or article wikitext. Retain raw sources for citation/context review.
+
+### Protected citation packets (opt-in)
+
+Coordinator creates packet before dispatch; worker receives assigned section
+context, relevant terminology and complete reader. Never replace a whole article
+with one packet/worker assignment.
+
+```bash
+python3 -m mgwiki_editor section-pack --job runs/JOB --source sections/00-lead/source.wiki --output runs/JOB/packets/00-lead-v1
+python3 -m mgwiki_editor section-restore --job runs/JOB --packet packets/00-lead-v1/packet.json --translated sections/00-lead/section.wiki --output runs/JOB/restored/00-lead-v1
+```
+
+Pack writes `worker.wiki`, `reader.jsonl`, `packet.json`. Masking protects only
+recognized, identifiable bibliography templates. Exact template bytes, including
+archive URLs/dates, custom fields and names, stay in manifest. Outer ref tags,
+names/groups, reuse calls, explanatory notes, quotations, IPA and filenames stay
+visible; quoted citation templates, literal tags and unfamiliar markup are not
+masked. Unsupported citation forms remain visible: this is not a universal
+reference extractor. Original section sources stay unchanged. Workers preserve
+every reserved `⟦MGWIKI-CITE-...⟧` marker exactly once and translate prose, not
+markers. Metadata remains available for focused evidence review without repeated
+model regeneration.
+
+Restore recomputes packet from original source, checks manifest equality and
+requires exact marker inventory; missing, duplicate, malformed or unknown markers
+fail before output. It writes new `section.wiki` + `restoration.json` candidate
+only. Does not overwrite worker output, root draft, vocabulary or review gates.
+Intentional source/citation changes require fresh packet and explicit review,
+never editing registry values to bypass a failure. Preserve masked output and
+restoration provenance before coordinator adoption of a reviewed candidate into
+normal section assembly. Include relevant packet/source/restoration paths in
+existing evidence records when adopting; manifests are not transitive evidence
+or review authority by themselves.
+
+Article lint rejects unresolved reserved markers, including inside literal/math
+markup. Restoration does not prove marker-to-claim alignment, reference graph
+correctness, source support or Malagasy template availability. Existing citation
+conversion, local-link/number/coverage checks, vocabulary, full raw/rendered
+editorial review and guarded preparation/publication remain mandatory. These
+commands refuse prepared/save-attempt jobs, existing output directories, unsafe
+paths and symlink output parents; configured broker fails closed for these new
+commands, with no direct-IO fallback.
+
+### Existing check/evidence tools
+
 Prefer sections-plan, sections-assemble, coverage, dictionary-index,
 vocabulary-report, citation-audit, metadata-audit, vocab-audit,
 transcription-audit, terminology-audit, knowledge-index, native-summary,
@@ -142,6 +226,14 @@ memo bytes, elapsed time, provider charges when available. Use representative
 ordinary/math/medical articles for later authorized trials; no wiki writes during
 harness development. Budget exhaustion → retained incomplete/deferred work, never
 skipped sections/review/save checks. No unmeasured savings claims.
+
+Packet reports include source/worker byte sizes and protected-citation counts;
+byte reduction is not token savings. First trial: one medium article, same model,
+same required coverage/review, record complete coordinator + worker scope without
+double-counting aggregates. Compare all input/cache/output/reasoning counters and
+repair passes, including alignment/packet/review overhead. Accept only with no new
+meaning loss, missing sources or weaker review. No live trial authorized by
+implementing/testing this tooling.
 
 ## Disk-first sessions and compaction
 

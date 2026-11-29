@@ -38,6 +38,7 @@ from .native import compare as native_compare
 from .native import inventory as native_inventory
 from .native import search as native_search
 from .native import summary as native_summary
+from .packets import pack_section, plan_sources, restore_section
 from .publication import publication_candidates
 from .reporting import report_summary
 from .slicing import json_slice
@@ -205,6 +206,31 @@ def parser() -> argparse.ArgumentParser:
         type=int,
         default=0,
         help="Merge adjacent short sections up to this many source bytes; 0 keeps one per heading",
+    )
+    source_plan = commands.add_parser(
+        "sources-plan", help="Offline primary/secondary inventory; no automatic omissions",
+    )
+    source_plan.add_argument("--job", type=Path, required=True)
+    source_plan.add_argument("--primary", default="source.wiki", help="Job-relative source")
+    source_plan.add_argument("--secondary", required=True, help="Job-relative source")
+    source_plan.add_argument("--level", type=int, choices=range(1, 7), default=2)
+    source_plan.add_argument("--chunk-chars", type=int, default=600)
+    source_plan.add_argument("--output", type=Path, required=True, help="New directory inside job")
+    section_pack = commands.add_parser(
+        "section-pack", help="Offline protected bibliography + lossless worker reader",
+    )
+    section_pack.add_argument("--job", type=Path, required=True)
+    section_pack.add_argument("--source", required=True, help="Job-relative section source")
+    section_pack.add_argument("--chunk-chars", type=int, default=600)
+    section_pack.add_argument("--output", type=Path, required=True, help="New directory inside job")
+    section_restore = commands.add_parser(
+        "section-restore", help="Restore exact bibliography into a new section candidate",
+    )
+    section_restore.add_argument("--job", type=Path, required=True)
+    section_restore.add_argument("--packet", required=True, help="Job-relative packet.json")
+    section_restore.add_argument("--translated", required=True, help="Job-relative worker output")
+    section_restore.add_argument(
+        "--output", type=Path, required=True, help="New directory inside job",
     )
     assemble = commands.add_parser(
         "sections-assemble",
@@ -474,6 +500,9 @@ def main(argv: list[str] | None = None) -> int:
                 "evidence-verify",
                 "json-slice",
                 "publication-candidates",
+                "sources-plan",
+                "section-pack",
+                "section-restore",
             }:
                 raise ValueError(f"{args.command} unsupported by configured broker; no fallback.")
             if args.command in {
@@ -561,6 +590,15 @@ def main(argv: list[str] | None = None) -> int:
             result = plan_sections(
                 args.job, ranges=args.ranges, level=args.level, group_max_bytes=args.group_max_bytes
             )
+        elif args.command == "sources-plan":
+            result = plan_sources(
+                args.job, args.secondary, args.output, primary=args.primary,
+                level=args.level, chunk_chars=args.chunk_chars,
+            )
+        elif args.command == "section-pack":
+            result = pack_section(args.job, args.source, args.output, chunk_chars=args.chunk_chars)
+        elif args.command == "section-restore":
+            result = restore_section(args.job, args.packet, args.translated, args.output)
         elif args.command == "sections-assemble":
             result = assemble_sections(
                 args.job,
@@ -652,6 +690,10 @@ def main(argv: list[str] | None = None) -> int:
             "sections-assemble",
             "vocabulary-pack",
             "evidence-pin",
+            "vocabulary-merge",
+            "sources-plan",
+            "section-pack",
+            "section-restore",
         }:
             write_new({args.output: json_bytes(result)})
         strict_audit = (

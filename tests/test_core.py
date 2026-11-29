@@ -120,6 +120,21 @@ def test_valid_sandbox_title() -> None:
     assert sandbox_title("Star Trek: Voyager") == "Mpikambana:Bot-Jagwar/Star Trek: Voyager"
 
 
+def test_prepare_refuses_unrestored_citation_packet_before_remote_calls(job, monkeypatch) -> None:
+    wiki, path = job
+    (path / "draft.wiki").write_text(ARTICLE + "⟦MGWIKI-CITE-0000000000000000-1⟧", encoding="utf-8")
+
+    def forbidden(*args, **kwargs):
+        pytest.fail("Unrestored worker input must not reach remote review/publication")
+
+    monkeypatch.setattr(wiki, "snapshot", forbidden)
+    monkeypatch.setattr(wiki, "render", forbidden)
+    with pytest.raises(GuardError, match="Unrestored citation"):
+        prepare(wiki, path)
+    assert not (path / "proposal.json").exists()
+    assert not wiki.saves
+
+
 def test_job_path_confined(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
     """Reject sibling trees and symlink escapes."""
     monkeypatch.chdir(tmp_path)

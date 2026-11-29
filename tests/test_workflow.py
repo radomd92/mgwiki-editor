@@ -86,6 +86,60 @@ def test_heading_plan_preserves_all_bytes(job: Path, source: str) -> None:
     ) == source.encode("utf-8")
 
 
+def test_plan_generates_hash_bound_lossless_readers(job: Path) -> None:
+    (job / "source.wiki").write_bytes(("Ω" * 6000 + "  \r\n== Body ==\r\nTail  ").encode())
+    plan_sections(job)
+    for row in read_json(job / "section-plan.json"):
+        reader = (job / row["reader"]["path"]).read_bytes()
+        assert digest(reader) == row["reader"]["sha256"]
+        text = "".join(json.loads(line)["text"] for line in reader.splitlines())
+        assert text.encode() == (job / row["directory"] / "source.wiki").read_bytes()
+        assert max(len(line) for line in reader.decode().splitlines()) < 800
+
+
+def test_assembly_rejects_reader_corruption_even_with_updated_hash(job: Path) -> None:
+    plan_sections(job)
+    complete_workers(job)
+    plan = read_json(job / "section-plan.json")
+    reader = plan[0]["reader"]
+    (job / reader["path"]).write_bytes(b'{"line":1,"offset":0,"text":"Wrong evidence"}\n')
+    reader["sha256"] = digest((job / reader["path"]).read_bytes())
+    write_json(job / "section-plan.json", plan)
+    with pytest.raises(GuardError, match="reader changed"):
+        assemble_sections(job)
+    assert not (job / "assembly").exists()
+
+
+def test_legacy_plan_without_readers_still_assembles(job: Path) -> None:
+    plan_sections(job)
+    complete_workers(job)
+    plan = read_json(job / "section-plan.json")
+    for row in plan:
+        (job / row.pop("reader")["path"]).unlink()
+    write_json(job / "section-plan.json", plan)
+    assert assemble_sections(job)["status"] == "candidate_only"
+
+
+@pytest.mark.parametrize("change", ["missing", "path", "shape", "hash"])
+def test_assembly_rejects_invalid_section_reader(job: Path, change: str) -> None:
+    plan_sections(job)
+    complete_workers(job)
+    plan = read_json(job / "section-plan.json")
+    reader = plan[0]["reader"]
+    if change == "missing":
+        (job / reader["path"]).unlink()
+    elif change == "path":
+        reader["path"] = "source.wiki"
+    elif change == "shape":
+        plan[0]["reader"] = []
+    else:
+        reader["sha256"] = "0" * 64
+    write_json(job / "section-plan.json", plan)
+    with pytest.raises(GuardError):
+        assemble_sections(job)
+    assert not (job / "assembly").exists()
+
+
 def test_grouping_merges_adjacent_short_sections_without_losing_bytes(job: Path) -> None:
     before = (job / "source.wiki").read_bytes()
     result = plan_sections(job, group_max_bytes=4000)

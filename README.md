@@ -145,7 +145,7 @@ evidence/          example cached audit and lookup evidence
 | --- | --- |
 | [`docs/usage.md`](docs/usage.md) | Setup, configuration, CLI workflow, dictionary contract, caches |
 | [`docs/edition-protocol.md`](docs/edition-protocol.md) | Full new/existing article edition and review protocol |
-| [`docs/token-efficient-workflow.md`](docs/token-efficient-workflow.md) | Batch queueing and section delegation |
+| [`docs/token-efficient-workflow.md`](docs/token-efficient-workflow.md) | Section grouping, lossless readers, protected citations and source alignment |
 | [`docs/editorial-checks.md`](docs/editorial-checks.md) | Citation, metadata and rendering checks |
 | [`docs/policy-enforcement.md`](docs/policy-enforcement.md) | Policy model, guards and their test coverage |
 | [`docs/issue-recovery.md`](docs/issue-recovery.md) | Deferred issues, service recovery and outage reporting |

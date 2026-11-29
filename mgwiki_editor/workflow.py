@@ -13,6 +13,7 @@ from .artifacts import evidence_path, read_text, write_new
 from .core import GuardError, digest, json_bytes, read_json
 from .links import adapt_links, load_link_map
 from .memos import vocabulary_records
+from .readers import lossless_reader
 from .wikitext import (
     convert_citations,
     convert_related_hatnotes,
@@ -142,8 +143,17 @@ def plan_sections(
             raise GuardError(f"Section directory exists; preserve it: {directory}")
         fragment = "".join(lines[row["start"] - 1 : row["end"]]).encode("utf-8")
         outputs[job / directory / "source.wiki"] = fragment
+        reader_name = directory + "/source-reader.jsonl"
+        reader = lossless_reader(fragment.decode("utf-8"))
+        outputs[job / reader_name] = reader
         plan.append(
-            {**row, "directory": directory, "source_sha256": digest(fragment), "status": "pending"}
+            {
+                **row,
+                "directory": directory,
+                "source_sha256": digest(fragment),
+                "status": "pending",
+                "reader": {"path": reader_name, "sha256": digest(reader)},
+            }
         )
     pinned = {"source.wiki": digest(source.encode("utf-8"))}
     for name in ("job.json", "existing.wiki", "sandbox.wiki"):
@@ -185,6 +195,17 @@ def _load_plan(job: Path) -> list[dict[str, Any]]:
         expected = "".join(lines[row["start"] - 1 : row["end"]]).encode("utf-8")
         if raw != expected or digest(raw) != row.get("source_sha256"):
             raise GuardError(f"Section source changed: {row['id']}")
+        # Legacy plans have no reader. New views must match their exact source,
+        # not just an editable hash or a worker's claim of having read a summary.
+        if "reader" in row:
+            reader = row["reader"]
+            if not isinstance(reader, dict) or reader.get("path") != (
+                row["directory"] + "/source-reader.jsonl"
+            ):
+                raise GuardError(f"Invalid section reader: {row['id']}")
+            view = evidence_path(job, reader["path"]).read_bytes()
+            if view != lossless_reader(raw.decode("utf-8")) or digest(view) != reader.get("sha256"):
+                raise GuardError(f"Section reader changed: {row['id']}")
         if row.get("status") in {"blocked", "failed"}:
             raise GuardError(f"Section incomplete: {row['id']}")
     return plan

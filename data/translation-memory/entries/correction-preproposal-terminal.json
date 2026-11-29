@@ -1,0 +1,18 @@
+{
+  "domain": "guarded publication",
+  "evidence": [
+    "evidence/final-review-v01.md",
+    "evidence/prepared-review-v01.md"
+  ],
+  "guidance": "Inspect prospective terminal whitespace before initial preparation. Never mutate frozen save-attempt artifacts or treat normalized equivalence as exact equality; reconcile uncertain writes through paced gateway.",
+  "id": "correction-preproposal-terminal",
+  "problem": "Server terminal whitespace normalization can defeat exact readback.",
+  "promoted_at": "2026-11-29T18:36:22.450283+00:00",
+  "scope": "general",
+  "source_job": "teny-frantsay-corrections-20261129",
+  "source_language": "en",
+  "source_memory_sha256": "70a7621dbc92c51977b10407d7bbeff2b04a67c9e4d43a873744407a818ba1fb",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

@@ -236,6 +236,12 @@ shell/helper-script detours, recursive delegation, preparation, or publication.
 Keep shared evidence immutable while workers read it; distribute reconciled
 terminology changes through targeted follow-up assignments, not concurrent writes.
 
+Before dispatch, follow docs/terminology-consistency.md: create and pin the shared
+term-style-decisions.md (sense, exact base spelling, contextual variants, evidence,
+scope and first acronym use), then supply the same version to affected workers.
+User corrections require a whole-article occurrence check within the requested
+sense, not only repair of the example sentence. Preserve protected originals.
+
 ## 4. Terminology research
 
 Read country-name spellings from data/country-names.json using
@@ -414,6 +420,18 @@ notes.wiki; set each review.json gate true only when actually checked:
   retained/merged; every removal explained. New pages explicitly mark this N/A
   in notes before setting the boolean true.
 * wikitext_only: raw wikitext visually reviewed; no Markdown or output wrapper.
+
+Before setting terminology/fluency true, record exact observed variants and
+location-specific dispositions against the shared decision sheet. Current
+terminology-audit folds accents/case and excludes templates/references; perform
+the separate exact-surface and excluded-context review required by
+docs/terminology-consistency.md. Check first actual acronym use across infobox,
+prose and captions; repeated legends, translated notes and citation display too.
+Native citations must be readable bibliography, not raw programming field keys.
+Review grammar/antecedents/conditional logic independently; no silent empty section
+after unverified-navigation omission. Bind the sheet/review to exact draft/memo
+hashes through existing evidence mechanisms. This is editorial review, not a new
+automated certification or waiver of source/citation/save guards.
 
 Run validate --draft …/draft.wiki. It is a conservative structural lint, not a
 grammar/translation verifier or complete MediaWiki parser. Overlapping wiki/MD

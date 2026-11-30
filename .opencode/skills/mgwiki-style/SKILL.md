@@ -100,6 +100,9 @@ candidate before attesting the terminology and fluency gates; use `--strict` to
 make remaining candidates fail the audit. Section workers record uncertain
 transcriptions in notes.wiki.
 
+Coordinator reads `docs/terminology-consistency.md`; workers apply its supplied
+consistency/first-use/grammar contract, not the full guide.
+
 ## Language and fidelity
 
 - Write fluent, complete standard Malagasy sentences. Use natural Malagasy

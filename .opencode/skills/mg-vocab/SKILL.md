@@ -67,6 +67,9 @@ For each non-trivial term record:
    context, and record the reasoning. Genuine uncertainty about material meaning
     remains unresolved and blocks preparation/publication.
 
+Coordinator reads `docs/terminology-consistency.md`; workers use its supplied
+contract/choices, not the full guide.
+
 ## Lean evidence storage
 
 New jobs: keep each current sense/definition/choice/status in its record. Raw

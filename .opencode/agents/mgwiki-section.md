@@ -85,6 +85,9 @@ preserving accepted text. Missing context goes to coordinator, never a guess.
 Write current sense decisions only: raw lookup/check metadata and review history
 stay in pinned evidence files, not duplicated inside every vocabulary entry.
 
+Apply the supplied contract/choices from docs/terminology-consistency.md offline;
+no full coordinator-guide read.
+
 Apply mg-vocab's grounded mathematical substitutions: inventory every untranslated
 mathematical term in your section, then use the coordinator's pinned SQLite query
 evidence and sense decisions to replace every translatable occurrence with the
@@ -133,8 +136,6 @@ or further subagents. Ask the coordinator for missing evidence in your report,
 not the user, and retain partial work without claiming completion. The coordinator
 alone obtains missing evidence through its paced gateway and may reassign you.
 
-Return a short caveman ultra plain-text/Markdown report with section ID, artifact
-paths, complete/blocked status, nonblocking source issues, unresolved terms, and
-cross-section dependencies. Report completion only
-after comparing your fragment against all assigned source and local content.
-Completion is a section handoff, not a whole-article review or publication approval.
+Report caveman ultra Markdown: section ID, artifact paths, complete/blocked status,
+source issues, unresolved terms, cross-section dependencies. Completion requires
+full assigned source/local comparison; handoff is not a whole-article review or save approval.

@@ -1,9 +1,8 @@
 = Manual of style adapted for Malagasy Wikipedia translation =
 
 == Scope, sources, and precedence ==
-This is mgwiki-editor's local operational adaptation, not an official policy
-adopted by the Malagasy Wikipedia community and not a full translation of every
-English MoS subpage. Read it together with SKILL.md and words-to-watch.wiki.
+Local mgwiki-editor adaptation, not Malagasy Wikipedia community policy or a full
+translation of every English MoS subpage. Read with SKILL.md and words-to-watch.wiki.
 
 Adapted from Wikipedia contributors, [https://en.wikipedia.org/w/index.php?title=Wikipedia:Manual_of_Style&oldid=1381654087 Wikipedia:Manual of Style, revision 1381654087],
 consulted 3 November 2026, and
@@ -246,6 +245,8 @@ already formatted by a template. A verbatim quotation retains its source text.
   No Markdown, live sandbox categories, mainspace metadata edits, or style bots.
 
 == Wording review and edition gate ==
+Coordinator: docs/terminology-consistency.md. Workers: supplied contract/choices.
+
 Read words-to-watch.wiki in full. Its lists are contextual warnings, not banned
 tokens. Check the same rhetorical effects in Malagasy, not just English spelling.
 Do not remove meaningful uncertainty, legal allegations, or established technical

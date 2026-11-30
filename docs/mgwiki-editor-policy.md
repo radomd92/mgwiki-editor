@@ -98,6 +98,8 @@ Section hatnotes: render source "main article"/"detailed article" headers
 the verified Malagasy article title, never the English source title; unresolved
 targets need coordinator review. Do not leave the English template or a bare link.
 
+Before dispatch/review, follow mandatory `docs/terminology-consistency.md`.
+
 Vocabulary: define unfamiliar terms in simple English, then translate the
 definition into Malagasy; keep English in parentheses when useful. Label manual
 definitions honestly. Medical terms use a Malagasy transcription or established

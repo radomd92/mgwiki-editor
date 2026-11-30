@@ -1,0 +1,15 @@
+{
+  "domain": "linguistics",
+  "evidence": [],
+  "guidance": "Protect original linguistic example strings and IPA independently; translate surrounding explanations and glosses. Keep source mismatches in durable issue memory rather than silently harmonizing examples.",
+  "id": "hindustani-linguistic-examples",
+  "problem": "Prose transcription rules can corrupt alphabet tables or transliterated example text.",
+  "promoted_at": "2026-11-30T16:41:01.216079+00:00",
+  "scope": "general",
+  "source_job": "hindustani-fixes-20261130",
+  "source_language": "en",
+  "source_memory_sha256": "584097e388260129939aa356fba5848e482b67a261c7c2c796d7ba60e62666c8",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

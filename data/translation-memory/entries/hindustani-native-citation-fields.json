@@ -1,0 +1,15 @@
+{
+  "domain": "citations",
+  "evidence": [],
+  "guidance": "Render semantic native bibliography with author/editor roles, protected titles/quotes, exact bracketed URLs, archive/access information and identifiers. Archive conversion-only flags; compare field values/reference graph/URLs and actual offline render.",
+  "id": "hindustani-native-citation-fields",
+  "problem": "Literal citation-field dumps preserve values but expose implementation keys.",
+  "promoted_at": "2026-11-30T16:41:01.216456+00:00",
+  "scope": "general",
+  "source_job": "hindustani-fixes-20261130",
+  "source_language": "en",
+  "source_memory_sha256": "584097e388260129939aa356fba5848e482b67a261c7c2c796d7ba60e62666c8",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

@@ -1,0 +1,15 @@
+{
+  "domain": "terminology evidence",
+  "evidence": [],
+  "guidance": "A found page alone does not verify a computing sense. Compare exact returned definition to article context; retain honest descriptive status and simple explanation when technical sense lacks support.",
+  "id": "tranonkala-dictionary-domain",
+  "problem": "Malagasy dictionary hits may provide only unrelated general senses for established technical wording.",
+  "promoted_at": "2026-11-30T15:07:23.959154+00:00",
+  "scope": "general",
+  "source_job": "tranonkala-en-20261130",
+  "source_language": "en",
+  "source_memory_sha256": "c1601cace21b69a1db11250b6f7df7ce19313bd799638ab334efea6eecb9e040",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

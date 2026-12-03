@@ -11,7 +11,6 @@ import struct
 from pathlib import Path
 from typing import TYPE_CHECKING
 
-from .network import ARTICLE_CONCURRENCY
 from .policy_store import StateError
 from .policy_store import shape as _shape
 
@@ -19,6 +18,7 @@ if TYPE_CHECKING:
     from .gateway import Gateway
 
 MAX_MESSAGE = 6_000_000
+ARTICLE_CONCURRENCY = 6
 COMMANDS = (
     "status",
     "init",

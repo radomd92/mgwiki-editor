@@ -23,7 +23,6 @@ from urllib.request import HTTPRedirectHandler, ProxyHandler, Request, build_ope
 
 from . import observations
 
-ARTICLE_CONCURRENCY = 6
 REQUEST_INTERVAL = 5
 EDIT_INTERVAL = 10
 MAX_GATE_WAIT = 1800

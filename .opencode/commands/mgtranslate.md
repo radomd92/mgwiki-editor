@@ -31,9 +31,7 @@ tasks. More than 25 distinct skipped tasks in same continuous outage + fresh
 simple assessment paragraph including evidence, blocked tasks and memo path.
 Never bypass cooldowns, reset lookup budgets, or retry uncertain saves.
 Local python3 scripts are available: inspect/run/create task-relevant helpers.
-Keep up to six independent article tasks active, background-dispatched before
-waiting; replenish free slots without waiting for a whole wave. One blocked/slow
-article never stalls siblings. Keep each job's remote calls
+Up to six background article tasks; refill free slots, never stall siblings. Each job's calls
 serial through the shared paced Wikipedia gateway. Shared-slot contention may
 wait up to 1800 seconds total per gate; server cooldown waits retain a separate
 10-second limit. No parallel fetching within a job, immediate retries

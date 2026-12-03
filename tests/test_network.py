@@ -5,6 +5,7 @@ from __future__ import annotations
 import json
 import multiprocessing
 import time
+from contextlib import contextmanager
 from datetime import UTC, datetime
 from pathlib import Path
 from types import SimpleNamespace
@@ -579,7 +580,18 @@ def test_wall_clock_rollback_cannot_restart_contention_budget(tmp_path: Path) ->
     assert clock.now > wall[0]
 
 
-def _article_requests(path, article, entered, release, results):
+def _article_requests(path, article, entered, release, results, epoch):
+    class ObservedGate(RequestGate):
+        @contextmanager
+        def state(self):
+            with super().state() as state:
+                previous = state.get("next_request")
+                yield state
+                if state.get("next_request") != previous:
+                    # Capture admission under the shared lock, not after a process
+                    # may have been descheduled or its Queue feeder reordered results.
+                    results.put((article, time.monotonic()))
+
     def report(event):
         entered.set()
 
@@ -587,10 +599,14 @@ def _article_requests(path, article, entered, release, results):
         assert release.wait(10)
         time.sleep(seconds)
 
-    limiter = RequestGate(path, sleep=sleep, report=report)
+    limiter = ObservedGate(
+        path,
+        clock=lambda: time.time() if release.is_set() else epoch,
+        sleep=sleep,
+        report=report,
+    )
     for _ in range(3):
         limiter.wait()
-        results.put((article, time.monotonic()))
 
 
 def test_six_processes_get_fifo_turns_without_one_article_hogging_slots(tmp_path, monkeypatch):
@@ -598,8 +614,9 @@ def test_six_processes_get_fifo_turns_without_one_article_hogging_slots(tmp_path
     monkeypatch.setattr(network, "REQUEST_INTERVAL", 0.02)
     monkeypatch.setattr(network, "QUEUE_CHECK_INTERVAL", 0.002)
     path = tmp_path / "requests.json"
+    epoch = time.time()
     with RequestGate(path).state() as state:
-        state["next_request"] = time.time() + 0.1
+        state["next_request"] = epoch + 0.1
     ctx = multiprocessing.get_context("fork")
     release, results = ctx.Event(), ctx.Queue()
     processes = []
@@ -607,13 +624,14 @@ def test_six_processes_get_fifo_turns_without_one_article_hogging_slots(tmp_path
         for article in range(6):
             entered = ctx.Event()
             process = ctx.Process(
-                target=_article_requests, args=(path, article, entered, release, results)
+                target=_article_requests, args=(path, article, entered, release, results, epoch)
             )
             process.start()
             processes.append(process)
             assert entered.wait(10)
         release.set()
         admissions = [results.get(timeout=10) for _ in range(18)]
+        admissions.sort(key=lambda admission: admission[1])
         for process in processes:
             process.join(timeout=10)
             assert process.exitcode == 0

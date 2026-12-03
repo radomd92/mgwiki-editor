@@ -4,18 +4,20 @@ import copy
 import fcntl
 import io
 import json
+import multiprocessing
 import os
 import shutil
 import subprocess
 import sys
 import threading
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from urllib.error import HTTPError
 
 import pytest
 
 from mgwiki_editor import core, network, secure_files
-from mgwiki_editor.broker import Broker, handle
+from mgwiki_editor.broker import Broker, call, handle
 from mgwiki_editor.gateway import Gateway, PolicyBlocked
 from mgwiki_editor.network import RequestGate
 from mgwiki_editor.policy import Role, RunIntent
@@ -160,6 +162,64 @@ def test_legacy_global_exclusive_gateway_lock_still_denies_all_dispatch(rig):
         fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
         with pytest.raises(StateError, match="job/destination busy"):
             dispatch(rig, "status")
+
+
+def test_six_real_broker_gateway_jobs_share_durable_state_without_slow_sibling_barrier(
+    rig, monkeypatch
+):
+    gateway, store, wiki, token, _ = rig
+    siblings = [
+        gateway.provision(
+            f"article-{index}",
+            {
+                "intent": "draft_only",
+                "source_language": "en",
+                "source_title": f"Article {index}",
+                "article_title": f"Article {index}",
+            },
+            expires_at=5000,
+        )
+        for index in range(5)
+    ]
+    ctx = multiprocessing.get_context("fork")
+    entered, release = ctx.Event(), ctx.Event()
+    execute = gateway._execute
+
+    def blocked_execute(run, cap, role, command, arguments):
+        if run == "water":
+            entered.set()
+            assert release.wait(15)
+        return execute(run, cap, role, command, arguments)
+
+    monkeypatch.setattr(gateway, "_execute", blocked_execute)
+    path = gateway.workspace / "broker.sock"
+    with Broker(path, gateway) as server:
+        worker = threading.Thread(target=server.serve_forever)
+        worker.start()
+        try:
+            with ThreadPoolExecutor(max_workers=6) as clients:
+                slow = clients.submit(call, path, token, "status", {})
+                try:
+                    assert entered.wait(5)
+                    independent = [
+                        clients.submit(call, path, sibling, "status", {}) for sibling in siblings
+                    ]
+                    responses = [future.result(timeout=10) for future in independent]
+                    assert all(response["ok"] for response in responses)
+                    assert not slow.done()
+                finally:
+                    release.set()
+                assert slow.result(timeout=10)["ok"]
+        finally:
+            release.set()
+            server.shutdown()
+            worker.join(timeout=10)
+    store.verify()
+    with store.transaction() as tx:
+        operations = tx.rows("operations")
+    assert len(operations) == 6
+    assert all(value["status"] == "complete" for _, value in operations)
+    assert not wiki.calls and not wiki.saves
 
 
 def assembled(rig):

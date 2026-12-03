@@ -1,0 +1,22 @@
+{
+  "domain": "physics terminology",
+  "evidence": [
+    "evidence/kajy-38.json",
+    "evidence/kajy-46.json",
+    "term-style-decisions.md"
+  ],
+  "guidance": "Match the source physical definition and equations before selecting a glossary candidate. Preserve rejected rows and descriptive alternatives; glossary hits alone do not verify a technical sense.",
+  "id": "torque-force-couple-polysemy",
+  "problem": "French couple/puissance glossary matches may describe ordered pairs/exponents rather than force couples/mechanical power.",
+  "promoted_at": "2026-12-03T22:55:10.184812+00:00",
+  "scope": "general",
+  "source_job": "torque-en-20261203",
+  "source_language": "en",
+  "source_memory_sha256": "665f5c4937cff6c49d65c8341e48badc8bbf6a87508291ca0e68697b07436110",
+  "source_sections": [
+    "02-definition-and-relation-to-other-physical-quantities",
+    "05-special-cases-and-other-facts"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

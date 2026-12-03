@@ -175,14 +175,11 @@ Offline `mgwiki-section` role exception: load `mgwiki-style` and `mg-vocab`, rea
 local style references fully once per session; do not load coordinator-only
 edition/recovery/broker procedures. Worker assignment/prompt retains all offline,
 exclusive-output, coverage and editorial restrictions. No gate or save waiver.
-Batch requests: primary acts as queue only, delegates one fresh `mgwiki-article`
+Batch: up to six background article coordinators; refill free slots, never stall siblings.
+Primary queue only, delegates one fresh `mgwiki-article`
 coordinator per article; each delegates `mgwiki-section` workers. No cross-article
 transcript replay, recursive article coordinators or duplicate active job owners.
 See `docs/token-efficient-workflow.md`; existing jobs never bulk-rewritten.
-Keep up to six article coordinators active, background-dispatched before waiting;
-replenish free slots without a whole-wave barrier. Slow/blocked/deferred articles
-never suspend independent siblings. Long paced commands use explicit shell timeout
-up to 7200000 ms or background completion notification, never manual polling.
 Coordinators write state to disk and compact between stages; a compacted summary
 is never review evidence or a save receipt.
 Follow the edition protocol for new AND existing articles. Autonomous mode is
@@ -255,7 +252,7 @@ Historical scripts in scripts/legacy/ are archive only: reuse their method via
 docs/legacy-script-patterns.md, never import or batch-run them.
 Native Go scanner (make native) is optional read-only triage for large artifacts:
 native-summary/inventory/compare/search. Python audits remain authoritative; no network.
-Independent article translation tasks may run concurrently; each coordinator
+Up to six independent articles may run concurrently; each coordinator
 keeps its own Wikipedia operations serial. All jobs share FIFO pacing across processes/languages (5s
 between requests; >=10s
 between edits), reuse snapshots and lookup/cache
@@ -267,11 +264,6 @@ retry loops. Shared-slot contention may wait up to 1800s total per gate; extensi
 do not reset that budget. Server cooldown waits retain a separate 10s gate limit;
 longer cooldowns/circuits defer, preserving deadlines. No manual shell
 sleep/poll loops. Tool stderr reports actual request progress and wait reasons.
-Queue tickets use renewable 60-second leases; abandoned callers cannot strand
-siblings indefinitely. Broker supports six isolated caller processes, locks each
-run/destination, and keeps the shared pacing/cooldown authority. Duplicate operations
-on one run/destination still fail closed. SQLite contention waits at most 30 seconds;
-broker response timeout is 7200 seconds, not a relaxed upstream socket timeout.
 
 No external-link access through any tool/script/browser, HEAD request, redirect,
 reference resolver, preview-resource fetch or package download unless explicitly

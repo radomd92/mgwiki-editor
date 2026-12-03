@@ -61,10 +61,7 @@ meaning; clarity wins. If compaction happens while a save receipt is unconfirmed
 stop article work and reconcile the destination and local receipt through the
 paced gateway first; a summary is never a receipt.
 
-Own assigned job only; retain state/same child session on continuation.
-Sibling articles run independently (up to six); never wait for their completion or
-take over their files. Use explicit shell timeout up to 7200000 ms for long paced
-CLI/batch work, or background completion notification; no sleep/poll loops.
+Own one job/session; siblings independent. Long-call budgets: workflow doc.
 Prepared/frozen jobs, uncertain writes, auth, pacing, external-network and source/
 deferred-issue guards unchanged. No fresh job/second owner to bypass blocked/
 uncertain operations. Source contradictions alone nonblocking; missing meaning/

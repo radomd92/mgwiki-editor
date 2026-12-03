@@ -66,12 +66,7 @@ Resume same child for that article only; no uncertain-save restart or duplicate 
 Queue keeps job/session IDs, status, blockers, receipt/memory paths only. Require
 confirmed receipt path, not child completion alone. Continue independent jobs;
 never omit sections/checks or seek sign-off. Development/testing is not publication.
-Keep up to six article coordinators active. Dispatch independent articles in the
-background before awaiting results; replenish freed slots, never wait for an entire
-wave. One blocked/deferred/slow article must not suspend unrelated jobs. Resume only
-its existing child when eligible; do not poll or create duplicate owners. Long paced
-CLI/batch calls need explicit shell timeout up to 7200000 ms or background execution
-with completion notification; default 120-second shell timeout is not a job budget.
+Up to six background children; refill free slots. Blocked jobs never stall siblings.
 Single article (including mgwiki-article child): coordinator protocol below.
 Disk-first: section handoffs/notes/files/review evidence/receipts authoritative,
 not conversation. Persist status after accepted section batches, before whole-article
@@ -263,9 +258,8 @@ resubmission of writes; three consecutive overloads open a 15-minute circuit.
 Use only the shared transport limiter, not an additional sleep before/after each
 CLI command. Native process-scaled throttling and native retry loops are disabled.
 Independent article tasks may run concurrently, each coordinator's remote calls
-serial and all jobs sharing the same FIFO gate. Six independent jobs may progress;
-expired waiter leases release abandoned queue entries within 60 seconds. Shared-slot
-contention may wait up to 1800 seconds total per gate; repeated extensions never restart the budget. Server
+serial through shared FIFO gate. Shared-slot contention may wait up to 1800 seconds
+total per gate; extensions never restart the budget. Server
 cooldown waits retain a separate 10-second limit; longer cooldowns mean retain
 draft and report deferred status. Never run manual shell sleep or
 poll loops. Tool stderr distinguishes actual requests/responses from waiting;

@@ -1,0 +1,22 @@
+{
+  "domain": "physics terminology",
+  "evidence": [
+    "https://mg.wikipedia.org/w/index.php?title=Sahan%27_andriamby&diff=1155497&oldid=1155446",
+    "review.md",
+    "vocabulary.json",
+    "changes.json"
+  ],
+  "guidance": "Sahan' andriamby user-selected corrections: torque/moment of force = vanin-kery (magnetic: vanin-kery andriamby); magnetic dipole = roatendro andriamby; magnetic dipole moment = vanin-droatendro andriamby. Reject older môman-kery/dipôla/môman-dipôla for these senses. Repeated vanin-droatendro is preferred over isolated likely typo vain-droatendro; roatsiko is an observed caption alternative, not a second default. Keep torque N = m × B distinct from dipole moment m = IA. Contextual roatendron'/vanin-droatendron' forms recorded in sense memo.",
+  "id": "sahan-torque-dipole-moment-1155497",
+  "problem": "Torque, magnetic dipole and magnetic moment need distinct labels.",
+  "promoted_at": "2026-12-03T11:42:36.686389+00:00",
+  "scope": "general",
+  "source_job": "sahan-andriamby-vocabulary-1155497",
+  "source_language": "en",
+  "source_memory_sha256": "0e0f7423c27393ecdc368b1ca8137b865bcc32ab3318962adfba2c84ddb6da92",
+  "source_sections": [
+    "revision comparison 1155446 → 1155497"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

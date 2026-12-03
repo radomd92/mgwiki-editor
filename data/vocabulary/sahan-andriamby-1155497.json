@@ -1,0 +1,394 @@
+[
+  {
+    "source_term": "torque",
+    "source_language": "en",
+    "domain": "electromagnetism",
+    "source_sense": "Turning effect of a force about an axis.",
+    "english_definition": "Turning effect of a force about an axis.",
+    "definition_origin": "editorial_simple_english",
+    "malagasy_definition": "Fiantraikan-kery izay mirona hampihodina zavatra manodidina teza iray.",
+    "chosen_expression": "vanin-kery",
+    "evidence_files": [
+      "sahan-andriamby-1155497-changes.json",
+      "sahan-andriamby-1155497-review.md"
+    ],
+    "alternatives_rejected": [
+      "môman-kery"
+    ],
+    "status": "descriptive",
+    "reason": "User-requested correction capture from revisions 1155446 → 1155497; sense-specific project preference, not dictionary verification. English sense bridge and definitions are editorial. Review variants/limits before reuse."
+  },
+  {
+    "source_term": "magnetic torque",
+    "source_language": "en",
+    "domain": "electromagnetism",
+    "source_sense": "Turning effect exerted by a magnetic field on a magnetic moment.",
+    "english_definition": "Turning effect exerted by a magnetic field on a magnetic moment.",
+    "definition_origin": "editorial_simple_english",
+    "malagasy_definition": "Fiantraikan' ny sahan' andriamby izay mirona hampihodina andriamby na tadivavarana andalovan' ny rianaratra.",
+    "chosen_expression": "vanin-kery andriamby",
+    "evidence_files": [
+      "sahan-andriamby-1155497-changes.json",
+      "sahan-andriamby-1155497-review.md"
+    ],
+    "alternatives_rejected": [
+      "môman-kery andriamby"
+    ],
+    "status": "descriptive",
+    "reason": "User-requested correction capture from revisions 1155446 → 1155497; sense-specific project preference, not dictionary verification. English sense bridge and definitions are editorial. Review variants/limits before reuse."
+  },
+  {
+    "source_term": "magnetic dipole",
+    "source_language": "en",
+    "domain": "electromagnetism",
+    "source_sense": "Localized magnetic system represented at sufficient distance by one magnetic dipole moment, such as a small current loop.",
+    "english_definition": "Localized magnetic system represented at sufficient distance by one magnetic dipole moment, such as a small current loop.",
+    "definition_origin": "editorial_simple_english",
+    "malagasy_definition": "Rafitra andriamby kely izay azo faritana amin' ny vanin-droatendro iray ny saha aterany rehefa ampy ny halavirana, toy ny tadivavarana kely andalovan' ny rianaratra.",
+    "chosen_expression": "roatendro andriamby",
+    "evidence_files": [
+      "sahan-andriamby-1155497-changes.json",
+      "sahan-andriamby-1155497-review.md"
+    ],
+    "alternatives_rejected": [
+      "dipôla andriamby"
+    ],
+    "status": "descriptive",
+    "reason": "User-requested correction capture from revisions 1155446 → 1155497; sense-specific project preference, not dictionary verification. English sense bridge and definitions are editorial. Review variants/limits before reuse.",
+    "observed_variants": [
+      "roatsiko",
+      "roatendron' andriamby"
+    ]
+  },
+  {
+    "source_term": "magnetic dipole moment",
+    "source_language": "en",
+    "domain": "electromagnetism",
+    "source_sense": "Vector measuring the strength and orientation of a magnetic dipole; for a planar current loop, current times area vector.",
+    "english_definition": "Vector measuring the strength and orientation of a magnetic dipole; for a planar current loop, current times area vector.",
+    "definition_origin": "editorial_simple_english",
+    "malagasy_definition": "Habe vektera mamaritra ny hamafy sy ny fitodihan' ny roatendro andriamby; ho an' ny tadivavarana ao anaty lemaka iray dia vokatry ny fampitomboana ny rianaratra amin' ny vekteran' ny velarana izy.",
+    "chosen_expression": "vanin-droatendro andriamby",
+    "evidence_files": [
+      "sahan-andriamby-1155497-changes.json",
+      "sahan-andriamby-1155497-review.md"
+    ],
+    "alternatives_rejected": [
+      "môman-dipôla andriamby",
+      "vain-droatendro"
+    ],
+    "status": "descriptive",
+    "reason": "User-requested correction capture from revisions 1155446 → 1155497; sense-specific project preference, not dictionary verification. English sense bridge and definitions are editorial. Review variants/limits before reuse.",
+    "observed_variants": [
+      "vanin-droatendron' andriamby"
+    ]
+  },
+  {
+    "source_term": "magnetic pole",
+    "source_language": "en",
+    "domain": "electromagnetism",
+    "source_sense": "North or south region of a magnet, represented as a concentrated pole in a pole model.",
+    "english_definition": "North or south region of a magnet, represented as a concentrated pole in a pole model.",
+    "definition_origin": "editorial_simple_english",
+    "malagasy_definition": "Faritra avaratra na atsimo amin' ny andriamby, izay azo aseho ho teboka amin' ny modely tsotsotra sasany.",
+    "chosen_expression": "tendro",
+    "evidence_files": [
+      "sahan-andriamby-1155497-changes.json",
+      "sahan-andriamby-1155497-review.md"
+    ],
+    "alternatives_rejected": [
+      "pôla"
+    ],
+    "status": "descriptive",
+    "reason": "User-requested correction capture from revisions 1155446 → 1155497; sense-specific project preference, not dictionary verification. English sense bridge and definitions are editorial. Review variants/limits before reuse.",
+    "contextual_variants": [
+      "tsiko",
+      "tendron'"
+    ]
+  },
+  {
+    "source_term": "north magnetic pole",
+    "source_language": "en",
+    "domain": "electromagnetism",
+    "source_sense": "North-seeking pole of a magnet; distinguish this polarity from geographic location.",
+    "english_definition": "North-seeking pole of a magnet; distinguish this polarity from geographic location.",
+    "definition_origin": "editorial_simple_english",
+    "malagasy_definition": "Tendron' ny andriamby izay mitodika mianavaratra rehefa afaka mihodina malalaka ao amin' ny sahan' andriambin' ny Tany izy.",
+    "chosen_expression": "tendro avaratra",
+    "evidence_files": [
+      "sahan-andriamby-1155497-changes.json",
+      "sahan-andriamby-1155497-review.md"
+    ],
+    "alternatives_rejected": [
+      "pôla avaratra"
+    ],
+    "status": "descriptive",
+    "reason": "User-requested correction capture from revisions 1155446 → 1155497; sense-specific project preference, not dictionary verification. English sense bridge and definitions are editorial. Review variants/limits before reuse."
+  },
+  {
+    "source_term": "south magnetic pole",
+    "source_language": "en",
+    "domain": "electromagnetism",
+    "source_sense": "South-seeking pole of a magnet, opposite its north pole.",
+    "english_definition": "South-seeking pole of a magnet, opposite its north pole.",
+    "definition_origin": "editorial_simple_english",
+    "malagasy_definition": "Tendron' ny andriamby mifanohitra amin' ny tendro avaratra, izay mitodika mianatsimo rehefa afaka mihodina malalaka ao amin' ny sahan' andriambin' ny Tany ilay andriamby.",
+    "chosen_expression": "tendro atsimo",
+    "evidence_files": [
+      "sahan-andriamby-1155497-changes.json",
+      "sahan-andriamby-1155497-review.md"
+    ],
+    "alternatives_rejected": [
+      "pôla atsimo"
+    ],
+    "status": "descriptive",
+    "reason": "User-requested correction capture from revisions 1155446 → 1155497; sense-specific project preference, not dictionary verification. English sense bridge and definitions are editorial. Review variants/limits before reuse."
+  },
+  {
+    "source_term": "magnetic pole strength",
+    "source_language": "en",
+    "domain": "electromagnetism",
+    "source_sense": "Strength assigned to a magnetic pole in a specified pole-model convention.",
+    "english_definition": "Strength assigned to a magnetic pole in a specified pole-model convention.",
+    "definition_origin": "editorial_simple_english",
+    "malagasy_definition": "Habe omena ny tendron' andriamby iray ao amin' ny modely momba ny tendro; miankina amin' ny fomba famaritana ampiasaina ny ventiny.",
+    "chosen_expression": "hamafin' ny tendron' andriamby",
+    "evidence_files": [
+      "sahan-andriamby-1155497-changes.json",
+      "sahan-andriamby-1155497-review.md"
+    ],
+    "alternatives_rejected": [
+      "hamafin' ny pôlan' andriamby"
+    ],
+    "status": "descriptive",
+    "reason": "User-requested correction capture from revisions 1155446 → 1155497; sense-specific project preference, not dictionary verification. English sense bridge and definitions are editorial. Review variants/limits before reuse."
+  },
+  {
+    "source_term": "multipole expansion",
+    "source_language": "en",
+    "domain": "mathematics",
+    "source_sense": "Representation of a field as a sum of contributions of successively higher multipole order.",
+    "english_definition": "Representation of a field as a sum of contributions of successively higher multipole order.",
+    "definition_origin": "editorial_simple_english",
+    "malagasy_definition": "Fanehoana saha ho fitambaran' ny anjara saha araka ny laharan' ny tendro, manomboka amin' ny laharana ambany mankany amin' ny avo kokoa.",
+    "chosen_expression": "fivelarana amin' ny tendro maro",
+    "evidence_files": [
+      "sahan-andriamby-1155497-changes.json",
+      "sahan-andriamby-1155497-review.md"
+    ],
+    "alternatives_rejected": [
+      "Fivelarana amin' ny pôla maro"
+    ],
+    "status": "descriptive",
+    "reason": "User-requested correction capture from revisions 1155446 → 1155497; sense-specific project preference, not dictionary verification. English sense bridge and definitions are editorial. Review variants/limits before reuse."
+  },
+  {
+    "source_term": "gradient",
+    "source_language": "en",
+    "domain": "mathematics",
+    "source_sense": "Vector of spatial derivatives indicating the direction and rate of greatest increase of a scalar field.",
+    "english_definition": "Vector of spatial derivatives indicating the direction and rate of greatest increase of a scalar field.",
+    "definition_origin": "editorial_simple_english",
+    "malagasy_definition": "Vektera mamaritra ny fitodihana sy ny tahan' ny fitomboana lehibe indrindra amin' ny saha skalera iray ao amin' ny habaka.",
+    "chosen_expression": "torazotra",
+    "evidence_files": [
+      "sahan-andriamby-1155497-changes.json",
+      "sahan-andriamby-1155497-review.md"
+    ],
+    "alternatives_rejected": [
+      "gradiena"
+    ],
+    "status": "descriptive",
+    "reason": "User-requested correction capture from revisions 1155446 → 1155497; sense-specific project preference, not dictionary verification. English sense bridge and definitions are editorial. Review variants/limits before reuse."
+  },
+  {
+    "source_term": "magnetic flux",
+    "source_language": "en",
+    "domain": "electromagnetism",
+    "source_sense": "Surface integral of the magnetic flux density through an oriented surface.",
+    "english_definition": "Surface integral of the magnetic flux density through an oriented surface.",
+    "definition_origin": "editorial_simple_english",
+    "malagasy_definition": "Habe azo amin' ny horona amin' ny velarana momba ny singan' ny saha B mahitsy zoro amin' ilay velarana, ka raisina koa ny fitodihan' ilay velarana.",
+    "chosen_expression": "topa",
+    "evidence_files": [
+      "sahan-andriamby-1155497-changes.json",
+      "sahan-andriamby-1155497-review.md"
+    ],
+    "alternatives_rejected": [
+      "floksa"
+    ],
+    "status": "descriptive",
+    "reason": "User-requested correction capture from revisions 1155446 → 1155497; sense-specific project preference, not dictionary verification. English sense bridge and definitions are editorial. Review variants/limits before reuse."
+  },
+  {
+    "source_term": "magnetic flux density",
+    "source_language": "en",
+    "domain": "electromagnetism",
+    "source_sense": "Magnetic field vector B whose surface integral gives magnetic flux; distinct from H.",
+    "english_definition": "Magnetic field vector B whose surface integral gives magnetic flux; distinct from H.",
+    "definition_origin": "editorial_simple_english",
+    "malagasy_definition": "Saha vektera B izay ahazoana ny topa rehefa atao horona amin' ny velarana ny singany mahitsy zoro amin' ilay velarana; hafa noho ny saha H izy.",
+    "chosen_expression": "hakitroky ny topam-pitaomana araka anjan' andriamby",
+    "evidence_files": [
+      "sahan-andriamby-1155497-changes.json",
+      "sahan-andriamby-1155497-review.md"
+    ],
+    "alternatives_rejected": [
+      "hakitroky ny floksan' andriamby"
+    ],
+    "status": "descriptive",
+    "reason": "User-requested correction capture from revisions 1155446 → 1155497; sense-specific project preference, not dictionary verification. English sense bridge and definitions are editorial. Review variants/limits before reuse."
+  },
+  {
+    "source_term": "electromagnetic potential",
+    "source_language": "en",
+    "domain": "electromagnetism",
+    "source_sense": "Scalar or vector field used to represent electric and magnetic fields; not generally an energy.",
+    "english_definition": "Scalar or vector field used to represent electric and magnetic fields; not generally an energy.",
+    "definition_origin": "editorial_simple_english",
+    "malagasy_definition": "Saha skalera na vektera ampiasaina hanehoana ny sahan' aratra sy ny sahan' andriamby; tsy angovo avokoa ireo habe ireo.",
+    "chosen_expression": "angôvon-toerana",
+    "evidence_files": [
+      "sahan-andriamby-1155497-changes.json",
+      "sahan-andriamby-1155497-review.md"
+    ],
+    "alternatives_rejected": [
+      "pôtansialy"
+    ],
+    "status": "descriptive",
+    "reason": "User-requested correction capture from revisions 1155446 → 1155497; sense-specific project preference, not dictionary verification. English sense bridge and definitions are editorial. Review variants/limits before reuse. Preserve physical dimensions: potential energy, scalar potential and vector potential are separate senses even where Malagasy label overlaps."
+  },
+  {
+    "source_term": "magnetic vector potential",
+    "source_language": "en",
+    "domain": "electromagnetism",
+    "source_sense": "Vector field A whose curl is magnetic flux density B.",
+    "english_definition": "Vector field A whose curl is magnetic flux density B.",
+    "definition_origin": "editorial_simple_english",
+    "malagasy_definition": "Saha vektera A izay ny fihodinany no manome ny saha B.",
+    "chosen_expression": "angôvon-toerana vektera",
+    "evidence_files": [
+      "sahan-andriamby-1155497-changes.json",
+      "sahan-andriamby-1155497-review.md"
+    ],
+    "alternatives_rejected": [
+      "pôtansialy vektera"
+    ],
+    "status": "descriptive",
+    "reason": "User-requested correction capture from revisions 1155446 → 1155497; sense-specific project preference, not dictionary verification. English sense bridge and definitions are editorial. Review variants/limits before reuse. Preserve physical dimensions: potential energy, scalar potential and vector potential are separate senses even where Malagasy label overlaps."
+  },
+  {
+    "source_term": "electric scalar potential",
+    "source_language": "en",
+    "domain": "electromagnetism",
+    "source_sense": "Scalar field φ entering E = -grad φ - ∂A/∂t; in electrostatics, electric potential energy per unit charge.",
+    "english_definition": "Scalar field φ entering E = -grad φ - ∂A/∂t; in electrostatics, electric potential energy per unit charge.",
+    "definition_origin": "editorial_simple_english",
+    "malagasy_definition": "Saha skalera φ ao amin' ny famaritana ny sahan' aratra; amin' ny aratra tsy mihetsika dia maneho ny angôvon-toerana aratra isaky ny ventim-besatra aratra izy.",
+    "chosen_expression": "angôvon-toerana skalera",
+    "evidence_files": [
+      "sahan-andriamby-1155497-changes.json",
+      "sahan-andriamby-1155497-review.md"
+    ],
+    "alternatives_rejected": [
+      "pôtansialy skalera"
+    ],
+    "status": "descriptive",
+    "reason": "User-requested correction capture from revisions 1155446 → 1155497; sense-specific project preference, not dictionary verification. English sense bridge and definitions are editorial. Review variants/limits before reuse. Preserve physical dimensions: potential energy, scalar potential and vector potential are separate senses even where Malagasy label overlaps."
+  },
+  {
+    "source_term": "electric potential difference",
+    "source_language": "en",
+    "domain": "electromagnetism",
+    "source_sense": "Difference in electric scalar potential between two points, measured in volts.",
+    "english_definition": "Difference in electric scalar potential between two points, measured in volts.",
+    "definition_origin": "editorial_simple_english",
+    "malagasy_definition": "Fahasamihafan' ny angôvon-toerana aratra eo amin' ny teboka roa, izay refesina amin' ny volt.",
+    "chosen_expression": "fahasamihafan' ny angôvon-toerana aratra",
+    "evidence_files": [
+      "sahan-andriamby-1155497-changes.json",
+      "sahan-andriamby-1155497-review.md"
+    ],
+    "alternatives_rejected": [
+      "fahasamihafan' ny pôtansialy aratra"
+    ],
+    "status": "descriptive",
+    "reason": "User-requested correction capture from revisions 1155446 → 1155497; sense-specific project preference, not dictionary verification. English sense bridge and definitions are editorial. Review variants/limits before reuse. Preserve physical dimensions: potential energy, scalar potential and vector potential are separate senses even where Malagasy label overlaps."
+  },
+  {
+    "source_term": "electromagnetic four-potential",
+    "source_language": "en",
+    "domain": "electromagnetism",
+    "source_sense": "Relativistic four-vector combining electric scalar and magnetic vector potentials, with convention-dependent factors.",
+    "english_definition": "Relativistic four-vector combining electric scalar and magnetic vector potentials, with convention-dependent factors.",
+    "definition_origin": "editorial_simple_english",
+    "malagasy_definition": "Habe vektera manana singa efatra izay mampiray ny angôvon-toerana skalera sy ny angôvon-toerana vektera araka ny teôrian' ny fiankinana.",
+    "chosen_expression": "angôvon-toerana efatra",
+    "evidence_files": [
+      "sahan-andriamby-1155497-changes.json",
+      "sahan-andriamby-1155497-review.md"
+    ],
+    "alternatives_rejected": [
+      "pôtansialy efatra"
+    ],
+    "status": "descriptive",
+    "reason": "User-requested correction capture from revisions 1155446 → 1155497; sense-specific project preference, not dictionary verification. English sense bridge and definitions are editorial. Review variants/limits before reuse. Preserve physical dimensions: potential energy, scalar potential and vector potential are separate senses even where Malagasy label overlaps."
+  },
+  {
+    "source_term": "potential energy",
+    "source_language": "en",
+    "domain": "electromagnetism",
+    "source_sense": "Energy associated with configuration or position in a specified interaction.",
+    "english_definition": "Energy associated with configuration or position in a specified interaction.",
+    "definition_origin": "editorial_simple_english",
+    "malagasy_definition": "Angovo mifandray amin' ny toerana na ny firafitry ny rafitra iray araka ny fifaneraserana dinihina.",
+    "chosen_expression": "angôvon-toerana",
+    "evidence_files": [
+      "sahan-andriamby-1155497-changes.json",
+      "sahan-andriamby-1155497-review.md"
+    ],
+    "alternatives_rejected": [
+      "angovo pôtansialy"
+    ],
+    "status": "descriptive",
+    "reason": "User-requested correction capture from revisions 1155446 → 1155497; sense-specific project preference, not dictionary verification. English sense bridge and definitions are editorial. Review variants/limits before reuse. Preserve physical dimensions: potential energy, scalar potential and vector potential are separate senses even where Malagasy label overlaps."
+  },
+  {
+    "source_term": "Gaussian units",
+    "source_language": "en",
+    "domain": "electromagnetism",
+    "source_sense": "Electromagnetic unit system using a particular centimetre-gram-second convention.",
+    "english_definition": "Electromagnetic unit system using a particular centimetre-gram-second convention.",
+    "definition_origin": "editorial_simple_english",
+    "malagasy_definition": "Rafitry ny venty ho an' ny aratra sy ny andriamby izay mampiasa fomba famaritana iray mifototra amin' ny santimetatra, grama ary segondra.",
+    "chosen_expression": "Gaussianina",
+    "evidence_files": [
+      "sahan-andriamby-1155497-changes.json",
+      "sahan-andriamby-1155497-review.md"
+    ],
+    "alternatives_rejected": [
+      "Gaussian"
+    ],
+    "status": "descriptive",
+    "reason": "User-requested correction capture from revisions 1155446 → 1155497; sense-specific project preference, not dictionary verification. English sense bridge and definitions are editorial. Review variants/limits before reuse."
+  },
+  {
+    "source_term": "wire",
+    "source_language": "en",
+    "domain": "electromagnetism",
+    "source_sense": "Conducting wire defining the integration path in the Biot–Savart formula.",
+    "english_definition": "Conducting wire defining the integration path in the Biot–Savart formula.",
+    "definition_origin": "editorial_simple_english",
+    "malagasy_definition": "Tariby andalovan' ny rianaratra izay mamaritra ny lalana anaovana horona ao amin' ny lalàn' i Biot–Savart.",
+    "chosen_expression": "tariby",
+    "evidence_files": [
+      "sahan-andriamby-1155497-changes.json",
+      "sahan-andriamby-1155497-review.md"
+    ],
+    "alternatives_rejected": [
+      "wire"
+    ],
+    "status": "descriptive",
+    "reason": "User-requested correction capture from revisions 1155446 → 1155497; sense-specific project preference, not dictionary verification. English sense bridge and definitions are editorial. Review variants/limits before reuse."
+  }
+]

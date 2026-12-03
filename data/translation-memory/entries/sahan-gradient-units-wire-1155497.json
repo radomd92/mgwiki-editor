@@ -1,0 +1,22 @@
+{
+  "domain": "mathematics terminology",
+  "evidence": [
+    "https://mg.wikipedia.org/w/index.php?title=Sahan%27_andriamby&diff=1155497&oldid=1155446",
+    "review.md",
+    "vocabulary.json",
+    "changes.json"
+  ],
+  "guidance": "Sahan' andriamby corrections: gradient gradiena → torazotra (vector indicating direction/rate of greatest spatial increase); Gaussian unit-system adjective Gaussian → Gaussianina; wire → tariby in two Biot–Savart integration subscripts. Unit adjective does not rename Gauss or named laws. Translating an integration-path label does not authorize changing variables, operators or arbitrary identifiers. These are user-selected project preferences, not dictionary verification.",
+  "id": "sahan-gradient-units-wire-1155497",
+  "problem": "Gradient and mathematical path labels need contextual Malagasy wording.",
+  "promoted_at": "2026-12-03T11:42:36.687495+00:00",
+  "scope": "general",
+  "source_job": "sahan-andriamby-vocabulary-1155497",
+  "source_language": "en",
+  "source_memory_sha256": "0e0f7423c27393ecdc368b1ca8137b865bcc32ab3318962adfba2c84ddb6da92",
+  "source_sections": [
+    "revision comparison 1155446 → 1155497"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

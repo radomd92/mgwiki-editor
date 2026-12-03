@@ -1,0 +1,22 @@
+{
+  "domain": "physics terminology",
+  "evidence": [
+    "https://mg.wikipedia.org/w/index.php?title=Sahan%27_andriamby&diff=1155497&oldid=1155446",
+    "review.md",
+    "vocabulary.json",
+    "changes.json"
+  ],
+  "guidance": "Sahan' andriamby corrections: bare flux floksa → topa; magnetic flux density B → hakitroky ny topam-pitaomana araka anjan' andriamby (incidental doubled spacing omitted). Full exact phrase retained; do not silently simplify to a guessed standard. Revision still contains floksan' andriamby: incomplete substitution is not evidence of a separate sense. Distinguish surface-integrated flux Φ from B and field strength H. Not dictionary verification.",
+  "id": "sahan-flux-density-1155497",
+  "problem": "Magnetic flux Φ and flux density B are different quantities.",
+  "promoted_at": "2026-12-03T11:42:36.687047+00:00",
+  "scope": "general",
+  "source_job": "sahan-andriamby-vocabulary-1155497",
+  "source_language": "en",
+  "source_memory_sha256": "0e0f7423c27393ecdc368b1ca8137b865bcc32ab3318962adfba2c84ddb6da92",
+  "source_sections": [
+    "revision comparison 1155446 → 1155497"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

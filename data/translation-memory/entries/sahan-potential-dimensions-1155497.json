@@ -1,0 +1,22 @@
+{
+  "domain": "physics terminology",
+  "evidence": [
+    "https://mg.wikipedia.org/w/index.php?title=Sahan%27_andriamby&diff=1155497&oldid=1155446",
+    "review.md",
+    "vocabulary.json",
+    "changes.json"
+  ],
+  "guidance": "Sahan' andriamby replaces pôtansialy with angôvon-toerana: vector potential A = angôvon-toerana vektera (also vekteran' angôvon-toerana); electric scalar potential φ = angôvon-toerana skalera; four-potential = angôvon-toerana efatra; potential difference = fahasamihafan' ny angôvon-toerana aratra. Potential energy also becomes angôvon-toerana, but remains separate sense: scalar potential is energy per charge, vector potential has different dimensions, energy is energy. Retain distinction in definitions. Unaccented angovon-toerana/Angovon-toeran' occurs in heading/caption; preserve evidence and exact existing targets. Do not apply label mechanically to potential momentum or gauge wording without meaning/grammar review.",
+  "id": "sahan-potential-dimensions-1155497",
+  "problem": "Potential labels overlap in Malagasy but physical dimensions must not be conflated.",
+  "promoted_at": "2026-12-03T11:42:36.687265+00:00",
+  "scope": "general",
+  "source_job": "sahan-andriamby-vocabulary-1155497",
+  "source_language": "en",
+  "source_memory_sha256": "0e0f7423c27393ecdc368b1ca8137b865bcc32ab3318962adfba2c84ddb6da92",
+  "source_sections": [
+    "revision comparison 1155446 → 1155497"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

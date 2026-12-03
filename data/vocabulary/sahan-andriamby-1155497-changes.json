@@ -1,0 +1,2793 @@
+{
+  "source_url": "https://mg.wikipedia.org/w/index.php?title=Sahan%27_andriamby&diff=1155497&oldid=1155446",
+  "retrieved_at": "2026-12-03T11:38:26.020067+00:00",
+  "title": "Sahan' andriamby",
+  "revisions": [
+    {
+      "revid": 1155446,
+      "parentid": 1155303,
+      "user": "InternetArchiveBot",
+      "timestamp": "2026-12-03T03:45:59Z",
+      "comment": "Rescuing 1 sources and tagging 0 as dead. #IABot (v2.0.9.7)"
+    },
+    {
+      "revid": 1155497,
+      "parentid": 1155496,
+      "user": "Jagwar",
+      "timestamp": "2026-12-03T11:35:05Z",
+      "comment": ""
+    }
+  ],
+  "snapshot_sha256": {
+    "1155446": "d3539d0a2ca5345e701ae31eff5808d2cbc40eedbb17dd10768045bed90d9b3f",
+    "1155497": "15b76ce962d36c6b379029df279313004016f98f46eb51f6b20db155198e0277"
+  },
+  "attribution": "Changed wording from Malagasy Wikipedia; revision URLs identify contributors/history. Reuse subject to Wikipedia text licensing (CC BY-SA). Editorial definitions below are not dictionary quotations.",
+  "line_ranges": "One-based, half-open; empty ranges denote insertions/deletions.",
+  "changed_block_count": 80,
+  "blocks": [
+    {
+      "block": 1,
+      "operation": "replace",
+      "old_lines_half_open": [
+        1,
+        2
+      ],
+      "new_lines_half_open": [
+        1,
+        2
+      ],
+      "old_block_sha256": "787354ee4ab19e6a6848d3a6450d3a00d93146e8bf3bafc367c919e16b543b3a",
+      "new_block_sha256": "112497137df5365d9fa6e649078d42150f1decc6321dd36f7d547a50e86d7144",
+      "changes": [
+        {
+          "operation": "insert",
+          "before": "",
+          "after": "[[",
+          "new_context_before": " mifandray amin' ny ",
+          "new_context_after": "andriamby]] sy ny "
+        },
+        {
+          "operation": "insert",
+          "before": "",
+          "after": "]]",
+          "new_context_before": "amin' ny [[andriamby",
+          "new_context_after": " sy ny fifandraisan' "
+        }
+      ]
+    },
+    {
+      "block": 2,
+      "operation": "replace",
+      "old_lines_half_open": [
+        5,
+        6
+      ],
+      "new_lines_half_open": [
+        5,
+        6
+      ],
+      "old_block_sha256": "ddf1a367319e15ea64e2c6d9418d7fb1f88466ed2e661642f63040390a060a59",
+      "new_block_sha256": "820942cea59487d44c9096bac25388abb091ad9a15bdcbf229b0c55d31e14b79",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "[[vanin",
+          "new_context_before": "* mampihatra ",
+          "new_context_after": "-kery]], izany "
+        },
+        {
+          "operation": "insert",
+          "before": "",
+          "after": "]]",
+          "new_context_before": " mampihatra [[vanin-kery",
+          "new_context_after": ", izany hoe fiantraikan-"
+        }
+      ]
+    },
+    {
+      "block": 3,
+      "operation": "replace",
+      "old_lines_half_open": [
+        24,
+        25
+      ],
+      "new_lines_half_open": [
+        24,
+        25
+      ],
+      "old_block_sha256": "9eddff4fd3551d43eab36790ab4725bc9020b0d6e47ed9355d49150e62f3377d",
+      "new_block_sha256": "ce18b60b0e533da93ba6e15dde4f31616d5a25470f8c81cf67b60afa02ace248",
+      "changes": [
+        {
+          "operation": "insert",
+          "before": "",
+          "after": "[[",
+          "new_context_before": "Ny fenitra iraisam-pirenena ",
+          "new_context_after": "ISO 80000-6]] "
+        },
+        {
+          "operation": "insert",
+          "before": "",
+          "after": "]]",
+          "new_context_before": " [[ISO 80000-6",
+          "new_context_after": " navoakan' ny ISO "
+        }
+      ]
+    },
+    {
+      "block": 4,
+      "operation": "replace",
+      "old_lines_half_open": [
+        32,
+        33
+      ],
+      "new_lines_half_open": [
+        32,
+        33
+      ],
+      "old_block_sha256": "99ec5e87e0be089f9c2ff8860267269e08c4b61a302ee5b29f772e29c62a8c65",
+      "new_block_sha256": "634a422195c603070300de457207a5cbe25d66c7863be2c8a754dd43322dc28e",
+      "changes": [
+        {
+          "operation": "insert",
+          "before": "",
+          "after": "  topam-pitaomana",
+          "new_context_before": "2\" | Hakitroky ny",
+          "new_context_after": " araka anjan' andriamby("
+        },
+        {
+          "operation": "replace",
+          "before": "floksan",
+          "after": "araka anjan",
+          "new_context_before": "Hakitroky ny  topam-pitaomana ",
+          "new_context_after": "' andriamby(B)<ref"
+        },
+        {
+          "operation": "delete",
+          "before": " ",
+          "after": "",
+          "new_context_before": "pitaomana araka anjan' andriamby",
+          "new_context_after": "(B)<ref>''"
+        }
+      ]
+    },
+    {
+      "block": 5,
+      "operation": "replace",
+      "old_lines_half_open": [
+        53,
+        54
+      ],
+      "new_lines_half_open": [
+        53,
+        54
+      ],
+      "old_block_sha256": "e3978d04fea95e464008de17f4fcdb56eada03fce8b78e0f9caeb5e1da0ae94a",
+      "new_block_sha256": "0fa3754b82a9a619b3348a15da695fd889fc334093dfb5243cc05cf38c1a520d",
+      "changes": [
+        {
+          "operation": "insert",
+          "before": "",
+          "after": "  topam-pitaomana",
+          "new_context_before": "hoe '''hakitroky ny",
+          "new_context_after": " araka anjan' andriamby'"
+        },
+        {
+          "operation": "replace",
+          "before": "floksan",
+          "after": "araka anjan",
+          "new_context_before": "hakitroky ny  topam-pitaomana ",
+          "new_context_after": "' andriamby''', "
+        },
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": " miteraka hery andriamby, ",
+          "new_context_after": "-kery andriamby, izany "
+        }
+      ]
+    },
+    {
+      "block": 6,
+      "operation": "replace",
+      "old_lines_half_open": [
+        93,
+        94
+      ],
+      "new_lines_half_open": [
+        93,
+        94
+      ],
+      "old_block_sha256": "cf722937ce2ed004ccd17d5aa636923322118d68a1b10c289f8037de8333d988",
+      "new_block_sha256": "3e1c6d6591d26eb419afbc0e373badbbb25b4adcda2d9f49d3e13a3071bbcb87",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": "dia miteraka hery sy ",
+          "new_context_after": "-kery andriamby amin' "
+        }
+      ]
+    },
+    {
+      "block": 7,
+      "operation": "replace",
+      "old_lines_half_open": [
+        100,
+        101
+      ],
+      "new_lines_half_open": [
+        100,
+        101
+      ],
+      "old_block_sha256": "2a0d0b571a7db37024bb85be675592f7b2eb15599cc101b960aacf176c3f2db2",
+      "new_block_sha256": "45e63029aaea5273a8495c6671080f45a46494a6b1a9604b4ab1cf84df3a52b6",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": " ny hery, ny ",
+          "new_context_after": "-kery, ny rianaratra "
+        }
+      ]
+    },
+    {
+      "block": 8,
+      "operation": "replace",
+      "old_lines_half_open": [
+        102,
+        103
+      ],
+      "new_lines_half_open": [
+        102,
+        103
+      ],
+      "old_block_sha256": "5758dd2ec76ce412fb8dbe5f125d8d3f9723a19c8a6e4328d6e7446835472d9a",
+      "new_block_sha256": "1acbdb2fb9e781905b1936198910af81bf62957fce9569c9f36de3a1b452732f",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "Gaussian",
+          "after": "Gaussianina",
+          "new_context_before": "> ary ny venty ",
+          "new_context_after": " dia ny ''oersted"
+        }
+      ]
+    },
+    {
+      "block": 9,
+      "operation": "replace",
+      "old_lines_half_open": [
+        110,
+        111
+      ],
+      "new_lines_half_open": [
+        110,
+        111
+      ],
+      "old_block_sha256": "cbc27fd3fd8722ad565a85f0035783e6e751be38800cd97932db4a8e814c5c3c",
+      "new_block_sha256": "6ab290c6a47f0d12c174391d18c3bb925abda4f7adf9548eed8c867be4b686f8",
+      "changes": [
+        {
+          "operation": "insert",
+          "before": "",
+          "after": "[[",
+          "new_context_before": "ny fitaovana mampiasa ny ",
+          "new_context_after": "vokatra Hall]]; ny"
+        },
+        {
+          "operation": "insert",
+          "before": "",
+          "after": "]]",
+          "new_context_before": " ny [[vokatra Hall",
+          "new_context_after": "; ny fitaovana mampiasa "
+        }
+      ]
+    },
+    {
+      "block": 10,
+      "operation": "replace",
+      "old_lines_half_open": [
+        119,
+        120
+      ],
+      "new_lines_half_open": [
+        119,
+        120
+      ],
+      "old_block_sha256": "30ba86ea2d4dc5b50d63a41efaf15feb09b68b7489055536e571ce4d5bd88fd0",
+      "new_block_sha256": "48c46694c3ce0f29a85d3df4a00c20510c8136cc5d092e83df790ad0d78b3088",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "pôla",
+          "after": "tendro",
+          "new_context_before": " mankany amin' ny ",
+          "new_context_after": " atsimon' ny andriamby "
+        },
+        {
+          "operation": "replace",
+          "before": "pôla",
+          "after": "tendro",
+          "new_context_before": " miala amin' ny ",
+          "new_context_after": " avaratra."
+        }
+      ]
+    },
+    {
+      "block": 11,
+      "operation": "replace",
+      "old_lines_half_open": [
+        129,
+        130
+      ],
+      "new_lines_half_open": [
+        129,
+        130
+      ],
+      "old_block_sha256": "1f2db6edfe20febd76a3af2771ffbbc8899f5c7605b1235bce331ca920e6503b",
+      "new_block_sha256": "3eedc7f35d48bc0d2d8f019a1d966966cb770819491c3e6e6c7e37723ded01ed",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "pôla",
+          "after": "tendro",
+          "new_context_before": " avy amin' ny ",
+          "new_context_after": " avaratra mankany amin' "
+        },
+        {
+          "operation": "replace",
+          "before": "pôla",
+          "after": "tendro",
+          "new_context_before": " mankany amin' ny ",
+          "new_context_after": " atsimo ny tsipiky ny"
+        }
+      ]
+    },
+    {
+      "block": 12,
+      "operation": "replace",
+      "old_lines_half_open": [
+        168,
+        169
+      ],
+      "new_lines_half_open": [
+        168,
+        169
+      ],
+      "old_block_sha256": "494ecb1c86abbcb5bec2a0a74b4823c5bc1c918b0830c5cd210452b487060903",
+      "new_block_sha256": "2c58467b8918017937edf8e0acc95652ff695239c1861d820e222c8082a1f8af",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": "izany, iharan' ny ",
+          "new_context_after": "-kery, izany hoe "
+        }
+      ]
+    },
+    {
+      "block": 13,
+      "operation": "replace",
+      "old_lines_half_open": [
+        170,
+        172
+      ],
+      "new_lines_half_open": [
+        170,
+        172
+      ],
+      "old_block_sha256": "32ca607f0f9c0c753c27fda1443aa535fc391a27be5afe227da2b123140b414c",
+      "new_block_sha256": "9ddf4fecf4ed1523cdbcb2b39c0e3af02fc97dfe95f2e6c41d7a38ad0afd25d2",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": "= Hery vokatra sy ",
+          "new_context_after": "-kery mihatra amin' "
+        },
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": "iodinany.|Iharan' ny ",
+          "new_context_after": "-kery mihodidina ilay tsipika"
+        }
+      ]
+    },
+    {
+      "block": 14,
+      "operation": "replace",
+      "old_lines_half_open": [
+        173,
+        174
+      ],
+      "new_lines_half_open": [
+        173,
+        174
+      ],
+      "old_block_sha256": "4ac6bba3a3328f410f60990f8456345dc8aac1bc84a5a902f40752c24b48adc3",
+      "new_block_sha256": "0cdb1a2aac714d702b6e80343013943e077b3cdacc6381e614420f433dfc8b2c",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": "Miteraka ",
+          "new_context_after": "-kery ny sahan' "
+        },
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": "ny hery sy ny ",
+          "new_context_after": "-kery mihatra amin' "
+        }
+      ]
+    },
+    {
+      "block": 15,
+      "operation": "replace",
+      "old_lines_half_open": [
+        175,
+        176
+      ],
+      "new_lines_half_open": [
+        175,
+        176
+      ],
+      "old_block_sha256": "e3e5ce3c56f37eac53a776c3a7b3cd34278a6341203bfd042abe1bad90217553",
+      "new_block_sha256": "da8876547fd15292b11fe083a098905ec4775ee4a3594711a950d81125e74aa9",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": "Mora kajina ny ",
+          "new_context_after": "-kery mihatra amin' "
+        },
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": " volomparasy, dia miteraka ",
+          "new_context_after": "-kery vokatra mitovy amin"
+        },
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": " ny refin' ny ",
+          "new_context_after": "-kery vokatra manaraka ilay"
+        }
+      ]
+    },
+    {
+      "block": 16,
+      "operation": "replace",
+      "old_lines_half_open": [
+        177,
+        178
+      ],
+      "new_lines_half_open": [
+        177,
+        178
+      ],
+      "old_block_sha256": "6473714d20ba9435a0fdb3f28a9174ba62bd4a504dcc906cfeacbc7e6295c38b",
+      "new_block_sha256": "ae716175a35166df072da2aa2a59a266c569bfc9aa027c6b69138334f5aaeb87",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "Môman",
+          "after": "Vanin",
+          "new_context_before": "",
+          "new_context_after": "-kery mihatra amin' "
+        }
+      ]
+    },
+    {
+      "block": 17,
+      "operation": "replace",
+      "old_lines_half_open": [
+        185,
+        187
+      ],
+      "new_lines_half_open": [
+        185,
+        187
+      ],
+      "old_block_sha256": "d6cc9fd2a696eaa092c11fb715ff441e73ad3dcc90d051e347e6c2726339034f",
+      "new_block_sha256": "83d53b1a3a28a065646a956b17ad47319f0f71cc5eafe89aa4e57a800808543c",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": "= Hery vokatra sy ",
+          "new_context_after": "-kery mihatra amin' "
+        },
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "roatendron'",
+          "new_context_before": " mihatra amin' ny ",
+          "new_context_after": " andriamby ===\nKoa"
+        },
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": " antsoina hoe '''",
+          "new_context_after": "-droatendron' andriamby'''"
+        },
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "droatendron'",
+          "new_context_before": " hoe '''vanin-",
+          "new_context_after": " andriamby''', ka"
+        }
+      ]
+    },
+    {
+      "block": 18,
+      "operation": "replace",
+      "old_lines_half_open": [
+        188,
+        189
+      ],
+      "new_lines_half_open": [
+        188,
+        189
+      ],
+      "old_block_sha256": "88b43089f2bb22f84daff6b54fbab075a323838ca05a99c2e8ef3c5062b0fa44",
+      "new_block_sha256": "4f62506ebf3c2f2ced77f80579e04999b889b877091813966e0560573f634c3e",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vain",
+          "new_context_before": "Famaritana ny ",
+          "new_context_after": "-droatendro andriamby, m "
+        },
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "droatendro",
+          "new_context_before": "Famaritana ny vain-",
+          "new_context_after": " andriamby, m (endrika"
+        }
+      ]
+    },
+    {
+      "block": 19,
+      "operation": "replace",
+      "old_lines_half_open": [
+        191,
+        192
+      ],
+      "new_lines_half_open": [
+        191,
+        192
+      ],
+      "old_block_sha256": "9c93ecf164628dbe04856519d6aaa50d7bf279733efd62e28996ce653118a67b",
+      "new_block_sha256": "480ed59838e24b4af9ade11e31f152f3b1772df557377af73dd364b49b3d0882",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "roatendro",
+          "new_context_before": " ireo. Antsoina hoe ",
+          "new_context_after": " andriamby ny tadivavarana toy"
+        },
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "roatendro",
+          "new_context_before": " saha amin' ny ",
+          "new_context_after": " andriamby rehetra manana vanin"
+        },
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": "roatendro andriamby rehetra manana ",
+          "new_context_after": "-droatendro '''m'"
+        },
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "droatendro",
+          "new_context_before": "andriamby rehetra manana vanin-",
+          "new_context_after": " '''m'''"
+        }
+      ]
+    },
+    {
+      "block": 20,
+      "operation": "replace",
+      "old_lines_half_open": [
+        193,
+        194
+      ],
+      "new_lines_half_open": [
+        193,
+        194
+      ],
+      "old_block_sha256": "35be05fb1db9ac86799f672e909bd7d13a15bf1925724e4897d89bbfa64d67f5",
+      "new_block_sha256": "0de1b54513b0977b7c52fd5a689931821fce65e6897c5b83d41598f9a2db3e7f",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": " tadivavarana, dia miteraka ",
+          "new_context_after": "-kery '''N'"
+        },
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "roatendro",
+          "new_context_before": " mihatra amin' ilay ",
+          "new_context_after": " andriamby, araka izao:"
+        }
+      ]
+    },
+    {
+      "block": 21,
+      "operation": "replace",
+      "old_lines_half_open": [
+        195,
+        196
+      ],
+      "new_lines_half_open": [
+        195,
+        196
+      ],
+      "old_block_sha256": "ca9d7daef98499df22a31da13d2dc7f5062b7fc6f81dc7a48f79ddd662838ff6",
+      "new_block_sha256": "151a70d8382a32db6ea9381230833b0a5ef1ce20b1751a0f977dae16ad316215",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "Môman",
+          "after": "Vanin",
+          "new_context_before": "",
+          "new_context_after": "-kery mihatra amin' "
+        },
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "roatendro",
+          "new_context_before": " mihatra amin' ny ",
+          "new_context_after": " andriamby (endrika vektera,"
+        }
+      ]
+    },
+    {
+      "block": 22,
+      "operation": "replace",
+      "old_lines_half_open": [
+        198,
+        199
+      ],
+      "new_lines_half_open": [
+        198,
+        199
+      ],
+      "old_block_sha256": "9c721ddaf0cb40366e3f206a9998f64dc18a1a096e34ba6ece7f663198ac1817",
+      "new_block_sha256": "af8e4a3fccd30b4adf6ce9b90f84af05bcac2c6142d9d8954860ed5217389f4f",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "roatendro",
+          "new_context_before": " mihatra amin' ilay ",
+          "new_context_after": " andriamby koa izany, "
+        }
+      ]
+    },
+    {
+      "block": 23,
+      "operation": "replace",
+      "old_lines_half_open": [
+        200,
+        201
+      ],
+      "new_lines_half_open": [
+        200,
+        201
+      ],
+      "old_block_sha256": "89c04a6a2223327786c595bd7234e64da285dc67329ebe4e33ca3ab693b118c8",
+      "new_block_sha256": "c4fe749311276977737031bf304c2b24a7e21897a741fd68f5232075170f215e",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "roatendro",
+          "new_context_before": " mihatra amin' ny ",
+          "new_context_after": " andriamby (endrika vektera,"
+        }
+      ]
+    },
+    {
+      "block": 24,
+      "operation": "replace",
+      "old_lines_half_open": [
+        203,
+        204
+      ],
+      "new_lines_half_open": [
+        203,
+        204
+      ],
+      "old_block_sha256": "b6f3c8f6bfb4f6b8bceb09f6d4bfa5c8586469d8ab46b6ecd8614afe3499d5a7",
+      "new_block_sha256": "b1bed7ea33bbac4a21482b6e877998e4be693fd0eaef1e1384a390d422b93a00",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "gradiena",
+          "after": "[[torazotra]]",
+          "new_context_before": "> no manondro ny ",
+          "new_context_after": ", izany hoe ny "
+        },
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "roatendro",
+          "new_context_before": ". Mirona hanosika ilay ",
+          "new_context_after": " andriamby manaraka ny fitodihana"
+        }
+      ]
+    },
+    {
+      "block": 25,
+      "operation": "replace",
+      "old_lines_half_open": [
+        230,
+        232
+      ],
+      "new_lines_half_open": [
+        230,
+        232
+      ],
+      "old_block_sha256": "f7f498be3a22e5132417e10305191d7999ed1a305dbc154638fc84990035a731",
+      "new_block_sha256": "7c91eac24a0515f54bdaefe1cbb81abe92bebbb2f7c92cd6df6875b7b75b79a9",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "wire",
+          "after": "tariby",
+          "new_context_before": "pi}\\int_{\\mathrm{",
+          "new_context_after": "}}\\frac{\\mathrm{"
+        },
+        {
+          "operation": "replace",
+          "before": "wire",
+          "after": "tariby",
+          "new_context_before": "pi}\\int_{\\mathrm{",
+          "new_context_after": "}}\\frac{\\mathrm{"
+        }
+      ]
+    },
+    {
+      "block": 26,
+      "operation": "insert",
+      "old_lines_half_open": [
+        236,
+        236
+      ],
+      "new_lines_half_open": [
+        236,
+        237
+      ],
+      "old_block_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "new_block_sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "changes": []
+    },
+    {
+      "block": 27,
+      "operation": "replace",
+      "old_lines_half_open": [
+        251,
+        253
+      ],
+      "new_lines_half_open": [
+        252,
+        254
+      ],
+      "old_block_sha256": "44bef1a3a10c59a5ba915a3d8931d9c3dcf56685d4d1f854a7fa735fc1a77708",
+      "new_block_sha256": "5b5c9a8159e765f512a0d14835f9a16702eb835cb93c1eeff1b540e29421ca62",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "roatendro",
+          "new_context_before": " anaty lemaka iray (",
+          "new_context_after": " andriamby) ===\n"
+        },
+        {
+          "operation": "replace",
+          "before": "pôla",
+          "after": "tendro",
+          "new_context_before": "[Fivelarana amin' ny ",
+          "new_context_after": " maro]]."
+        }
+      ]
+    },
+    {
+      "block": 28,
+      "operation": "replace",
+      "old_lines_half_open": [
+        262,
+        263
+      ],
+      "new_lines_half_open": [
+        263,
+        264
+      ],
+      "old_block_sha256": "d78ab5b5ec9139c33a8d110d33a367d12916b0b0947dd8d87a42949a3e3dac64",
+      "new_block_sha256": "c3c60ceb0ae0c8d4764c96553f937026356a0819be55549a0e4c47dce2728cc5",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": "/math> dia ilay ",
+          "new_context_after": "-droatendro andriamby nampiasaina hikajiana"
+        },
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "droatendro",
+          "new_context_before": "> dia ilay vanin-",
+          "new_context_after": " andriamby nampiasaina hikajiana ny"
+        },
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": "ny hery sy ny ",
+          "new_context_after": "-kery miasa amin' "
+        },
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": "dipole|Hery vokatra sy ",
+          "new_context_after": "-kery miasa amin' "
+        },
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "roatendro",
+          "new_context_before": " miasa amin' ny ",
+          "new_context_after": " andriamby]]. Ny "
+        }
+      ]
+    },
+    {
+      "block": 29,
+      "operation": "replace",
+      "old_lines_half_open": [
+        264,
+        265
+      ],
+      "new_lines_half_open": [
+        265,
+        266
+      ],
+      "old_block_sha256": "7f706cf90101fa7ee7c3e7d0886f24086327bf3f286592683f9bf9c33c2c508e",
+      "new_block_sha256": "ebfd0a71b937eb619e466a5422b1e14c0a6f9d56541e907b309c9ad51977b47c",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": " toerana, dia ny ",
+          "new_context_after": "-droatendro andriamby '''"
+        },
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "droatendro",
+          "new_context_before": ", dia ny vanin-",
+          "new_context_after": " andriamby '''m'"
+        }
+      ]
+    },
+    {
+      "block": 30,
+      "operation": "replace",
+      "old_lines_half_open": [
+        266,
+        267
+      ],
+      "new_lines_half_open": [
+        267,
+        268
+      ],
+      "old_block_sha256": "f966c4bccca35b4eb0c89391760192d0f280451cccceca5b6482cc215d3528ad",
+      "new_block_sha256": "b5065b50329809fbc4bdedf42b9b4a582fea558fe4188e24d61e734f8bd18671",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "roatendro",
+          "new_context_before": "Sahan' andriambin' ny ",
+          "new_context_after": " andriamby''' (endrika"
+        }
+      ]
+    },
+    {
+      "block": 31,
+      "operation": "replace",
+      "old_lines_half_open": [
+        269,
+        270
+      ],
+      "new_lines_half_open": [
+        270,
+        271
+      ],
+      "old_block_sha256": "38570ddb2790304abd22fb326f261c83f745685cd7a542b445dbc5cc40b12ea8",
+      "new_block_sha256": "a6f38597627cd2a06548f1e2731451e05d14b495c049bc5c0d9b621654d58840",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": " tokana, dia ny ",
+          "new_context_after": "-droatendro andriamby '''"
+        },
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "droatendro",
+          "new_context_before": ", dia ny vanin-",
+          "new_context_after": " andriamby '''m'"
+        }
+      ]
+    },
+    {
+      "block": 32,
+      "operation": "replace",
+      "old_lines_half_open": [
+        311,
+        312
+      ],
+      "new_lines_half_open": [
+        312,
+        313
+      ],
+      "old_block_sha256": "d8d57c866f11ed4c0caed5933cb07efab536bd4f0655965111a04090f516f6f1",
+      "new_block_sha256": "d6646a9440c6d481ff20b42f5c0c2128ba1e9427e8ddc61ada8b2e04bc33ea99",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "pôlan",
+          "after": "tendron",
+          "new_context_before": "andriamby ho zavatra manana ",
+          "new_context_after": "' andriamby 2 mitovy "
+        },
+        {
+          "operation": "replace",
+          "before": "pôla",
+          "after": "tendro",
+          "new_context_before": " nefa mifanohitra: ny ",
+          "new_context_after": " avaratra sy ny tendro"
+        },
+        {
+          "operation": "replace",
+          "before": "pôla",
+          "after": "tendro",
+          "new_context_before": "tendro avaratra sy ny ",
+          "new_context_after": " atsimo. Mifampisintona ny "
+        },
+        {
+          "operation": "replace",
+          "before": "pôla",
+          "after": "tendro",
+          "new_context_before": " atsimo. Mifampisintona ny ",
+          "new_context_after": " mifanohitra, ary mitombo "
+        },
+        {
+          "operation": "replace",
+          "before": "pôla",
+          "after": "tendro",
+          "new_context_before": " koa, mifanosika ny ",
+          "new_context_after": " mitovy karazana. Antsoina "
+        },
+        {
+          "operation": "replace",
+          "before": "pôlan",
+          "after": "tendron",
+          "new_context_before": " hoe modelin' ny ",
+          "new_context_after": "' andriamby izany modely "
+        }
+      ]
+    },
+    {
+      "block": 33,
+      "operation": "replace",
+      "old_lines_half_open": [
+        313,
+        314
+      ],
+      "new_lines_half_open": [
+        314,
+        315
+      ],
+      "old_block_sha256": "e3dee0f9140954b3cc5f65901990ff53968047efcd35dc9d2a299248d944c1f3",
+      "new_block_sha256": "b595a6e9e73012fd272b8c84a911ed2b12faf7d297714a921bdb57b9c434de61",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": "ny andriamby noho ny ",
+          "new_context_after": "-kery andriamby, izany "
+        },
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": " Miankina amin' ny ",
+          "new_context_after": "-droatendro andriambiny sy ny"
+        },
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "droatendro",
+          "new_context_before": " amin' ny vanin-",
+          "new_context_after": " andriambiny sy ny sahan"
+        }
+      ]
+    },
+    {
+      "block": 34,
+      "operation": "replace",
+      "old_lines_half_open": [
+        315,
+        316
+      ],
+      "new_lines_half_open": [
+        316,
+        317
+      ],
+      "old_block_sha256": "d2dab84750a2bcb546e15c4b96e1c9fe8f469d9affb02d0719def717223de55e",
+      "new_block_sha256": "723e95487e3e081506db9e9c86ea39b39589dded1439e0e31efef250de2cc94f",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "roatendro",
+          "new_context_before": "be: fifaneraseran' ny ",
+          "new_context_after": " roa ==="
+        }
+      ]
+    },
+    {
+      "block": 35,
+      "operation": "replace",
+      "old_lines_half_open": [
+        317,
+        318
+      ],
+      "new_lines_half_open": [
+        318,
+        319
+      ],
+      "old_block_sha256": "9527e206b09cde588ad71d224ba26e3f54ed990e10f7d25c8ead82b778a5ea03",
+      "new_block_sha256": "e2a8e5308ff20a813df542814c49cd2156fc8fac7c4633cc1acfd6459df1a752",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "roatendro",
+          "new_context_before": " eo amin' ny ",
+          "new_context_after": " roa kely tsy manam"
+        },
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "roatendro",
+          "new_context_before": "math> ampiharin' ny ",
+          "new_context_after": " andriamby <math>\\mathbf"
+        },
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "roatendro",
+          "new_context_before": "math> amin' ny ",
+          "new_context_after": " andriamby <math>\\mathbf"
+        }
+      ]
+    },
+    {
+      "block": 36,
+      "operation": "replace",
+      "old_lines_half_open": [
+        319,
+        320
+      ],
+      "new_lines_half_open": [
+        320,
+        321
+      ],
+      "old_block_sha256": "eab8fd5ff794e9539950883db8cd6ca43849794b85f47c6f45de575052f87e7c",
+      "new_block_sha256": "31ca3f61ac501bc9f0599fa49d00408a957b042325e68032a4fe199ddecf5d91",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "roatendro",
+          "new_context_before": "Fifaneraseran' ny ",
+          "new_context_after": " andriamby roa, amin'"
+        }
+      ]
+    },
+    {
+      "block": 37,
+      "operation": "replace",
+      "old_lines_half_open": [
+        329,
+        330
+      ],
+      "new_lines_half_open": [
+        330,
+        331
+      ],
+      "old_block_sha256": "a129879f24b78853c10dec30ee8af5ad9790b0eca39ea9c2d5754c9a9697c2db",
+      "new_block_sha256": "9a7796b80cd8dfa41260a90da2d1278bbbb1112c0d5b45dd324dcd63156eb8c3",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": " miainga amin' ny ",
+          "new_context_after": "-droatendro <math>\\mathbf"
+        },
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "droatendro",
+          "new_context_before": " amin' ny vanin-",
+          "new_context_after": " <math>\\mathbf{m"
+        },
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": " mankany amin' ny ",
+          "new_context_after": "-droatendro <math>\\mathbf"
+        },
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "droatendro",
+          "new_context_before": " amin' ny vanin-",
+          "new_context_after": " <math>\\mathbf{m"
+        },
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": " ny fitodihan' ireo ",
+          "new_context_after": "-droatendro roa raha oharina"
+        },
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "droatendro",
+          "new_context_before": " fitodihan' ireo vanin-",
+          "new_context_after": " roa raha oharina amin"
+        }
+      ]
+    },
+    {
+      "block": 38,
+      "operation": "replace",
+      "old_lines_half_open": [
+        333,
+        334
+      ],
+      "new_lines_half_open": [
+        334,
+        335
+      ],
+      "old_block_sha256": "3c01f2ae95f832dd1cda0673993b66ee3d3f80cf4d6b262eaef26f3585111ed8",
+      "new_block_sha256": "4c582231054811e36e9f200a9f9eae5ef3adee7158d0b45b4028f5012e5f1c50",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "pôla",
+          "after": "tendro",
+          "new_context_before": "manosika sy misintona ny ",
+          "new_context_after": " roa amin' ny "
+        },
+        {
+          "operation": "replace",
+          "before": "pôla",
+          "after": "tendro",
+          "new_context_before": " eo amin' ny ",
+          "new_context_after": " roa amin' ny "
+        },
+        {
+          "operation": "replace",
+          "before": "pôla",
+          "after": "tendro",
+          "new_context_before": " mihatra amin' ny ",
+          "new_context_after": " mifanohitra. Raha tsy "
+        },
+        {
+          "operation": "replace",
+          "before": "pôla",
+          "after": "tendro",
+          "new_context_before": " saha iharan' ny ",
+          "new_context_after": " tsirairay amin' ny "
+        },
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": ", ary mety hiteraka ",
+          "new_context_after": "-kery tavela koa."
+        }
+      ]
+    },
+    {
+      "block": 39,
+      "operation": "replace",
+      "old_lines_half_open": [
+        335,
+        336
+      ],
+      "new_lines_half_open": [
+        336,
+        337
+      ],
+      "old_block_sha256": "4189bd545d7161f023c14da6ad721174c2aaa092166dfe4de1c1340ededd4beb",
+      "new_block_sha256": "c759ae438739e548058eda2b56f183385510c6b2fdde4e65750482bba2c4b3f6",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "pôla",
+          "after": "tendro",
+          "new_context_before": "ho teboka tokana ny ",
+          "new_context_after": " roa, dia azo "
+        },
+        {
+          "operation": "replace",
+          "before": "pôlan",
+          "after": "tendron",
+          "new_context_before": " eo amin' ny ",
+          "new_context_after": "' andriamby roa:<ref"
+        }
+      ]
+    },
+    {
+      "block": 40,
+      "operation": "replace",
+      "old_lines_half_open": [
+        337,
+        338
+      ],
+      "new_lines_half_open": [
+        338,
+        339
+      ],
+      "old_block_sha256": "5c25500e38ec2aa875f2a5bb849cfd36c92cb72e1d224686d85192799d52518c",
+      "new_block_sha256": "9d1a86e12f9436d68838fd7617530f04d194077faf2fae1f2994fd63e4e976a5",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "pôla",
+          "after": "tsiko",
+          "new_context_before": " eo amin' ny ",
+          "new_context_after": ", amin' ny endrika"
+        }
+      ]
+    },
+    {
+      "block": 41,
+      "operation": "replace",
+      "old_lines_half_open": [
+        339,
+        340
+      ],
+      "new_lines_half_open": [
+        340,
+        341
+      ],
+      "old_block_sha256": "e555ff7144f935d6715d6e5202ae49bb0c5e9b5cae5897ecba515a126cdc2a1f",
+      "new_block_sha256": "6667856b434ed816729ac630564758e6e5bb6df342d1895ae7e2e4e0eebeb4db",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "pôlan",
+          "after": "tendron",
+          "new_context_before": " ny hamafin' ny ",
+          "new_context_after": "' ny andriamby tsirairay,"
+        },
+        {
+          "operation": "replace",
+          "before": "pôla",
+          "after": "tendro",
+          "new_context_before": "ny elanelana mampisaraka ireo ",
+          "new_context_after": " 2. Raha andriamby "
+        },
+        {
+          "operation": "replace",
+          "before": "pôla",
+          "after": "tendro",
+          "new_context_before": ", izay samy manana ",
+          "new_context_after": " 2, no dinihina,"
+        },
+        {
+          "operation": "replace",
+          "before": "pôla",
+          "after": "tendro",
+          "new_context_before": " tsirairay amin' ireo ",
+          "new_context_after": " 2 amin' ny "
+        },
+        {
+          "operation": "replace",
+          "before": "pôla",
+          "after": "tendro",
+          "new_context_before": " tsirairay amin' ireo ",
+          "new_context_after": " 2 amin' ilay "
+        }
+      ]
+    },
+    {
+      "block": 42,
+      "operation": "replace",
+      "old_lines_half_open": [
+        341,
+        342
+      ],
+      "new_lines_half_open": [
+        342,
+        343
+      ],
+      "old_block_sha256": "1727e8752a3f59d49d9bb54bf83c49513af9e68c2999c5f7b8ccc64b4e2092f9",
+      "new_block_sha256": "614f917204b3a297716f3dc7e4098dc34702182848e91e98136f7f4f0a8d55ed",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "pôla",
+          "after": "tendro",
+          "new_context_before": " famaritana amin' ny ",
+          "new_context_after": " io. Sarotra kokoa "
+        },
+        {
+          "operation": "replace",
+          "before": "pôla",
+          "after": "tendro",
+          "new_context_before": "Sarotra kokoa noho ny ",
+          "new_context_after": " avaratra tokana sy tendro"
+        },
+        {
+          "operation": "replace",
+          "before": "pôla",
+          "after": "tendro",
+          "new_context_before": "tendro avaratra tokana sy ",
+          "new_context_after": " atsimo tokana anefa ny"
+        },
+        {
+          "operation": "replace",
+          "before": "pôla",
+          "after": "tendro",
+          "new_context_before": " ny fitsinjaran' ny ",
+          "new_context_after": " ao amin' ny "
+        },
+        {
+          "operation": "replace",
+          "before": "pôla",
+          "after": "tsiko",
+          "new_context_before": "ilay hevitra momba ny ",
+          "new_context_after": ". Amin' ny toe"
+        }
+      ]
+    },
+    {
+      "block": 43,
+      "operation": "replace",
+      "old_lines_half_open": [
+        347,
+        348
+      ],
+      "new_lines_half_open": [
+        348,
+        349
+      ],
+      "old_block_sha256": "848c43a2617a64de6757e282ac182e87d1a1cb712de55efd80b4dc32e6282ec1",
+      "new_block_sha256": "8f16e9f454cfd48a282ef9c2e671cb46d9a018fdb4385e1d80e686e2f2b96f96",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "pôlan",
+          "after": "tendron",
+          "new_context_before": " eo amin' ny ",
+          "new_context_after": "' andriamby saika mifampikasoka,"
+        },
+        {
+          "operation": "replace",
+          "before": "pôlan",
+          "after": "tendron",
+          "new_context_before": " saika mifampikasoka, na ",
+          "new_context_after": "' andriamby saika mikasika "
+        }
+      ]
+    },
+    {
+      "block": 44,
+      "operation": "replace",
+      "old_lines_half_open": [
+        349,
+        350
+      ],
+      "new_lines_half_open": [
+        350,
+        351
+      ],
+      "old_block_sha256": "e22d732b57228fcee6cdf6bbf93814f69b4ea35f5087251e8a2506d2a5a0594b",
+      "new_block_sha256": "05dc9ebab4ea2d340a852cad975af19d5f08442b13858b28c1fa1ccfa70c883b",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "pôlan",
+          "after": "tendron",
+          "new_context_before": " ny velaran' ny ",
+          "new_context_after": "' andriamby, ary ny"
+        },
+        {
+          "operation": "replace",
+          "before": "pôlan",
+          "after": "tendron",
+          "new_context_before": " hery ampiharin' ny ",
+          "new_context_after": "' andriamby amin' ny"
+        },
+        {
+          "operation": "replace",
+          "before": "pôla",
+          "after": "tsiko",
+          "new_context_before": " mikasika an' ilay ",
+          "new_context_after": "."
+        }
+      ]
+    },
+    {
+      "block": 45,
+      "operation": "replace",
+      "old_lines_half_open": [
+        351,
+        352
+      ],
+      "new_lines_half_open": [
+        352,
+        353
+      ],
+      "old_block_sha256": "faa93ccf4273957e601f09af6d8fbfb39eb07afaf327c6d6cf474fddab0905ce",
+      "new_block_sha256": "dbc1085f07482a9cf0b82db836b00c11350dda9c56c6753ba1f052bfad0ebcd4",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "Môman",
+          "after": "Vanin",
+          "new_context_before": "=== ",
+          "new_context_after": "-kery andriamby amin' "
+        }
+      ]
+    },
+    {
+      "block": 46,
+      "operation": "replace",
+      "old_lines_half_open": [
+        353,
+        354
+      ],
+      "new_lines_half_open": [
+        354,
+        355
+      ],
+      "old_block_sha256": "ee78cad8a6754ffe9e13c4a7d2e74b4479ca87ef4793234e949e79ad4ecd05b9",
+      "new_block_sha256": "06ca747824f5c79c02c70071c9d40253054b3835a1cdbe0743dbcad3b276e267",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "pôla",
+          "after": "tendro",
+          "new_context_before": "Raha ampifanakaikezina ny ",
+          "new_context_after": " roa mitovy karazana amin"
+        },
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": "tsy mihetsika dia miteraka ",
+          "new_context_after": "-kery andriamby amin' "
+        },
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": " afaka mihodina. Io ",
+          "new_context_after": "-kery andriamby <math>"
+        },
+        {
+          "operation": "replace",
+          "before": "pôlan",
+          "after": "tendron",
+          "new_context_before": "dia mirona hampifanaraka ny ",
+          "new_context_after": "' ny andriamby amin'"
+        }
+      ]
+    },
+    {
+      "block": 47,
+      "operation": "replace",
+      "old_lines_half_open": [
+        355,
+        358
+      ],
+      "new_lines_half_open": [
+        356,
+        359
+      ],
+      "old_block_sha256": "dc9fca6a73f92ef5406cb3092bd812cd9a2883520dd5e80c2fdd11fc1a9c33d4",
+      "new_block_sha256": "6a4c67aebfd700945ef45cf0032df925e23e055d33c89f7b072130efc11fb7fa",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "Môman",
+          "after": "Vanin",
+          "new_context_before": ":320px;\" caption=\"",
+          "new_context_after": "-kery amin' ny "
+        },
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "roatsiko",
+          "new_context_before": "-kery amin' ny ",
+          "new_context_after": "\">\nFile:Dipole in"
+        },
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "roatendro",
+          "new_context_before": "ny modely maneho ny ",
+          "new_context_after": " amin' ny tendro "
+        },
+        {
+          "operation": "replace",
+          "before": "pôla",
+          "after": "tendro",
+          "new_context_before": " roatendro amin' ny ",
+          "new_context_after": " roa, ny saha "
+        },
+        {
+          "operation": "replace",
+          "before": "pôla",
+          "after": "tendro",
+          "new_context_before": " fitodihana amin' ny ",
+          "new_context_after": " avaratra N (<math"
+        },
+        {
+          "operation": "replace",
+          "before": "pôla",
+          "after": "tendro",
+          "new_context_before": "math>) sy ny ",
+          "new_context_after": " atsimo S (<math"
+        },
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": ">), ka miteraka ",
+          "new_context_after": "-kery.\nFile:Torque-"
+        },
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": "/math> dia miteraka ",
+          "new_context_after": "-kery mitovy amin' "
+        },
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": "misy rianaratra izay manana ",
+          "new_context_after": "-droatendro andriamby mitovy."
+        },
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "droatendro",
+          "new_context_before": "rianaratra izay manana vanin-",
+          "new_context_after": " andriamby mitovy."
+        }
+      ]
+    },
+    {
+      "block": 48,
+      "operation": "replace",
+      "old_lines_half_open": [
+        360,
+        361
+      ],
+      "new_lines_half_open": [
+        361,
+        362
+      ],
+      "old_block_sha256": "0dac7acac2465f9283efaa0acc80694b14795a8d884d0735db5a278fbfd95154",
+      "new_block_sha256": "0b9f0ae7048485b7b1d8f282cf89e4809962065796f9cad3e5a9d779fa9ae83d",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": " lafiny matematika, ny ",
+          "new_context_after": "-kery <math>\\mathbf"
+        },
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": " mifandanja amin' ny ",
+          "new_context_after": "-droatendro andriamby <math>"
+        },
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "droatendro",
+          "new_context_before": " amin' ny vanin-",
+          "new_context_after": " andriamby <math>\\mathbf"
+        }
+      ]
+    },
+    {
+      "block": 49,
+      "operation": "replace",
+      "old_lines_half_open": [
+        362,
+        363
+      ],
+      "new_lines_half_open": [
+        363,
+        364
+      ],
+      "old_block_sha256": "c93909dd956c3ab06a043095c058663376fdcd62d11a55034ff5114c0988aef5",
+      "new_block_sha256": "620995b4d40c9d1b3efdb66bab37b861b7d8c9db2d8fbcf21d906855d386d0bc",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "Môman",
+          "after": "Vanin",
+          "new_context_before": "",
+          "new_context_after": "-kery andriamby, amin'"
+        }
+      ]
+    },
+    {
+      "block": 50,
+      "operation": "replace",
+      "old_lines_half_open": [
+        364,
+        365
+      ],
+      "new_lines_half_open": [
+        365,
+        366
+      ],
+      "old_block_sha256": "a3785fe83a490074d78172e889811809300f44c95d132c3aeef6501a5733a8d0",
+      "new_block_sha256": "1d57aaf59b7f2f1e7eb7d46cc99d95c5e736d7150951d6e24ca1cc608ed99d59",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": " fifaneraserana. Tsy misy ",
+          "new_context_after": "-kery mihatra amin' "
+        },
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": " fitodihana, dia misy ",
+          "new_context_after": "-kery mihatra izay mampihodina"
+        }
+      ]
+    },
+    {
+      "block": 51,
+      "operation": "replace",
+      "old_lines_half_open": [
+        380,
+        381
+      ],
+      "new_lines_half_open": [
+        381,
+        382
+      ],
+      "old_block_sha256": "4157f934356d48756326bde085ef44114fbc3762d93033b5823813a721999738",
+      "new_block_sha256": "4c8e7a5a0adfbef1dd7e1e2334b9a1a6de1d6e999fb56f1b9a7613586cee996e",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "roatendro",
+          "new_context_before": " toetran' andriamby misy ",
+          "new_context_after": " mifanohitra tsy mifamafa tanteraka"
+        },
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "roatendro",
+          "new_context_before": " toetran' andriamby misy ",
+          "new_context_after": " mifanohitra mifamafa (''"
+        }
+      ]
+    },
+    {
+      "block": 52,
+      "operation": "replace",
+      "old_lines_half_open": [
+        386,
+        387
+      ],
+      "new_lines_half_open": [
+        387,
+        388
+      ],
+      "old_block_sha256": "282b312cd53fb3d7be5fb12de61a8e82f7c787afc5246727333f57543ea4355a",
+      "new_block_sha256": "d49f15378a82884b3d168c60c04d4cf10924fe20826c1bf02fca749e9bf14cd9",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "Môman",
+          "after": "Vanin",
+          "new_context_before": "=== ",
+          "new_context_after": "-droatendro andriamby ==="
+        },
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "droatendro",
+          "new_context_before": "=== Vanin-",
+          "new_context_after": " andriamby ==="
+        }
+      ]
+    },
+    {
+      "block": 53,
+      "operation": "replace",
+      "old_lines_half_open": [
+        389,
+        390
+      ],
+      "new_lines_half_open": [
+        390,
+        391
+      ],
+      "old_block_sha256": "d0c46801e368be75d255956db597fdce604e5a70e13f0683f85caad99672b158",
+      "new_block_sha256": "26592f9965590b20a006821fe09ed00af72c3bbbf106aef3781542698137bc4e",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "roatendro",
+          "new_context_before": "ny an' ny «",
+          "new_context_after": " andriamby» ara-kevitra "
+        },
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "roatendro",
+          "new_context_before": "miankavanana no maneho izany ",
+          "new_context_after": " izany.]]"
+        }
+      ]
+    },
+    {
+      "block": 54,
+      "operation": "replace",
+      "old_lines_half_open": [
+        391,
+        392
+      ],
+      "new_lines_half_open": [
+        392,
+        393
+      ],
+      "old_block_sha256": "be6485fe7a5742eadf0d6ff5deae892120a05d6e96016cef2e46e7da9369fec8",
+      "new_block_sha256": "21487ffeef27e119c5537e88dcd909ad924534ffa06bb97cd9eb695238c0e289",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": "Io habe io no ",
+          "new_context_after": "-droatendro andriamby, ''"
+        },
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "droatendro",
+          "new_context_before": "habe io no vanin-",
+          "new_context_after": " andriamby, '''m"
+        },
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "roatendro",
+          "new_context_before": " lemaka iray, na ",
+          "new_context_after": " andriamby]], sy "
+        },
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": "andriamby|hery vokatra sy ",
+          "new_context_after": "-kery vokatra mihatra amin"
+        },
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "roatendro",
+          "new_context_before": " mihatra amin' ny ",
+          "new_context_after": " andriamby]]. Antsoina "
+        },
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "roatendro",
+          "new_context_before": "]]. Antsoina hoe ",
+          "new_context_after": " andriamby ny zavatra azo"
+        }
+      ]
+    },
+    {
+      "block": 55,
+      "operation": "replace",
+      "old_lines_half_open": [
+        393,
+        394
+      ],
+      "new_lines_half_open": [
+        394,
+        395
+      ],
+      "old_block_sha256": "d56fca19eb1ccd0d246d87abbfd908bda817a063ef43ca51e3bd962e78c6c760",
+      "new_block_sha256": "6e16a6d5d425ac5da17eeed586fcd21e08c7e8e42fd0664cde77f0886c94241d",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "roatendro",
+          "new_context_before": "Ny ",
+          "new_context_after": " andriamby àry no singa"
+        },
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "roatendro",
+          "new_context_before": " ny sahan' ireo ",
+          "new_context_after": " ireo. Toy izany "
+        },
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": "hery vokatra sy ny ",
+          "new_context_after": "-kery vokatra mihatra amin"
+        },
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": "ny hery sy ny ",
+          "new_context_after": "-kery mihatra amin' "
+        },
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "roatendro",
+          "new_context_before": " mihatra amin' ny ",
+          "new_context_after": " tsirairay mandrafitra azy. "
+        },
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": " mandrafitra azy. Ny ",
+          "new_context_after": "-kery dia maneho ny"
+        }
+      ]
+    },
+    {
+      "block": 56,
+      "operation": "replace",
+      "old_lines_half_open": [
+        398,
+        399
+      ],
+      "new_lines_half_open": [
+        399,
+        400
+      ],
+      "old_block_sha256": "261f73a887c3a16ca4b1ee3d8a07cd77abcdd28800e494f67853421e004d6322",
+      "new_block_sha256": "826c016e1235235b723b2e37d6ee08e5d56851e2fa40cdad834a8f81b38102d6",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": " ho fitambaran' ny ",
+          "new_context_after": "-droatendro andriamby isaky ny"
+        },
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "droatendro",
+          "new_context_before": " fitambaran' ny vanin-",
+          "new_context_after": " andriamby isaky ny venty"
+        },
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": " mitovy amin' ny ",
+          "new_context_after": "-droatendro andriamby '''"
+        },
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "droatendro",
+          "new_context_before": " amin' ny vanin-",
+          "new_context_after": " andriamby '''m'"
+        },
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": " SI an' ny ",
+          "new_context_after": "-droatendro andriamby, dia "
+        },
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "droatendro",
+          "new_context_before": " an' ny vanin-",
+          "new_context_after": " andriamby, dia ampere "
+        }
+      ]
+    },
+    {
+      "block": 57,
+      "operation": "replace",
+      "old_lines_half_open": [
+        400,
+        401
+      ],
+      "new_lines_half_open": [
+        401,
+        402
+      ],
+      "old_block_sha256": "87a134a52415f16ff59b93d98914686c7f9527fbf2f3fba232bd6ec18462b1ef",
+      "new_block_sha256": "344e9991e4dbb1080a74b67ec9504acfc8830c75b4828a661f674e5839f5f81a",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": " ny salanisan' ny ",
+          "new_context_after": "-droatendro andriamby ao amin"
+        },
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "droatendro",
+          "new_context_before": " salanisan' ny vanin-",
+          "new_context_after": " andriamby ao amin' "
+        },
+        {
+          "operation": "replace",
+          "before": "pôla",
+          "after": "tendro",
+          "new_context_before": " eo akaikin' ny ",
+          "new_context_after": " atsimon' andriamby, ao"
+        },
+        {
+          "operation": "replace",
+          "before": "pôla",
+          "after": "tendro",
+          "new_context_before": " eo akaikin' ny ",
+          "new_context_after": " avaratra, mbola ao "
+        }
+      ]
+    },
+    {
+      "block": 58,
+      "operation": "replace",
+      "old_lines_half_open": [
+        402,
+        403
+      ],
+      "new_lines_half_open": [
+        403,
+        404
+      ],
+      "old_block_sha256": "3db9798137f5b0afdb1ab8eadcfff7a1ea42551afd3771fc2eeb251008db4b55",
+      "new_block_sha256": "9b6ce30cb0a2a9e178919173de293f4cd1fc1be86be09365709abfa0bb18847a",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "roatendro",
+          "new_context_before": "vokatry ny fampiarahana tadivavarana ",
+          "new_context_after": " andriamby bitika maro ny"
+        },
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "roatendro",
+          "new_context_before": "Araka ny famaritana ny ",
+          "new_context_after": " andriamby, dia manaraka "
+        }
+      ]
+    },
+    {
+      "block": 59,
+      "operation": "replace",
+      "old_lines_half_open": [
+        408,
+        409
+      ],
+      "new_lines_half_open": [
+        409,
+        410
+      ],
+      "old_block_sha256": "c487c4854507ed9977ec2b3b952d101a2049b03007893fea5d5eb9535020b836",
+      "new_block_sha256": "fc285e0cda799f4c9996b57d8f0eb548c23edb477fb37dc055400495a80ff569",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "pôlan",
+          "after": "tendron",
+          "new_context_before": " eo amin' ny ",
+          "new_context_after": "' andriamby, izy ireo"
+        }
+      ]
+    },
+    {
+      "block": 60,
+      "operation": "replace",
+      "old_lines_half_open": [
+        412,
+        413
+      ],
+      "new_lines_half_open": [
+        413,
+        414
+      ],
+      "old_block_sha256": "6e58f0b63bdf102dc665e8443053a52e24fc6708301b4fbc5878bfe76807489e",
+      "new_block_sha256": "f435f224c2098c2c56556f546bf7cc302309414fa0150daaad307dff963c3156",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "pôlan",
+          "after": "tendron",
+          "new_context_before": "'''hamafin' ny ",
+          "new_context_after": "' andriamby''' '"
+        },
+        {
+          "operation": "replace",
+          "before": "pôla",
+          "after": "tendro",
+          "new_context_before": " andriamby amin' ny ",
+          "new_context_after": " iray."
+        }
+      ]
+    },
+    {
+      "block": 61,
+      "operation": "replace",
+      "old_lines_half_open": [
+        439,
+        440
+      ],
+      "new_lines_half_open": [
+        440,
+        441
+      ],
+      "old_block_sha256": "b3af5c77d4cae02d5b8411a9c11f3c983735ace3c8b449bfc32c181cc393c0c3",
+      "new_block_sha256": "f26a05780f5c3a8424a2c786255746fd183864cf8c08b05085c54a6bbde26797",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "pôlan",
+          "after": "tendron",
+          "new_context_before": " eo akaikin' ny ",
+          "new_context_after": "' andriamby koa izy "
+        }
+      ]
+    },
+    {
+      "block": 62,
+      "operation": "replace",
+      "old_lines_half_open": [
+        468,
+        469
+      ],
+      "new_lines_half_open": [
+        469,
+        470
+      ],
+      "old_block_sha256": "cbad6f27dcedebefcf4ce62c3e15e57e18e27007f960d0428a17f97ded37df2c",
+      "new_block_sha256": "88bed937e53614baf836f26be9d645b97e956e67553830399420097abb07e120",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "floksa",
+          "after": "topa",
+          "new_context_before": " '''fitsipiky ny ",
+          "new_context_after": "''', na lalàn"
+        }
+      ]
+    },
+    {
+      "block": 63,
+      "operation": "replace",
+      "old_lines_half_open": [
+        472,
+        473
+      ],
+      "new_lines_half_open": [
+        473,
+        474
+      ],
+      "old_block_sha256": "152e716513b637febc4b71522a268dba4120e5c976452f322bdf1fc0d3a6b377",
+      "new_block_sha256": "9324382ae65f2593ba89f64eb14f5a143279e269b55c11f5a326d6bd9f31e6b7",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "floksa",
+          "after": "topa",
+          "new_context_before": "floksan' andriamby. Io ",
+          "new_context_after": " io no vokatry ny"
+        }
+      ]
+    },
+    {
+      "block": 64,
+      "operation": "replace",
+      "old_lines_half_open": [
+        530,
+        531
+      ],
+      "new_lines_half_open": [
+        531,
+        532
+      ],
+      "old_block_sha256": "899c7bcad9f0748bcf04625406c3fce0ec96ac18c598b42651f92956ccabbb15",
+      "new_block_sha256": "ac597c8e82e7ed6b76d7be32349369d0f8da9c6a65eb7fee4c4f79c4b6eacbb1",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "pôtansialy",
+          "after": "angôvon-toerana",
+          "new_context_before": " ho fihodinan' ny ",
+          "new_context_after": " vektera '''A'"
+        }
+      ]
+    },
+    {
+      "block": 65,
+      "operation": "replace",
+      "old_lines_half_open": [
+        534,
+        537
+      ],
+      "new_lines_half_open": [
+        535,
+        538
+      ],
+      "old_block_sha256": "716b70757bc4ff1b8daace4d7902a7e680dce2c3621f1362a001aa4dd8ef7f26",
+      "new_block_sha256": "61c43d4242d9532f5b6ffc6fed944ee459d0c1d3309fe9fcb4e6c1c581c41f1a",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "Pôtansialy vekteran",
+          "after": "Angovon-toeran",
+          "new_context_before": "=== ",
+          "new_context_after": "' ny sahan' andriamby"
+        },
+        {
+          "operation": "replace",
+          "before": "pôtansialy",
+          "after": "vekteran'",
+          "new_context_before": " eo amin' ny ",
+          "new_context_after": " angovon-toerana <math>"
+        },
+        {
+          "operation": "replace",
+          "before": "vektera",
+          "after": "angovon-toerana",
+          "new_context_before": "amin' ny vekteran' ",
+          "new_context_after": " <math>\\mathbf{A"
+        },
+        {
+          "operation": "replace",
+          "before": "pôtansialy",
+          "after": "angôvon-toerana",
+          "new_context_before": " ny alalan' ny ",
+          "new_context_after": " fa tsy amin' "
+        },
+        {
+          "operation": "replace",
+          "before": "pôtansialy",
+          "after": "angôvon-toerana",
+          "new_context_before": "faritana toy izao ny ",
+          "new_context_after": " vekteran' ny sahan'"
+        },
+        {
+          "operation": "replace",
+          "before": "pôtansialy",
+          "after": "angôvon-toerana",
+          "new_context_before": "Angovon-toerana araka aratra|",
+          "new_context_after": " skaleran' ny sahan'"
+        }
+      ]
+    },
+    {
+      "block": 66,
+      "operation": "replace",
+      "old_lines_half_open": [
+        538,
+        539
+      ],
+      "new_lines_half_open": [
+        539,
+        540
+      ],
+      "old_block_sha256": "bc1ae657a102e194dfc2e1c83aba8cc88eeb0809536c2647782013769d2937cc",
+      "new_block_sha256": "cfc82fb8b715595b23ad588ccba950ece884a40b3ebc5b68a08727dcd872b020",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "pôtansialy",
+          "after": "angôvon-toerana",
+          "new_context_before": "Famaritana ny ",
+          "new_context_after": " vektera A sy ny"
+        },
+        {
+          "operation": "replace",
+          "before": "pôtansialy",
+          "after": "angôvon-toerana",
+          "new_context_before": "vektera A sy ny ",
+          "new_context_after": " skalera φ (endrika "
+        }
+      ]
+    },
+    {
+      "block": 67,
+      "operation": "replace",
+      "old_lines_half_open": [
+        544,
+        545
+      ],
+      "new_lines_half_open": [
+        545,
+        546
+      ],
+      "old_block_sha256": "2d3c98a5867241e0f5c84a3ae4ac88ce28462ecdb42667f770db29aa0e5d0f11",
+      "new_block_sha256": "87eb01250209427009300b9a00f4e27cc21257f48e763582dd87be8f769b4201",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "pôtansialy",
+          "after": "angôvon-toerana",
+          "new_context_before": " habetsahan' ny fihetsehana ",
+          "new_context_after": " nohalalahina isaky ny ventim"
+        },
+        {
+          "operation": "replace",
+          "before": "pôtansialy",
+          "after": "vekteran'",
+          "new_context_before": "ventim-besatra aratra ny ",
+          "new_context_after": " angôvon-toerana <math>"
+        },
+        {
+          "operation": "replace",
+          "before": "vektera",
+          "after": "angôvon-toerana",
+          "new_context_before": " aratra ny vekteran' ",
+          "new_context_after": " <math>\\mathbf{A"
+        },
+        {
+          "operation": "replace",
+          "before": "[[Angovon",
+          "after": "angôvon",
+          "new_context_before": "> ny hevitry ny ",
+          "new_context_after": "-toerana nohalalahina isaky ny"
+        },
+        {
+          "operation": "delete",
+          "before": "|angovo pôtansialy]]",
+          "after": "",
+          "new_context_before": " hevitry ny angôvon-toerana",
+          "new_context_after": " nohalalahina isaky ny ventim"
+        },
+        {
+          "operation": "replace",
+          "before": "pôtansialy",
+          "after": "angôvon-toerana",
+          "new_context_before": " ny sahan' ny ",
+          "new_context_after": " azo fidina ka mahafeno"
+        },
+        {
+          "operation": "replace",
+          "before": "pôtansialy",
+          "after": "angôvon-toerana ",
+          "new_context_before": " ny safidin' ny ",
+          "new_context_after": ", izany hoe fepetra "
+        },
+        {
+          "operation": "replace",
+          "before": "pôtansialy",
+          "after": "angôvon-toerana",
+          "new_context_before": "izany hoe fepetra isafidianana ",
+          "new_context_after": " nefa tsy manova ny"
+        }
+      ]
+    },
+    {
+      "block": 68,
+      "operation": "replace",
+      "old_lines_half_open": [
+        546,
+        547
+      ],
+      "new_lines_half_open": [
+        547,
+        548
+      ],
+      "old_block_sha256": "4a763ec080a9e65cc637fc84e37fa587d39695953cc9895f2520621b62c32cac",
+      "new_block_sha256": "ce4ac088e65d3084e31843e67f05b4b7dd54d65f49f2c73a65e3d60e4825b1b1",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "pôtansialy",
+          "after": "angôvon-toerana",
+          "new_context_before": " ny alalan' ny ",
+          "new_context_after": " ny fampimiran' i "
+        },
+        {
+          "operation": "replace",
+          "before": "pôtansialy",
+          "after": "angôvon-toerana",
+          "new_context_before": "miaraka no mandrafitra ny ",
+          "new_context_after": " efatra. Tsotra lavitra "
+        },
+        {
+          "operation": "replace",
+          "before": "pôtansialy",
+          "after": "angôvon-toerana",
+          "new_context_before": "lavitra ny fampiasana io ",
+          "new_context_after": " efatra io noho ny"
+        }
+      ]
+    },
+    {
+      "block": 69,
+      "operation": "replace",
+      "old_lines_half_open": [
+        595,
+        596
+      ],
+      "new_lines_half_open": [
+        596,
+        597
+      ],
+      "old_block_sha256": "86473fb90b68b8821a21f74ad7db79d12a1f3821158dc1a3be1e03930a400766",
+      "new_block_sha256": "428a5b6d6a0ae226ad7c7cce246820e41078e9d83e08f92e28717067b4c96613",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "pôla",
+          "after": "tendro",
+          "new_context_before": "Tany no misy ny ",
+          "new_context_after": " atsimon' ilay sahan'"
+        }
+      ]
+    },
+    {
+      "block": 70,
+      "operation": "replace",
+      "old_lines_half_open": [
+        599,
+        600
+      ],
+      "new_lines_half_open": [
+        600,
+        601
+      ],
+      "old_block_sha256": "d65ea82dfa1a3b3d1334123916b3282a3f97ca6432bb0b7d2dec678077aad804",
+      "new_block_sha256": "fc6997870e6dd816ece8f083a54587bb0f8f752d4c2d237bd205117c3413f7b9",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "pôla",
+          "after": "tendro",
+          "new_context_before": "eo ho eo ny ",
+          "new_context_after": " avaratry ny fanjaitran' "
+        },
+        {
+          "operation": "replace",
+          "before": "pôlan",
+          "after": "tendron",
+          "new_context_before": ", satria mifampisintona ny ",
+          "new_context_after": "' andriamby mifanohitra, dia"
+        },
+        {
+          "operation": "replace",
+          "before": "pôla",
+          "after": "tendro",
+          "new_context_before": " andriamby mifanohitra, dia ",
+          "new_context_after": " atsimon' ny sahan'"
+        },
+        {
+          "operation": "replace",
+          "before": "pôlan",
+          "after": "tendron",
+          "new_context_before": ". Ny famaritana ny ",
+          "new_context_after": "' ny andriamby araka "
+        }
+      ]
+    },
+    {
+      "block": 71,
+      "operation": "replace",
+      "old_lines_half_open": [
+        601,
+        602
+      ],
+      "new_lines_half_open": [
+        602,
+        603
+      ],
+      "old_block_sha256": "a123bf08ce14d4e199817392bebf4cc3311f072572c2e5b2a821584d6db95005",
+      "new_block_sha256": "6b5e0271b62772388ec2cd99c135b6850008f81138e980e2731aee15ce7f7708",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "pôla",
+          "after": "tendro",
+          "new_context_before": " ny fitodihan' ireo ",
+          "new_context_after": " ireo, amin' ny"
+        },
+        {
+          "operation": "replace",
+          "before": "pôlan",
+          "after": "tendron",
+          "new_context_before": " hoe fifamadihan' ny ",
+          "new_context_after": "' andriambin' ny Tany"
+        }
+      ]
+    },
+    {
+      "block": 72,
+      "operation": "replace",
+      "old_lines_half_open": [
+        615,
+        616
+      ],
+      "new_lines_half_open": [
+        616,
+        617
+      ],
+      "old_block_sha256": "0a75bcdd486609559f70411f5d1a09c01820cb938ab669236b5a51eaf98b0e67",
+      "new_block_sha256": "535ec78efa772a384cc57c5838d56554a2b62ce4f29df38ad21a54a3f9614b65",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": "ny môtera elektrika ny ",
+          "new_context_after": "-kery andriamby, izay "
+        },
+        {
+          "operation": "replace",
+          "before": "pôlan",
+          "after": "tendron",
+          "new_context_before": "ka mifamadika koa ny ",
+          "new_context_after": "' ny sahan' andriambiny"
+        },
+        {
+          "operation": "replace",
+          "before": "pôla",
+          "after": "tendro",
+          "new_context_before": "ny ampahany mihodina ny ",
+          "new_context_after": " mitovy karazana; ampitaina "
+        },
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": "' ilay teza ny ",
+          "new_context_after": "-kery aterak' izany."
+        }
+      ]
+    },
+    {
+      "block": 73,
+      "operation": "replace",
+      "old_lines_half_open": [
+        619,
+        620
+      ],
+      "new_lines_half_open": [
+        620,
+        621
+      ],
+      "old_block_sha256": "1a98e296f5104098178efb35b245b914276cfff45f36b87ff4258290590a3314",
+      "new_block_sha256": "baba00f37c15f636c51a583be98fda3d3cc42d38692eb0ab998449b47d564f4c",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "pôtansialy",
+          "after": "angôvon-toerana",
+          "new_context_before": "] (fahasamihafan' ny ",
+          "new_context_after": " aratra) DC (rianaratra"
+        },
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": "ireo kosa dia miteraka ",
+          "new_context_after": "-kery amin' ilay "
+        }
+      ]
+    },
+    {
+      "block": 74,
+      "operation": "replace",
+      "old_lines_half_open": [
+        626,
+        627
+      ],
+      "new_lines_half_open": [
+        627,
+        628
+      ],
+      "old_block_sha256": "80cdd776065e4cc003fa419b02be78782b43d41ec9d923cbd48438cbf122072b",
+      "new_block_sha256": "9d5c64c213c525efd84a678299fc832b5b445a91b1859c078dc482e8b38e1e9a",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "floksa",
+          "after": "topa",
+          "new_context_before": "elektrika no mamokatra ilay ",
+          "new_context_after": ", ary vontoaty mampita "
+        }
+      ]
+    },
+    {
+      "block": 75,
+      "operation": "replace",
+      "old_lines_half_open": [
+        633,
+        634
+      ],
+      "new_lines_half_open": [
+        634,
+        635
+      ],
+      "old_block_sha256": "e5770b4405bdb426636f99b579820f94781bc22eb7df6f8e6f833e5840a098ed",
+      "new_block_sha256": "d45ac3acb3b571141dd00efc5b9204d9f2db3163534994d2fa92a02af84b75ac",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "floksa",
+          "after": "topa",
+          "new_context_before": " ho an' ny ",
+          "new_context_after": ". Noho izany fifanahafana "
+        }
+      ]
+    },
+    {
+      "block": 76,
+      "operation": "replace",
+      "old_lines_half_open": [
+        718,
+        719
+      ],
+      "new_lines_half_open": [
+        719,
+        720
+      ],
+      "old_block_sha256": "bd6f1451a6ee73952d10eebaa14bd1bf4b9d6755478b8d2fe6d4d7c1adf5fd70",
+      "new_block_sha256": "21c685e6e741a3c3c028952d7574265be1ee564f5f767e6518c4cc55e82dea8b",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "roatendro",
+          "new_context_before": " ny ivon' ilay ",
+          "new_context_after": " sady mahitsy zoro amin"
+        },
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": "m</math> no ",
+          "new_context_after": "-droatendro andriamby."
+        },
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "droatendro",
+          "new_context_before": "/math> no vanin-",
+          "new_context_after": " andriamby."
+        }
+      ]
+    },
+    {
+      "block": 77,
+      "operation": "replace",
+      "old_lines_half_open": [
+        721,
+        722
+      ],
+      "new_lines_half_open": [
+        722,
+        723
+      ],
+      "old_block_sha256": "2cdfe5707a7f9dbbe4a0b5e0f39cd58ae466c1b5a68d5b869709cb825e510fba",
+      "new_block_sha256": "fd60271ef044b14180abda14c1490c630b814e6dbf1a8af564b7b1d7108d9366",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "môman",
+          "after": "vanin",
+          "new_context_before": "m</math> no ",
+          "new_context_after": "-droatendro andriamby."
+        },
+        {
+          "operation": "replace",
+          "before": "dipôla",
+          "after": "droatendro",
+          "new_context_before": "/math> no vanin-",
+          "new_context_after": " andriamby."
+        }
+      ]
+    },
+    {
+      "block": 78,
+      "operation": "replace",
+      "old_lines_half_open": [
+        732,
+        733
+      ],
+      "new_lines_half_open": [
+        733,
+        734
+      ],
+      "old_block_sha256": "b15a26a73a2ad0142fce9519cae2fce71607f798b9a8145a40d6aa41e031263a",
+      "new_block_sha256": "34328227026f8014a631b3cbfadc3dda36d94e22f77dca40113bc7b8d257c2aa",
+      "changes": [
+        {
+          "operation": "insert",
+          "before": "",
+          "after": "tsiko» na «",
+          "new_context_before": " ka nantsoiny hoe «",
+          "new_context_after": "pôla» ireo teboka ireo"
+        },
+        {
+          "operation": "delete",
+          "before": ", ho fampitahana amin' ny pôlan' ny Tany",
+          "after": "",
+          "new_context_before": "pôla» ireo teboka ireo",
+          "new_context_after": ". Nambarany koa ny "
+        },
+        {
+          "operation": "replace",
+          "before": "pôla",
+          "after": "tendro",
+          "new_context_before": "foto-kevitra fa manana ",
+          "new_context_after": " avaratra sy tendro atsimo"
+        },
+        {
+          "operation": "replace",
+          "before": "pôla",
+          "after": "tendro",
+          "new_context_before": "manana tendro avaratra sy ",
+          "new_context_after": " atsimo foana ny andriamby"
+        }
+      ]
+    },
+    {
+      "block": 79,
+      "operation": "replace",
+      "old_lines_half_open": [
+        739,
+        740
+      ],
+      "new_lines_half_open": [
+        740,
+        741
+      ],
+      "old_block_sha256": "8b27b7f7c463162b102bf898d340ea1681ee8be5300c2d66d3930ff10e291043",
+      "new_block_sha256": "22af021eae904bdeebd05bdf288f446aaf0e5ae2c5a9c6e2f2fcbaa2767a42d7",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "pôlan",
+          "after": "tendron",
+          "new_context_before": "' ny elanelana ny ",
+          "new_context_after": "' andriamby.<ref name"
+        },
+        {
+          "operation": "replace",
+          "before": "pôla",
+          "after": "tendro",
+          "new_context_before": "tsy azo sarahina ny ",
+          "new_context_after": " avaratra sy ny tendro"
+        },
+        {
+          "operation": "replace",
+          "before": "pôla",
+          "after": "tendro",
+          "new_context_before": "tendro avaratra sy ny ",
+          "new_context_after": " atsimo.<ref name="
+        },
+        {
+          "operation": "replace",
+          "before": "pôla",
+          "after": "tendro",
+          "new_context_before": " eo amin' ny ",
+          "new_context_after": " io i Siméon Denis"
+        }
+      ]
+    },
+    {
+      "block": 80,
+      "operation": "replace",
+      "old_lines_half_open": [
+        748,
+        749
+      ],
+      "new_lines_half_open": [
+        749,
+        750
+      ],
+      "old_block_sha256": "7754d5d814477fff9d01e39327241eea6c42e78b66134915e87b87d862714b4d",
+      "new_block_sha256": "e7cf650978102635b74fd797d2afb1e00b457d9a777b08bb7442c56445242ab2",
+      "changes": [
+        {
+          "operation": "replace",
+          "before": "pôtansialy",
+          "after": "angôvon-toerana",
+          "new_context_before": "/sup> Nampiditra ny ",
+          "new_context_after": " vekteran' andriamby izy "
+        },
+        {
+          "operation": "replace",
+          "before": "pôtansialy",
+          "after": "angôvon-toerana",
+          "new_context_before": "' i Faraday io ",
+          "new_context_after": " io.<ref name="
+        }
+      ]
+    }
+  ]
+}

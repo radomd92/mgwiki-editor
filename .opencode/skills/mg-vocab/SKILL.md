@@ -70,6 +70,8 @@ For each non-trivial term record:
 Coordinator reads `docs/terminology-consistency.md`; workers use its supplied
 contract/choices, not the full guide.
 
+Physics/gradient: `data/vocabulary/sahan-andriamby-1155497-review.md`.
+
 ## Lean evidence storage
 
 New jobs: keep each current sense/definition/choice/status in its record. Raw

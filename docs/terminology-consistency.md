@@ -29,6 +29,41 @@ running-prose label. Dictionary definitions require sense review, especially
 machine-generated entries. Never promote a user preference or one article's
 wording to `verified` without the relevant evidence.
 
+For new technical senses, first query the *local* `tenymalagasy.sqlite` index
+through `scripts/lookup_tenymalagasy.py`, before remote dictionary lookups or
+the mandatory Kajy mathematics lookup. Example (create the job evidence directory
+first):
+
+```bash
+PYTHONUTF8=1 python3 scripts/lookup_tenymalagasy.py --language en \
+  --term gradient --output runs/JOB/evidence/tenymalagasy-gradient-en.json
+```
+Search English glosses and, if context confirms the French equivalent, search
+French glosses with `--language fr`. The archive contains Malagasy headwords and
+English/French index glosses, not reliable technical definitions; match candidates
+to intended domain/sense and established local usage, then follow normal dictionary
+checks. A hit is not verification; a miss does not prove no Malagasy term exists.
+Truncated results need review. A missing or unreadable DB is an error, not a miss:
+record the blocker and continue independent work without invented evidence.
+
+Pin each relevant result, including misses, inside the job: database SHA-256,
+page URL, row position, fetched_at, source wording and selection/rejection reason;
+link the JSON in vocabulary.json evidence_files. Supply bounded local evidence
+and sense decisions to offline workers; they cannot query SQLite or fetch pages.
+Math still requires the separate Kajy SQLite lookup and its provenance. Never
+copy whole archived pages into prose, cite glosses for article facts, recrawl
+this site per article, change prepared evidence, or retroactively rewrite jobs.
+
+When no suitable equivalent survives review, use one accurate Malagasy paraphrase
+consistently. Only if paraphrase is awkward or insufficient, consider a cautious
+Malagasy transcription with a clear first-use explanation: base on suitable French
+term first, English when French is unavailable, unsuitable or misstates the source.
+Record the source language; follow mgwiki-style's no-gemination, /o/→ô and
+/u/→o spelling and transcription-audit; never guess pronunciation or mark an
+unverified coinage established. Dictionary/DB outages do not waive material-
+meaning and publication guards; preserve protected titles, quotations, links,
+citations and identifiers.
+
 ## 1. Decide before dispatch
 
 Coordinator reads `mg-vocab`, applicable user corrections, local naming evidence

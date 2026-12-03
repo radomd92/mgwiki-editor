@@ -1,0 +1,23 @@
+{
+  "domain": "physics translation",
+  "evidence": [
+    "source.wiki",
+    "evidence-closure-final.md",
+    "sections/03-field-of-a-static-dipole/notes.wiki"
+  ],
+  "guidance": "Check whether static means time-independent field or source quantities; use an explicit time-independence description when required, not motionlessness alone. Reconcile headings and body using the same source sense.",
+  "id": "dipole-static-time-not-motion-20261203",
+  "problem": "Static electromagnetic context can be weakened to merely no motion.",
+  "promoted_at": "2026-12-03T12:38:56.675322+00:00",
+  "scope": "general",
+  "source_job": "dipole-en-20261203",
+  "source_language": "en",
+  "source_memory_sha256": "6d312ea55be057fb518c381c5dd8fd19cda712f8003164465c5ace3c445aa330",
+  "source_sections": [
+    "02-potential-of-static-dipoles",
+    "03-field-of-a-static-dipole",
+    "04-torques-and-forces-on-static-dipoles"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

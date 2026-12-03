@@ -1,0 +1,21 @@
+{
+  "domain": "physics terminology review",
+  "evidence": [
+    "source.wiki",
+    "sections/08-atomic-dipole-moment-in-qtaim/notes.wiki",
+    "evidence-closure-addendum.md"
+  ],
+  "guidance": "Name the precise vector field whose flux vanishes. Keep a separate charge-transfer contribution explicit; never infer that a zero gradient-field flux forbids electronic-charge transfer. Review the mathematical object before choosing a generic flow word.",
+  "id": "dipole-gradient-flux-charge-20261203",
+  "problem": "A zero-flux boundary can be misread as prohibiting every kind of transfer through the boundary.",
+  "promoted_at": "2026-12-03T12:38:56.675958+00:00",
+  "scope": "general",
+  "source_job": "dipole-en-20261203",
+  "source_language": "en",
+  "source_memory_sha256": "6d312ea55be057fb518c381c5dd8fd19cda712f8003164465c5ace3c445aa330",
+  "source_sections": [
+    "08-atomic-dipole-moment-in-qtaim"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

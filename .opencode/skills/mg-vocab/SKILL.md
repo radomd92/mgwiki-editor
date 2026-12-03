@@ -38,9 +38,8 @@ For each non-trivial term record:
       "reason": "…"
     }
 
-1. Check prior records for the same sense/domain and the cached mathematics
-   glossary below when relevant. Recheck stale, conflicting, or weak evidence.
-   Do not reuse a word across unrelated senses.
+1. Check prior records for same sense/domain; then local Tenymalagasy index
+   before mathematics glossary. Recheck weak evidence; never reuse across senses.
 2. Run python3 -m mgwiki_editor lookup --edition en --word TERM --output PATH.
    It calls only GET /wiktionary-pages/en/<encoded word>.
 3. Define the context-specific term in simple English, then translate that

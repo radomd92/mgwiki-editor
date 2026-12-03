@@ -33,3 +33,16 @@ sqlite3 /path/to/tenymalagasy.sqlite \
 
 The site's content belongs to its respective rightsholders. Check its reuse
 terms before redistributing the database or importing entries into another work.
+
+For offline, read-only technical-terminology research, use the index archive in
+the repository root (or pass `--database PATH`):
+
+```bash
+PYTHONUTF8=1 python3 scripts/lookup_tenymalagasy.py --language fr --term gradient \
+  --output runs/JOB/evidence/tenymalagasy-gradient-fr.json
+```
+
+Languages: `en`/`fr` search displayed glosses; `mg` searches headwords.
+The output includes source rows, archive SHA-256, page and position, and marks
+truncation. It never writes to the archive, fetches the site, or verifies a
+technical sense. Missing archive errors instead of becoming a false miss.

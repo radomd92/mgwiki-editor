@@ -110,6 +110,8 @@ would misstate the source. Above 100 distinct
 uncertain English vocabulary items, keep a job-local unknown-vocabulary.wiki
 linked through vocabulary.json evidence_files. Accurate descriptive wording may
 resolve lexical uncertainty; unresolved material meanings still block publication.
+Technical terms: query `tenymalagasy.sqlite` first; see
+`docs/terminology-consistency.md`.
 Do not browse external reference links or use web searches, or ask permission
 merely to do so, unless the user explicitly requests external research. Required
 Wikipedia CLI operations and read-only dictionary lookups remain allowed.

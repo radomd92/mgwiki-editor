@@ -255,7 +255,12 @@ local-page exceptions rather than making a guessed match. Copy used naming
 evidence into the job and bind it through vocabulary.json evidence_files; a
 shared cache refresh must not modify a prepared job's evidence.
 
-Read vocabulary.json first. For each difficult sense query English Wiktionary,
+Read vocabulary.json first. For technical terms first search the local
+`tenymalagasy.sqlite` via `scripts/lookup_tenymalagasy.py` and pin hits/misses,
+database hash and selected rows as job evidence. Match English glosses or
+context-confirmed French equivalents; inspect sense and local usage, not just
+spelling. A gloss hit is not dictionary verification; a missing DB is not a miss.
+For each difficult sense query English Wiktionary,
 translate the definition into Malagasy, and check Malagasy candidates. Store
 lookup evidence in the job directory and add sense/domain-specific memo records.
 For non-English sources, an English bridge definition is acceptable only after
@@ -268,6 +273,11 @@ where evidence does not support an established term, optionally followed by the
 English term in parentheses. A lookup outage alone need not block a clear
 descriptive translation. If material meaning itself remains uncertain, retain
 unresolved status and stop; do not relabel it merely to pass a gate.
+If no suitable established technical term survives review, prefer an accurate
+Malagasy paraphrase; if that is awkward or insufficient, consider an explained
+new transcription from a suitable French term, then English only if French is
+unsuitable/unavailable or distorts meaning. Follow mgwiki-style spelling and
+transcription-audit; never claim an unverified coinage is established.
 
 For mathematical terminology, use data/vocabulary/kajy-mathematics.sqlite via the
 read-only vocab CLI, not a JSON search or remembered word list. Follow mg-vocab's

@@ -432,17 +432,17 @@ The transport guards actual HTTP attempts, including Pywikibot retries, sharing
 a locked state file across CLI processes and languages at
 $XDG_STATE_HOME/mgwiki-editor/wikimedia-requests.json (default ~/.local/state/…).
 Only required HTTPS Wikipedia APIs and central-auth API endpoints are allowed;
-redirects are rejected. Requests are spaced by 10 seconds, the conservative end
-of the requested 5–10 second range; edits are at least 10 seconds apart. Longer
+redirects are rejected. Requests are spaced by 5 seconds;
+edits are at least 10 seconds apart. Longer
 server cooldowns take precedence. Dictionary requests share pacing because they may
-cause upstream reads. Independent article translation tasks may run concurrently;
+cause upstream reads. Up to six independent article translation tasks may run concurrently;
 each coordinator keeps remote operations serial through the same shared gate.
 Reuse job evidence/caches; no within-job parallel fetching or per-paragraph rendering.
 
 429/503, maxlag and ratelimited stop the current command and persist exponential
 backoff starting at 30 seconds plus jitter. Retry-After seconds and HTTP dates
 are honored without truncation. Three consecutive overloads open a 15-minute
-circuit. Shared-slot contention may wait up to 600 seconds total per gate;
+circuit. Shared-slot contention may wait up to 1800 seconds total per gate;
 repeated extensions do not restart the budget. Server cooldown waits retain a
 separate 10-second gate limit; longer cooldowns defer immediately. Cooldowns are
 preserved, not shortened or reset. This queue budget does not extend socket
@@ -451,6 +451,13 @@ Do not immediately rerun a failed command, poll aggressively, reset shared state
 or switch account/process to evade cooldowns. Socket timeouts and maxlag=5
 provide additional bounds. Uncertain writes are never
 automatically resubmitted. These limits reduce load, not guarantee zero 429s.
+FIFO queue tickets prevent slot stealing; abandoned tickets expire after 60 seconds
+without renewal. Broker uses six isolated caller processes and per-run/destination
+locks, retaining duplicate-owner/save guards. SQLite contention budget is 30 seconds;
+broker response timeout is 7200 seconds. Long paced CLI/batch commands need explicit
+shell timeout up to 7200000 ms or background completion notification, never polling.
+Upstream socket limits remain unchanged. Batch scheduling replenishes free article
+slots; blocked/deferred articles never stall independent siblings.
 
 Only the shared transport owns normal pacing. Native Pywikibot throttling can
 multiply delays by its registered process count; it is disabled after the shared

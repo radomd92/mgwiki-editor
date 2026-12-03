@@ -1,6 +1,7 @@
 """End-to-end trusted gateway with a fake Wiki. Never contacts Wikimedia/dictionary."""
 
 import copy
+import fcntl
 import io
 import json
 import os
@@ -104,6 +105,61 @@ def rig(tmp_path, monkeypatch):
 def dispatch(rig, command, **arguments):
     gateway, _, _, token, _ = rig
     return gateway.dispatch(token, command, arguments)["result"]
+
+
+def test_busy_article_does_not_block_siblings_but_same_run_destination_stays_exclusive(
+    rig, monkeypatch
+):
+    gateway, store, _, token, _ = rig
+    manifest = {
+        "intent": "draft_only",
+        "source_language": "en",
+        "source_title": "Other",
+        "article_title": "Other",
+    }
+    sibling = gateway.provision("other", manifest, expires_at=5000)
+    duplicate = gateway.provision(
+        "duplicate", dict(manifest, article_title="Rano"), expires_at=5000
+    )
+    entered, release = threading.Event(), threading.Event()
+    execute = gateway._execute
+    failures = []
+
+    def blocked_execute(run, cap, role, command, arguments):
+        if run == "water":
+            entered.set()
+            assert release.wait(10)
+        return execute(run, cap, role, command, arguments)
+
+    def active_article():
+        try:
+            gateway.dispatch(token, "status", {})
+        except Exception as exc:
+            failures.append(exc)
+
+    monkeypatch.setattr(gateway, "_execute", blocked_execute)
+    worker = threading.Thread(target=active_article)
+    worker.start()
+    try:
+        assert entered.wait(5)
+        assert gateway.dispatch(sibling, "status", {})["result"]["run"] == "other"
+        for capability in (token, duplicate):
+            with pytest.raises(StateError, match="job/destination busy"):
+                gateway.dispatch(capability, "status", {})
+    finally:
+        release.set()
+        worker.join(timeout=10)
+    assert not worker.is_alive() and not failures
+    assert dispatch(rig, "status")["run"] == "water"
+    store.verify()
+
+
+def test_legacy_global_exclusive_gateway_lock_still_denies_all_dispatch(rig):
+    gateway = rig[0]
+    with gateway.store.path.with_suffix(".lock").open("a+") as lock:
+        fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+        with pytest.raises(StateError, match="job/destination busy"):
+            dispatch(rig, "status")
 
 
 def assembled(rig):

@@ -85,7 +85,17 @@ Config outside agent writes; replace UID with actual verified host client UID:
 python3 -m mgwiki_editor.control serve --config /srv/mgwiki/broker.json
 ```
 
-One serial worker; existing sockets never removed at startup. Shared request state
+Up to six process-isolated callers (POSIX fork); each run/destination stays serial
+under nonblocking locks. Distinct articles do not hold a global whole-command lock.
+The legacy global lock remains a shared compatibility barrier: an older serial
+gateway's exclusive lock still denies concurrent work. Stop old brokers safely
+before deploying this version; never interrupt/replay uncertain writes. Country-cache
+operations keep a separate cache lock. Existing sockets never removed at startup.
+SQLite contention waits at most 30 seconds; broker response timeout is 7200 seconds.
+Remote requests retain shared FIFO admission (5-second request / 10-second edit
+spacing), 1800-second contention budget and unchanged overload cooldowns. Live queue
+tickets renew 60-second leases; abandoned tickets expire without state resets.
+Shared request state
 must remain common across processes/languages; no alternate identities/homes/gates
 to evade cooldowns. Credential path stays existing external Pywikibot directory;
 missing access blocks, never prompts for secrets or changes permissions.

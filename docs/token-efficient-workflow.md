@@ -7,6 +7,13 @@ or reasoning downgrade. Article prose never shortened for token targets.
 
 - Multi-article request → mgwiki-editor queue only → fresh mgwiki-article session
   per article → offline mgwiki-section workers. Single article may stay in primary.
+- Up to six article coordinators active. Dispatch independent children in the
+  background before awaiting completions; replenish each free slot rather than
+  waiting for a whole wave. A slow/blocked/deferred job stops only its dependencies,
+  never siblings. Keep same child/owner on continuation; no status polling.
+- Long paced CLI/batch work: explicit shell timeout up to 7200000 ms, or background
+  execution with automatic completion notification. Default 120-second shell limit
+  is not an article budget. Timeout/lost response never authorizes save replay.
 - Queue manifest: original article request/limits, job path, article session ID,
   status, blockers, confirmed receipt, source/deferred memory paths. No article
   bodies, complete reports or cross-article transcripts. No duplicate active owner.
@@ -130,7 +137,8 @@ native-search, vocabulary-merge. Custom script only
 for missing functionality, not a new per-job copy of existing operations.
 Batch independent offline checks in one shell invocation when useful; remote
 Wikipedia/dictionary operations remain serial per coordinator through shared gate.
-No shell sleep/poll loops or parallel remote requests.
+No shell sleep/poll loops or parallel remote requests within one article. Sibling
+coordinators share FIFO request admission, not a whole-command/global job lock.
 
 Supported report/read/lookup commands accept `--output NEW_PATH --summary`:
 

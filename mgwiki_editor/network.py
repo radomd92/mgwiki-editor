@@ -10,6 +10,7 @@ import random
 import re
 import sys
 import time
+import uuid
 from collections.abc import Callable, Iterator
 from contextlib import contextmanager
 from datetime import UTC
@@ -22,10 +23,13 @@ from urllib.request import HTTPRedirectHandler, ProxyHandler, Request, build_ope
 
 from . import observations
 
-REQUEST_INTERVAL = 10
+ARTICLE_CONCURRENCY = 6
+REQUEST_INTERVAL = 5
 EDIT_INTERVAL = 10
-MAX_GATE_WAIT = 600
+MAX_GATE_WAIT = 1800
 MAX_COOLDOWN_WAIT = 10
+WAITER_LEASE = 60
+QUEUE_CHECK_INTERVAL = 5
 
 
 class NetworkPolicyError(RuntimeError):
@@ -94,6 +98,22 @@ class RequestGate:
                     for key in ("next_request", "next_write", "failures", "cooldown_until")
                 ):
                     raise NetworkPolicyError("Invalid request pacing state; no request sent.")
+                queue = state.get("waiters", [])
+                if (
+                    not isinstance(queue, list)
+                    or any(
+                        not isinstance(row, dict)
+                        or set(row) != {"id", "expires_at"}
+                        or not isinstance(row["id"], str)
+                        or not re.fullmatch(r"[0-9a-f]{32}", row["id"])
+                        or type(row["expires_at"]) not in {int, float}
+                        or not math.isfinite(row["expires_at"])
+                        or row["expires_at"] < 0
+                        for row in queue
+                    )
+                    or len({row["id"] for row in queue}) != len(queue)
+                ):
+                    raise NetworkPolicyError("Invalid request queue; no request sent.")
                 yield state
                 stream.seek(0)
                 stream.truncate()
@@ -104,15 +124,34 @@ class RequestGate:
                 fcntl.flock(stream, fcntl.LOCK_UN)
 
     def wait(self, *, write: bool = False) -> None:
-        """Tolerate shared-slot contention for up to ten minutes; retain overload deferral."""
+        """Admit FIFO across jobs, with bounded leases and no relaxed server cooldowns."""
         started = self.monotonic()
-        waited = 0.0
+        ticket = uuid.uuid4().hex
+        try:
+            self._wait_turn(ticket, write=write, started=started)
+        finally:
+            # Cancellation, overload and budget exhaustion must not strand the next job.
+            with self.state() as state:
+                if "waiters" in state:
+                    state["waiters"] = [row for row in state["waiters"] if row["id"] != ticket]
+
+    def _wait_turn(self, ticket: str, *, write: bool, started: float) -> None:
+        waited = cooldown_waited = 0.0
         while True:
             with self.state() as state:
                 now = self.clock()
+                queue = state.setdefault("waiters", [])
+                queue[:] = [row for row in queue if row["expires_at"] > now]
+                own = next((row for row in queue if row["id"] == ticket), None)
+                if own is None:
+                    own = {"id": ticket, "expires_at": now + WAITER_LEASE}
+                    queue.append(own)
+                else:
+                    own["expires_at"] = now + WAITER_LEASE
                 ready = max(
                     state.get("next_request", 0),
                     state.get("next_write", 0) if write else 0,
+                    state.get("cooldown_until", 0),
                 )
                 delay = max(0, ready - now)
                 reason = (
@@ -122,12 +161,23 @@ class RequestGate:
                 )
                 budget = MAX_COOLDOWN_WAIT if reason == "server_cooldown" else MAX_GATE_WAIT
                 elapsed = max(waited, self.monotonic() - started)
-                if not delay and elapsed <= MAX_GATE_WAIT:
+                if (
+                    not delay
+                    and queue[0]["id"] == ticket
+                    and elapsed <= MAX_GATE_WAIT
+                    and cooldown_waited <= MAX_COOLDOWN_WAIT
+                ):
                     state["next_request"] = now + REQUEST_INTERVAL
                     if write:
                         state["next_write"] = now + EDIT_INTERVAL
+                    queue.pop(0)
                     return
-            if delay > budget - elapsed:
+                if queue[0]["id"] != ticket:
+                    delay = max(delay, QUEUE_CHECK_INTERVAL)
+            remaining = MAX_GATE_WAIT - elapsed
+            if reason == "server_cooldown" or cooldown_waited > MAX_COOLDOWN_WAIT:
+                remaining = min(remaining, MAX_COOLDOWN_WAIT - cooldown_waited)
+            if delay > remaining:
                 self.report(
                     {
                         "event": "network_deferred",
@@ -150,8 +200,15 @@ class RequestGate:
                     "budget_seconds": budget,
                 }
             )
-            self.sleep(delay)
-            waited += delay
+            # Renew live waiters; an abruptly lost process expires without holding
+            # every other article until the full contention budget elapses.
+            interval = min(delay, QUEUE_CHECK_INTERVAL)
+            before_sleep = self.monotonic()
+            self.sleep(interval)
+            duration = max(interval, self.monotonic() - before_sleep)
+            waited += duration
+            if reason == "server_cooldown":
+                cooldown_waited += duration
 
     def backoff(self, retry_after: str = "") -> float:
         """Persist exponential cooldown; three consecutive overloads open a 15-minute circuit."""

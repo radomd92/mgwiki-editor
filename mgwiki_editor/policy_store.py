@@ -14,6 +14,7 @@ from pathlib import Path
 from typing import Any
 
 SCHEMA = 1
+BUSY_TIMEOUT = 30
 
 
 class StateError(RuntimeError):
@@ -116,7 +117,7 @@ class PolicyStore:
         # Existing files, including corrupt/empty ones, are never replaced.
         descriptor = os.open(self.path, os.O_CREAT | os.O_EXCL | os.O_WRONLY, 0o600)
         os.close(descriptor)
-        connection = sqlite3.connect(self.path, timeout=0.2)
+        connection = sqlite3.connect(self.path, timeout=BUSY_TIMEOUT)
         try:
             connection.executescript("""
                 PRAGMA synchronous=FULL;
@@ -139,7 +140,9 @@ class PolicyStore:
             raise StateError("Policy store missing; trusted initialization required.")
         connection = None
         try:
-            connection = sqlite3.connect(self.path.as_uri() + "?mode=rw", uri=True, timeout=0.2)
+            connection = sqlite3.connect(
+                self.path.as_uri() + "?mode=rw", uri=True, timeout=BUSY_TIMEOUT
+            )
             connection.execute("PRAGMA synchronous=FULL")
             connection.execute("PRAGMA trusted_schema=OFF")
             if connection.execute("PRAGMA user_version").fetchone()[0] != SCHEMA:

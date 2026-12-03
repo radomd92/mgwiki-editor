@@ -2,11 +2,13 @@
 
 import io
 import json
+import multiprocessing
 import os
 import socket
 import subprocess
 import sys
 import threading
+from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from types import SimpleNamespace
 
@@ -29,7 +31,7 @@ def test_protocol_message_bounded(monkeypatch):
         message({"content": "x" * 100})
 
 
-def test_unix_rpc_roundtrip_serial_fake_gateway_and_exclusive_socket(tmp_path):
+def test_unix_rpc_roundtrip_isolated_fake_gateway_and_exclusive_socket(tmp_path):
     class Fake:
         def dispatch(self, token, command, arguments):
             assert token == "capability"
@@ -47,6 +49,42 @@ def test_unix_rpc_roundtrip_serial_fake_gateway_and_exclusive_socket(tmp_path):
         assert not worker.is_alive()
         assert response["ok"] is True
         assert response["result"]["command"] == "status"
+    assert not path.exists()
+
+
+def test_six_broker_calls_execute_in_isolated_processes_without_head_of_line_blocking(tmp_path):
+    ctx = multiprocessing.get_context("fork")
+    entered = [ctx.Event() for _ in range(6)]
+    release = ctx.Event()
+
+    class Fake:
+        def dispatch(self, token, command, arguments):
+            entered[arguments["article"]].set()
+            assert release.wait(10)
+            return {"result": {"pid": os.getpid()}, "alerts": []}
+
+    path = tmp_path / "broker.sock"
+    with Broker(path, Fake()) as server:
+        worker = threading.Thread(target=server.serve_forever)
+        worker.start()
+        try:
+            with ThreadPoolExecutor(max_workers=6) as clients:
+                futures = [
+                    clients.submit(call, path, "capability", "status", {"article": article})
+                    for article in range(6)
+                ]
+                try:
+                    assert all(event.wait(5) for event in entered)
+                finally:
+                    release.set()
+                responses = [future.result(timeout=10) for future in futures]
+            assert all(response["ok"] for response in responses)
+            pids = {response["result"]["pid"] for response in responses}
+            assert len(pids) == 6 and os.getpid() not in pids
+        finally:
+            release.set()
+            server.shutdown()
+            worker.join(timeout=10)
     assert not path.exists()
 
 

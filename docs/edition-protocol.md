@@ -89,15 +89,15 @@ that transport automatically. Do not use an unguarded standalone Pywikibot bot.
 
 ### Wikimedia request budget
 
-* Independent article translation tasks may run concurrently. Each coordinator
+* Up to six independent article translation tasks may run concurrently. Each coordinator
   keeps its Wikipedia operations serial; no parallel prefetch pools or background bots.
   All jobs use the same shared transport gate, never process-local pacing.
 * Share request state across CLI processes and Wikipedia languages in
   $XDG_STATE_HOME/mgwiki-editor/wikimedia-requests.json (default
   ~/.local/state/mgwiki-editor/wikimedia-requests.json). Do not delete/reset the
   state or switch identity/host/process to evade cooldowns.
-* Pace actual HTTP attempts, not only CLI invocations: 10 seconds between
-  requests, the conservative end of the requested 5–10 second range, and at
+* Pace actual HTTP attempts, not only CLI invocations: 5 seconds between
+  requests and at
   least 10 seconds between edits. Longer server cooldowns take precedence. Dictionary
   calls also take a shared request slot because the service can read upstream.
 * Reuse pinned source/existing/sandbox text, completed dictionary evidence and
@@ -113,10 +113,14 @@ that transport automatically. Do not use an unguarded standalone Pywikibot bot.
   Retry-After seconds or HTTP dates in full; otherwise exponential backoff starts
   at 30 seconds plus jitter. The failed command stops, rather than resubmitting.
 * Do not immediately rerun the command. Three consecutive overloads open a
-  15-minute circuit. Shared-slot contention may wait up to 600 seconds total per
+  15-minute circuit. Shared-slot contention may wait up to 1800 seconds total per
   gate, including repeated extensions; the budget never restarts. Server cooldown
   waits retain a separate 10-second gate limit. Longer server cooldowns defer;
   keep the draft and cooldown. Do not poll or reset the deadline to resume early.
+* Shared request admission is FIFO; live tickets renew a 60-second lease so lost
+  callers expire. Distinct broker jobs use isolated processes and per-run/destination
+  locks, not one whole-command lock. Long paced CLI work uses explicit shell timeout
+  up to 7200000 ms or background completion notification, not the default 120 seconds.
 * Tool stderr emits compact request-start/response events and distinguishes
   request-spacing waits from server cooldowns. Events omit page titles, bodies
   and credentials. Report a genuine deferred/blocked result, not fictitious work

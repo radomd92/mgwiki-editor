@@ -3,6 +3,8 @@
 from __future__ import annotations
 
 import json
+import multiprocessing
+import time
 from datetime import UTC, datetime
 from pathlib import Path
 from types import SimpleNamespace
@@ -75,8 +77,8 @@ def test_state_shared_between_gate_instances(gate: tuple[RequestGate, Clock]) ->
     )
     first.wait()
     second.wait()
-    assert clock.sleeps == [10]
-    assert json.loads(first.path.read_text())["next_request"] == clock.now + 10
+    assert clock.sleeps == [5]
+    assert json.loads(first.path.read_text())["next_request"] == clock.now + 5
 
 
 def test_edits_remain_ten_seconds_apart_with_reads_between(
@@ -88,12 +90,12 @@ def test_edits_remain_ten_seconds_apart_with_reads_between(
     limiter.wait(write=True)
     limiter.wait()
     limiter.wait(write=True)
-    assert clock.now - start == 20
-    assert clock.sleeps == [10, 10]
+    assert clock.now - start == 10
+    assert clock.sleeps == [5, 5]
 
 
-def test_ten_second_spacing_reserves_jitter_for_backoff(tmp_path: Path) -> None:
-    """Ordinary request gaps are 10 seconds; overload backoff still includes jitter."""
+def test_five_second_spacing_reserves_jitter_for_backoff(tmp_path: Path) -> None:
+    """Ordinary request gaps are 5 seconds; overload backoff still includes jitter."""
     clock = Clock()
     limiter = RequestGate(
         tmp_path / "requests.json",
@@ -104,7 +106,7 @@ def test_ten_second_spacing_reserves_jitter_for_backoff(tmp_path: Path) -> None:
     )
     limiter.wait()
     limiter.wait()
-    assert clock.sleeps == [10]
+    assert clock.sleeps == [5]
     assert limiter.backoff() == 30.5
 
 
@@ -262,7 +264,7 @@ def test_actual_edit_parameters_apply_write_budget(gate: tuple[RequestGate, Cloc
     )
     guarded(prepared)
     guarded(prepared)
-    assert clock.sleeps == [10]
+    assert clock.sleeps == [5, 5]
 
 
 def test_dictionary_redirect_rejected() -> None:
@@ -433,10 +435,10 @@ def test_native_process_multiplicity_cannot_add_minutes_of_sleep(
     assert throttle.waittime(write=True) == 0
     limiter.wait()
     limiter.wait()
-    assert clock.sleeps == [10]
+    assert clock.sleeps == [5]
 
 
-def test_competing_worker_cannot_extend_wait_past_ten_minutes(
+def test_competing_worker_cannot_extend_wait_past_thirty_minutes(
     tmp_path: Path,
 ) -> None:
     """A moving shared deadline gets one cumulative budget, never a renewed timeout."""
@@ -455,15 +457,16 @@ def test_competing_worker_cannot_extend_wait_past_ten_minutes(
         clock.sleep(seconds)
         # Another process reserves the slot just before this worker wakes.
         with limiter.state() as state:
-            state["next_request"] = clock.now + 10
+            state["next_request"] = clock.now + 5
 
     limiter.sleep = competing_sleep
     with pytest.raises(NetworkPolicyError, match="task deferred"):
         limiter.wait()
-    assert clock.sleeps == [10] * 60
-    assert [event["event"] for event in events] == ["network_wait"] * 60 + ["network_deferred"]
-    assert events[-1]["budget_seconds"] == 600
-    assert events[-1]["waited_seconds"] == 600
+    assert clock.sleeps == [5] * 360
+    assert [event["event"] for event in events] == ["network_wait"] * 360 + ["network_deferred"]
+    assert events[-1]["budget_seconds"] == 1800
+    assert events[-1]["waited_seconds"] == 1800
+    assert json.loads(limiter.path.read_text())["waiters"] == []
 
 
 def test_competing_workers_can_finish_after_several_spacing_waits(tmp_path: Path) -> None:
@@ -482,27 +485,28 @@ def test_competing_workers_can_finish_after_several_spacing_waits(tmp_path: Path
         clock.sleep(seconds)
         if len(clock.sleeps) <= 3:
             with limiter.state() as state:
-                state["next_request"] = clock.now + 10
+                state["next_request"] = clock.now + 5
 
     limiter.sleep = competing_sleep
     limiter.wait(write=True)
-    assert clock.sleeps == [10] * 4
+    assert clock.sleeps == [5] * 4
     state = json.loads(limiter.path.read_text())
-    assert state["next_request"] == state["next_write"] == clock.now + 10
+    assert state["next_request"] == clock.now + 5
+    assert state["next_write"] == clock.now + 10
 
 
-@pytest.mark.parametrize("delay, allowed", [(600, True), (600.1, False)])
+@pytest.mark.parametrize("delay, allowed", [(1800, True), (1800.1, False)])
 def test_spacing_budget_boundary(gate: tuple[RequestGate, Clock], delay, allowed) -> None:
-    """Exactly ten minutes is allowed; a longer queue preserves its deadline and defers."""
+    """Exactly thirty minutes is allowed; a longer queue preserves its deadline and defers."""
     limiter, clock = gate
     deadline = clock.now + delay
     with limiter.state() as state:
         state["next_request"] = deadline
     if allowed:
         limiter.wait()
-        assert clock.sleeps == [delay]
+        assert sum(clock.sleeps) == delay
     else:
-        with pytest.raises(NetworkPolicyError, match="600-second gate budget"):
+        with pytest.raises(NetworkPolicyError, match="1800-second gate budget"):
             limiter.wait()
         assert clock.sleeps == []
         assert json.loads(limiter.path.read_text())["next_request"] == deadline
@@ -529,7 +533,7 @@ def test_new_server_cooldown_interrupts_contention_wait(tmp_path: Path) -> None:
     limiter.sleep = overload_during_wait
     with pytest.raises(NetworkPolicyError, match="10-second gate budget.*server_cooldown"):
         limiter.wait()
-    assert clock.sleeps == [10]
+    assert clock.sleeps == [5]
     assert events[-1]["reason"] == "server_cooldown"
     assert json.loads(limiter.path.read_text())["cooldown_until"] == clock.now + 120
 
@@ -546,14 +550,14 @@ def test_oversleep_cannot_reserve_slot_after_budget(tmp_path: Path) -> None:
     )
     limiter.wait()
     deadline = json.loads(limiter.path.read_text())["next_request"]
-    limiter.sleep = lambda seconds: clock.sleep(601)
-    with pytest.raises(NetworkPolicyError, match="600-second gate budget"):
+    limiter.sleep = lambda seconds: clock.sleep(1801)
+    with pytest.raises(NetworkPolicyError, match="1800-second gate budget"):
         limiter.wait()
     assert json.loads(limiter.path.read_text())["next_request"] == deadline
 
 
 def test_wall_clock_rollback_cannot_restart_contention_budget(tmp_path: Path) -> None:
-    """A wall-clock correction does not grant another ten minutes of queue waiting."""
+    """A wall-clock correction does not grant another thirty minutes of queue waiting."""
     clock = Clock()
     wall = [clock.now]
     limiter = RequestGate(
@@ -569,10 +573,124 @@ def test_wall_clock_rollback_cannot_restart_contention_budget(tmp_path: Path) ->
         wall[0] -= 1
 
     limiter.sleep = rollback
-    with pytest.raises(NetworkPolicyError, match="600-second gate budget"):
+    with pytest.raises(NetworkPolicyError, match="1800-second gate budget"):
         limiter.wait()
-    assert sum(clock.sleeps) <= 600
+    assert sum(clock.sleeps) <= 1800
     assert clock.now > wall[0]
+
+
+def _article_requests(path, article, entered, release, results):
+    def report(event):
+        entered.set()
+
+    def sleep(seconds):
+        assert release.wait(10)
+        time.sleep(seconds)
+
+    limiter = RequestGate(path, sleep=sleep, report=report)
+    for _ in range(3):
+        limiter.wait()
+        results.put((article, time.monotonic()))
+
+
+def test_six_processes_get_fifo_turns_without_one_article_hogging_slots(tmp_path, monkeypatch):
+    """Real process/file locking, compressed test intervals; no HTTP or real API traffic."""
+    monkeypatch.setattr(network, "REQUEST_INTERVAL", 0.02)
+    monkeypatch.setattr(network, "QUEUE_CHECK_INTERVAL", 0.002)
+    path = tmp_path / "requests.json"
+    with RequestGate(path).state() as state:
+        state["next_request"] = time.time() + 0.1
+    ctx = multiprocessing.get_context("fork")
+    release, results = ctx.Event(), ctx.Queue()
+    processes = []
+    try:
+        for article in range(6):
+            entered = ctx.Event()
+            process = ctx.Process(
+                target=_article_requests, args=(path, article, entered, release, results)
+            )
+            process.start()
+            processes.append(process)
+            assert entered.wait(10)
+        release.set()
+        admissions = [results.get(timeout=10) for _ in range(18)]
+        for process in processes:
+            process.join(timeout=10)
+            assert process.exitcode == 0
+        assert [article for article, _ in admissions[:6]] == list(range(6))
+        assert [article for article, _ in admissions].count(0) == 3
+        assert sorted(article for article, _ in admissions) == sorted(list(range(6)) * 3)
+        assert json.loads(path.read_text())["waiters"] == []
+    finally:
+        release.set()
+        for process in processes:
+            if process.is_alive():
+                process.terminate()
+            process.join(timeout=10)
+        results.close()
+
+
+def test_abandoned_queue_entry_expires_without_cancelling_spacing(gate):
+    limiter, clock = gate
+    with limiter.state() as state:
+        state["waiters"] = [{"id": "a" * 32, "expires_at": clock.now + 10}]
+        state["next_request"] = clock.now + 15
+    limiter.wait()
+    assert sum(clock.sleeps) == 15
+    state = json.loads(limiter.path.read_text())
+    assert state["waiters"] == []
+    assert state["next_request"] == clock.now + 5
+
+
+def test_cancelled_wait_releases_ticket_but_preserves_cooldown(gate):
+    limiter, clock = gate
+    limiter.wait()
+
+    def cancel(seconds):
+        limiter.backoff("120")
+        raise RuntimeError("cancelled")
+
+    limiter.sleep = cancel
+    with pytest.raises(RuntimeError, match="cancelled"):
+        limiter.wait()
+    state = json.loads(limiter.path.read_text())
+    assert state["waiters"] == []
+    assert state["cooldown_until"] == clock.now + 120
+
+
+@pytest.mark.parametrize(
+    "queue",
+    [
+        {},
+        [None],
+        [{"id": "secret", "expires_at": 10}],
+        [{"id": "a" * 32, "expires_at": "later"}],
+        [{"id": "a" * 32, "expires_at": 10}] * 2,
+    ],
+)
+def test_invalid_queue_fails_closed_without_reset(gate, queue):
+    limiter, _ = gate
+    raw = json.dumps({"waiters": queue, "next_request": 123})
+    limiter.path.write_text(raw)
+    with pytest.raises(NetworkPolicyError, match="Invalid request queue"):
+        limiter.wait()
+    assert limiter.path.read_text() == raw
+
+
+def test_short_server_cooldown_has_separate_budget_after_long_queue_wait(gate):
+    limiter, clock = gate
+    with limiter.state() as state:
+        state["next_request"] = clock.now + 20
+
+    def sleep(seconds):
+        clock.sleep(seconds)
+        if sum(clock.sleeps) == 15:
+            limiter.defer_until(clock.now + 10)
+
+    limiter.sleep = sleep
+    limiter.wait()
+    assert sum(clock.sleeps) == 25
+    assert json.loads(limiter.path.read_text())["cooldown_until"] == clock.now
 
 
 def test_transport_progress_reports_real_requests_without_sensitive_values(

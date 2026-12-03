@@ -66,6 +66,12 @@ Resume same child for that article only; no uncertain-save restart or duplicate 
 Queue keeps job/session IDs, status, blockers, receipt/memory paths only. Require
 confirmed receipt path, not child completion alone. Continue independent jobs;
 never omit sections/checks or seek sign-off. Development/testing is not publication.
+Keep up to six article coordinators active. Dispatch independent articles in the
+background before awaiting results; replenish freed slots, never wait for an entire
+wave. One blocked/deferred/slow article must not suspend unrelated jobs. Resume only
+its existing child when eligible; do not poll or create duplicate owners. Long paced
+CLI/batch calls need explicit shell timeout up to 7200000 ms or background execution
+with completion notification; default 120-second shell timeout is not a job budget.
 Single article (including mgwiki-article child): coordinator protocol below.
 Disk-first: section handoffs/notes/files/review evidence/receipts authoritative,
 not conversation. Persist status after accepted section batches, before whole-article
@@ -184,7 +190,7 @@ citation integrity, topic/merge identity, technical/save guards.
 Write draft.wiki/review.json/vocabulary.json only in initialized runs/ job.
 Wikipedia: Pywikibot CLI or helpers importing mgwiki_editor.core.Wiki (shared
 request guard). No raw HTTP, parallel wiki fetches, browser edits, gateway detours
-or prefetch pools; one wiki worker. Dictionary: read-only lookup, never translation/
+or prefetch pools within a job; one wiki worker per article. Dictionary: read-only lookup, never translation/
 job endpoints that may edit Wiktionary. Read complete source/existing snapshots;
 chunk large files, never silently truncate.
 
@@ -248,9 +254,8 @@ read-only dictionary are exceptions; API redirects are not followed. Inspect
 preview.html offline without fetching linked images, scripts, CSS, or citations.
 
 Protect Wikimedia: all helpers use Wiki or install_wikimedia_transport() before
-constructing Pywikibot sites. Shared limits: 10 seconds between requests across
-CLI processes/languages (the conservative end of the requested 5–10 second
-range); at least 10 seconds between edits. Server cooldowns can extend this. Reuse
+constructing Pywikibot sites. Shared limits: 5 seconds between requests across
+CLI processes/languages; at least 10 seconds between edits. Server cooldowns can extend this. Reuse
 pinned snapshots, lookup files and country-name cache; batch local checks, not
 network concurrency. HTTP 429/503, maxlag or ratelimited persists Retry-After and
 exponential backoff. Do not immediately rerun the failed command. No automatic
@@ -258,8 +263,9 @@ resubmission of writes; three consecutive overloads open a 15-minute circuit.
 Use only the shared transport limiter, not an additional sleep before/after each
 CLI command. Native process-scaled throttling and native retry loops are disabled.
 Independent article tasks may run concurrently, each coordinator's remote calls
-serial and all jobs sharing the same gate. Shared-slot contention may wait up to
-600 seconds total per gate; repeated extensions never restart the budget. Server
+serial and all jobs sharing the same FIFO gate. Six independent jobs may progress;
+expired waiter leases release abandoned queue entries within 60 seconds. Shared-slot
+contention may wait up to 1800 seconds total per gate; repeated extensions never restart the budget. Server
 cooldown waits retain a separate 10-second limit; longer cooldowns mean retain
 draft and report deferred status. Never run manual shell sleep or
 poll loops. Tool stderr distinguishes actual requests/responses from waiting;

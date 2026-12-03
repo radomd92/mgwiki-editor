@@ -31,9 +31,11 @@ tasks. More than 25 distinct skipped tasks in same continuous outage + fresh
 simple assessment paragraph including evidence, blocked tasks and memo path.
 Never bypass cooldowns, reset lookup budgets, or retry uncertain saves.
 Local python3 scripts are available: inspect/run/create task-relevant helpers.
-Independent article tasks may run concurrently; keep each job's remote calls
+Keep up to six independent article tasks active, background-dispatched before
+waiting; replenish free slots without waiting for a whole wave. One blocked/slow
+article never stalls siblings. Keep each job's remote calls
 serial through the shared paced Wikipedia gateway. Shared-slot contention may
-wait up to 600 seconds total per gate; server cooldown waits retain a separate
+wait up to 1800 seconds total per gate; server cooldown waits retain a separate
 10-second limit. No parallel fetching within a job, immediate retries
 after HTTP 429, or blind save retries. Use MediaWiki wikitext only for Malagasy
 translation/article content. User-facing replies, progress logs, handoffs, and

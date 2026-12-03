@@ -17,6 +17,7 @@ import time
 import uuid
 from collections import Counter
 from collections.abc import Callable
+from contextlib import ExitStack
 from pathlib import Path
 from typing import Any
 from urllib.parse import urlsplit
@@ -458,20 +459,36 @@ class Gateway:
         return result
 
     def dispatch(self, token: str, command: str, arguments: dict) -> dict:
-        """Serial RPC/Python boundary. No shell/eval operation."""
+        """Serial per job/destination, independent across articles. No shell/eval operation."""
         cap = self.authenticate(token)
         run, role = cap["run"], Role(cap["role"])
         if not isinstance(command, str) or not isinstance(arguments, dict):
             raise StateError("Typed command/arguments required.")
-        lock = os.open(
-            self.store.path.with_suffix(".lock"), os.O_CREAT | os.O_RDWR | os.O_NOFOLLOW, 0o600
-        )
+        locks = ExitStack()
         operation_id = uuid.uuid4().hex
         try:
-            try:
-                fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
-            except BlockingIOError as exc:
-                raise StateError("Gateway busy; no parallel Wikipedia worker allowed.") from exc
+            destination = core.digest(self._state(run)["destination"].encode())
+            resources = [
+                # Honor legacy serial gateways during upgrades, never bypass their lock.
+                (".lock", fcntl.LOCK_SH),
+                (f".run-{run}.lock", fcntl.LOCK_EX),
+                (f".destination-{destination}.lock", fcntl.LOCK_EX),
+            ]
+            if command == "countries":
+                resources.append((".countries.lock", fcntl.LOCK_EX))
+            for suffix, mode in resources:
+                lock = os.open(
+                    self.store.path.with_suffix(suffix),
+                    os.O_CREAT | os.O_RDWR | os.O_NOFOLLOW,
+                    0o600,
+                )
+                locks.callback(os.close, lock)
+                try:
+                    fcntl.flock(lock, mode | fcntl.LOCK_NB)
+                except BlockingIOError as exc:
+                    raise StateError(
+                        "Gateway job/destination busy; retain same owner, no duplicate operation."
+                    ) from exc
             self.store.verify()
             with self.store.transaction() as tx:
                 tx.put(
@@ -541,7 +558,7 @@ class Gateway:
                     except (StateError, OSError) as exc:
                         self._update(run, memo_error=type(exc).__name__)
             finally:
-                os.close(lock)
+                locks.close()
 
     def _execute(self, run: str, cap: dict, role: Role, command: str, args: dict) -> dict:
         state = self._state(run)

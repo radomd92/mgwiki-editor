@@ -68,7 +68,7 @@ context and exclusive sections/<id>/ outputs, merges fragments/evidence into
 draft.wiki and root job files, and reviews the assembled article. Workers have
 no remote access, shared-file writes, nested delegation, or publication role.
 Independent offline section work may run concurrently; all Wikipedia/dictionary
-requests remain coordinator-only and serialized. Reconcile cross-section names,
+requests remain coordinator-only and serialized per article. Reconcile cross-section names,
 terms, references, anchors, images, links, and local contributions before prepare.
 Preserve completed sections; failed/missing sections require targeted follow-up,
 not silent omission or whole-article regeneration. Follow the full protocol's
@@ -87,14 +87,13 @@ Remember local scripts: use python3 ./name.py, python3 scripts/name.py, and
 python3 -m mgwiki_editor. Helpers may be inspected, created, and run without
 asking. All remote Wikipedia operations use the CLI or the shared Wiki gateway;
 the transport guard applies to every actual request and retry across processes.
-Independent article tasks may run concurrently; each coordinator keeps remote
+Up to six independent article tasks may run concurrently; each coordinator keeps remote
 operations serial and all jobs share the same gate. Reuse local snapshots, dictionary evidence, and country
-cache. Honor shared 10-second request pacing (within the requested 5–10 second
-range), 10-second edit spacing, Retry-After,
+cache. Honor shared FIFO 5-second request pacing, 10-second edit spacing, Retry-After,
 backoff and circuit breaking; never immediately rerun a rate-limited command.
 The transport is the sole normal pacing authority: do not add manual sleep/poll
 loops or native process-multiplied throttling. Shared-slot contention may wait
-up to 600 seconds total per gate; extensions never restart the budget. Server
+up to 1800 seconds total per gate; extensions never restart the budget. Server
 cooldown waits retain a separate 10-second limit; longer cooldowns defer,
 preserving server deadlines and circuit breakers.
 Native retry loops are disabled. Read tool stderr for actual request progress,

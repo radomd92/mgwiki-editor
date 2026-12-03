@@ -53,7 +53,8 @@ def test_crash_rolls_back_transaction_but_reserved_attempt_committed_first_survi
             tx.put("attempts", "a", {"status": "unconfirmed"}, new=True)
 
 
-def test_concurrent_writer_is_bounded_and_never_cancels_prior_claim(store):
+def test_concurrent_writer_is_bounded_and_never_cancels_prior_claim(store, monkeypatch):
+    monkeypatch.setattr("mgwiki_editor.policy_store.BUSY_TIMEOUT", 0.02)
     with store.transaction() as tx:
         tx.put("runs", "a", {"status": "reserved"})
         with pytest.raises(StateError, match="busy"):

@@ -11,6 +11,7 @@ import struct
 from pathlib import Path
 from typing import TYPE_CHECKING
 
+from .network import ARTICLE_CONCURRENCY
 from .policy_store import StateError
 from .policy_store import shape as _shape
 
@@ -146,8 +147,11 @@ class _Handler(socketserver.StreamRequestHandler):
             self.wfile.write(message({"ok": False, "error": "ProtocolError"}))
 
 
-class Broker(socketserver.UnixStreamServer):
-    """Serial server: no parallel Wikipedia workers, no overwrite of an existing socket."""
+class Broker(socketserver.ForkingMixIn, socketserver.UnixStreamServer):
+    """Six process-isolated article callers; gateway locks serialize each job/destination."""
+
+    max_children = ARTICLE_CONCURRENCY
+    request_queue_size = ARTICLE_CONCURRENCY * 2
 
     def __init__(self, path: Path, gateway: Gateway, *, allowed_uid: int | None = None) -> None:
         path = Path(path).absolute()
@@ -173,7 +177,9 @@ class Broker(socketserver.UnixStreamServer):
                 pass
 
 
-def call(path: Path, capability: str, command: str, arguments: dict, *, timeout: int = 600) -> dict:
+def call(
+    path: Path, capability: str, command: str, arguments: dict, *, timeout: int = 7200
+) -> dict:
     envelope = {"schema": 1, "capability": capability, "command": command, "arguments": arguments}
     with socket.socket(socket.AF_UNIX, socket.SOCK_STREAM) as stream:
         stream.settimeout(timeout)

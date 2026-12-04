@@ -1,0 +1,19 @@
+{
+  "domain": "terminology",
+  "evidence": [
+    "translation-memory.json",
+    "evidence/final-editorial-review-v9.md",
+    "term-style-decisions-final-v9.md"
+  ],
+  "guidance": "Review complete qualifiers and context-confirmed French bridge; retain honest descriptive wording where no suitable candidate exists.",
+  "id": "LOCAL-02",
+  "problem": "Glossary substring matches can select an opposite or unrelated mathematical sense.",
+  "promoted_at": "2026-12-04T01:20:47.328275+00:00",
+  "scope": "general",
+  "source_job": "isa-haro-efafototra-20261203",
+  "source_language": "en",
+  "source_memory_sha256": "af4df1a9b26d14a1232a0aec033afe32ba2b77fdf855f545e0bcc62ee7ad4220",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

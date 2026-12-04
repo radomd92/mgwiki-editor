@@ -1,0 +1,19 @@
+{
+  "domain": "section workflow",
+  "evidence": [
+    "translation-memory.json",
+    "evidence/whole-article-review-v4.md",
+    "proposal-review-v10.md"
+  ],
+  "guidance": "Read the complete lossless source-reader.jsonl and preserve exact original snapshots.",
+  "id": "LOCAL-01",
+  "problem": "Long source lines hide reference tails.",
+  "promoted_at": "2026-12-04T01:20:47.327921+00:00",
+  "scope": "general",
+  "source_job": "isa-haro-efafototra-20261203",
+  "source_language": "en",
+  "source_memory_sha256": "af4df1a9b26d14a1232a0aec033afe32ba2b77fdf855f545e0bcc62ee7ad4220",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

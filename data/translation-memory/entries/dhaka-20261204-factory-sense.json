@@ -1,0 +1,20 @@
+{
+  "domain": "historical trade terminology",
+  "evidence": [
+    "evidence/dictionary-en-extra-v2/005-en-06c8aaa93d80a768.json",
+    "evidence/dictionary-sense-review-v1.md"
+  ],
+  "guidance": "Select period/context sense first. Trading-company commercial establishment may use tobim-barotra; actual production plant may use ozinina. Never normalize both senses together.",
+  "id": "dhaka-20261204-factory-sense",
+  "problem": "Historical factory can denote trading post, not manufacturing plant.",
+  "promoted_at": "2026-12-04T17:48:33.408862+00:00",
+  "scope": "general",
+  "source_job": "dhaka-20261204",
+  "source_language": "en",
+  "source_memory_sha256": "e25d3e3c73dbf7034f0733ab0137d03b87f30027a6ebdd78e3db5cb7872871a8",
+  "source_sections": [
+    "02-history"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

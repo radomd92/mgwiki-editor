@@ -1,0 +1,20 @@
+{
+  "domain": "architecture terminology",
+  "evidence": [
+    "evidence/dictionary-en-extra-v2/000-en-3c75438c7caec78e.json",
+    "evidence/dictionary-sense-review-v1.md"
+  ],
+  "guidance": "Establish regional/source meaning before adding layout description. If source gives only housing-type name, retain explained type label without guessing storeys/dwelling count. Dictionary alternatives alone cannot choose local fact.",
+  "id": "dhaka-20261204-regional-duplex",
+  "problem": "Duplex architectural senses differ: two dwellings versus two-floor dwelling.",
+  "promoted_at": "2026-12-04T17:48:33.409220+00:00",
+  "scope": "general",
+  "source_job": "dhaka-20261204",
+  "source_language": "en",
+  "source_memory_sha256": "e25d3e3c73dbf7034f0733ab0137d03b87f30027a6ebdd78e3db5cb7872871a8",
+  "source_sections": [
+    "02-history"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

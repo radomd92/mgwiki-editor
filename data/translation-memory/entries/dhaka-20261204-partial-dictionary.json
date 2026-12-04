@@ -1,0 +1,22 @@
+{
+  "domain": "dictionary evidence review",
+  "evidence": [
+    "evidence/dictionary-mg-v2/008-mg-9ddcffe071b6ae3b.json",
+    "evidence/dictionary-mg-v2/001-mg-94a3e4a354cadad4.json",
+    "evidence/dictionary-sense-review-v1.md"
+  ],
+  "guidance": "Review returned language and exact sense, not found status. Police-rank kaomisera does not verify municipal commissioner; malformed textile gloss does not establish exact muslin equivalent. Preserve failure/mismatch and use accurate editorial description when meaning clear.",
+  "id": "dhaka-20261204-partial-dictionary",
+  "problem": "Found lookup can contain malformed, incomplete or wrong-sense definitions.",
+  "promoted_at": "2026-12-04T17:48:33.409406+00:00",
+  "scope": "general",
+  "source_job": "dhaka-20261204",
+  "source_language": "en",
+  "source_memory_sha256": "e25d3e3c73dbf7034f0733ab0137d03b87f30027a6ebdd78e3db5cb7872871a8",
+  "source_sections": [
+    "00-lead",
+    "04-government"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

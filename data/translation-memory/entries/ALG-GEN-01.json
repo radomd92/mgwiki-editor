@@ -1,0 +1,15 @@
+{
+  "domain": "section workflow",
+  "evidence": [],
+  "guidance": "Read every lossless source-reader chunk; retain exact snapshots. Summary never full review.",
+  "id": "ALG-GEN-01",
+  "problem": "Long source lines hide qualifications/reference tails.",
+  "promoted_at": "2026-12-04T12:00:36.405569+00:00",
+  "scope": "general",
+  "source_job": "algorithm-20261204",
+  "source_language": "en",
+  "source_memory_sha256": "b4ed7fdbd4b1acb4bdf0a3da4d932100f34d286c818dda8b3c3458beec79cbd4",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

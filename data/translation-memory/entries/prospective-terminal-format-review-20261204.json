@@ -1,0 +1,18 @@
+{
+  "domain": "guarded-publication",
+  "evidence": [
+    "intake/knowledge-terminal.json"
+  ],
+  "guidance": "Inspect prospective terminal whitespace in unfrozen draft before first preparation; any chosen final-LF removal needs explicit formatting provenance/review. Never mutate frozen artifacts or accept unequal save bytes; uncertain saves require paced reconciliation, never resubmission.",
+  "id": "prospective-terminal-format-review-20261204",
+  "imported_tip_id": "preproposal-terminal-whitespace-20261125",
+  "problem": "Server terminal whitespace can defeat exact receipt.",
+  "promoted_at": "2026-12-04T11:34:57.266388+00:00",
+  "scope": "general",
+  "source_job": "lake-victoria-20261204",
+  "source_language": "en",
+  "source_memory_sha256": "eb2ec7279aba2555059f2eb2639de2a8a9c1f108d730168d21f7d3aa930f6087",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

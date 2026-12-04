@@ -1,0 +1,15 @@
+{
+  "domain": "section workflow",
+  "evidence": [],
+  "guidance": "Read every lossless source-reader JSONL record; preserve raw snapshots.",
+  "id": "LB-GENERAL-01",
+  "problem": "Long source lines hide clauses and citation tails.",
+  "promoted_at": "2026-12-04T11:24:32.536122+00:00",
+  "scope": "general",
+  "source_job": "lake-baikal-en-20261204",
+  "source_language": "en",
+  "source_memory_sha256": "bef163722ee037960344feabe8345552e4c3bd1a69ad69604b293f1ae3508985",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

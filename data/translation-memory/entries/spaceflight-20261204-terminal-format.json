@@ -1,0 +1,17 @@
+{
+  "domain": "guarded-publication",
+  "evidence": [
+    "integrate-reviewed-candidate.py"
+  ],
+  "guidance": "Review prospective terminal whitespace before first preparation; never mutate frozen save-attempt artifacts or weaken exact hash/readback guards.",
+  "id": "spaceflight-20261204-terminal-format",
+  "problem": "MediaWiki terminal-whitespace normalization can prevent exact readback.",
+  "promoted_at": "2026-12-04T11:24:13.912991+00:00",
+  "scope": "general",
+  "source_job": "spaceflight-20261204",
+  "source_language": "en",
+  "source_memory_sha256": "5eb03aecc05d61bd3ccb46959a980ae9c6e5ff90ce4716162da6584cd5b23307",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

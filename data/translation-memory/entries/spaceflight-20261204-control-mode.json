@@ -1,0 +1,18 @@
+{
+  "domain": "technical translation",
+  "evidence": [
+    "sections/00-lead/notes.wiki",
+    "sections/04-types/notes.wiki"
+  ],
+  "guidance": "Preserve operational control versus observation. Distinguish remote commands, remote guidance and autonomous preprogrammed operation before harmonizing terminology.",
+  "id": "spaceflight-20261204-control-mode",
+  "problem": "Monitoring can weaken a source statement about how a vehicle is controlled.",
+  "promoted_at": "2026-12-04T11:24:13.912818+00:00",
+  "scope": "general",
+  "source_job": "spaceflight-20261204",
+  "source_language": "en",
+  "source_memory_sha256": "5eb03aecc05d61bd3ccb46959a980ae9c6e5ff90ce4716162da6584cd5b23307",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

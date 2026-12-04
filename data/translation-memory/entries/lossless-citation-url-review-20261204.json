@@ -1,0 +1,15 @@
+{
+  "domain": "section workflow",
+  "evidence": [],
+  "guidance": "Read full bounded source readers; preserve exact citation metadata and bracket exact URLs in semantic bibliography. Memo tips advisory; pinned source/evidence controls.",
+  "id": "lossless-citation-url-review-20261204",
+  "problem": "Long lines hide tails; native citation conversion can lose metadata or corrupt URL punctuation.",
+  "promoted_at": "2026-12-04T11:34:57.266731+00:00",
+  "scope": "general",
+  "source_job": "lake-victoria-20261204",
+  "source_language": "en",
+  "source_memory_sha256": "eb2ec7279aba2555059f2eb2639de2a8a9c1f108d730168d21f7d3aa930f6087",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

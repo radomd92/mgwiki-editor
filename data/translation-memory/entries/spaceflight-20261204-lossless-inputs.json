@@ -1,0 +1,18 @@
+{
+  "domain": "section workflow",
+  "evidence": [
+    "section-plan.json",
+    "evidence/source-long-lines.txt"
+  ],
+  "guidance": "Read complete lossless source-reader.jsonl; preserve exact pinned originals.",
+  "id": "spaceflight-20261204-lossless-inputs",
+  "problem": "Long source lines hide reference tails.",
+  "promoted_at": "2026-12-04T11:24:13.912468+00:00",
+  "scope": "general",
+  "source_job": "spaceflight-20261204",
+  "source_language": "en",
+  "source_memory_sha256": "5eb03aecc05d61bd3ccb46959a980ae9c6e5ff90ce4716162da6584cd5b23307",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

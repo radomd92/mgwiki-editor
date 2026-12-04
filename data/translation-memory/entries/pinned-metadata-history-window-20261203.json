@@ -1,0 +1,19 @@
+{
+  "domain": "Wikimedia metadata evidence",
+  "evidence": [
+    "deferred-issues.md",
+    "evidence/template-review.md",
+    "evidence/media-review-v2.md"
+  ],
+  "guidance": "Preserve original response. When exact current version already pinned, request that bounded timestamp/revision range through guarded gateway, compare exact version/hash and inspect complete response. Never strip continuation flags, relax guards or treat changed/missing version as verified.",
+  "id": "pinned-metadata-history-window-20261203",
+  "problem": "Latest-only metadata replies can include continuation for older revisions; completeness guards correctly reject incomplete responses.",
+  "promoted_at": "2026-12-04T00:37:22.322425+00:00",
+  "scope": "general",
+  "source_job": "colonialism-en-20261203",
+  "source_language": "en",
+  "source_memory_sha256": "da468d20daa286166a37cc9d785db0ad5dd8a04a289596b1e3c89b977e687ecf",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

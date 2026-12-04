@@ -1,0 +1,18 @@
+{
+  "domain": "translation evidence",
+  "evidence": [
+    "evidence/dictionary-review.md",
+    "evidence/dictionary-definitions-en00.json"
+  ],
+  "guidance": "Select source-context sense explicitly. Dictionary examples/especially qualifiers are lexical evidence, not facts to import into translated article. Keep unrelated senses and candidate spelling verification separate.",
+  "id": "dictionary-context-qualifiers-20261203",
+  "problem": "Dictionary polysemy and typical-use qualifiers can distort source claims.",
+  "promoted_at": "2026-12-04T00:37:22.322048+00:00",
+  "scope": "general",
+  "source_job": "colonialism-en-20261203",
+  "source_language": "en",
+  "source_memory_sha256": "da468d20daa286166a37cc9d785db0ad5dd8a04a289596b1e3c89b977e687ecf",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

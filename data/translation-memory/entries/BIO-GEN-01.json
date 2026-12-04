@@ -1,0 +1,15 @@
+{
+  "domain": "section workflow",
+  "evidence": [],
+  "guidance": "Read every lossless source-reader chunk; preserve exact snapshots. Summary never review evidence.",
+  "id": "BIO-GEN-01",
+  "problem": "Long lines hide clauses/citation tails.",
+  "promoted_at": "2026-12-04T16:40:51.041984+00:00",
+  "scope": "general",
+  "source_job": "bioteknolojia-20261204",
+  "source_language": "en",
+  "source_memory_sha256": "cc2fd9c05db4517ea0cffb6a5927750ba37d19ea1e5d65c3207600414c4bd657",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

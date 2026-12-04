@@ -1,0 +1,15 @@
+{
+  "domain": "guarded-publication",
+  "evidence": [],
+  "guidance": "Review prospective terminal formatting before first preparation; record exact-byte provenance. Never mutate frozen inputs or bless unequal save bytes; uncertain saves require paced reconciliation, never resubmission.",
+  "id": "BIO-GEN-02",
+  "problem": "Terminal whitespace can defeat exact readback.",
+  "promoted_at": "2026-12-04T16:40:51.042469+00:00",
+  "scope": "general",
+  "source_job": "bioteknolojia-20261204",
+  "source_language": "en",
+  "source_memory_sha256": "cc2fd9c05db4517ea0cffb6a5927750ba37d19ea1e5d65c3207600414c4bd657",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

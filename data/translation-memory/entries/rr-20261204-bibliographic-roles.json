@@ -1,0 +1,21 @@
+{
+  "domain": "bibliography translation",
+  "evidence": [
+    "sections/14-further-reading/notes.wiki",
+    "source-issues.md"
+  ],
+  "guidance": "Preserve source entries and author/editor/translator roles separately; flag discrepancies rather than silently deduplicate or invent a correction. Native rendering needs readable role/date/access labels, not raw programming keys.",
+  "id": "rr-20261204-bibliographic-roles",
+  "problem": "Repeated work metadata can encode different contributor roles or names.",
+  "promoted_at": "2026-12-04T23:59:21.054338+00:00",
+  "scope": "general",
+  "source_job": "russian-revolution-20261204",
+  "source_language": "en",
+  "source_memory_sha256": "da36dd7517ab7dce588fb3300068dfd9d4de83a815d79040e6a005956bc296b8",
+  "source_sections": [
+    "13-references",
+    "14-further-reading"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

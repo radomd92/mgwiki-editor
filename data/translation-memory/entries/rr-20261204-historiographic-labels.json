@@ -1,0 +1,20 @@
+{
+  "domain": "historical terminology",
+  "evidence": [
+    "sections/09-historiography/notes.wiki",
+    "evidence/dictionary-sense-review-v1.md"
+  ],
+  "guidance": "Select source-context sense before translation. Historiographic revisionism does not imply doctrinal revisionism or Trotskyism. Keep named schools and speakers attached to partisan evaluations; describe accurately when no established local label verified.",
+  "id": "rr-20261204-historiographic-labels",
+  "problem": "Same political label can denote historiographic methodology, doctrine, faction or evaluation.",
+  "promoted_at": "2026-12-04T23:59:21.054146+00:00",
+  "scope": "general",
+  "source_job": "russian-revolution-20261204",
+  "source_language": "en",
+  "source_memory_sha256": "da36dd7517ab7dce588fb3300068dfd9d4de83a815d79040e6a005956bc296b8",
+  "source_sections": [
+    "09-historiography"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

@@ -1,0 +1,21 @@
+{
+  "domain": "historical translation",
+  "evidence": [
+    "sections/02-february-revolution/notes.wiki",
+    "source-issues.md"
+  ],
+  "guidance": "Preserve both supplied date arguments; label Gregorian/Julian explicitly. Check interval separately. Never infer calendars for nearby unmarked dates or silently repair source chronology.",
+  "id": "rr-20261204-calendar-scope",
+  "problem": "Paired historical dates can be reversed or nearby unmarked dates assigned a guessed calendar.",
+  "promoted_at": "2026-12-04T23:59:21.053769+00:00",
+  "scope": "general",
+  "source_job": "russian-revolution-20261204",
+  "source_language": "en",
+  "source_memory_sha256": "da36dd7517ab7dce588fb3300068dfd9d4de83a815d79040e6a005956bc296b8",
+  "source_sections": [
+    "02-february-revolution",
+    "04-october-revolution"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

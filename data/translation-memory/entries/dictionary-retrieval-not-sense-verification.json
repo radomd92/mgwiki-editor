@@ -1,0 +1,15 @@
+{
+  "domain": "terminology evidence",
+  "evidence": [],
+  "guidance": "Inspect language-filtered definitions and source context, reject unsuitable senses explicitly, and retain accurate descriptive translations with honest status. A found flag proves retrieval, not the intended scientific definition or an established Malagasy equivalent. Shared tips remain advisory.",
+  "id": "dictionary-retrieval-not-sense-verification",
+  "problem": "A found dictionary page may contain malformed, tautological, wrong-sense or other-language definitions.",
+  "promoted_at": "2026-12-05T13:52:36.617963+00:00",
+  "scope": "general",
+  "source_job": "big-bang-en-20261205-rebase1",
+  "source_language": "en",
+  "source_memory_sha256": "d013e3094cb19ff873d8949058d55f9ee423a0591d0f6510142a17abdaf80671",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

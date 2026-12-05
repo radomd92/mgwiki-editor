@@ -1,0 +1,15 @@
+{
+  "domain": "article integration",
+  "evidence": [],
+  "guidance": "Read the complete pinned expansion before classifying it as optional navigation. Preserve scientific content in supported native markup; recompute first actual acronym uses across image alt, captions, tables and prose. Document justified standalone repetitions separately from accidental duplicate glosses. Shared tips remain advisory.",
+  "id": "expanded-sidebar-first-use-and-media",
+  "problem": "A sidebar transclusion can contain scientific images, topic labels and acronym first uses before the lead.",
+  "promoted_at": "2026-12-05T13:52:36.617774+00:00",
+  "scope": "general",
+  "source_job": "big-bang-en-20261205-rebase1",
+  "source_language": "en",
+  "source_memory_sha256": "d013e3094cb19ff873d8949058d55f9ee423a0591d0f6510142a17abdaf80671",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

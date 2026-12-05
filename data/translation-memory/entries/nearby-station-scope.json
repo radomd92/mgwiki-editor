@@ -1,0 +1,20 @@
+{
+  "domain": "geography; climate tables",
+  "evidence": [
+    "evidence/whole-article-offline-review-v1.md",
+    "evidence/climate-cells-final-v1.json"
+  ],
+  "guidance": "Keep station coordinates/distance and observation period explicit. Distinguish station records, point estimates and missing annual means; never infer empty cells.",
+  "id": "nearby-station-scope",
+  "problem": "Nearby-station table can be misread as measurements at article's geographic point.",
+  "promoted_at": "2026-12-05T12:25:32.068565+00:00",
+  "scope": "general",
+  "source_job": "north-pole-20261205",
+  "source_language": "en",
+  "source_memory_sha256": "09bb34cfedca451eddad7ba81c9f3d68fd5a2f0d7bfcc855b801f166e51ee2c0",
+  "source_sections": [
+    "04-climate-sea-ice-at-north-pole"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

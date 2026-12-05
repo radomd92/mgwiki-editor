@@ -1,0 +1,21 @@
+{
+  "domain": "terminology; lexical evidence",
+  "evidence": [
+    "evidence/dictionary-editorial-review-v1.md",
+    "evidence/dictionary-editorial-review-v2.md"
+  ],
+  "guidance": "Read actual sense text before accepting candidate. Preserve raw payload and reject mismatched definition; use honestly labelled descriptive wording when meaning clear, never upgrade status from found alone.",
+  "id": "malformed-dictionary-found",
+  "problem": "Found dictionary reply can contain wrong-language, malformed or unrelated machine definitions.",
+  "promoted_at": "2026-12-05T12:25:32.069567+00:00",
+  "scope": "general",
+  "source_job": "north-pole-20261205",
+  "source_language": "en",
+  "source_memory_sha256": "09bb34cfedca451eddad7ba81c9f3d68fd5a2f0d7bfcc855b801f166e51ee2c0",
+  "source_sections": [
+    "00-lead",
+    "08-see-also"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

@@ -1,0 +1,15 @@
+{
+  "domain": "guarded publication",
+  "evidence": [],
+  "guidance": "Inspect UTF8 final framing before first preparation; no terminal newline. Never mutate frozen inputs, waive exact bytes or replay uncertain saves.",
+  "id": "FEM-GEN-02",
+  "problem": "Terminal whitespace can defeat exact readback.",
+  "promoted_at": "2026-12-05T12:25:24.097544+00:00",
+  "scope": "general",
+  "source_job": "feminism-en-20261205",
+  "source_language": "en",
+  "source_memory_sha256": "d475d2fa5a7737143fa4dc6e217766c313322dd40ed6e9f1bb6269dfdeb1004b",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

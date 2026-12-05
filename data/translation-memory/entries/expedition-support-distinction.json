@@ -1,0 +1,20 @@
+{
+  "domain": "geography; exploration history",
+  "evidence": [
+    "evidence/dictionary-editorial-review-v2.md",
+    "sections/02-exploration/notes.wiki"
+  ],
+  "guidance": "Select expedition sense, not evidence-quality sense. Keep transport assistance, organizational support and supply replenishment distinct; preserve each qualification and apparent source disagreement.",
+  "id": "expedition-support-distinction",
+  "problem": "Unsupported, unassisted and without-resupply can collapse into generic absence of help.",
+  "promoted_at": "2026-12-05T12:25:32.069186+00:00",
+  "scope": "general",
+  "source_job": "north-pole-20261205",
+  "source_language": "en",
+  "source_memory_sha256": "09bb34cfedca451eddad7ba81c9f3d68fd5a2f0d7bfcc855b801f166e51ee2c0",
+  "source_sections": [
+    "02-exploration"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

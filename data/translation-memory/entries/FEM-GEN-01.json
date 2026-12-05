@@ -1,0 +1,15 @@
+{
+  "domain": "section workflow",
+  "evidence": [],
+  "guidance": "Read every lossless source-reader chunk; retain exact snapshots. Summary never review evidence.",
+  "id": "FEM-GEN-01",
+  "problem": "Long source lines hide qualifications and reference tails.",
+  "promoted_at": "2026-12-05T12:25:24.097218+00:00",
+  "scope": "general",
+  "source_job": "feminism-en-20261205",
+  "source_language": "en",
+  "source_memory_sha256": "d475d2fa5a7737143fa4dc6e217766c313322dd40ed6e9f1bb6269dfdeb1004b",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

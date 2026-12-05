@@ -1,0 +1,22 @@
+{
+  "domain": "probability terminology",
+  "evidence": [
+    "likelihood-decision-v2.md",
+    "sections/02-interpretations/notes.wiki",
+    "sections/06-mathematical-treatment/notes.wiki"
+  ],
+  "guidance": "Identify mathematical object first. Event P(B|A) may use a conditional-event explanation; parameter likelihood evaluates fixed observed data across parameter choices and can use probability mass or density. Document contextual variants without treating likelihood as a posterior distribution over parameters.",
+  "id": "likelihood-event-parameter-context-20261205",
+  "problem": "A single likelihood gloss can wrongly force model-parameter language into arbitrary event formulas, or exclude density-valued likelihoods for continuous observations.",
+  "promoted_at": "2026-12-05T18:21:30.030443+00:00",
+  "scope": "general",
+  "source_job": "fiangambana-en-20261205",
+  "source_language": "en",
+  "source_memory_sha256": "f45ef1405352caf21b0b782b0b0f42a7cdf8ff6b7d93af22ee64aca05fab08aa",
+  "source_sections": [
+    "02-interpretations",
+    "06-mathematical-treatment"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

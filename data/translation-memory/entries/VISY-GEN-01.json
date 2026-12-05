@@ -1,0 +1,15 @@
+{
+  "domain": "section workflow",
+  "evidence": [],
+  "guidance": "Read all lossless reader records and preserve pinned originals; summaries never review evidence.",
+  "id": "VISY-GEN-01",
+  "problem": "Long lines hide citation tails.",
+  "promoted_at": "2026-12-05T00:18:50.192811+00:00",
+  "scope": "general",
+  "source_job": "screw-en-20261204",
+  "source_language": "en",
+  "source_memory_sha256": "07eeb6c378f111b9397cfd9de386aed030c46ed263b46ca7471a42445c1b0494",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

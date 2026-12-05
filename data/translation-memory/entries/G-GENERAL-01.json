@@ -1,0 +1,17 @@
+{
+  "domain": "section workflow",
+  "evidence": [
+    "evidence/whole-article-review.md"
+  ],
+  "guidance": "Read every lossless source-reader chunk; preserve exact snapshots. Summary never review evidence.",
+  "id": "G-GENERAL-01",
+  "problem": "Long source lines hide qualifications and citation tails.",
+  "promoted_at": "2026-12-05T00:55:13.953809+00:00",
+  "scope": "general",
+  "source_job": "gambling-en-20261204",
+  "source_language": "en",
+  "source_memory_sha256": "537a6981b7b08986b368716d914d70e5f86e81aacb60bdf09324d9a40c64d45f",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

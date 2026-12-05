@@ -1,0 +1,18 @@
+{
+  "domain": "guarded-publication",
+  "evidence": [
+    "evidence/whole-article-review.md",
+    "receipt.json"
+  ],
+  "guidance": "Inspect prospective draft terminal formatting before first preparation. Never mutate frozen save inputs or weaken exact-byte receipt checks.",
+  "id": "G-GENERAL-02",
+  "problem": "Terminal whitespace can defeat exact readback.",
+  "promoted_at": "2026-12-05T00:55:13.954174+00:00",
+  "scope": "general",
+  "source_job": "gambling-en-20261204",
+  "source_language": "en",
+  "source_memory_sha256": "537a6981b7b08986b368716d914d70e5f86e81aacb60bdf09324d9a40c64d45f",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

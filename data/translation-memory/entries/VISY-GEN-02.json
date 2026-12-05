@@ -1,0 +1,15 @@
+{
+  "domain": "guarded publication",
+  "evidence": [],
+  "guidance": "Choose final terminal formatting while unfrozen, before raw review and preparation. Never mutate frozen inputs or bless unequal save bytes.",
+  "id": "VISY-GEN-02",
+  "problem": "Terminal whitespace can defeat exact readback.",
+  "promoted_at": "2026-12-05T00:18:50.193136+00:00",
+  "scope": "general",
+  "source_job": "screw-en-20261204",
+  "source_language": "en",
+  "source_memory_sha256": "07eeb6c378f111b9397cfd9de386aed030c46ed263b46ca7471a42445c1b0494",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

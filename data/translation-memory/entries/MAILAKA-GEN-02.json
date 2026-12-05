@@ -1,0 +1,15 @@
+{
+  "domain": "guarded-publication",
+  "evidence": [],
+  "guidance": "Review prospective terminal formatting before first preparation; never mutate frozen save inputs or bless unequal bytes. Uncertain save requires paced reconciliation, never resubmission.",
+  "id": "MAILAKA-GEN-02",
+  "problem": "Terminal whitespace can defeat exact readback.",
+  "promoted_at": "2026-12-05T11:21:28.888385+00:00",
+  "scope": "general",
+  "source_job": "mailaka-20261205",
+  "source_language": "en",
+  "source_memory_sha256": "7908aa309591a8dda0f7e2c4a09b95146d3d74ba5f8933bc27503f2bda3d4d2c",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

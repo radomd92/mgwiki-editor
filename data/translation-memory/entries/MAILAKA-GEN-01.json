@@ -1,0 +1,15 @@
+{
+  "domain": "section workflow",
+  "evidence": [],
+  "guidance": "Read every lossless source-reader chunk; preserve exact snapshots. Summary never full review.",
+  "id": "MAILAKA-GEN-01",
+  "problem": "Long source lines hide qualifications and citation tails.",
+  "promoted_at": "2026-12-05T11:21:28.887858+00:00",
+  "scope": "general",
+  "source_job": "mailaka-20261205",
+  "source_language": "en",
+  "source_memory_sha256": "7908aa309591a8dda0f7e2c4a09b95146d3d74ba5f8933bc27503f2bda3d4d2c",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

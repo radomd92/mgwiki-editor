@@ -1,0 +1,17 @@
+{
+  "domain": "guarded publication",
+  "evidence": [
+    "next-actions.md"
+  ],
+  "guidance": "Choose final terminal formatting while unfrozen, before full raw review/audits/preparation. Never mutate frozen inputs, normalize a failed comparison into success or replay an uncertain write; reconcile through the paced gateway.",
+  "id": "FIREARM-GEN-03",
+  "problem": "Server terminal whitespace handling can defeat exact readback.",
+  "promoted_at": "2026-12-05T11:06:21.355265+00:00",
+  "scope": "general",
+  "source_job": "firearm-en-20261205",
+  "source_language": "en",
+  "source_memory_sha256": "8f1bfd08fc71759cd3e3a1c75af1b24ea371ba87a60a69ddca0df7f76b07e78a",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

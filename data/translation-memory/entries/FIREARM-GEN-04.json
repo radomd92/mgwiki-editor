@@ -1,0 +1,18 @@
+{
+  "domain": "section workflow",
+  "evidence": [
+    "section-plan.json",
+    "evidence/accepted-batch-01.json"
+  ],
+  "guidance": "Read every bounded lossless source-reader record. Keep exact source and current section triples on disk; summaries and completion messages never replace source/raw/rendered review.",
+  "id": "FIREARM-GEN-04",
+  "problem": "Long source lines hide qualifications and reference tails.",
+  "promoted_at": "2026-12-05T11:06:21.355431+00:00",
+  "scope": "general",
+  "source_job": "firearm-en-20261205",
+  "source_language": "en",
+  "source_memory_sha256": "8f1bfd08fc71759cd3e3a1c75af1b24ea371ba87a60a69ddca0df7f76b07e78a",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

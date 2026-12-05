@@ -1,0 +1,15 @@
+{
+  "domain": "citations",
+  "evidence": [],
+  "guidance": "Use semantic native bibliography with exact bracketed URLs, original metadata and role/access/archive labels; compare pinned fields and rendered references. Tips advisory, never article evidence.",
+  "id": "SH-GEN-02",
+  "problem": "Literal citation conversion exposes programming field keys or corrupts URL punctuation.",
+  "promoted_at": "2026-12-05T10:34:48.417464+00:00",
+  "scope": "general",
+  "source_job": "shahnameh-20261205",
+  "source_language": "en",
+  "source_memory_sha256": "a3c641c5fd7307e062b66ace56e742ae2a611900f133ec59601a39f0f89dd75d",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

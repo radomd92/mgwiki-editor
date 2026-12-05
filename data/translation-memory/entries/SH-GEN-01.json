@@ -1,0 +1,15 @@
+{
+  "domain": "guarded-publication",
+  "evidence": [],
+  "guidance": "Inspect unfrozen prospective terminal formatting before first preparation; retain candidate/provenance, assert other bytes unchanged. Never change frozen inputs, normalize receipt equality or retry uncertain saves.",
+  "id": "SH-GEN-01",
+  "problem": "Terminal whitespace can defeat exact readback.",
+  "promoted_at": "2026-12-05T10:34:48.416890+00:00",
+  "scope": "general",
+  "source_job": "shahnameh-20261205",
+  "source_language": "en",
+  "source_memory_sha256": "a3c641c5fd7307e062b66ace56e742ae2a611900f133ec59601a39f0f89dd75d",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

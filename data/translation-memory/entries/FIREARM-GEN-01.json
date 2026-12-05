@@ -1,0 +1,19 @@
+{
+  "domain": "mechanical terminology",
+  "evidence": [
+    "evidence/teny-ressort.json",
+    "evidence/teny-spring.json",
+    "term-style-addendum-v2.md"
+  ],
+  "guidance": "Confirm mechanical sense before wording. Local indexed vy miaina may fit elastic mechanical spring; reject lohataona and loharano in that sense. Candidate gloss is not dictionary verification; explain the component and review every actual occurrence.",
+  "id": "FIREARM-GEN-01",
+  "problem": "Spring polysemy can turn a mechanical component into a season or water source.",
+  "promoted_at": "2026-12-05T11:06:21.354724+00:00",
+  "scope": "general",
+  "source_job": "firearm-en-20261205",
+  "source_language": "en",
+  "source_memory_sha256": "8f1bfd08fc71759cd3e3a1c75af1b24ea371ba87a60a69ddca0df7f76b07e78a",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

@@ -1,0 +1,19 @@
+{
+  "domain": "source chart preservation",
+  "evidence": [
+    "evidence/chart-expanded-en.json",
+    "evidence/chart-data-v1.json",
+    "sections/05-health-hazards/notes.wiki"
+  ],
+  "guidance": "A permitted guarded source-template expansion may expose inline chart specification/data. Pin raw expansion and exact extraction, review labels/units/order, then delegate an accessible native table preserving values. Never infer bars or load linked resources merely to obtain a preview.",
+  "id": "FIREARM-GEN-02",
+  "problem": "A source Chart call may hide all values in transcluded data while the local template is unsupported.",
+  "promoted_at": "2026-12-05T11:06:21.355082+00:00",
+  "scope": "general",
+  "source_job": "firearm-en-20261205",
+  "source_language": "en",
+  "source_memory_sha256": "8f1bfd08fc71759cd3e3a1c75af1b24ea371ba87a60a69ddca0df7f76b07e78a",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

@@ -1,0 +1,25 @@
+{
+  "domain": "MediaWiki integration",
+  "evidence": [
+    "presentation-v3/link-integration.json",
+    "assembly-v2/link-decisions.json",
+    "notes.wiki"
+  ],
+  "guidance": "Inspect every raw/rendered inline context after mapping, including italics, image-caption HTML lists and unlabelled links. Resolve or document plain-text fallbacks; retain existing local links and required live translated Jereo koa/red links. A mapping report is not complete coverage evidence.",
+  "id": "sp-20261205-inline-link-contexts",
+  "problem": "Generic link adaptation can leave foreign targets inside italic or HTML-list nodes, while stripping required translated related links.",
+  "promoted_at": "2026-12-05T10:50:48.828362+00:00",
+  "scope": "general",
+  "source_job": "south-pole-20261205",
+  "source_language": "en",
+  "source_memory_sha256": "6ffdb592e4b41042f5836c7df3835ad64fa813c0fccfaf6e99c7fe3943737076",
+  "source_sections": [
+    "00-lead",
+    "02-exploration",
+    "03-climate-and-day-and-night",
+    "04-time",
+    "08-external-links"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

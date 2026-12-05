@@ -1,0 +1,21 @@
+{
+  "domain": "tables and source fidelity",
+  "evidence": [
+    "sections/03-climate-and-day-and-night/notes.wiki",
+    "source-issues.md",
+    "presentation-v3/draft.wiki"
+  ],
+  "guidance": "Inventory every source value and field's intended role before native conversion. Preserve supported distinctions, trace versus zero, periods and citations; do not silently recompute inconsistent data. Record source disagreements separately and review any nonstandard field interpretation explicitly.",
+  "id": "sp-20261205-climate-field-inventory",
+  "problem": "Unsupported weather templates may contain nonstandard fields or source series that do not reconcile arithmetically.",
+  "promoted_at": "2026-12-05T10:50:48.828743+00:00",
+  "scope": "general",
+  "source_job": "south-pole-20261205",
+  "source_language": "en",
+  "source_memory_sha256": "6ffdb592e4b41042f5836c7df3835ad64fa813c0fccfaf6e99c7fe3943737076",
+  "source_sections": [
+    "03-climate-and-day-and-night"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

@@ -1,0 +1,18 @@
+{
+  "domain": "citations",
+  "evidence": [
+    "notes.wiki",
+    "proposal.json"
+  ],
+  "guidance": "After conversion, compare every populated source field; keep series, and compare work/publisher after stripping wikilinks before emitting both.",
+  "id": "juice-native-citation-series-work",
+  "problem": "Template-to-native citation conversion can drop series metadata or duplicate work/publisher when a wikilink wraps the work name.",
+  "promoted_at": "2026-12-07T20:50:17.368824+00:00",
+  "scope": "general",
+  "source_job": "juice-en-20261207",
+  "source_language": "en",
+  "source_memory_sha256": "3523795325cf3ad5af63e74aae5e79ca13e3d89fbd699ffa09da82e37dd65f1b",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

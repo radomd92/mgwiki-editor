@@ -154,6 +154,8 @@ evidence/          example cached audit and lookup evidence
 | [`docs/legacy-script-patterns.md`](docs/legacy-script-patterns.md) | What to reuse from the historical article scripts |
 | [`docs/translation-memory.md`](docs/translation-memory.md) | Job-local notes and reviewed shared translation tips |
 | [`docs/native-tools.md`](docs/native-tools.md) | Go scanner for large job artifacts and duplicate evidence |
+| [`docs/backlog-runner.md`](docs/backlog-runner.md) | Cron-safe popular-articles backlog runner and dataset |
+| [`docs/prompts/backlog-article-prompt.txt`](docs/prompts/backlog-article-prompt.txt) | Autonomous one-article backlog prompt |
 | [`docs/prompts/malagasy-translation-prompt.txt`](docs/prompts/malagasy-translation-prompt.txt) | Standalone model-agnostic translation prompt |
 | [`AGENTS.md`](AGENTS.md) | Shared safeguards and explicit agent-role scope |
 | [`docs/mgwiki-editor-policy.md`](docs/mgwiki-editor-policy.md) | Editor-only workflow and sandbox publication policy |

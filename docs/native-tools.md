@@ -1,9 +1,12 @@
 # Native scanner
 
 `mgwiki-scan` is a small Go program for read-only "heavy lifting" over large local
-job artifacts. It exists because real runs contain hundreds of files and
-hundreds of kilobytes of wikitext, JSON evidence, previews and diffs. It does not
-replace the Python editor, coverage, validation or review gates.
+job artifacts. It exists because real runs contain hundreds of files and hundreds
+of kilobytes of wikitext, JSON evidence, previews and diffs. It does not replace
+the Python editor, coverage, validation or review gates.
+
+The separate cron-facing `mgwiki-backlog` runner is documented in
+[`backlog-runner.md`](backlog-runner.md).
 
 ## Build and test
 

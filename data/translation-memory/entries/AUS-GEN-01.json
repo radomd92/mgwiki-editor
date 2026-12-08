@@ -1,0 +1,15 @@
+{
+  "domain": "local infobox template; geography",
+  "evidence": [],
+  "guidance": "Use nom_local1 + langue1 (not nom_local + langue) for the foreign name; always supply densitÃ©; verify rendered preview for literal {{{...}}} placeholders before prepare. Template links some labels to uncreated pages (Antsipirihany, list ranks) - normal local behavior, not a translation error.",
+  "id": "AUS-GEN-01",
+  "problem": "Endrika:Infobox pays leaks literal {{{langue}}} and {{{densitÃ©}}} when those params are missing; nom_local+langue duplicates language markers.",
+  "promoted_at": "2026-12-08T16:42:25.384680+00:00",
+  "scope": "general",
+  "source_job": "aostralia-en-20261208",
+  "source_language": "en",
+  "source_memory_sha256": "2040324301ef267db9abb9884d47920743a8f2480495bbab360c9e522b35db5c",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

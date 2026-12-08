@@ -1,0 +1,1045 @@
+{
+  "draft": {
+    "empty": false,
+    "references": {
+      "anonymous_count": 290,
+      "conflicts": [],
+      "errors": [],
+      "groups": [
+        "",
+        "nb"
+      ],
+      "missing_renderers": [],
+      "named": [
+        {
+          "body": "Arrowsmith, Rupert Richard. [https://books.google.com/books?id=MIBNXScRj3QC ''Modernism and the Museum: Asian, African, and Pacific Art and the London Avant-Garde'']. Oxford University Press, 2010. <nowiki>ISBN 978-0-19-959369-9</nowiki>.",
+          "calls": 2,
+          "group": "",
+          "name": "Arrowsmith-2010"
+        },
+        {
+          "body": "Batt, Carl A. ''Encyclopedia of Food Microbiology''. Academic Press, 2014, t. 846. <nowiki>ISBN 978-0-12-384733-1</nowiki>.",
+          "calls": 1,
+          "group": "",
+          "name": "Batt2014"
+        },
+        {
+          "body": "Boulton, Christopher; Quain, David. ''Brewing Yeast and Fermentation''. John Wiley & Sons, 2013, t. 20. <nowiki>ISBN 978-1-118-68534-1</nowiki>.",
+          "calls": 1,
+          "group": "",
+          "name": "BoultonQuain2013"
+        },
+        {
+          "body": "Henshall, Kenneth. The Closed Country: the Tokugawa Period (1600–1868), ao amin' ny ''A History of Japan: From Stone Age to Superpower''. Palgrave Macmillan, 2012, t. 53–74. <nowiki>ISBN 978-0-230-36918-4</nowiki>.",
+          "calls": 5,
+          "group": "",
+          "name": "Closed"
+        },
+        {
+          "body": "[http://www.kantei.go.jp/foreign/constitution_and_government_of_japan/constitution_e.html \"The Constitution of Japan\"]. Prime Minister of Japan and His Cabinet, 3 Novambra 1946.",
+          "calls": 2,
+          "group": "",
+          "name": "Constitution"
+        },
+        {
+          "body": "Henshall, Kenneth. \"Of Courtiers and Warriors: Early and Medieval History (710–1600)\". In [https://books.google.com/books?id=p5OL-k7A4mAC&pg=PT40 ''A History of Japan: From Stone Age to Superpower'']. Palgrave Macmillan, 2012, t. 24–52. <nowiki>ISBN 978-0-230-36918-4</nowiki>.",
+          "calls": 7,
+          "group": "",
+          "name": "Courtiers"
+        },
+        {
+          "body": "Enrico D'Ambrogio. [https://www.europarl.europa.eu/RegData/etudes/BRIE/2020/659419/EPRS_BRI(2020)659419_EN.pdf «Japan's ageing society»]. [[Parlemanta Eoropeana]], Desambra 2020.",
+          "calls": 2,
+          "group": "",
+          "name": "EUAgeing"
+        },
+        {
+          "body": "[https://fortune.com/global500/2020/search/?fg500_country=Japan&non-us-cos-y-n=true \"Fortune Global 500\"]. ''Fortune''. Nojerena tamin' ny 11 Novambra 2020.",
+          "calls": 1,
+          "group": "",
+          "name": "Fortune Global 500"
+        },
+        {
+          "body": "Fujita, Hiroko; Stallings, Fran. ''Folktales from the Japanese Countryside''. Libraries Unlimited, 2008, t. 148. <nowiki>ISBN 978-1-59158-488-9</nowiki>.",
+          "calls": 1,
+          "group": "",
+          "name": "FujitaStallings2008"
+        },
+        {
+          "body": "World Bank. [https://data.worldbank.org/indicator/SI.POV.GINI?locations=JP Gini index – Japan]. Nojerena tamin' ny 15 Oktobra 2025.",
+          "calls": 1,
+          "group": "",
+          "name": "GINI"
+        },
+        {
+          "body": "Goldstein, Darra. ''The Oxford Companion to Sugar and Sweets''. Oxford University Press, 2015, t. 777. <nowiki>ISBN 978-0-19-931339-6</nowiki>.",
+          "calls": 1,
+          "group": "",
+          "name": "Goldstein2015"
+        },
+        {
+          "body": "Haffner, John; Klett, Tomas; Lehmann, Jean-Pierre. ''Japan's Open Future: An Agenda for Global Citizenship''. Anthem Press, 2009, t. 17. <nowiki>ISBN 978-1-84331-311-3</nowiki>.",
+          "calls": 1,
+          "group": "",
+          "name": "Haffner"
+        },
+        {
+          "body": "Hendry, Joy. ''Understanding Japanese Society''. Routledge, 2012, t. 9. <nowiki>ISBN 978-1-136-27918-8</nowiki>.",
+          "calls": 2,
+          "group": "",
+          "name": "Hendry-2012"
+        },
+        {
+          "body": "[[Tahirim-Bola Iraisam-Pirenena]]. [https://www.imf.org/en/News/Articles/2020/02/10/na021020-japan-demographic-shift-opens-door-to-reforms «Japan: Demographic Shift Opens Door to Reforms»]. 10 Febroary 2020.",
+          "calls": 2,
+          "group": "",
+          "name": "IMFAgeing"
+        },
+        {
+          "body": "International Monetary Fund. [https://data.imf.org/en/Data-Explorer?datasetUrn=IMF.RES:WEO(9.0.0) World Economic Outlook Database (Octobra 2026)]. 13 Oktobra 2026. Nojerena tamin' ny 13 Oktobra 2026.",
+          "calls": 1,
+          "group": "",
+          "name": "IMFWEO.JP"
+        },
+        {
+          "body": "Iannucci, David J. (2019). ''The Hachijō Language of Japan: Phonology and Historical Development'' (PhD dissertation). University of Hawaiʻi at Mānoa.",
+          "calls": 2,
+          "group": "",
+          "name": "Iannucci-2019"
+        },
+        {
+          "body": "Naoki Ikegami. [https://books.google.com/books?id=q6m1BAAAQBAJ&pg=PA16 ''Universal Health Coverage for Inclusive and Sustainable Development: Lessons from Japan'']. World Bank Publications, 14 Oktobra 2014, pejy 16–17. <nowiki>ISBN 978-1-4648-0408-3</nowiki>.",
+          "calls": 1,
+          "group": "",
+          "name": "Ikegami2014"
+        },
+        {
+          "body": "[https://books.google.com/books?id=t0kEAAAAMBAJ&pg=PA109 \"The Japanese Nation: It has a history of feudalism, nationalism, war and now defeat\"]. ''LIFE'', vol. 19, no. 12, 17 Septambra 1945, pejy 109–111.",
+          "calls": 1,
+          "group": "",
+          "name": "Inc1945"
+        },
+        {
+          "body": "Kyoko Inoue. [https://books.google.com/books?id=ffeE989AWrAC&pg=PA132 ''MacArthur's Japanese Constitution'']. University of Chicago Press, 2007, fanontana faharoa, pejy 132–133. ISBN 978-0-226-38391-0.",
+          "calls": 1,
+          "group": "",
+          "name": "Inoue2007"
+        },
+        {
+          "body": "[http://www.soumu.go.jp/main_sosiki/jichi_gyousei/c-gyousei/daityo/index.html \"総務省｜住基ネット\"] (Ministry of Internal Affairs and Communications Resident Registration net). soumu.go.jp. Nojerena tamin' ny 13 Novambra 2021.",
+          "calls": 1,
+          "group": "",
+          "name": "JPCensus"
+        },
+        {
+          "body": "[http://www.mofa.go.jp/policy/security/ \"Japan's Security Policy\"]. Ministry of Foreign Affairs of Japan, 6 Aprily 2016.",
+          "calls": 1,
+          "group": "",
+          "name": "Japan's Security Policy"
+        },
+        {
+          "body": "[https://plato.stanford.edu/entries/japanese-confucian/ \"Japanese Confucian Philosophy\"]. ''Stanford Encyclopedia of Philosophy'', 20 Mey 2008.",
+          "calls": 1,
+          "group": "",
+          "name": "Japanese Confucian Philosophy"
+        },
+        {
+          "body": "Karan, Pradyumna Prasad; Gilbreath, Dick. [https://books.google.com/books?id=oze_mWihnU0C ''Japan in the 21st century'']. University Press of Kentucky, 2005, pejy 18–21, 41. <nowiki>ISBN 978-0-8131-2342-4</nowiki>.",
+          "calls": 3,
+          "group": "",
+          "name": "Karan-2005"
+        },
+        {
+          "body": "Ito, Kinko. ''A History of Manga in the Context of Japanese Culture and Society''. ''Journal of Popular Culture'' 38 (3): 456–475, Febroary 2005. DOI: 10.1111/j.0022-3840.2005.00123.x.",
+          "calls": 1,
+          "group": "",
+          "name": "Kinko Ito 456–475"
+        },
+        {
+          "body": "Fujita-Round, Sachiyo; Maher, John C. (2017). \"Language Policy and Education in Japan\". In McCarty, Teresa L.; May, Stephen (eds.). ''Language Policy and Political Issues in Education'' (fanontana faha-3; andian-dahatsoratra ''Encyclopedia of Language and Education''). Springer International Publishing. tt. 491–505. <nowiki>ISBN 978-3-319-02343-4</nowiki>. doi:10.1007/978-3-319-02344-1_36. http://link.springer.com/10.1007/978-3-319-02344-1_36",
+          "calls": 3,
+          "group": "",
+          "name": "LangPolicy"
+        },
+        {
+          "body": "Leibo, Steven A. [https://books.google.com/books?id=1yX-CQAAQBAJ&pg=PA99 ''East and Southeast Asia 2015–2016'']. Rowman & Littlefield Publishers, 2015, t. 99–104. <nowiki>ISBN 978-1-4758-1875-8</nowiki>.",
+          "calls": 1,
+          "group": "",
+          "name": "Leibo2015"
+        },
+        {
+          "body": "Robert K. Batchelor. ''London: The Selden Map and the Making of a Global City, 1549–1689''. University of Chicago Press, 2014, tt. 76, 79. ISBN <nowiki>978-0-226-08079-6</nowiki>. [https://books.google.com/books?id=giZnAgAAQBAJ&pg=PAPA79 Google Books]",
+          "calls": 2,
+          "group": "",
+          "name": "Mancall"
+        },
+        {
+          "body": "Sterio, Milena. [https://books.google.com/books?id=-QuI6n_OVMYC ''The right to self-determination under international law: \"selfistans\", secession and the rule of the great powers'']. Routledge, 2013. pejy xii (sasin-teny). <nowiki>ISBN 978-0-415-66818-7</nowiki>.",
+          "calls": 1,
+          "group": "",
+          "name": "Milena Steriob"
+        },
+        {
+          "body": "National Police Agency Police History Compilation Committee (ed.). ''Japan post-war police history'' (amin' ny teny japôney). Japan Police Support Association, 1977.",
+          "calls": 1,
+          "group": "",
+          "name": "NPA1977-2"
+        },
+        {
+          "body": "Statistics Bureau of Japan. [https://www.stat.go.jp/english/data/jinsui/tsuki/index.html «Population Estimates Monthly Report November 2020»]. 20 Jona 2019. Nojerena tamin' ny 29 Aprily 2021.",
+          "calls": 1,
+          "group": "",
+          "name": "November 2020 population estimate"
+        },
+        {
+          "body": "OECD. [https://gpseducation.oecd.org/CountryProfile?plotter=h5&primaryCountry=JPN&treshold=10&topic=EO \"Japan\"]. Nojerena tamin' ny 29 Janoary 2023.",
+          "calls": 2,
+          "group": "",
+          "name": "OECD GPS Education"
+        },
+        {
+          "body": "OECD. [http://gpseducation.oecd.org/CountryProfile?plotter=h5&primaryCountry=JPN&treshold=10&topic=PI \"Japan – Student performance (PISA 2015)\"]. Nojerena tamin' ny 6 Desambra 2020.",
+          "calls": 2,
+          "group": "",
+          "name": "OECD Student performance"
+        },
+        {
+          "body": "OICA. [https://www.oica.net/category/production-statistics/2022-statistics/ \"2022 Production Statistics\"]. Nojerena tamin' ny 22 Mey 2023.",
+          "calls": 2,
+          "group": "",
+          "name": "OICA"
+        },
+        {
+          "body": "Paine, S. C. M. [https://books.google.com/books?id=bAYgAwAAQBAJ&pg=PA123 ''The Wars for Asia, 1911–1949'']. Cambridge University Press, 2012, pejy 123–125. <nowiki>ISBN 978-1-139-56087-0</nowiki>.",
+          "calls": 1,
+          "group": "",
+          "name": "Paine2012"
+        },
+        {
+          "body": "Paul, T.V., James Wirtz, ary Michel Fortmann. [https://books.google.com/books?id=9jy28vBqscQC&pg=PA59 ''Balance of Power: Theory and Practice in the 21st century'']. Stanford University Press, 2004. pejy 59. <nowiki>ISBN 978-0-8047-5017-2</nowiki>.",
+          "calls": 1,
+          "group": "",
+          "name": "PaulWirtz2004"
+        },
+        {
+          "body": "[https://www.sipri.org/sites/default/files/2026-04/2604_milex_2025.pdf#page=2 \"Trends in Military Expenditure 2025\"]. Stockholm International Peace Research Institute, Aprily 2026.",
+          "calls": 1,
+          "group": "",
+          "name": "SIPRI-20202"
+        },
+        {
+          "body": "Japan External Trade Organization. [https://www.jetro.go.jp/en/reports/statistics/ \"Japanese Trade and Investment Statistics\"]. Nojerena tamin' ny 3 Martsa 2021.",
+          "calls": 3,
+          "group": "",
+          "name": "STATJETRO"
+        },
+        {
+          "body": "Ryo Sakurai. [https://books.google.com/books?id=68OWDwAAQBAJ&pg=PA12 ''Human Dimensions of Wildlife Management in Japan: From Asia to the World'']. Springer, 2019, pejy 12–13. <nowiki>ISBN 978-981-13-6332-0</nowiki>.",
+          "calls": 1,
+          "group": "",
+          "name": "Sakurai2019"
+        },
+        {
+          "body": "Sansom, George. [https://books.google.com/books?id=0syC6L77dpAC ''A History of Japan: 1334–1615'']. Stanford University Press, 1986 (fanontana voalohany 1961), t. 57, 68. <nowiki>ISBN 978-0-8047-0525-7</nowiki>.",
+          "calls": 2,
+          "group": "",
+          "name": "Sansom"
+        },
+        {
+          "body": "Shirane, Haruo. [https://books.google.com/books?id=E8qq6zhhM5kC&pg=PA409 ''Traditional Japanese Literature: An Anthology, Beginnings to 1600'']. Columbia University Press, 2012, t. 409. <nowiki>ISBN 978-0-231-15730-8</nowiki>.",
+          "calls": 1,
+          "group": "",
+          "name": "Shirane2012a"
+        },
+        {
+          "body": "Tabata, Ryoichi; Kakioka, Ryo; Tominaga, Koji; Komiya, Takefumi; Watanabe, Katsutoshi. \"Phylogeny and historical demography of endemic fishes in Lake Biwa: The ancient lake as a promoter of evolution and diversification of freshwater fishes in western Japan\". Ecology and Evolution 6 (8): 2601–2623. DOI:10.1002/ece3.2070. PMID 27066244; PMC 4798153. 2016.",
+          "calls": 1,
+          "group": "",
+          "name": "Tabata2016"
+        },
+        {
+          "body": "Totman, Conrad. [https://books.google.com/books?id=Z_a_QgAACAAJ ''A History of Japan'']. Fanontana faha-2. Blackwell, 2005, t. 72. <nowiki>ISBN 978-1-4051-2359-4</nowiki>.",
+          "calls": 3,
+          "group": "",
+          "name": "Totman 2005"
+        },
+        {
+          "body": "Turnbull, Stephen. [https://books.google.com/books?id=x8govgAACAAJ ''Toyotomi Hideyoshi'']. Osprey Publishing, 2011, t. 61. <nowiki>ISBN 978-1-84603-960-7</nowiki>.",
+          "calls": 1,
+          "group": "",
+          "name": "Turnbull2011"
+        },
+        {
+          "body": "United Nations Development Programme. [https://hdr.undp.org/system/files/documents/global-report-document/hdr26fullreporten.pdf Human Development Report 2026]. 1 Desambra 2026.",
+          "calls": 1,
+          "group": "",
+          "name": "UNHDR"
+        },
+        {
+          "body": "Nagata, Akira; Chen, Bixia. [http://ourworld.unu.edu/en/the-people-who-sustain-japans-historic-terraced-rice-fields \"Urbanites Help Sustain Japan's Historic Rice Paddy Terraces\"]. Our World, 22 Mey 2012.",
+          "calls": 1,
+          "group": "",
+          "name": "Urbanites Help Sustain Japan's Historic Rice Paddy Terraces"
+        },
+        {
+          "body": "[http://www.npa.go.jp/english/kokusai9/White_Paper_2009_7.pdf \"Chapter IV. Maintenance of Public Safety and Disaster Countermeasures\"]. Japanese National Police Agency. Nojerena tamin' ny 25 Martsa 2011.",
+          "calls": 1,
+          "group": "",
+          "name": "WP"
+        },
+        {
+          "body": "\"Statistical Annex\". ''UNWTO World Tourism Barometer'' 18 (5): 18. Aogositra–Septambra 2020. DOI:10.18111/wtobarometereng.2020.18.1.5.",
+          "calls": 2,
+          "group": "",
+          "name": "WTOB"
+        },
+        {
+          "body": "Simran Walia. [https://www.japantimes.co.jp/opinion/2019/11/19/commentary/japan-commentary/economic-challenge-japans-aging-crisis/ «The economic challenge of Japan's aging crisis»]. ''The Japan Times'', 19 Novambra 2019.",
+          "calls": 2,
+          "group": "",
+          "name": "Walia"
+        },
+        {
+          "body": "Watanabe, Yusuke, Izumi Naka, Seik-Soon Khor, Hiromi Sawai, Yuki Hitomi, Katsushi Tokunaga, ary Jun Ohashi. \"Analysis of whole Y-chromosome sequences reveals the Japanese population history in the Jomon period\". ''Scientific Reports'', 17 Jona 2019, boky 9, laharana 1, t. 8556. DOI: 10.1038/s41598-019-44473-z.",
+          "calls": 2,
+          "group": "",
+          "name": "Yayoi culture"
+        },
+        {
+          "body": "McElwain, Kenneth Mori. [https://www.nippon.com/en/in-depth/a05602/the-anomalous-life-of-the-japanese-constitution.html \"The Anomalous Life of the Japanese Constitution\"]. Nippon.com, 15 Aogositra 2017.",
+          "calls": 1,
+          "group": "",
+          "name": "anomalous-constitution"
+        },
+        {
+          "body": "[https://www.gsi.go.jp/KOKUJYOHO/MENCHO201910-index.html 令和元年全国都道府県市区町村別面積調 (10月1日時点)] (Fanadihadiana nasionaly momba ny velarantany isaky ny prefektiora sy kaominina, 1 Oktobra, taona voalohany Reiwa). Geospatial Information Authority of Japan, 26 Desambra 2019.",
+          "calls": 1,
+          "group": "",
+          "name": "area-2019"
+        },
+        {
+          "body": "Michael Carr. [https://academic.oup.com/ijl/article/5/1/1/950449 \"Wa Wa Lexicography\"]. ''International Journal of Lexicography'', Martsa 1992, boky faha-5, laharana faha-1, tt. 1–31. DOI: 10.1093/ijl/5.1.1.",
+          "calls": 2,
+          "group": "",
+          "name": "carr"
+        },
+        {
+          "body": "CIA. [https://www.cia.gov/the-world-factbook/countries/japan/ \"World Factbook: Japan\"]. Nojerena tamin' ny 24 Septambra 2022.",
+          "calls": 7,
+          "group": "",
+          "name": "cia"
+        },
+        {
+          "body": "Ito, Masami. [https://features.japantimes.co.jp/climate-crisis-2030/ \"Japan 2030: Tackling climate issues is key to the next decade\"]. ''The Japan Times''. Nojerena tamin' ny 24 Septambra 2020.",
+          "calls": 2,
+          "group": "",
+          "name": "climatechange"
+        },
+        {
+          "body": "Dean, Meryll. [https://books.google.com/books?id=lt9jB5CjfRIC ''Japanese legal system: text, cases & materials'']. Cavendish, fanontana faha-2, 2002, pejy 55–58, 131. <nowiki>ISBN 978-1-85941-673-0</nowiki>.",
+          "calls": 2,
+          "group": "",
+          "name": "dean"
+        },
+        {
+          "body": "[https://www.europarl.europa.eu/thinktank/en/document.html?reference=EPRS_BRI%282020%29651951 \"Japan's Parliament and other political institutions\"]. European Parliament, 9 Jona 2020.",
+          "calls": 4,
+          "group": "",
+          "name": "euparl"
+        },
+        {
+          "body": "Henshall, Kenneth. \"The Excesses of Ambition: the Pacific War and its Lead-Up\". ''A History of Japan: From Stone Age to Superpower''. Palgrave Macmillan, 2012, pejy 108–141. <nowiki>ISBN 978-0-230-36918-4</nowiki>.",
+          "calls": 5,
+          "group": "",
+          "name": "excesses"
+        },
+        {
+          "body": "Matsui, Shigenori. \"Fundamental Human Rights and 'Traditional Japanese Values': Constitutional Amendment and Vision of the Japanese Society\". ''Asian Journal of Comparative Law'' 13 (1): 59–86. 22 Febroary 2018. doi:10.1017/asjcl.2017.25.",
+          "calls": 1,
+          "group": "",
+          "name": "h191"
+        },
+        {
+          "body": "Shiraishi, Sakiko; Mao, Frances. [https://www.bbc.com/news/world-asia-68561968 \"Japan same-sex marriage ban ruled unconstitutional again by courts\"]. BBC, 14 Martsa 2024.",
+          "calls": 1,
+          "group": "",
+          "name": "h253"
+        },
+        {
+          "body": "Geospatial Information Authority of Japan. [https://www.gsi.go.jp/KOKUJYOHO/MENCHO201910-index.html 令和元年全国都道府県市区町村別面積調 (10月1日時点)]. 26 Desambra 2019.",
+          "calls": 1,
+          "group": "",
+          "name": "inf-area"
+        },
+        {
+          "body": "Statistics Bureau of Japan. [https://www.stat.go.jp/english/index.html Preliminary counts of population of Japan]. Nojerena tamin' ny 20 Janoary 2026.",
+          "calls": 1,
+          "group": "",
+          "name": "inf-pop-est"
+        },
+        {
+          "body": "OECD. [https://stats.oecd.org/Index.aspx?DataSetCode=SURFACE_WATER Surface water and surface water change]. Nojerena tamin' ny 11 Oktobra 2020.",
+          "calls": 1,
+          "group": "",
+          "name": "inf-water"
+        },
+        {
+          "body": "Kurosaki, Masahiro. [https://www.lawfaremedia.org/article/japans-evolving-position-use-force-collective-self-defense \"''Japan's Evolving Position on the Use of Force in Collective Self-Defense''\"]. ''Lawfare'', 18 Janoary 2023.",
+          "calls": 1,
+          "group": "",
+          "name": "kuro2"
+        },
+        {
+          "body": "Henshall, Kenneth. \"Building a Modern Nation: the Meiji Period (1868–1912)\". ''A History of Japan: From Stone Age to Superpower''. Palgrave Macmillan, 2012, pejy 75–107. <nowiki>ISBN 978-0-230-36918-4</nowiki>.",
+          "calls": 2,
+          "group": "",
+          "name": "modernnation"
+        },
+        {
+          "body": "Fackler, Martin sy Drew, Kevin. [https://www.nytimes.com/2011/03/12/world/asia/12japan.html \"Devastation as Tsunami Crashes Into Japan\"]. ''The New York Times'', 11 Martsa 2011. (Mila famandrihana.)",
+          "calls": 2,
+          "group": "",
+          "name": "nytimes-tsunami"
+        },
+        {
+          "body": "OECD. [http://www.oecd.org/document/17/0,3343,en_2649_34111_40353553_1_1_1_1,00.html \"Economic survey of Japan 2008\"]. Nojerena tamin' ny 25 Aogositra 2010.",
+          "calls": 1,
+          "group": "",
+          "name": "oecd2008"
+        },
+        {
+          "body": "Iida, Aki. \"Gender inequality in Japan: The status of women, and their promotion in the workplace\". ''Corvinus Journal of International Affairs'' 3 (3): 43–52. 2018. doi:10.14267/cojourn.2018v3n3a5.",
+          "calls": 1,
+          "group": "",
+          "name": "p015"
+        },
+        {
+          "body": "Human Rights Watch. ''World Report 2024: Events of 2023''. Seven Stories Press, 2024. t. 425. ISBN <nowiki>978-1-64421-338-4</nowiki>. [https://books.google.ca/books?id=HjrBEAAAQBAJ&pg=PT425 Google Books]",
+          "calls": 1,
+          "group": "",
+          "name": "p620"
+        },
+        {
+          "body": "Henshall, Kenneth. \"A Phoenix from the Ashes: Postwar Successes and Beyond\". ''A History of Japan: From Stone Age to Superpower''. Palgrave Macmillan, 2012, pejy 142–180. <nowiki>ISBN 978-0-230-36918-4</nowiki>.",
+          "calls": 5,
+          "group": "",
+          "name": "phoenix"
+        },
+        {
+          "body": "[https://www.mofa.go.jp/policy/other/bluebook/2021/en_html/chapter4/c040207.html \"Japan Strengthening Its Presence in the International Community\"]. ''Diplomatic Bluebook''. Ministry of Foreign Affairs of Japan, 2021.",
+          "calls": 1,
+          "group": "",
+          "name": "q456"
+        },
+        {
+          "body": "[https://www.amnesty.org/es/wp-content/uploads/2023/01/ASA2257602022ENGLISH.pdf \"Japan: Long-standing discrimination unchanged\"]. Amnesty International, 2023.",
+          "calls": 1,
+          "group": "",
+          "name": "r037"
+        },
+        {
+          "body": "Ramesh, S. \"The Taisho Period (1912–1926): Transition from Democracy to a Military Economy\". ''China's Economic Rise''. Palgrave Macmillan, 2020, pejy 173–209. <nowiki>ISBN 978-3-030-49811-5</nowiki>.",
+          "calls": 2,
+          "group": "",
+          "name": "ramesh"
+        },
+        {
+          "body": "Totman, Conrad. [https://books.google.com/books?id=Z_a_QgAACAAJ ''A History of Japan'']. Blackwell, 2002, t. 107–108. <nowiki>ISBN 978-1-4051-2359-4</nowiki>.",
+          "calls": 2,
+          "group": "",
+          "name": "ritsuryo"
+        },
+        {
+          "body": "[https://www.japantimes.co.jp/news/2025/05/03/japan/japan-press-freedom-ranking/ \"Japan ranks 66th in press freedom, lowest among G7\"]. ''The Japan Times'', 3 Mey 2025.",
+          "calls": 1,
+          "group": "",
+          "name": "s472"
+        },
+        {
+          "body": "Mark Schreiber. [https://www.japantimes.co.jp/life/2019/11/26/language/nihon-nippon-japan/ \"You say 'Nihon', I say 'Nippon', or let's call the whole thing 'Japan'?\"]. The Japan Times, 26 Novambra 2019.",
+          "calls": 3,
+          "group": "",
+          "name": "schreiber"
+        },
+        {
+          "body": "[https://www.sec.gov/Archives/edgar/data/837056/000119312520211213/d477441dex1.htm \"Japan\"]. US Securities and Exchange Commission, 6 Aogositra 2020.",
+          "calls": 3,
+          "group": "",
+          "name": "sec"
+        },
+        {
+          "body": "Ministry of Foreign Affairs. [https://www.mofa.go.jp/region/asia-paci/takeshima/index.html \"Japanese Territory, Takeshima\"]. 30 Jolay 2014.",
+          "calls": 1,
+          "group": "",
+          "name": "takeshima"
+        },
+        {
+          "body": "Terada, Takashi. [https://www.jcie.org/researchpdfs/PacificNation/Terada.pdf \"The United States and East Asian Regionalism\"]. In ''A Pacific Nation'', edited by Mark Borthwick and Tadashi Yamamoto. Japan Center for International Exchange, 2011. <nowiki>ISBN 978-4-88907-133-7</nowiki>.",
+          "calls": 1,
+          "group": "",
+          "name": "terada"
+        },
+        {
+          "body": "[http://www.toukei.metro.tokyo.jp/jsuikei/js-index.htm «東京都の人口（推計）» (Population of Tokyo (estimate))]. Tokyo Metropolitan Government Bureau of Statistics Department. Nojerena tamin' ny 22 Oktobra 2018.",
+          "calls": 1,
+          "group": "",
+          "name": "toukei-metro"
+        },
+        {
+          "body": "US Department of State. [https://www.state.gov/u-s-relations-with-japan/ \"US Relations with Japan\"]. 21 Janoary 2020.",
+          "calls": 2,
+          "group": "",
+          "name": "us-relations"
+        },
+        {
+          "body": "[https://asia.nikkei.com/Spotlight/Japan-immigration/Japan-s-new-deportation-rule-for-asylum-seekers-raises-rights-concerns \"Japan's new deportation rule for asylum seekers raises rights concerns\"]. ''Nikkei Asia'', 10 Jona 2024.",
+          "calls": 1,
+          "group": "",
+          "name": "v702"
+        },
+        {
+          "body": "[https://www.mhlw.go.jp/english/policy/health/water_supply/1.html \"Water Supply in Japan\"]. Ministry of Health, Labour and Welfare. Nojerena tamin' ny 26 Septambra 2018.",
+          "calls": 1,
+          "group": "",
+          "name": "water"
+        },
+        {
+          "body": "[https://whc.unesco.org/en/statesparties/jp \"Japan\"]. UNESCO World Heritage Centre. Nojerena tamin' ny 29 Septambra 2024.",
+          "calls": 2,
+          "group": "",
+          "name": "whc"
+        },
+        {
+          "body": "[http://collections.unu.edu/view/UNU:5763#viewMetadata \"World Risk Report 2016\"]. UNU-EHS. Nojerena tamin' ny 8 Novambra 2020.",
+          "calls": 1,
+          "group": "",
+          "name": "wri"
+        }
+      ],
+      "rendered_groups": [
+        "",
+        "nb"
+      ],
+      "undefined": []
+    },
+    "short_citations": []
+  },
+  "inputs": {
+    "draft": {
+      "path": "draft_candidate.wiki",
+      "sha256": "5ba3fa22a4566a867b5ab369a6bf2c22ca452e88068eaf1eccb525ab22e7aef0"
+    },
+    "source": {
+      "path": "source.wiki",
+      "sha256": "5fece3ac77786491ddd754d32c1276a218d230fcdaf75db3c9636dcf352056bf"
+    }
+  },
+  "limits": "Literal native/core #tag references and explicit bibliography entries only. Surname matches are candidates, never identified works, editions or quotation antecedents. No repair, external lookup, source-disagreement classification, citation-gate clearance or publication authorization.",
+  "schema": 1,
+  "source": {
+    "empty": false,
+    "references": {
+      "anonymous_count": 297,
+      "conflicts": [],
+      "errors": [],
+      "groups": [
+        ""
+      ],
+      "missing_renderers": [
+        ""
+      ],
+      "named": [
+        {
+          "body": "{{cite book|last=Arrowsmith|first=Rupert Richard|title=Modernism and the Museum: Asian, African, and Pacific Art and the London Avant-Garde|year=2010|publisher=Oxford University Press|isbn=978-0-19-959369-9|url=https://books.google.com/books?id=MIBNXScRj3QC}}",
+          "calls": 2,
+          "group": "",
+          "name": "Arrowsmith-2010"
+        },
+        {
+          "body": "{{cite book|first=Carl A.|last=Batt|title=Encyclopedia of Food Microbiology|url={{Google books|1b1CAgAAQBAJ|page=PA846|keywords=|text=|plainurl=yes}}|year=2014|publisher=Academic Press|isbn=978-0-12-384733-1|page=846}}",
+          "calls": 1,
+          "group": "",
+          "name": "Batt2014"
+        },
+        {
+          "body": "{{cite book|first1=Christopher|last1=Boulton|first2=David|last2=Quain|title=Brewing Yeast and Fermentation|url={{Google books|QpDVsu-vaBcC|page=PT20|keywords=|text=|plainurl=yes}}|year=2013|publisher=John Wiley & Sons|isbn=978-1-118-68534-1|page=20}}",
+          "calls": 1,
+          "group": "",
+          "name": "BoultonQuain2013"
+        },
+        {
+          "body": "{{cite book|chapter=The Closed Country: the Tokugawa Period (1600–1868)|pages=53–74|author=Henshall, Kenneth|title=A History of Japan: From Stone Age to Superpower|isbn=978-0-230-36918-4|publisher=Palgrave Macmillan|year=2012}}",
+          "calls": 5,
+          "group": "",
+          "name": "Closed"
+        },
+        {
+          "body": "{{cite web|url=http://www.kantei.go.jp/foreign/constitution_and_government_of_japan/constitution_e.html|title=The Constitution of Japan|publisher=Prime Minister of Japan and His Cabinet|date=November 3, 1946|url-status=dead|archiveurl=https://web.archive.org/web/20131214104438/http://www.kantei.go.jp/foreign/constitution_and_government_of_japan/constitution_e.html|archivedate=December 14, 2013}}",
+          "calls": 2,
+          "group": "",
+          "name": "Constitution"
+        },
+        {
+          "body": "{{cite book |author=Henshall, Kenneth |chapter-url=https://books.google.com/books?id=p5OL-k7A4mAC&pg=PT40 |title=A History of Japan: From Stone Age to Superpower |publisher=Palgrave Macmillan |year=2012 |isbn=978-0-230-36918-4 |pages=24–52 |chapter=Of Courtiers and Warriors: Early and Medieval History (710–1600)}}",
+          "calls": 7,
+          "group": "",
+          "name": "Courtiers"
+        },
+        {
+          "body": "{{cite web|url=https://www.europarl.europa.eu/RegData/etudes/BRIE/2020/659419/EPRS_BRI(2020)659419_EN.pdf|title=Japan's ageing society|publisher=[[European Parliament]]|last=D'Ambrogio|first=Enrico|date=December 2020|archivedate=December 16, 2020|archiveurl=https://web.archive.org/web/20201216060510/https://www.europarl.europa.eu/RegData/etudes/BRIE/2020/659419/EPRS_BRI(2020)659419_EN.pdf|url-status=live}}",
+          "calls": 2,
+          "group": "",
+          "name": "EUAgeing"
+        },
+        {
+          "body": "{{cite news|url=https://fortune.com/global500/2020/search/?fg500_country=Japan&non-us-cos-y-n=true|title=Fortune Global 500|accessdate=November 11, 2020|website=Fortune|archivedate=November 17, 2020|archiveurl=https://web.archive.org/web/20201117130030/https://fortune.com/global500/2020/search/?fg500_country=Japan&non-us-cos-y-n=true|url-status=live}}",
+          "calls": 1,
+          "group": "",
+          "name": "Fortune Global 500"
+        },
+        {
+          "body": "{{cite book|first1=Hiroko|last1=Fujita|first2=Fran|last2=Stallings|title=Folktales from the Japanese Countryside|url={{Google books|p7nNJAt75XQC|page=PA148|keywords=|text=|plainurl=yes}}|year=2008|publisher=Libraries Unlimited|isbn=978-1-59158-488-9|page=148}}",
+          "calls": 1,
+          "group": "",
+          "name": "FujitaStallings2008"
+        },
+        {
+          "body": "{{Cite web |title=Gini index – Japan |url=https://data.worldbank.org/indicator/SI.POV.GINI?locations=JP |accessdate=October 15, 2025 |publisher=World Bank|archivedate=April 20, 2025 |archiveurl=https://web.archive.org/web/20250420101646/https://data.worldbank.org/indicator/SI.POV.GINI?locations=JP|url-status=live}}",
+          "calls": 1,
+          "group": "",
+          "name": "GINI"
+        },
+        {
+          "body": "{{cite book|first=Darra|last=Goldstein|title=The Oxford Companion to Sugar and Sweets|url={{Google books|jbi6BwAAQBAJ|page=PA777|keywords=|text=|plainurl=yes}}|year=2015|publisher=Oxford University Press|isbn=978-0-19-931339-6|page=777}}",
+          "calls": 1,
+          "group": "",
+          "name": "Goldstein2015"
+        },
+        {
+          "body": "{{Cite book|title=Japan's Open Future: An Agenda for Global Citizenship|last1=Haffner|first1=John|last2=Klett|first2=Tomas|last3=Lehmann|first3=Jean-Pierre|publisher=Anthem Press|year=2009|isbn=978-1-84331-311-3|page=17}}",
+          "calls": 1,
+          "group": "",
+          "name": "Haffner"
+        },
+        {
+          "body": "{{cite book |last=Hendry |first=Joy |url=https://archive.org/details/understandingjap00hend |title=Understanding Japanese Society |publisher=Routledge |year=2012 |isbn=978-1-136-27918-8 |page=9 |url-access=registration}}",
+          "calls": 2,
+          "group": "",
+          "name": "Hendry-2012"
+        },
+        {
+          "body": "{{cite web|url=https://www.imf.org/en/News/Articles/2020/02/10/na021020-japan-demographic-shift-opens-door-to-reforms|title=Japan: Demographic Shift Opens Door to Reforms|publisher=[[International Monetary Fund]]|date=February 10, 2020|archivedate=February 12, 2020|archiveurl=https://web.archive.org/web/20200212164106/https://www.imf.org/en/News/Articles/2020/02/10/na021020-japan-demographic-shift-opens-door-to-reforms|url-status=live}}",
+          "calls": 2,
+          "group": "",
+          "name": "IMFAgeing"
+        },
+        {
+          "body": "{{cite web |url=https://data.imf.org/en/Data-Explorer?datasetUrn=IMF.RES:WEO(9.0.0) |title=World Economic Outlook Database (October 2026 Edition) |publisher=[[International Monetary Fund]] |date=October 13, 2026 |access-date=October 13, 2026}}",
+          "calls": 4,
+          "group": "",
+          "name": "IMFWEO.JP"
+        },
+        {
+          "body": "{{cite thesis |surname=Iannucci |given=David J. |title=The Hachijō Language of Japan: Phonology and Historical Development |type=PhD dissertation |publisher=University of Hawaiʻi at Mānoa |year=2019}}",
+          "calls": 2,
+          "group": "",
+          "name": "Iannucci-2019"
+        },
+        {
+          "body": "{{cite book|first=Naoki|last=Ikegami|title=Universal Health Coverage for Inclusive and Sustainable Development: Lessons from Japan|url=https://books.google.com/books?id=q6m1BAAAQBAJ&pg=PA16|date=October 14, 2014|publisher=World Bank Publications|isbn=978-1-4648-0408-3|pages=16–17}}",
+          "calls": 1,
+          "group": "",
+          "name": "Ikegami2014"
+        },
+        {
+          "body": "{{cite magazine|title=The Japanese Nation: It has a history of feudalism, nationalism, war and now defeat|magazine=LIFE|url=https://books.google.com/books?id=t0kEAAAAMBAJ&pg=PA109|date=September 17, 1945|volume=19|issue=12|pages=109–111}}",
+          "calls": 1,
+          "group": "",
+          "name": "Inc1945"
+        },
+        {
+          "body": "{{cite book|first=Kyoko|last=Inoue|title=MacArthur's Japanese Constitution|url=https://books.google.com/books?id=ffeE989AWrAC&pg=PA132|year=2007|publisher=University of Chicago Press|isbn=978-0-226-38391-0|pages=132–133|edition=2nd}}",
+          "calls": 1,
+          "group": "",
+          "name": "Inoue2007"
+        },
+        {
+          "body": "{{cite web|url=http://www.soumu.go.jp/main_sosiki/jichi_gyousei/c-gyousei/daityo/index.html|script-title=ja:総務省｜住基ネット|trans-title=Ministry of Internal Affairs and Communications Resident Registration net|work=soumu.go.jp|accessdate=November 13, 2021|archivedate=February 24, 2021|archiveurl=https://web.archive.org/web/20210224144613/https://www.soumu.go.jp/main_sosiki/jichi_gyousei/c-gyousei/daityo/index.html|url-status=live}}",
+          "calls": 1,
+          "group": "",
+          "name": "JPCensus"
+        },
+        {
+          "body": "{{cite news|title= Japan's Security Policy|publisher= Ministry of Foreign Affairs of Japan|url= http://www.mofa.go.jp/policy/security/|date= April 6, 2016|archivedate= January 28, 2015|archiveurl= https://web.archive.org/web/20150128132310/http://www.mofa.go.jp/policy/security/|url-status= live}}",
+          "calls": 1,
+          "group": "",
+          "name": "Japan's Security Policy"
+        },
+        {
+          "body": "{{cite encyclopedia|url=https://plato.stanford.edu/entries/japanese-confucian/|title=Japanese Confucian Philosophy|date=May 20, 2008|encyclopedia=[[Stanford Encyclopedia of Philosophy]]}}",
+          "calls": 1,
+          "group": "",
+          "name": "Japanese Confucian Philosophy"
+        },
+        {
+          "body": "{{cite book|last=Karan|first=Pradyumna Prasad|title=Japan in the 21st century|year=2005|publisher=University Press of Kentucky|isbn=978-0-8131-2342-4|pages=18–21, 41|author2=Gilbreath, Dick|url=https://books.google.com/books?id=oze_mWihnU0C}}",
+          "calls": 3,
+          "group": "",
+          "name": "Karan-2005"
+        },
+        {
+          "body": "{{cite journal|first=Kinko|last=Ito|title=A History of Manga in the Context of Japanese Culture and Society|journal=Journal of Popular Culture|volume=38|issue=3|pages=456–475|date=February 2005|doi=10.1111/j.0022-3840.2005.00123.x}}",
+          "calls": 1,
+          "group": "",
+          "name": "Kinko Ito 456–475"
+        },
+        {
+          "body": "{{Cite book |last=Fujita-Round |first=Sachiyo |title=Language Policy and Political Issues in Education |last2=Maher |first2=John C. |date=2017 |publisher=Springer International Publishing |isbn=978-3-319-02343-4 |editor-last=McCarty |editor-first=Teresa L. |edition=3rd |series=Encyclopedia of Language and Education |pages=491–505 |chapter=Language Policy and Education in Japan |doi=10.1007/978-3-319-02344-1_36 |editor-last2=May |editor-first2=Stephen |chapter-url=http://link.springer.com/10.1007/978-3-319-02344-1_36}}",
+          "calls": 3,
+          "group": "",
+          "name": "LangPolicy"
+        },
+        {
+          "body": "{{cite book|first=Steven A.|last=Leibo|title=East and Southeast Asia 2015–2016|url=https://books.google.com/books?id=1yX-CQAAQBAJ&pg=PA99|year=2015|publisher=Rowman & Littlefield Publishers|isbn=978-1-4758-1875-8|pages=99–104}}",
+          "calls": 1,
+          "group": "",
+          "name": "Leibo2015"
+        },
+        {
+          "body": "{{cite book|url=https://books.google.com/books?id=giZnAgAAQBAJ&pg=PAPA79|title=London: The Selden Map and the Making of a Global City, 1549–1689|first=Robert K.|last=Batchelor|pages=76, 79|publisher=University of Chicago Press|isbn=978-0-226-08079-6|year=2014}}",
+          "calls": 2,
+          "group": "",
+          "name": "Mancall"
+        },
+        {
+          "body": "{{cite book |last1=Sterio |first1=Milena |url=https://books.google.com/books?id=-QuI6n_OVMYC |title=The right to self-determination under international law: \"selfistans\", secession and the rule of the great powers |date=2013 |publisher=Routledge |isbn=978-0-415-66818-7 |page=xii (preface)}}",
+          "calls": 1,
+          "group": "",
+          "name": "Milena Steriob"
+        },
+        {
+          "body": "{{Cite book|editor=National Police Agency Police History Compilation Committee|year=1977|title=Japan post-war police history|publisher=[[:ja:警察協会|Japan Police Support Association]]|language=Japanese}}",
+          "calls": 1,
+          "group": "",
+          "name": "NPA1977-2"
+        },
+        {
+          "body": "{{cite web|url=https://www.stat.go.jp/english/data/jinsui/tsuki/index.html|title=Population Estimates Monthly Report November 2020|date=June 20, 2019|publisher=Statistics Bureau of Japan|accessdate=April 29, 2021|archivedate=April 5, 2018|archiveurl=https://web.archive.org/web/20180405030144/https://www.stat.go.jp/english/data/jinsui/tsuki/index.html|url-status=live}}",
+          "calls": 1,
+          "group": "",
+          "name": "November 2020 population estimate"
+        },
+        {
+          "body": "{{cite web|url=https://gpseducation.oecd.org/CountryProfile?plotter=h5&primaryCountry=JPN&treshold=10&topic=EO|title=Japan|publisher=OECD|accessdate=January 29, 2023|archivedate=August 15, 2022|archiveurl=https://web.archive.org/web/20220815110716/https://gpseducation.oecd.org/CountryProfile?plotter=h5&primaryCountry=JPN&treshold=10&topic=EO|url-status=live}}",
+          "calls": 2,
+          "group": "",
+          "name": "OECD GPS Education"
+        },
+        {
+          "body": "{{cite web|title=Japan&nbsp;– Student performance (PISA 2015)|publisher=OECD|url=http://gpseducation.oecd.org/CountryProfile?plotter=h5&primaryCountry=JPN&treshold=10&topic=PI|accessdate=December 6, 2020|archivedate=September 22, 2020|archiveurl=https://web.archive.org/web/20200922235259/https://gpseducation.oecd.org/CountryProfile?plotter=h5&primaryCountry=JPN&treshold=10&topic=PI|url-status=live}}",
+          "calls": 2,
+          "group": "",
+          "name": "OECD Student performance"
+        },
+        {
+          "body": "{{Cite web |last= |first= |title=2022 Production Statistics |url=https://www.oica.net/category/production-statistics/2022-statistics/ |url-status=dead |archiveurl=https://web.archive.org/web/20230408125523/https://www.oica.net/category/production-statistics/2022-statistics/ |archivedate=April 8, 2023 |accessdate=May 22, 2023 |website= |publisher=OICA}}",
+          "calls": 2,
+          "group": "",
+          "name": "OICA"
+        },
+        {
+          "body": "{{cite book|first=S. C. M.|last=Paine|title=The Wars for Asia, 1911–1949|url=https://books.google.com/books?id=bAYgAwAAQBAJ&pg=PA123|year=2012|publisher=Cambridge University Press|isbn=978-1-139-56087-0|pages=123–125}}",
+          "calls": 1,
+          "group": "",
+          "name": "Paine2012"
+        },
+        {
+          "body": "{{cite book |first1=T.V.|last1= Paul |url=https://books.google.com/books?id=9jy28vBqscQC&pg=PA59 |title=Balance of Power: Theory and Practice in the 21st century |first2=James |last2=Wirtz |first3=Michel|last3= Fortmann |date=2004 |publisher=Stanford University Press |isbn=978-0-8047-5017-2 |page=59}}",
+          "calls": 1,
+          "group": "",
+          "name": "PaulWirtz2004"
+        },
+        {
+          "body": "{{Cite web |date=April 2026|title=Trends in Military Expenditure 2025|url=https://www.sipri.org/sites/default/files/2026-04/2604_milex_2025.pdf#page=2|publisher=[[Stockholm International Peace Research Institute]]}}",
+          "calls": 1,
+          "group": "",
+          "name": "SIPRI-20202"
+        },
+        {
+          "body": "{{cite web |title=Japanese Trade and Investment Statistics |url=https://www.jetro.go.jp/en/reports/statistics/ |url-status=live |archiveurl=https://web.archive.org/web/20210301094344/https://www.jetro.go.jp/en/reports/statistics/ |archivedate=March 1, 2021 |accessdate=March 3, 2021 |publisher=[[Japan External Trade Organization]]}}",
+          "calls": 3,
+          "group": "",
+          "name": "STATJETRO"
+        },
+        {
+          "body": "{{cite book|first=Ryo|last=Sakurai|title=Human Dimensions of Wildlife Management in Japan: From Asia to the World|url=https://books.google.com/books?id=68OWDwAAQBAJ&pg=PA12|year=2019|publisher=Springer|isbn=978-981-13-6332-0|pages=12–13}}",
+          "calls": 1,
+          "group": "",
+          "name": "Sakurai2019"
+        },
+        {
+          "body": "{{cite book|first=George|last=Sansom|year=1986|orig-year=1961|edition=reprint|title=A History of Japan: 1334–1615|publisher=Stanford University Press|pages=57, 68|isbn=978-0-8047-0525-7|url={{Google books|0syC6L77dpAC|page=|keywords=|text=|plainurl=yes}} }}",
+          "calls": 2,
+          "group": "",
+          "name": "Sansom"
+        },
+        {
+          "body": "{{cite book|first=Haruo|last=Shirane|title=Traditional Japanese Literature: An Anthology, Beginnings to 1600|url=https://books.google.com/books?id=E8qq6zhhM5kC&pg=PA409|year=2012|publisher=Columbia University Press|isbn=978-0-231-15730-8|page=409}}",
+          "calls": 1,
+          "group": "",
+          "name": "Shirane2012a"
+        },
+        {
+          "body": "{{Cite journal|doi = 10.1002/ece3.2070|title = Phylogeny and historical demography of endemic fishes in Lake Biwa: The ancient lake as a promoter of evolution and diversification of freshwater fishes in western Japan|year = 2016|last1 = Tabata|first1 = Ryoichi|last2 = Kakioka|first2 = Ryo|last3 = Tominaga|first3 = Koji|last4 = Komiya|first4 = Takefumi|last5 = Watanabe|first5 = Katsutoshi|journal = Ecology and Evolution|volume = 6|issue = 8|pages = 2601–2623| doi-access=free |pmid = 27066244|pmc = 4798153}}",
+          "calls": 1,
+          "group": "",
+          "name": "Tabata2016"
+        },
+        {
+          "body": "{{cite book|last=Totman|first=Conrad|title=A History of Japan|edition=2nd|year=2005|publisher=Blackwell|isbn=978-1-4051-2359-4|page=72|url=https://books.google.com/books?id=Z_a_QgAACAAJ}}",
+          "calls": 3,
+          "group": "",
+          "name": "Totman 2005"
+        },
+        {
+          "body": "{{cite book|last=Turnbull|first=Stephen|title=Toyotomi Hideyoshi|year=2011|publisher=Osprey Publishing|isbn=978-1-84603-960-7|page=61|url={{Google books|x8govgAACAAJ|page=|keywords=|text=|plainurl=yes}}}}",
+          "calls": 1,
+          "group": "",
+          "name": "Turnbull2011"
+        },
+        {
+          "body": "{{cite web |title=Human Development Report 2026 |url=https://hdr.undp.org/system/files/documents/global-report-document/hdr26fullreporten.pdf |publisher=[[United Nations Development Programme]] |archiveurl=https://web.archive.org/web/20261201153740/https://hdr.undp.org/content/human-development-report-2026 |archivedate=December 1, 2026 |date=December 1, 2026 |url-status=live}}",
+          "calls": 1,
+          "group": "",
+          "name": "UNHDR"
+        },
+        {
+          "body": "{{cite web|url=http://ourworld.unu.edu/en/the-people-who-sustain-japans-historic-terraced-rice-fields|title=Urbanites Help Sustain Japan's Historic Rice Paddy Terraces|website=Our World|date=May 22, 2012|author1=Nagata, Akira|author2=Chen, Bixia|archivedate=September 24, 2016|archiveurl=https://web.archive.org/web/20160924164244/http://ourworld.unu.edu/en/the-people-who-sustain-japans-historic-terraced-rice-fields|url-status=live}}",
+          "calls": 1,
+          "group": "",
+          "name": "Urbanites Help Sustain Japan's Historic Rice Paddy Terraces"
+        },
+        {
+          "body": "{{cite web|url=http://www.npa.go.jp/english/kokusai9/White_Paper_2009_7.pdf|title=Chapter IV. Maintenance of Public Safety and Disaster Countermeasures|archiveurl=https://web.archive.org/web/20110323151825/https://www.npa.go.jp/english/kokusai9/White_Paper_2009_7.pdf|accessdate=March 25, 2011|archivedate=March 23, 2011|publisher=[[Japanese National Police Agency]]|url-status=dead}}",
+          "calls": 1,
+          "group": "",
+          "name": "WP"
+        },
+        {
+          "body": "{{cite journal|date=August–September 2020|title=Statistical Annex|journal=UNWTO World Tourism Barometer|volume=18|issue=5|page=18|doi=10.18111/wtobarometereng.2020.18.1.5|doi-access=free}}",
+          "calls": 2,
+          "group": "",
+          "name": "WTOB"
+        },
+        {
+          "body": "{{cite news|url=https://www.japantimes.co.jp/opinion/2019/11/19/commentary/japan-commentary/economic-challenge-japans-aging-crisis/|website=The Japan Times|title=The economic challenge of Japan's aging crisis|last=Walia|first=Simran|date=November 19, 2019|archivedate=November 19, 2019|archiveurl=https://web.archive.org/web/20191119155159/https://www.japantimes.co.jp/opinion/2019/11/19/commentary/japan-commentary/economic-challenge-japans-aging-crisis/|url-status=live}}",
+          "calls": 2,
+          "group": "",
+          "name": "Walia"
+        },
+        {
+          "body": "{{cite journal |last1= Watanabe |first1=Yusuke |last2=Naka |first2=Izumi |last3= Khor |first3=Seik-Soon |last4=Sawai |first4=Hiromi |last5=Hitomi |first5=Yuki |last6=Tokunaga |first6=Katsushi |last7=Ohashi |first7= Jun |title=Analysis of whole Y-chromosome sequences reveals the Japanese population history in the Jomon period |journal= Scientific Reports |date=June 17, 2019 |volume=9 |issue=1 |page =8556 |doi=10.1038/s41598-019-44473-z |doi-access=free }}",
+          "calls": 2,
+          "group": "",
+          "name": "Yayoi culture"
+        },
+        {
+          "body": "{{cite news|last=McElwain|first=Kenneth Mori|title=The Anomalous Life of the Japanese Constitution|url=https://www.nippon.com/en/in-depth/a05602/the-anomalous-life-of-the-japanese-constitution.html|date=August 15, 2017|website=Nippon.com|archiveurl=https://web.archive.org/web/20190811213143/https://www.nippon.com/en/in-depth/a05602/the-anomalous-life-of-the-japanese-constitution.html|url-status=live|archivedate=August 11, 2019}}",
+          "calls": 1,
+          "group": "",
+          "name": "anomalous-constitution"
+        },
+        {
+          "body": "{{cite web|script-title=ja:令和元年全国都道府県市区町村別面積調 (10月1日時点)|url=https://www.gsi.go.jp/KOKUJYOHO/MENCHO201910-index.html|trans-title=Reiwa 1 nationwide area survey by prefectures and municipalities (as of October 1)\n|publisher=[[Geospatial Information Authority of Japan]]|language=ja|date=December 26, 2019|archiveurl=https://web.archive.org/web/20200415123703/https://www.gsi.go.jp/KOKUJYOHO/MENCHO201910-index.html|archivedate=April 15, 2020|url-status=dead }}",
+          "calls": 2,
+          "group": "",
+          "name": "area-2019"
+        },
+        {
+          "body": "{{cite journal|last1=Carr|first1=Michael|title=Wa Wa Lexicography|journal=International Journal of Lexicography|date=March 1992|volume=5|issue=1|pages=1–31|doi=10.1093/ijl/5.1.1|url=https://academic.oup.com/ijl/article/5/1/1/950449|url-access=subscription}}",
+          "calls": 2,
+          "group": "",
+          "name": "carr"
+        },
+        {
+          "body": "{{cite web|url=https://www.cia.gov/the-world-factbook/countries/japan/|title=World Factbook: Japan|publisher=CIA|accessdate=September 24, 2022|archivedate=January 5, 2021|archiveurl=https://web.archive.org/web/20210105105736/https://www.cia.gov/the-world-factbook/countries/japan/|url-status=dead}}",
+          "calls": 7,
+          "group": "",
+          "name": "cia"
+        },
+        {
+          "body": "{{Cite web|title=Japan 2030: Tackling climate issues is key to the next decade|url=https://features.japantimes.co.jp/climate-crisis-2030/|website=The Japan Times|last=Ito|first=Masami|accessdate=September 24, 2020|archivedate=March 9, 2021|archiveurl=https://web.archive.org/web/20210309021632/https://features.japantimes.co.jp/climate-crisis-2030///|url-status=live}}",
+          "calls": 2,
+          "group": "",
+          "name": "climatechange"
+        },
+        {
+          "body": "{{cite book|last=Dean|first=Meryll|title=Japanese legal system: text, cases & materials|year=2002|publisher=Cavendish|isbn=978-1-85941-673-0|pages=55–58, 131|edition=2nd|url=https://books.google.com/books?id=lt9jB5CjfRIC}}",
+          "calls": 2,
+          "group": "",
+          "name": "dean"
+        },
+        {
+          "body": "{{cite web|url=https://www.europarl.europa.eu/thinktank/en/document.html?reference=EPRS_BRI%282020%29651951|publisher=European Parliament|title=Japan's Parliament and other political institutions|date=June 9, 2020|archivedate=October 19, 2021|archiveurl=https://web.archive.org/web/20211019205439/https://www.europarl.europa.eu/thinktank/en/document.html?reference=EPRS_BRI(2020)651951|url-status=live}}",
+          "calls": 4,
+          "group": "",
+          "name": "euparl"
+        },
+        {
+          "body": "{{cite book|chapter=The Excesses of Ambition: the Pacific War and its Lead-Up|pages=108–141|author=Henshall, Kenneth|title=A History of Japan: From Stone Age to Superpower|isbn=978-0-230-36918-4|publisher=Palgrave Macmillan|year=2012}}",
+          "calls": 5,
+          "group": "",
+          "name": "excesses"
+        },
+        {
+          "body": "{{cite journal | last=Matsui | first=Shigenori | title=Fundamental Human Rights and 'Traditional Japanese Values': Constitutional Amendment and Vision of the Japanese Society | journal=Asian Journal of Comparative Law | volume=13 | issue=1 | date=February 22, 2018 | doi=10.1017/asjcl.2017.25 | doi-access=free | pages=59–86}}",
+          "calls": 1,
+          "group": "",
+          "name": "h191"
+        },
+        {
+          "body": "{{cite web | last=Shiraishi | first2=Frances|last2= Mao |first1=Sakiko | title=Japan same-sex marriage ban ruled unconstitutional again by courts | publisher=BBC | date=March 14, 2024 | url=https://www.bbc.com/news/world-asia-68561968}}",
+          "calls": 1,
+          "group": "",
+          "name": "h253"
+        },
+        {
+          "body": "{{Cite journal |last=Kurosaki|first=Masahiro|date=January 18, 2023|title=Japan's Evolving Position on the Use of Force in Collective Self-Defense|url=https://www.lawfaremedia.org/article/japans-evolving-position-use-force-collective-self-defense|journal=Lawfare}}",
+          "calls": 1,
+          "group": "",
+          "name": "kuro2"
+        },
+        {
+          "body": "{{cite book|chapter=Building a Modern Nation: the Meiji Period (1868–1912)|pages=75–107|author=Henshall, Kenneth|title=A History of Japan: From Stone Age to Superpower|isbn=978-0-230-36918-4|publisher=Palgrave Macmillan|year=2012}}",
+          "calls": 2,
+          "group": "",
+          "name": "modernnation"
+        },
+        {
+          "body": "{{cite news|last1=Fackler|first1=Martin|author1-link=Martin Fackler (journalist)|last2=Drew|first2= Kevin|title=Devastation as Tsunami Crashes Into Japan|url=https://www.nytimes.com/2011/03/12/world/asia/12japan.html |archiveurl=https://ghostarchive.org/archive/20220103/https://www.nytimes.com/2011/03/12/world/asia/12japan.html |archivedate=January 3, 2022 |url-access=subscription |url-status=live|newspaper=The New York Times|date=March 11, 2011}}{{cbignore}}",
+          "calls": 2,
+          "group": "",
+          "name": "nytimes-tsunami"
+        },
+        {
+          "body": "{{cite web|url=http://www.oecd.org/document/17/0,3343,en_2649_34111_40353553_1_1_1_1,00.html|title=Economic survey of Japan 2008|publisher=[[OECD]]|accessdate=August 25, 2010|url-status=dead|archiveurl=https://web.archive.org/web/20101109122744/http://www.oecd.org/document/17/0%2C3343%2Cen_2649_34111_40353553_1_1_1_1%2C00.html|archivedate=November 9, 2010 }}",
+          "calls": 1,
+          "group": "",
+          "name": "oecd2008"
+        },
+        {
+          "body": "{{cite journal | last=Iida | first=Aki | title=Gender inequality in Japan: The status of women, and their promotion in the workplace | journal=Corvinus Journal of International Affairs | volume=3 | issue=3 | year=2018 | doi=10.14267/cojourn.2018v3n3a5 | doi-access=free | pages=43–52}}",
+          "calls": 1,
+          "group": "",
+          "name": "p015"
+        },
+        {
+          "body": "{{cite book | author=Human Rights Watch | title=World Report 2024: Events of 2023 | publisher=Seven Stories Press | year=2024 | isbn=978-1-64421-338-4 | url=https://books.google.ca/books?id=HjrBEAAAQBAJ&pg=PT425| page=425}}",
+          "calls": 1,
+          "group": "",
+          "name": "p620"
+        },
+        {
+          "body": "{{cite book|chapter=A Phoenix from the Ashes: Postwar Successes and Beyond|pages=142–180|author=Henshall, Kenneth|title=A History of Japan: From Stone Age to Superpower|isbn=978-0-230-36918-4|publisher=Palgrave Macmillan|year=2012}}",
+          "calls": 5,
+          "group": "",
+          "name": "phoenix"
+        },
+        {
+          "body": "{{cite web |title=Japan Strengthening Its Presence in the International Community|work=Diplomatic Bluebook | publisher=Ministry of Foreign Affairs of Japan | url=https://www.mofa.go.jp/policy/other/bluebook/2021/en_html/chapter4/c040207.html | year=2021}}",
+          "calls": 1,
+          "group": "",
+          "name": "q456"
+        },
+        {
+          "body": "{{cite web | title=Japan: Long-standing discrimination unchanged |publisher=Amnesty International | url=https://www.amnesty.org/es/wp-content/uploads/2023/01/ASA2257602022ENGLISH.pdf |year=2023}}",
+          "calls": 1,
+          "group": "",
+          "name": "r037"
+        },
+        {
+          "body": "{{cite book|chapter=The Taisho Period (1912–1926): Transition from Democracy to a Military Economy|title=China's Economic Rise|last=Ramesh|first=S|pages=173–209|isbn=978-3-030-49811-5|publisher=Palgrave Macmillan|year=2020}}",
+          "calls": 2,
+          "group": "",
+          "name": "ramesh"
+        },
+        {
+          "body": "{{cite book|first=Conrad|last=Totman|year=2002|title=A History of Japan|publisher=Blackwell|pages=107–108|isbn=978-1-4051-2359-4|url=https://books.google.com/books?id=Z_a_QgAACAAJ}}",
+          "calls": 2,
+          "group": "",
+          "name": "ritsuryo"
+        },
+        {
+          "body": "{{cite web | title=Japan ranks 66th in press freedom, lowest among G7 | website=The Japan Times | date=May 3, 2025 | url=https://www.japantimes.co.jp/news/2025/05/03/japan/japan-press-freedom-ranking/}}",
+          "calls": 1,
+          "group": "",
+          "name": "s472"
+        },
+        {
+          "body": "{{cite web|last1=Schreiber|first1=Mark|title=You say 'Nihon', I say 'Nippon', or let's call the whole thing 'Japan'?|url=https://www.japantimes.co.jp/life/2019/11/26/language/nihon-nippon-japan/|website=[[The Japan Times]]|date=November 26, 2019|archivedate=October 27, 2022|archiveurl=https://web.archive.org/web/20221027120630/https://www.japantimes.co.jp/life/2019/11/26/language/nihon-nippon-japan/|url-status=live}}",
+          "calls": 3,
+          "group": "",
+          "name": "schreiber"
+        },
+        {
+          "body": "{{cite web|url=https://www.sec.gov/Archives/edgar/data/837056/000119312520211213/d477441dex1.htm|publisher=US Securities and Exchange Commission|date=August 6, 2020|title=Japan|archivedate=November 6, 2020|archiveurl=https://web.archive.org/web/20201106133727/https://www.sec.gov/Archives/edgar/data/837056/000119312520211213/d477441dex1.htm|url-status=live}}",
+          "calls": 3,
+          "group": "",
+          "name": "sec"
+        },
+        {
+          "body": "{{cite web|url=https://www.mofa.go.jp/region/asia-paci/takeshima/index.html|title=Japanese Territory, Takeshima|date=July 30, 2014|publisher=Ministry of Foreign Affairs|archivedate=June 13, 2019|archiveurl=https://web.archive.org/web/20190613022420/https://www.mofa.go.jp/region/asia-paci/takeshima/index.html|url-status=live}}",
+          "calls": 1,
+          "group": "",
+          "name": "takeshima"
+        },
+        {
+          "body": "{{cite book|url=https://www.jcie.org/researchpdfs/PacificNation/Terada.pdf|last=Terada|first=Takashi|chapter=The United States and East Asian Regionalism|title=A Pacific Nation|editor1=Borthwick, Mark|editor2=Yamamoto, Tadashi|editor2-link=Tadashi Yamamoto|year=2011|isbn=978-4-88907-133-7|publisher=Japan Center for International Exchange|archivedate=November 6, 2020|archiveurl=https://web.archive.org/web/20201106123037/https://www.jcie.org/researchpdfs/PacificNation/Terada.pdf|url-status=live}}",
+          "calls": 1,
+          "group": "",
+          "name": "terada"
+        },
+        {
+          "body": "{{cite web|url=http://www.toukei.metro.tokyo.jp/jsuikei/js-index.htm|script-title=ja:東京都の人口（推計）|trans-title=Population of Tokyo (estimate)|publisher=Tokyo Metropolitan Government Bureau of Statistics Department|accessdate=October 22, 2018|url-status=live|archiveurl=https://web.archive.org/web/20181002162446/http://www.toukei.metro.tokyo.jp/jsuikei/js-index.htm|archivedate=October 2, 2018}}",
+          "calls": 1,
+          "group": "",
+          "name": "toukei-metro"
+        },
+        {
+          "body": "{{cite web|url=https://www.state.gov/u-s-relations-with-japan/|publisher=US Department of State|title=US Relations with Japan|date=January 21, 2020|archivedate=May 3, 2019|archiveurl=https://web.archive.org/web/20190503135404/https://www.state.gov/r/pa/ei/bgn/4142.htm|url-status=live}}",
+          "calls": 2,
+          "group": "",
+          "name": "us-relations"
+        },
+        {
+          "body": "{{cite web | title=Japan's new deportation rule for asylum seekers raises rights concerns | website=Nikkei Asia | date=June 10, 2024 | url=https://asia.nikkei.com/Spotlight/Japan-immigration/Japan-s-new-deportation-rule-for-asylum-seekers-raises-rights-concerns | archivedate=October 27, 2024 | archiveurl=https://web.archive.org/web/20241027044759/https://asia.nikkei.com/Spotlight/Japan-immigration/Japan-s-new-deportation-rule-for-asylum-seekers-raises-rights-concerns | url-status=live }}",
+          "calls": 1,
+          "group": "",
+          "name": "v702"
+        },
+        {
+          "body": "{{cite web|title = Water Supply in Japan|url = https://www.mhlw.go.jp/english/policy/health/water_supply/1.html|archiveurl=https://web.archive.org/web/20180126130519/https://www.mhlw.go.jp/english/policy/health/water_supply/1.html|archivedate = January 26, 2018|publisher = Ministry of Health, Labour and Welfare|accessdate = September 26, 2018 }}",
+          "calls": 1,
+          "group": "",
+          "name": "water"
+        },
+        {
+          "body": "{{Cite web|title=Japan|url=https://whc.unesco.org/en/statesparties/jp |accessdate=September 29, 2024 |publisher=UNESCO World Heritage Centre |archivedate=August 5, 2020 |archiveurl=https://web.archive.org/web/20200805220232/http://whc.unesco.org/en/statesparties/JP/ |url-status=live}}",
+          "calls": 2,
+          "group": "",
+          "name": "whc"
+        },
+        {
+          "body": "{{Cite web|title=World Risk Report 2016|url=http://collections.unu.edu/view/UNU:5763#viewMetadata|publisher=UNU-EHS|accessdate=November 8, 2020|archivedate=September 23, 2020|archiveurl=https://web.archive.org/web/20200923203844/https://collections.unu.edu/view/UNU:5763#viewMetadata|url-status=live}}",
+          "calls": 1,
+          "group": "",
+          "name": "wri"
+        }
+      ],
+      "rendered_groups": [],
+      "undefined": []
+    },
+    "short_citations": []
+  },
+  "status": "review_required"
+}

@@ -12,6 +12,8 @@ build/
 dist/
 bin/
 runs/
+popular-articles.wiki
+data/backlog/
 .env
 .env.*
 !.env.example

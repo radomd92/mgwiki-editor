@@ -4,6 +4,10 @@ native:
 	mkdir -p bin
 	cd native && go build -trimpath -o ../bin/mgwiki-scan ./cmd/mgwiki-scan
 
+backlog:
+	mkdir -p bin
+	cd native && go build -trimpath -o ../bin/mgwiki-backlog ./cmd/mgwiki-backlog
+
 test-native:
 	cd native && go vet ./... && go test ./...
 

@@ -181,6 +181,11 @@ already formatted by a template. A verbatim quotation retains its source text.
 * Preserve source URLs as data. Do not visit them or claim to have read them
   unless the user explicitly requested that research. Dictionary definitions
   inform translation but do not establish an article's factual claims.
+* Do not include archive.org, web.archive.org, archive.today, archive.is,
+  archive.fo, archive.ph, archive.li, archive.md, archive.vn, ghostarchive.org or any archive.*
+  alias in saved article output or citations. Remove archive-copy URLs and
+  archive-specific labels/dates while keeping the original URL, citation
+  metadata and access date. Never open archive links to verify them.
 
 == Punctuation, dates, quantities, and grammar ==
 * Use consistent readable punctuation and a single interword space. Distinguish

@@ -1,0 +1,21 @@
+{
+  "domain": "media integration",
+  "evidence": [
+    "evidence/fix/editorial-review.md",
+    "evidence/fix/changes.diff"
+  ],
+  "guidance": "When converting galleries to individual right-aligned File insertions, preserve every image, order, caption, alt text and target. Recheck the infobox montage separately and document the mapping before preparation; do not treat the conversion as a caption-free bulk edit.",
+  "id": "bangkok-20261208-gallery-to-right-images",
+  "problem": "A gallery block can hide per-image caption, alt and link review when it is converted.",
+  "promoted_at": "2026-12-08T14:47:31.029442+00:00",
+  "scope": "general",
+  "source_job": "bangkok-fix-20261208",
+  "source_language": "en",
+  "source_memory_sha256": "db812c9e736a0e9d8da92bbaf121fba41c5ad6c96cb7c842bd98569e0ef72861",
+  "source_sections": [
+    "tourism",
+    "culture"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

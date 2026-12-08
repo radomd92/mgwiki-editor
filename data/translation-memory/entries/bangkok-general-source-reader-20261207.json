@@ -1,0 +1,18 @@
+{
+  "domain": "section workflow",
+  "evidence": [
+    "evidence/whole-article-review-v5.md",
+    "evidence/fix/editorial-review.md"
+  ],
+  "guidance": "Read all bounded lossless reader records and preserve pinned originals. Reconstruct exact bytes when reusing an unchanged raw review plus targeted changed-line review; a summary never substitutes for source or final preview inspection.",
+  "id": "bangkok-general-source-reader-20261207",
+  "problem": "Long lines hide clauses, citation tails and source comments.",
+  "promoted_at": "2026-12-08T14:47:31.028817+00:00",
+  "scope": "general",
+  "source_job": "bangkok-fix-20261208",
+  "source_language": "en",
+  "source_memory_sha256": "db812c9e736a0e9d8da92bbaf121fba41c5ad6c96cb7c842bd98569e0ef72861",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

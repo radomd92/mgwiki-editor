@@ -1,8 +1,8 @@
 """Convert Juice source citation templates to readable Malagasy native bibliography.
 
 Reads a wikitext input, replaces citation templates inside <ref> tags with
-semantic prose preserving all populated source fields, converts nested
-Webarchive templates, and writes the converted text plus a change map.
+semantic prose preserving populated source fields, drops archive-copy URLs and
+archive-specific labels/dates, and writes the converted text plus a change map.
 No network, no source mutation, no publication.
 """
 from __future__ import annotations
@@ -254,14 +254,8 @@ def native_citation(template: object) -> str:
     if access:
         bits.append(f"Notsidihina tamin' ny {malagasy_date(access)}.")
 
-    archive_url = field(p, "archive-url")
-    archive_date = field(p, "archive-date")
-    if archive_url:
-        label = "Tahiry"
-        if archive_date:
-            bits.append(f"[{archive_url} {label}] tamin' ny {malagasy_date(archive_date)}.")
-        else:
-            bits.append(f"[{archive_url} {label}].")
+    # Project output rule: drop archive-copy URLs, archive dates and archived-on
+    # labels. The original URL, citation metadata and access date remain.
     status = field(p, "url-status")
     if status == "live":
         bits.append("Mbola mandeha ny rohy tany am-boalohany araka ny loharano.")
@@ -282,16 +276,9 @@ def native_citation(template: object) -> str:
     return " ".join(bits).strip()
 
 
-def convert_webarchive(template: object) -> str:
-    p = template_params(template)
-    url = field(p, "url")
-    date = field(p, "date")
-    if not url:
-        return ""
-    label = f"[{url} Tahiry]"
-    if date:
-        return f"{label} tamin' ny {malagasy_date(date)}."
-    return label + "."
+def convert_webarchive(_template: object) -> str:
+    """Drop archive-copy links and archive-specific labels/dates."""
+    return ""
 
 
 def convert_ref(ref: object, changes: list[dict[str, str]]) -> None:

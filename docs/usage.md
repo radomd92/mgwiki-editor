@@ -273,7 +273,9 @@ The agent does not request permission to do these; external research needs an
 explicit user request. Inspect HTML previews offline, without loading resources.
 Required Wikipedia CLI operations
 and read-only dictionary lookup remain allowed. Unvisited sources must not be
-described as verified. Unresolved factual disagreements alone do not block saving:
+described as verified. Never keep archive.org/archive.today/archive.* copy URLs,
+archive-specific fields or archived-on labels; keep the original URL, metadata
+and access date. Unresolved factual disagreements alone do not block saving:
 record them in source-issues.md and preserve source attribution/uncertainty.
 
 During setup, the mg/rano and en/atom read endpoints were confirmed against the

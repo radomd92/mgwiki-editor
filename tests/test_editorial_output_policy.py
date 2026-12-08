@@ -31,6 +31,24 @@ def test_non_article_output_is_not_wikitext_and_uses_ultra(path: str) -> None:
     assert "handoff reports remain wikitext" not in text
 
 
+ARCHIVE_POLICIES = [
+    "docs/mgwiki-editor-policy.md",
+    "docs/edition-protocol.md",
+    "docs/usage.md",
+    "docs/publication-review.md",
+    ".opencode/agents/mgwiki-editor.md",
+    ".opencode/skills/mgwiki-style/SKILL.md",
+    ".opencode/skills/mgwiki-style/references/manual-of-style.wiki",
+]
+
+
+@pytest.mark.parametrize("path", ARCHIVE_POLICIES)
+def test_archive_copy_links_are_banned_in_canonical_policy(path: str) -> None:
+    text = " ".join((ROOT / path).read_text(encoding="utf-8").split())
+    assert "archive.org" in text
+    assert "archive.*" in text
+
+
 @pytest.mark.parametrize("path", POLICIES)
 def test_source_issues_have_durable_nonblocking_memory(path: str) -> None:
     text = " ".join((ROOT / path).read_text(encoding="utf-8").split())

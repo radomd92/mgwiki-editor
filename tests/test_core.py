@@ -275,6 +275,40 @@ def test_lint_accepts_mediawiki_lists_tables_and_references() -> None:
     assert lint_wikitext(text) == []
 
 
+@pytest.mark.parametrize(
+    "text",
+    [
+        "https://web.archive.org/web/20200101000000/https://example.org/",
+        "https://archive.org/details/book",
+        "//archive.today/item",
+        "https://ghostarchive.org/varchive/item",
+        "https://sub.archive.ph/item",
+        "<ref>{{cite web|url=https://example.org|archive-url=https://web.archive.org/x|"
+        "archive-date=2020-01-01}}</ref>",
+        "Tahiry tamin' ny 1 Janoary 2020.",
+        "Wayback Machine copy.",
+    ],
+)
+def test_lint_rejects_archive_copy_links_fields_and_labels(text: str) -> None:
+    """Archive copies are output data, not citation content."""
+    assert any("Archive" in error for error in lint_wikitext(text))
+
+
+@pytest.mark.parametrize(
+    "text",
+    [
+        "https://example.org/archive/2020",
+        "https://archive.gov/item",
+        "https://archive.org.example.org/item",
+        "https://myarchive.org/item",
+        "Tahiry ny antontanisa.",
+    ],
+)
+def test_lint_accepts_original_urls_and_non_archive_labels(text: str) -> None:
+    """Do not flag original hosts, lookalike names or the ordinary word tahiry."""
+    assert lint_wikitext(text) == []
+
+
 def test_math_operators_are_not_markdown() -> None:
     """Keep native mathematical multiplication valid."""
     assert lint_wikitext("<math>a*b*c</math>") == []

@@ -84,6 +84,13 @@ never downgrade these entries to plain text or omit them. Check coverage in raw
 wikitext and the offline preview without fetching image resources or bypassing
 the existing network, copyright, or sandbox guards.
 
+Archive links: never include archive.org, web.archive.org, archive.today,
+archive.is, archive.fo, archive.ph, archive.li, archive.md, archive.vn,
+ghostarchive.org or any archive.* alias in saved article output or citations. Remove archive-copy URLs
+and archive-specific labels/dates, keeping the original source URL, citation
+metadata and access date. Apply this to new translations and revisions; do not
+open archive links to verify them.
+
 Categories: append relevant Malagasy Sokajy links at the end of the article.
 Preserve existing Malagasy article/sandbox category links without translating,
 renaming, removing, reordering, or duplicating them; keep targets, labels, and

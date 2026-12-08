@@ -1,0 +1,22 @@
+{
+  "domain": "transcription",
+  "evidence": [
+    "evidence/fix/name-map-v1.json",
+    "evidence/fix/editorial-review.md"
+  ],
+  "guidance": "Apply Malay orthographic adaptation only to displayed names: u to o, source /o/ to ô, no new gemination. Mask exact link targets, filenames, URLs, quotations, protected historical forms and bibliographic names first, then review each exception instead of replacing substrings blindly.",
+  "id": "bangkok-20261208-thai-display-transcription",
+  "problem": "Source romanization and English conventions retain u and can obscure Thai /o/ in displayed names.",
+  "promoted_at": "2026-12-08T14:47:31.029035+00:00",
+  "scope": "general",
+  "source_job": "bangkok-fix-20261208",
+  "source_language": "en",
+  "source_memory_sha256": "db812c9e736a0e9d8da92bbaf121fba41c5ad6c96cb7c842bd98569e0ef72861",
+  "source_sections": [
+    "lead",
+    "tourism",
+    "culture"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

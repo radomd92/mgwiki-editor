@@ -176,6 +176,11 @@ consistency/first-use/grammar contract, not the full guide.
   Citation metadata keeps original titles; translations may supplement them only
   through verified supported fields. Never claim to have read an inaccessible
   reference. Never invent a reference or use dictionary entries as factual proof.
+- Never include archive.org, web.archive.org, archive.today, archive.is,
+  archive.fo, archive.ph, archive.li, archive.md, archive.vn, ghostarchive.org or any archive.*
+  alias in saved article output or citations. Remove archive-copy URLs and
+  archive-specific labels/dates; keep the original source URL, citation metadata
+  and access date. Do not open archive links to verify them.
 - Do not open citation URLs or external-links entries, or launch general web
   searches, by default; do not ask permission just to do so. Preserve references
   from the pinned source and state which checks were not performed. An explicit

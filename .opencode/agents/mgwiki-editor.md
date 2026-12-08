@@ -248,6 +248,13 @@ claiming to have read them. Required Wikipedia API operations and the configured
 read-only dictionary are exceptions; API redirects are not followed. Inspect
 preview.html offline without fetching linked images, scripts, CSS, or citations.
 
+Never include archive-service links in saved article output or citations. Exclude
+archive.org, web.archive.org, archive.today, archive.is, archive.fo, archive.ph,
+archive.li, archive.md, archive.vn, ghostarchive.org and any archive.* alias. Remove archive-copy
+URLs and archive-specific labels/dates while keeping the original source URL,
+citation metadata and access date. This user/project rule applies to every new
+translation and revision; never open an archive link to verify it.
+
 Protect Wikimedia: all helpers use Wiki or install_wikimedia_transport() before
 constructing Pywikibot sites. Shared limits: 5 seconds between requests across
 CLI processes/languages; at least 10 seconds between edits. Server cooldowns can extend this. Reuse

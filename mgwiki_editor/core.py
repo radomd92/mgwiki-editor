@@ -45,6 +45,15 @@ GATES = (
 )
 
 
+ARCHIVE_URL = re.compile(
+    r"(?i)(?:https?:)?//(?:[a-z0-9-]+\.)*"
+    r"(?:archive\.(?:org|today|is|fo|ph|li|md|vn)|ghostarchive\.org)"
+    r"(?::\d+)?(?=[/?#\s\"'<>\[\]{}|]|$)"
+)
+ARCHIVE_FIELD = re.compile(r"(?i)\barchive(?:[ -]?url|[ -]?date)\s*=")
+ARCHIVE_LABEL = re.compile(r"(?i)\bTahiry tamin\b|\bWayback Machine\b")
+
+
 class GuardError(RuntimeError):
     """An operation failed a safety or editorial gate."""
 
@@ -342,6 +351,12 @@ def lint_wikitext(text: str) -> list[str]:
         subject = markdown_prose if label.startswith("Markdown") else prose
         if re.search(pattern, subject):
             errors.append(label + ".")
+    if ARCHIVE_URL.search(text):
+        errors.append("Archive-copy URL is not permitted; keep only the original source URL.")
+    if ARCHIVE_FIELD.search(text):
+        errors.append("Archive-specific citation field is not permitted; remove archive-url/date.")
+    if ARCHIVE_LABEL.search(text):
+        errors.append("Archive-specific label is not permitted; remove archived-on labels/dates.")
     errors.extend(see_also_errors(text))
     for link in code.filter_wikilinks():
         target = str(link.title).strip()

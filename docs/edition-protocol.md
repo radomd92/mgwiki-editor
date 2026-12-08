@@ -326,6 +326,12 @@ citations without claiming to have read them. Only an explicit user request
 authorizes that external research. Required Pywikibot CLI operations and
 read-only dictionary lookups remain part of this workflow.
 
+Never include archive.org, web.archive.org, archive.today, archive.is, archive.fo,
+archive.ph, archive.li, archive.md, archive.vn, ghostarchive.org or any archive.*
+alias in saved article output or citations. Remove archive-copy URLs and archive-specific
+labels/dates, keeping original URLs, citation metadata and access dates. Never
+open archive links to verify them.
+
 ## 5. Translation and integration
 
 Workers generate/edit assigned section.wiki fragments, never a full article.

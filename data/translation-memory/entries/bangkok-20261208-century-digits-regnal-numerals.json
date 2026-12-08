@@ -1,0 +1,18 @@
+{
+  "domain": "style and dates",
+  "evidence": [
+    "evidence/fix/editorial-review.md",
+    "evidence/fix/changes.diff"
+  ],
+  "guidance": "Write taonjato faha-YY with Arabic digits. Preserve regnal names such as Rama IV, chapter/volume numbers and original-title numerals; audit each distinct expression rather than replacing digits globally.",
+  "id": "bangkok-20261208-century-digits-regnal-numerals",
+  "problem": "A century-digit rule can be over-applied to regnal, chapter and volume numerals.",
+  "promoted_at": "2026-12-08T14:47:31.029246+00:00",
+  "scope": "general",
+  "source_job": "bangkok-fix-20261208",
+  "source_language": "en",
+  "source_memory_sha256": "db812c9e736a0e9d8da92bbaf121fba41c5ad6c96cb7c842bd98569e0ef72861",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

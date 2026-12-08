@@ -457,6 +457,68 @@ class Wiki:
                 return link.title
         return fallback
 
+    def existing_article(self, language: str, source_title: str) -> dict[str, Any]:
+        """Measure a source page's linked Malagasy article without writing."""
+        source_title = title(source_title)
+        data = (
+            self.site(language)
+            .simple_request(
+                action="query",
+                titles=source_title,
+                redirects=1,
+                prop="langlinks",
+                lllang="mg",
+                lllimit="max",
+                formatversion=2,
+            )
+            .submit()
+        )
+        pages = data.get("query", {}).get("pages", [])
+        if not isinstance(pages, list) or len(pages) != 1 or not isinstance(pages[0], dict):
+            raise GuardError("Source langlink query returned an unexpected page set.")
+        page = pages[0]
+        if page.get("invalid") or page.get("missing"):
+            return {
+                "source_language": language,
+                "source_title": source_title,
+                "target_title": None,
+                "revision_id": None,
+                "exists": False,
+                "chars": 0,
+                "url": None,
+            }
+        links = page.get("langlinks", [])
+        if not isinstance(links, list):
+            raise GuardError("Source langlink query returned invalid links.")
+        target_title = next(
+            (
+                link.get("title")
+                for link in links
+                if isinstance(link, dict) and link.get("lang") == "mg"
+            ),
+            None,
+        )
+        if not target_title:
+            return {
+                "source_language": language,
+                "source_title": source_title,
+                "target_title": None,
+                "revision_id": None,
+                "exists": False,
+                "chars": 0,
+                "url": None,
+            }
+        snapshot = self.snapshot("mg", target_title)
+        return {
+            "source_language": language,
+            "source_title": source_title,
+            "target_title": snapshot["title"],
+            "revision_id": snapshot["revision_id"],
+            "exists": snapshot["revision_id"] is not None,
+            "chars": len(snapshot["text"]),
+            "url": snapshot["url"],
+        }
+
     def country_titles(self) -> list[str]:
         """List direct mainspace members of mgwiki's fixed country category."""
         import pywikibot

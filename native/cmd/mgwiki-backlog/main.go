@@ -4,6 +4,7 @@ package main
 
 import (
 	"bytes"
+	"context"
 	"encoding/json"
 	"errors"
 	"flag"
@@ -28,6 +29,8 @@ const (
 	absentTitlesPath = "data/absent-english-titles.json"
 	datasetPath      = "data/backlog/popular-articles.csv"
 	promptPath       = "docs/prompts/backlog-article-prompt.txt"
+	minExistingChars = 10000
+	existingTimeout  = 2 * time.Minute
 )
 
 var errLocked = errors.New("another backlog run is active")
@@ -88,6 +91,18 @@ type attemptOutcome struct {
 	RevisionID int64
 	Message    string
 }
+
+type existingStatus struct {
+	SourceLanguage string `json:"source_language"`
+	SourceTitle    string `json:"source_title"`
+	TargetTitle    string `json:"target_title"`
+	RevisionID     int64  `json:"revision_id"`
+	Exists         bool   `json:"exists"`
+	Chars          int    `json:"chars"`
+	URL            string `json:"url"`
+}
+
+type existingChecker func(paths, backlog.Entry) (existingStatus, error)
 
 type promptData struct {
 	Article     string
@@ -216,9 +231,10 @@ func printSummary(p paths, entries []backlog.Entry) {
 	fmt.Printf("dataset: %s\n", p.dataset)
 	fmt.Printf("articles: %d (usable: %d, unsupported: %d, retired: %d)\n",
 		len(entries), backlog.Usable(entries), status(backlog.StatusUnsupported), status(backlog.StatusRetired))
-	fmt.Printf("status: pending=%d running=%d done=%d failed=%d timeout=%d needs-review=%d\n",
+	fmt.Printf("status: pending=%d running=%d done=%d failed=%d timeout=%d needs-review=%d skipped=%d\n",
 		status(backlog.StatusPending), status(backlog.StatusRunning), status(backlog.StatusDone),
-		status(backlog.StatusFailed), status(backlog.StatusTimeout), status(backlog.StatusNeedsReview))
+		status(backlog.StatusFailed), status(backlog.StatusTimeout), status(backlog.StatusNeedsReview),
+		status(backlog.StatusSkipped))
 	absentCount, popularCount := 0, 0
 	for _, entry := range entries {
 		switch entry.Origin {
@@ -237,7 +253,73 @@ func printSummary(p paths, entries []backlog.Entry) {
 	}
 }
 
+func selectEntry(p paths, entries []backlog.Entry, check existingChecker) (*backlog.Entry, error) {
+	for {
+		next := backlog.Next(entries)
+		if next == nil {
+			return nil, nil
+		}
+		status, err := check(p, *next)
+		if err != nil {
+			// A failed read-only probe must not block the queue; the editor still
+			// checks the existing article before writing.
+			fmt.Printf("warning: existing-article check failed for %s %s: %v; continuing\n",
+				next.QID, next.Article, err)
+			return next, nil
+		}
+		if !status.Exists || status.Chars <= minExistingChars {
+			return next, nil
+		}
+		next.Status = backlog.StatusSkipped
+		next.FinishedAt = time.Now().Format(time.RFC3339)
+		next.LastError = fmt.Sprintf("existing mg article %q has %d chars (> %d); skipped",
+			status.TargetTitle, status.Chars, minExistingChars)
+		if err := backlog.SaveCSV(p.dataset, entries); err != nil {
+			return nil, err
+		}
+		fmt.Printf("skip %s %s existing=%q chars=%d\n",
+			next.QID, next.Article, status.TargetTitle, status.Chars)
+	}
+}
+
+func checkExistingArticle(p paths, entry backlog.Entry) (existingStatus, error) {
+	directory, err := os.MkdirTemp("", "mgwiki-backlog-existing-")
+	if err != nil {
+		return existingStatus{}, err
+	}
+	defer os.RemoveAll(directory)
+	output := filepath.Join(directory, "status.json")
+	ctx, cancel := context.WithTimeout(context.Background(), existingTimeout)
+	defer cancel()
+	command := exec.CommandContext(ctx, "python3", "-m", "mgwiki_editor", "existing-article",
+		"--lang", entry.PreferredLang,
+		"--title", entry.SourceTitle,
+		"--output", output,
+	)
+	command.Dir = p.project
+	command.Env = os.Environ()
+	var stdout, stderr bytes.Buffer
+	command.Stdout = &stdout
+	command.Stderr = &stderr
+	if err := command.Run(); err != nil {
+		detail := strings.TrimSpace(stderr.String())
+		if detail == "" {
+			detail = strings.TrimSpace(stdout.String())
+		}
+		return existingStatus{}, fmt.Errorf("existing-article check: %v: %s", err, truncate(detail, 400))
+	}
+	var status existingStatus
+	if err := readJSON(output, &status); err != nil {
+		return existingStatus{}, fmt.Errorf("existing-article check output: %w", err)
+	}
+	return status, nil
+}
+
 func runOne(p paths, model, fallbackModel string, timeout time.Duration) error {
+	return runOneWithChecker(p, model, fallbackModel, timeout, checkExistingArticle)
+}
+
+func runOneWithChecker(p paths, model, fallbackModel string, timeout time.Duration, check existingChecker) error {
 	if timeout <= 0 {
 		return errors.New("timeout must be positive")
 	}
@@ -282,15 +364,18 @@ func runOne(p paths, model, fallbackModel string, timeout time.Duration) error {
 			return err
 		}
 	}
-	next := backlog.Next(entries)
-	if next == nil {
+	entry, err := selectEntry(p, entries, check)
+	if err != nil {
+		return err
+	}
+	if entry == nil {
 		fmt.Println("no pending supported articles")
 		printSummary(p, entries)
 		return nil
 	}
 	index := -1
 	for i := range entries {
-		if &entries[i] == next {
+		if &entries[i] == entry {
 			index = i
 			break
 		}
@@ -298,7 +383,7 @@ func runOne(p paths, model, fallbackModel string, timeout time.Duration) error {
 	if index < 0 {
 		return errors.New("internal error: next article is not in the dataset")
 	}
-	entry := &entries[index]
+	entry = &entries[index]
 	started := time.Now()
 	entry.Status = backlog.StatusRunning
 	entry.Attempts++

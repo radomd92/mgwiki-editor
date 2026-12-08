@@ -58,6 +58,7 @@ const (
 	StatusTimeout     = "timeout"
 	StatusNeedsReview = "needs-review"
 	StatusRetired     = "retired"
+	StatusSkipped     = "skipped"
 )
 
 // PreferredLanguages is the requested source preference order. It is used to

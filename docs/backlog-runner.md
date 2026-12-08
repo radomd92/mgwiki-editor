@@ -71,6 +71,19 @@ or `init`. This makes the upgrade safe while an older runner process still owns 
 dataset lock: that process may rewrite the old schema, and the next invocation
 applies the priority columns again.
 
+## Existing-article skip
+
+Before creating a job, the runner performs a read-only guarded check for the
+source page's linked Malagasy mainspace article. If that article exists with more
+than 10,000 characters, the row is marked `skipped` and the runner immediately
+tries the next pending row. Skipping creates no control directory, reader,
+proposal, sandbox page or article job.
+
+The check uses `python3 -m mgwiki_editor existing-article`, which resolves the
+`mg` interlanguage target and reads its current text through Pywikibot. A failed
+or timed-out check logs a warning and continues with the article instead of
+blocking the queue; the editor still merges an existing article before writing.
+
 ## Run state
 
 The CSV records `rank`, `qid`, `article`, `priority`, `queue_rank`, `origin`,
@@ -89,6 +102,8 @@ Statuses:
   resetting to `pending`. No automatic retry.
 - `needs-review`: uncertain save, agent-reported block, or stale run. Never
   retried automatically.
+- `skipped`: the linked Malagasy article already exists with more than 10,000
+  characters. No job is created; the next pending row is tried.
 
 The runner creates `runs/backlog-control/<job>/` for the rendered prompt, request
 metadata, OpenCode log and per-attempt result. The article job itself is created

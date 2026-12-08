@@ -57,6 +57,36 @@ def test_cli_read_and_output(
     assert "Output exists" in capsys.readouterr().err
 
 
+def test_cli_existing_article(
+    monkeypatch: pytest.MonkeyPatch,
+    capsys: pytest.CaptureFixture,
+) -> None:
+    """Measure the linked Malagasy article through the read-only gateway."""
+    calls = []
+
+    class Stub:
+        """Return an existing target above the skip threshold."""
+
+        def existing_article(self, language: str, source_title: str):
+            calls.append((language, source_title))
+            return {
+                "source_language": language,
+                "source_title": source_title,
+                "target_title": "Etazonia",
+                "revision_id": 1156281,
+                "exists": True,
+                "chars": 12000,
+                "url": "https://mg.wikipedia.org/w/index.php?oldid=1156281",
+            }
+
+    monkeypatch.setattr(cli, "Wiki", Stub)
+    assert cli.main(["existing-article", "--lang", "en", "--title", "United States"]) == 0
+    result = json.loads(capsys.readouterr().out)
+    assert calls == [("en", "United States")]
+    assert result["target_title"] == "Etazonia"
+    assert result["chars"] == 12000
+
+
 def test_cli_lookup(monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture) -> None:
     """Dispatch only a read-only dictionary request."""
     monkeypatch.setattr(cli, "lookup", lambda edition, word: {"edition": edition, "word": word})

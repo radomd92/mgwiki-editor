@@ -1,6 +1,7 @@
 package main
 
 import (
+	"errors"
 	"os"
 	"path/filepath"
 	"strings"
@@ -100,7 +101,7 @@ func TestRunOneEndToEnd(t *testing.T) {
 	fake := writeFakeOpenCode(t, false)
 	t.Setenv("OPENCODE_BIN", fake)
 	p := newPaths(project)
-	if err := runOne(p, "openai/gpt-6-sol#medium", "deepseek/deepseek-flash", time.Minute); err != nil {
+	if err := runOneWithChecker(p, "openai/gpt-6-sol#medium", "deepseek/deepseek-flash", time.Minute, noExistingCheck); err != nil {
 		t.Fatal(err)
 	}
 	entries, err := backlog.LoadCSV(p.dataset)
@@ -144,7 +145,7 @@ func TestRunOneUsesAbsentEnglishSource(t *testing.T) {
 	fake := writeFakeOpenCode(t, false)
 	t.Setenv("OPENCODE_BIN", fake)
 	p := newPaths(project)
-	if err := runOne(p, "openai/gpt-6-sol#medium", "deepseek/deepseek-flash", time.Minute); err != nil {
+	if err := runOneWithChecker(p, "openai/gpt-6-sol#medium", "deepseek/deepseek-flash", time.Minute, noExistingCheck); err != nil {
 		t.Fatal(err)
 	}
 	entries, err := backlog.LoadCSV(p.dataset)
@@ -165,7 +166,7 @@ func TestRunOneFallsBackBeforeJobStarts(t *testing.T) {
 	fake := writeFakeOpenCode(t, true)
 	t.Setenv("OPENCODE_BIN", fake)
 	p := newPaths(project)
-	if err := runOne(p, "openai/gpt-6-sol#medium", "deepseek/deepseek-flash", time.Minute); err != nil {
+	if err := runOneWithChecker(p, "openai/gpt-6-sol#medium", "deepseek/deepseek-flash", time.Minute, noExistingCheck); err != nil {
 		t.Fatal(err)
 	}
 	entries, err := backlog.LoadCSV(p.dataset)
@@ -208,7 +209,7 @@ exit 3
 	}
 	t.Setenv("OPENCODE_BIN", fake)
 	p := newPaths(project)
-	if err := runOne(p, "openai/gpt-6-sol#medium", "deepseek/deepseek-flash", time.Minute); err != nil {
+	if err := runOneWithChecker(p, "openai/gpt-6-sol#medium", "deepseek/deepseek-flash", time.Minute, noExistingCheck); err != nil {
 		t.Fatal(err)
 	}
 	entries, err := backlog.LoadCSV(p.dataset)
@@ -225,6 +226,134 @@ exit 3
 	if !strings.Contains(entry.LastError, "rate limit") {
 		t.Fatalf("last error = %q", entry.LastError)
 	}
+}
+
+func TestRunOneSkipsLargeExistingArticles(t *testing.T) {
+	project := prepareRunProject(t)
+	wiki := `{|class="wikitable sortable"
+|-
+|1||1,000||style="text-align:left"|[[d:Q1|Alpha]]||0||0||0||0||[[en:Alpha|en:100,000]]
+|-
+|2||900||style="text-align:left"|[[d:Q2|Beta]]||0||0||0||0||[[en:Beta|en:90,000]]
+|-
+|3||800||style="text-align:left"|[[d:Q3|Gamma]]||0||0||0||0||[[en:Gamma|en:80,000]]
+|}
+`
+	if err := os.WriteFile(filepath.Join(project, wikiName), []byte(wiki), 0o644); err != nil {
+		t.Fatal(err)
+	}
+	fake := writeFakeOpenCode(t, false)
+	t.Setenv("OPENCODE_BIN", fake)
+	p := newPaths(project)
+	check := func(_ paths, entry backlog.Entry) (existingStatus, error) {
+		switch entry.QID {
+		case "Q1":
+			return existingStatus{TargetTitle: "Alfa", Exists: true, Chars: minExistingChars + 1}, nil
+		case "Q2":
+			return existingStatus{TargetTitle: "Beta", Exists: true, Chars: 25000}, nil
+		default:
+			return existingStatus{}, nil
+		}
+	}
+	if err := runOneWithChecker(p, "openai/gpt-6-sol#medium", "deepseek/deepseek-flash", time.Minute, check); err != nil {
+		t.Fatal(err)
+	}
+	entries, err := backlog.LoadCSV(p.dataset)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if len(entries) != 3 {
+		t.Fatalf("got %d rows", len(entries))
+	}
+	for index, qid := range []string{"Q1", "Q2"} {
+		entry := entries[index]
+		if entry.QID != qid || entry.Status != backlog.StatusSkipped {
+			t.Fatalf("entry %d = %#v, want skipped %s", index, entry, qid)
+		}
+		if entry.Attempts != 0 || entry.Job != "" {
+			t.Fatalf("skipped entry created work: %#v", entry)
+		}
+		if !strings.Contains(entry.LastError, "chars") {
+			t.Fatalf("skip reason missing size: %q", entry.LastError)
+		}
+	}
+	entry := entries[2]
+	if entry.QID != "Q3" || entry.Status != backlog.StatusDone || entry.Attempts != 1 {
+		t.Fatalf("third entry = %#v, want done Q3", entry)
+	}
+}
+
+func TestRunOneDoesNotSkipAtThreshold(t *testing.T) {
+	project := prepareRunProject(t)
+	fake := writeFakeOpenCode(t, false)
+	t.Setenv("OPENCODE_BIN", fake)
+	p := newPaths(project)
+	check := func(_ paths, _ backlog.Entry) (existingStatus, error) {
+		return existingStatus{TargetTitle: "Alfa", Exists: true, Chars: minExistingChars}, nil
+	}
+	if err := runOneWithChecker(p, "openai/gpt-6-sol#medium", "deepseek/deepseek-flash", time.Minute, check); err != nil {
+		t.Fatal(err)
+	}
+	entries, err := backlog.LoadCSV(p.dataset)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if entries[0].Status != backlog.StatusDone || entries[0].Attempts != 1 {
+		t.Fatalf("threshold-sized article was skipped: %#v", entries[0])
+	}
+}
+
+func TestRunOneContinuesWhenExistingCheckFails(t *testing.T) {
+	project := prepareRunProject(t)
+	fake := writeFakeOpenCode(t, false)
+	t.Setenv("OPENCODE_BIN", fake)
+	p := newPaths(project)
+	check := func(_ paths, _ backlog.Entry) (existingStatus, error) {
+		return existingStatus{}, errors.New("temporary read failure")
+	}
+	if err := runOneWithChecker(p, "openai/gpt-6-sol#medium", "deepseek/deepseek-flash", time.Minute, check); err != nil {
+		t.Fatal(err)
+	}
+	entries, err := backlog.LoadCSV(p.dataset)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if entries[0].Status != backlog.StatusDone || entries[0].Attempts != 1 {
+		t.Fatalf("check failure blocked the article: %#v", entries[0])
+	}
+}
+
+func TestCheckExistingArticleReadsGuardedOutput(t *testing.T) {
+	directory := t.TempDir()
+	fakePython := filepath.Join(directory, "python3")
+	script := `#!/bin/sh
+out=""
+while [ "$#" -gt 0 ]; do
+  case "$1" in
+    --output) out="$2"; shift 2 ;;
+    *) shift ;;
+  esac
+done
+printf '{"exists":true,"chars":12000,"target_title":"Rano"}\n' > "$out"
+`
+	if err := os.WriteFile(fakePython, []byte(script), 0o755); err != nil {
+		t.Fatal(err)
+	}
+	t.Setenv("PATH", directory+string(os.PathListSeparator)+os.Getenv("PATH"))
+	project := t.TempDir()
+	status, err := checkExistingArticle(newPaths(project), backlog.Entry{
+		QID: "Q1", PreferredLang: "en", SourceTitle: "Water",
+	})
+	if err != nil {
+		t.Fatal(err)
+	}
+	if !status.Exists || status.Chars != 12000 || status.TargetTitle != "Rano" {
+		t.Fatalf("status = %#v", status)
+	}
+}
+
+func noExistingCheck(paths, backlog.Entry) (existingStatus, error) {
+	return existingStatus{}, nil
 }
 
 func prepareRunProject(t *testing.T) string {

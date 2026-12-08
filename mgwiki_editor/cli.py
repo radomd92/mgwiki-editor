@@ -68,6 +68,13 @@ def parser() -> argparse.ArgumentParser:
     read.add_argument("--title", required=True)
     read.add_argument("--sandbox", action="store_true")
     read.add_argument("--output", type=Path)
+    existing = commands.add_parser(
+        "existing-article",
+        help="Read-only size check for a source page's linked Malagasy article",
+    )
+    existing.add_argument("--lang", required=True)
+    existing.add_argument("--title", required=True)
+    existing.add_argument("--output", type=Path)
     candidates = commands.add_parser(
         "publication-candidates",
         help="Read latest 250 Bot-Jagwar contributions; queue sandbox drafts, never publish",
@@ -508,6 +515,7 @@ def main(argv: list[str] | None = None) -> int:
             if args.command in {
                 "init",
                 "read",
+                "existing-article",
                 "lookup",
                 "countries",
                 "prepare",
@@ -529,6 +537,7 @@ def main(argv: list[str] | None = None) -> int:
         remote_commands = {
             "init",
             "read",
+            "existing-article",
             "countries",
             "prepare",
             "publish",
@@ -678,6 +687,8 @@ def main(argv: list[str] | None = None) -> int:
             result = evidence_verify(args.job, args.pin)
         elif args.command == "read":
             result = wiki.snapshot(args.lang, args.title, sandbox=args.sandbox)
+        elif args.command == "existing-article":
+            result = wiki.existing_article(args.lang, args.title)
         elif args.command == "validate":
             errors = lint_wikitext(args.draft.read_bytes().decode("utf-8"))
             print(json.dumps({"valid": not errors, "errors": errors}, ensure_ascii=True))
@@ -741,6 +752,8 @@ def _broker_dispatch(args, socket: Path, capfile: Path) -> int:
         parameters = {"expected_manifest": manifest}
     elif args.command == "read":
         parameters = {"language": args.lang, "title": args.title, "sandbox": args.sandbox}
+    elif args.command == "existing-article":
+        parameters = {"language": args.lang, "title": args.title}
     elif args.command == "lookup":
         parameters = {"edition": args.edition, "word": args.word}
     elif args.command == "countries":

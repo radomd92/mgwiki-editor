@@ -957,6 +957,49 @@ def test_gateway_prefers_malagasy_interlanguage_link(monkeypatch: pytest.MonkeyP
     assert wiki.existing_title("en", "Water", "Rano") == "Rano madio"
 
 
+def test_gateway_existing_article_measures_linked_target(monkeypatch: pytest.MonkeyPatch) -> None:
+    """Use one source langlink query, then measure the linked Malagasy text."""
+    wiki = Wiki()
+    calls = []
+
+    class Response:
+        def submit(self):
+            return {
+                "query": {
+                    "pages": [
+                        {
+                            "title": "Water",
+                            "langlinks": [{"lang": "mg", "title": "Rano"}],
+                        }
+                    ]
+                }
+            }
+
+    class Site:
+        def simple_request(self, **kwargs):
+            calls.append(kwargs)
+            return Response()
+
+    monkeypatch.setattr(wiki, "site", lambda language: Site())
+    monkeypatch.setattr(
+        wiki,
+        "snapshot",
+        lambda language, page_title: {
+            "language": language,
+            "title": page_title,
+            "revision_id": 7,
+            "text": "x" * 12000,
+            "url": "permanent",
+        },
+    )
+    result = wiki.existing_article("en", "Water")
+    assert calls[0]["action"] == "query"
+    assert calls[0]["lllang"] == "mg"
+    assert result["target_title"] == "Rano"
+    assert result["chars"] == 12000
+    assert result["exists"] is True
+
+
 def test_gateway_site_creation_is_lazy(monkeypatch: pytest.MonkeyPatch) -> None:
     """No import/constructor network calls or arbitrary site-family selection."""
     import pywikibot

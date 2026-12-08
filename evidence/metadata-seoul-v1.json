@@ -1,0 +1,204 @@
+{
+  "artifacts": {},
+  "draft": "draft.wiki",
+  "draft_sha256": "07065e712317ca58a6acb8d01cd596056f510ccb78e8f953d6a71f01a91ddc18",
+  "expansions": [],
+  "files": [
+    {
+      "filename": "02-NOV-2023 - KC910 ICN-ALA (EI-KEB - B767-300) (03).jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Air Quality in Seoul’s metropolitan area improves thanks to sustainable policies (Copernicus 2024-01-14).jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Amsadong IMG 2081.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "BOK main office3.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Chongno1905.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Dongdaemun Design Plaza at night, Seoul, Korea.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Earth from Space- Seoul, South Korea ESA24817251.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Flag of Seoul.svg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Gyeongjoobudo.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Hangang Park Overview 201604.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "KBS Main Building in 2018.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "KTX-Sancheon.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Korea-Hi Seoul Festival-2006-01.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Lotte World morning view 8.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "L’Indépendance de la Corée et la Paix-02.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Namdaemun-ro and Aloft Seoul Myeongdong by night.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "National Museum of Korea, Seoul (2) (40236586235).jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Neighborhood Regions and Autonomous Districts of Seoul.svg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Percentage Surviving to Certain Ages in Seoul.png",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Samsung headquarters.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Seal of Seoul, South Korea.svg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Seoul (175734251) (cropped).jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Seoul Battle- Korean War.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Seoul Buses.png",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Seoul City Hall from Plaza.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Seoul Sports Complex.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Seoul Station in 1945.8.15.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Seoul from Namsan 3.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Seoul tower smog and dusty view.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Seoul, South Korea 2002 World Cup young people watching the game.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Seoul-from-Namsan-CableCar-1962.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Seoul-station-20181122-072342.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Teheran-ro Yeongdong-daero crossing 7.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Yeouido2025.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "경복궁 경회루 전경(궁능유적본부)-min.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "정문광장.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "한양도성낙산구간.jpg",
+      "license_approved": false,
+      "metadata": []
+    }
+  ],
+  "limits": "Caller-supplied pinned evidence, not fresh availability or authenticated origin by itself. Conflicting versions retained, never silently selected. Missing local description pages do not disprove shared-file availability. Review license restrictions, exact call/file mapping, template contracts and final guarded render separately. No resource fetch or gate clearance.",
+  "schema": 1,
+  "status": "review_required",
+  "templates": [
+    {
+      "call": "{{Coord|37|34|N|126|59|E|display=title}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    }
+  ]
+}

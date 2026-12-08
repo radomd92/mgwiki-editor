@@ -23,19 +23,23 @@ import (
 )
 
 const (
-	wikiName    = "popular-articles.wiki"
-	datasetPath = "data/backlog/popular-articles.csv"
-	promptPath  = "docs/prompts/backlog-article-prompt.txt"
+	wikiName         = "popular-articles.wiki"
+	absentName       = "absent.txt"
+	absentTitlesPath = "data/absent-english-titles.json"
+	datasetPath      = "data/backlog/popular-articles.csv"
+	promptPath       = "docs/prompts/backlog-article-prompt.txt"
 )
 
 var errLocked = errors.New("another backlog run is active")
 
 type paths struct {
-	project string
-	wiki    string
-	dataset string
-	prompt  string
-	runs    string
+	project      string
+	wiki         string
+	absent       string
+	absentTitles string
+	dataset      string
+	prompt       string
+	runs         string
 }
 
 type receipt struct {
@@ -149,11 +153,13 @@ func execute() error {
 
 func newPaths(project string) paths {
 	return paths{
-		project: project,
-		wiki:    filepath.Join(project, wikiName),
-		dataset: filepath.Join(project, filepath.FromSlash(datasetPath)),
-		prompt:  filepath.Join(project, filepath.FromSlash(promptPath)),
-		runs:    filepath.Join(project, "runs"),
+		project:      project,
+		wiki:         filepath.Join(project, wikiName),
+		absent:       filepath.Join(project, absentName),
+		absentTitles: filepath.Join(project, filepath.FromSlash(absentTitlesPath)),
+		dataset:      filepath.Join(project, filepath.FromSlash(datasetPath)),
+		prompt:       filepath.Join(project, filepath.FromSlash(promptPath)),
+		runs:         filepath.Join(project, "runs"),
 	}
 }
 
@@ -173,6 +179,15 @@ func initDataset(p paths) error {
 	if err != nil {
 		return err
 	}
+	changed, err := applyPriorities(p, entries)
+	if err != nil {
+		return err
+	}
+	if changed {
+		if err := backlog.SaveCSV(p.dataset, entries); err != nil {
+			return err
+		}
+	}
 	printSummary(p, entries)
 	return nil
 }
@@ -188,6 +203,9 @@ func printStatus(p paths) error {
 	if err != nil {
 		return err
 	}
+	if _, err := applyPriorities(p, entries); err != nil {
+		return err
+	}
 	printSummary(p, entries)
 	return nil
 }
@@ -201,9 +219,19 @@ func printSummary(p paths, entries []backlog.Entry) {
 	fmt.Printf("status: pending=%d running=%d done=%d failed=%d timeout=%d needs-review=%d\n",
 		status(backlog.StatusPending), status(backlog.StatusRunning), status(backlog.StatusDone),
 		status(backlog.StatusFailed), status(backlog.StatusTimeout), status(backlog.StatusNeedsReview))
+	absentCount, popularCount := 0, 0
+	for _, entry := range entries {
+		switch entry.Origin {
+		case "absent":
+			absentCount++
+		case "popular":
+			popularCount++
+		}
+	}
+	fmt.Printf("priority: absent=%d popular=%d\n", absentCount, popularCount)
 	if next := backlog.Next(entries); next != nil {
-		fmt.Printf("next: %s %s [%s] %s (%d chars)\n",
-			next.QID, next.Article, next.PreferredLang, next.SourceTitle, next.SourceChars)
+		fmt.Printf("next: %s %s [%s/%s] %s (%d chars)\n",
+			next.QID, next.Article, next.Origin, next.PreferredLang, next.SourceTitle, next.SourceChars)
 	} else {
 		fmt.Println("next: none")
 	}
@@ -244,7 +272,12 @@ func runOne(p paths, model, fallbackModel string, timeout time.Duration) error {
 	if err != nil {
 		return err
 	}
-	if recoverStale(p, entries, timeout) {
+	prioritiesChanged, err := applyPriorities(p, entries)
+	if err != nil {
+		return err
+	}
+	staleChanged := recoverStale(p, entries, timeout)
+	if prioritiesChanged || staleChanged {
 		if err := backlog.SaveCSV(p.dataset, entries); err != nil {
 			return err
 		}
@@ -608,6 +641,55 @@ func loadOrInit(p paths) ([]backlog.Entry, error) {
 		return nil, err
 	}
 	return backlog.InitDataset(p.wiki, p.dataset)
+}
+
+// defaultAbsentEnglishTitles handles absent labels that are redirects or
+// missing QID labels. data/absent-english-titles.json can add or override them.
+var defaultAbsentEnglishTitles = map[string]string{
+	"Q25326":    "Mollusca",
+	"Q5185":     "Nematode",
+	"Q13217298": "Giza pyramid complex",
+}
+
+func loadAbsent(p paths) ([]backlog.AbsentEntry, map[string]string, error) {
+	file, err := os.Open(p.absent)
+	if err != nil {
+		if errors.Is(err, os.ErrNotExist) {
+			return nil, defaultAbsentEnglishTitles, nil
+		}
+		return nil, nil, err
+	}
+	defer file.Close()
+	items, err := backlog.ParseAbsent(file)
+	if err != nil {
+		return nil, nil, err
+	}
+	titles := make(map[string]string, len(defaultAbsentEnglishTitles))
+	for key, value := range defaultAbsentEnglishTitles {
+		titles[key] = value
+	}
+	var overrides map[string]string
+	if err := readJSON(p.absentTitles, &overrides); err == nil {
+		for key, value := range overrides {
+			if value != "" {
+				titles[key] = value
+			}
+		}
+	} else if !errors.Is(err, os.ErrNotExist) {
+		return nil, nil, err
+	}
+	return items, titles, nil
+}
+
+func applyPriorities(p paths, entries []backlog.Entry) (bool, error) {
+	absent, titles, err := loadAbsent(p)
+	if err != nil {
+		return false, err
+	}
+	if absent == nil {
+		return false, nil
+	}
+	return backlog.ApplyPriorities(entries, absent, titles), nil
 }
 
 func recoverStale(p paths, entries []backlog.Entry, timeout time.Duration) bool {

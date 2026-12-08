@@ -4,7 +4,7 @@ Article: {{.Article}} ({{.QID}})
 Source wiki: {{.LangName}} ({{.Lang}})
 Source title: {{.SourceTitle}}
 Source URL: {{.SourceURL}}
-Source size: {{.SourceChars}} characters
+Source size: {{if .SourceChars}}{{.SourceChars}} characters{{else}}unknown; use the pinned revision{{end}}
 Job directory: {{.JobDir}}
 Date: {{.Date}}
 

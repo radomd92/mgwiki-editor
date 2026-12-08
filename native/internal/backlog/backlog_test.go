@@ -55,6 +55,82 @@ func TestParseWikiSelectsPreferredLargestSource(t *testing.T) {
 	}
 }
 
+func TestParseAbsent(t *testing.T) {
+	items, err := ParseAbsent(strings.NewReader(`===mg [[:w:Malagasy language|Malagasy]]===
+#[[d:Q2|Beta]]
+#[[d:Q3|Q3]]
+`))
+	if err != nil {
+		t.Fatal(err)
+	}
+	if len(items) != 2 || items[0].QID != "Q2" || items[0].Rank != 1 || items[1].Label != "Q3" {
+		t.Fatalf("unexpected absent list: %#v", items)
+	}
+}
+
+func TestApplyPrioritiesPutsAbsentFirstAndFillsEnglishSource(t *testing.T) {
+	entries := []Entry{
+		{Rank: 1, QID: "Q1", Article: "Alpha", Priority: 1, QueueRank: 1, Origin: "popular", PreferredLang: "en", Status: StatusPending},
+		{Rank: 2, QID: "Q2", Article: "Beta", Priority: 1, QueueRank: 2, Origin: "popular", Status: StatusUnsupported},
+		{Rank: 3, QID: "Q3", Article: "Gamma", Priority: 1, QueueRank: 3, Origin: "popular", Status: StatusUnsupported},
+	}
+	absent := []AbsentEntry{
+		{Rank: 1, QID: "Q3", Label: "Q3"},
+		{Rank: 2, QID: "Q2", Label: "Beta"},
+	}
+	changed := ApplyPriorities(entries, absent, map[string]string{"Q3": "Mollusca"})
+	if !changed {
+		t.Fatal("expected changes")
+	}
+	if entries[0].QID != "Q3" || entries[0].Priority != 0 || entries[0].QueueRank != 1 {
+		t.Fatalf("first entry = %#v", entries[0])
+	}
+	if entries[0].PreferredLang != "en" || entries[0].SourceTitle != "Mollusca" || entries[0].Status != StatusPending {
+		t.Fatalf("Q3 source = %#v", entries[0])
+	}
+	if entries[1].QID != "Q2" || entries[1].PreferredLang != "en" || entries[1].SourceTitle != "Beta" {
+		t.Fatalf("Q2 source = %#v", entries[1])
+	}
+	if entries[2].QID != "Q1" || entries[2].Priority != 1 || entries[2].Origin != "popular" {
+		t.Fatalf("popular entry = %#v", entries[2])
+	}
+	if next := Next(entries); next == nil || next.QID != "Q3" {
+		t.Fatalf("Next = %#v", next)
+	}
+}
+
+func TestApplyPrioritiesPreservesExecutedState(t *testing.T) {
+	entries := []Entry{
+		{Rank: 1, QID: "Q1", Article: "Alpha", Origin: "popular", Status: StatusDone, PreferredLang: "en", Job: "runs/old", Receipt: "runs/old/receipt.json"},
+	}
+	absent := []AbsentEntry{{Rank: 1, QID: "Q1", Label: "Alpha"}}
+	ApplyPriorities(entries, absent, nil)
+	if entries[0].Status != StatusDone || entries[0].Job != "runs/old" || entries[0].Receipt == "" {
+		t.Fatalf("execution state changed: %#v", entries[0])
+	}
+	if entries[0].Origin != "absent" || entries[0].Priority != 0 {
+		t.Fatalf("priority not applied: %#v", entries[0])
+	}
+}
+
+func TestLoadCSVOldSchemaDefaultsToPopularPriority(t *testing.T) {
+	directory := t.TempDir()
+	path := filepath.Join(directory, "old.csv")
+	body := `rank,qid,article,preferred_lang,source_title,source_chars,source_url,largest,status,attempts,job,receipt,started_at,finished_at,last_model,last_error
+1,Q1,Alpha,en,Alpha,100,https://en.wikipedia.org/wiki/Alpha,"[[en:Alpha|en:100]]",pending,0,,,,,,
+`
+	if err := os.WriteFile(path, []byte(body), 0o644); err != nil {
+		t.Fatal(err)
+	}
+	entries, err := LoadCSV(path)
+	if err != nil {
+		t.Fatal(err)
+	}
+	if entries[0].Priority != 1 || entries[0].QueueRank != 1 || entries[0].Origin != "popular" {
+		t.Fatalf("old schema defaults = %#v", entries[0])
+	}
+}
+
 func TestNextSkipsUnsupportedAndFinished(t *testing.T) {
 	entries := []Entry{
 		{Rank: 1, QID: "Q1", Status: StatusUnsupported},

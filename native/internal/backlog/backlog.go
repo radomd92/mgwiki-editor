@@ -24,6 +24,9 @@ type Entry struct {
 	Rank          int
 	QID           string
 	Article       string
+	Priority      int
+	QueueRank     int
+	Origin        string
 	PreferredLang string
 	SourceTitle   string
 	SourceChars   int
@@ -37,6 +40,13 @@ type Entry struct {
 	FinishedAt    string
 	LastModel     string
 	LastError     string
+}
+
+// AbsentEntry is one QID from absent.txt. Rank is the file order.
+type AbsentEntry struct {
+	Rank  int
+	QID   string
+	Label string
 }
 
 const (
@@ -76,6 +86,9 @@ var csvHeader = []string{
 	"rank",
 	"qid",
 	"article",
+	"priority",
+	"queue_rank",
+	"origin",
 	"preferred_lang",
 	"source_title",
 	"source_chars",
@@ -90,6 +103,29 @@ var csvHeader = []string{
 	"last_model",
 	"last_error",
 }
+
+// requiredHeader is the original schema. Newer priority columns are optional so
+// a dataset written by an older running binary still loads and upgrades cleanly.
+var requiredHeader = []string{
+	"rank",
+	"qid",
+	"article",
+	"preferred_lang",
+	"source_title",
+	"source_chars",
+	"source_url",
+	"largest",
+	"status",
+	"attempts",
+	"job",
+	"receipt",
+	"started_at",
+	"finished_at",
+	"last_model",
+	"last_error",
+}
+
+var absentLink = regexp.MustCompile(`\[\[d:(Q[0-9]+)\|([^\]|]+)\]\]`)
 
 // ParseWiki reads the MediaWiki table in popular-articles.wiki.
 func ParseWiki(r io.Reader) ([]Entry, error) {
@@ -124,11 +160,14 @@ func ParseWiki(r io.Reader) ([]Entry, error) {
 			continue
 		}
 		entry := Entry{
-			Rank:    rank,
-			QID:     qid,
-			Article: article,
-			Largest: cells[7],
-			Status:  StatusPending,
+			Rank:      rank,
+			QID:       qid,
+			Article:   article,
+			Priority:  1,
+			QueueRank: rank,
+			Origin:    "popular",
+			Largest:   cells[7],
+			Status:    StatusPending,
 		}
 		selectSource(&entry)
 		entries = append(entries, entry)
@@ -215,7 +254,7 @@ func LoadCSV(path string) ([]Entry, error) {
 	for position, name := range records[0] {
 		index[name] = position
 	}
-	for _, name := range csvHeader {
+	for _, name := range requiredHeader {
 		if _, ok := index[name]; !ok {
 			return nil, fmt.Errorf("dataset header is missing %q", name)
 		}
@@ -223,19 +262,24 @@ func LoadCSV(path string) ([]Entry, error) {
 	entries := make([]Entry, 0, len(records)-1)
 	for _, record := range records[1:] {
 		value := func(name string) string {
-			position := index[name]
-			if position >= len(record) {
+			position, ok := index[name]
+			if !ok || position >= len(record) {
 				return ""
 			}
 			return record[position]
 		}
 		rank, _ := strconv.Atoi(value("rank"))
+		priority, _ := strconv.Atoi(value("priority"))
+		queueRank, _ := strconv.Atoi(value("queue_rank"))
 		chars, _ := strconv.Atoi(value("source_chars"))
 		attempts, _ := strconv.Atoi(value("attempts"))
 		entry := Entry{
 			Rank:          rank,
 			QID:           value("qid"),
 			Article:       value("article"),
+			Priority:      priority,
+			QueueRank:     queueRank,
+			Origin:        value("origin"),
 			PreferredLang: value("preferred_lang"),
 			SourceTitle:   value("source_title"),
 			SourceChars:   chars,
@@ -253,8 +297,14 @@ func LoadCSV(path string) ([]Entry, error) {
 		if entry.Status == "" {
 			entry.Status = StatusPending
 		}
+		if entry.Origin == "" {
+			entry.Priority = 1
+			entry.QueueRank = entry.Rank
+			entry.Origin = "popular"
+		}
 		entries = append(entries, entry)
 	}
+	Sort(entries)
 	return entries, nil
 }
 
@@ -280,6 +330,9 @@ func SaveCSV(path string, entries []Entry) error {
 			strconv.Itoa(entry.Rank),
 			entry.QID,
 			entry.Article,
+			strconv.Itoa(entry.Priority),
+			strconv.Itoa(entry.QueueRank),
+			entry.Origin,
 			entry.PreferredLang,
 			entry.SourceTitle,
 			strconv.Itoa(entry.SourceChars),
@@ -352,6 +405,11 @@ func Merge(old, fresh []Entry) []Entry {
 		seen[rowKey] = true
 		entry, ok := previous[rowKey]
 		if !ok {
+			if fresh[i].Origin == "" {
+				fresh[i].Priority = 1
+				fresh[i].QueueRank = fresh[i].Rank
+				fresh[i].Origin = "popular"
+			}
 			if fresh[i].PreferredLang == "" {
 				fresh[i].Status = StatusUnsupported
 			}
@@ -365,6 +423,14 @@ func Merge(old, fresh []Entry) []Entry {
 		fresh[i].FinishedAt = entry.FinishedAt
 		fresh[i].LastModel = entry.LastModel
 		fresh[i].LastError = entry.LastError
+		fresh[i].Priority = entry.Priority
+		fresh[i].QueueRank = entry.QueueRank
+		fresh[i].Origin = entry.Origin
+		if fresh[i].Origin == "" {
+			fresh[i].Priority = 1
+			fresh[i].QueueRank = fresh[i].Rank
+			fresh[i].Origin = "popular"
+		}
 		if fresh[i].Status == "" {
 			fresh[i].Status = StatusPending
 		}
@@ -383,9 +449,14 @@ func Merge(old, fresh []Entry) []Entry {
 		}
 		entry.Status = StatusRetired
 		entry.LastError = "not present in current popular-articles.wiki"
+		if entry.Origin == "" {
+			entry.Priority = 1
+			entry.QueueRank = entry.Rank
+			entry.Origin = "popular"
+		}
 		fresh = append(fresh, entry)
 	}
-	sort.SliceStable(fresh, func(i, j int) bool { return fresh[i].Rank < fresh[j].Rank })
+	Sort(fresh)
 	return fresh
 }
 
@@ -396,7 +467,108 @@ func key(entry Entry) string {
 	return fmt.Sprintf("rank:%d", entry.Rank)
 }
 
-// Next returns the first pending supported article in popularity order.
+// ParseAbsent reads the `#[[d:QID|label]]` list in absent.txt.
+func ParseAbsent(r io.Reader) ([]AbsentEntry, error) {
+	scanner := bufio.NewScanner(r)
+	scanner.Buffer(make([]byte, 64*1024), 1024*1024)
+	var entries []AbsentEntry
+	rank := 0
+	for scanner.Scan() {
+		match := absentLink.FindStringSubmatch(strings.TrimSuffix(scanner.Text(), "\r"))
+		if match == nil {
+			continue
+		}
+		label := strings.TrimSpace(match[2])
+		if label == "" {
+			continue
+		}
+		rank++
+		entries = append(entries, AbsentEntry{Rank: rank, QID: match[1], Label: label})
+	}
+	if err := scanner.Err(); err != nil {
+		return nil, fmt.Errorf("read absent list: %w", err)
+	}
+	return entries, nil
+}
+
+// ApplyPriorities puts absent.txt QIDs first, in file order, and fills an
+// English source for absent entries that the popular table could not source.
+// englishTitles overrides labels that are redirects or missing (for example
+// Nematoda -> Nematode). Existing execution state is never reset.
+func ApplyPriorities(entries []Entry, absent []AbsentEntry, englishTitles map[string]string) bool {
+	byQID := make(map[string]AbsentEntry, len(absent))
+	for _, item := range absent {
+		byQID[item.QID] = item
+	}
+	changed := false
+	for i := range entries {
+		entry := &entries[i]
+		beforePriority, beforeQueue, beforeOrigin := entry.Priority, entry.QueueRank, entry.Origin
+		beforeStatus, beforeLanguage := entry.Status, entry.PreferredLang
+		beforeTitle, beforeURL, beforeChars := entry.SourceTitle, entry.SourceURL, entry.SourceChars
+		if item, ok := byQID[entry.QID]; ok {
+			entry.Priority = 0
+			entry.QueueRank = item.Rank
+			entry.Origin = "absent"
+			if entry.Status != StatusRunning &&
+				entry.PreferredLang == "" &&
+				(entry.Status == StatusUnsupported || entry.Status == StatusPending || entry.Status == "") {
+				title := englishTitles[entry.QID]
+				if title == "" {
+					title = item.Label
+				}
+				if !looksLikeQID(title) {
+					entry.PreferredLang = "en"
+					entry.SourceTitle = title
+					entry.SourceChars = 0
+					entry.SourceURL = sourceURL("en", title)
+					if entry.Status == StatusUnsupported || entry.Status == "" {
+						entry.Status = StatusPending
+					}
+				}
+			}
+		} else {
+			entry.Priority = 1
+			entry.QueueRank = entry.Rank
+			entry.Origin = "popular"
+		}
+		if entry.Priority != beforePriority || entry.QueueRank != beforeQueue || entry.Origin != beforeOrigin ||
+			entry.Status != beforeStatus || entry.PreferredLang != beforeLanguage ||
+			entry.SourceTitle != beforeTitle || entry.SourceURL != beforeURL || entry.SourceChars != beforeChars {
+			changed = true
+		}
+	}
+	Sort(entries)
+	return changed
+}
+
+func looksLikeQID(value string) bool {
+	if len(value) < 2 || value[0] != 'Q' {
+		return false
+	}
+	for _, r := range value[1:] {
+		if r < '0' || r > '9' {
+			return false
+		}
+	}
+	return true
+}
+
+// Sort orders the queue: absent.txt first, then its file order, then the
+// popular table rank.
+func Sort(entries []Entry) {
+	sort.SliceStable(entries, func(i, j int) bool {
+		if entries[i].Priority != entries[j].Priority {
+			return entries[i].Priority < entries[j].Priority
+		}
+		if entries[i].QueueRank != entries[j].QueueRank {
+			return entries[i].QueueRank < entries[j].QueueRank
+		}
+		return entries[i].Rank < entries[j].Rank
+	})
+}
+
+// Next returns the first pending supported article in queue order.
 func Next(entries []Entry) *Entry {
 	for i := range entries {
 		if entries[i].Status == StatusPending && entries[i].PreferredLang != "" {

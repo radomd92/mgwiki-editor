@@ -128,6 +128,38 @@ func TestRunOneEndToEnd(t *testing.T) {
 	}
 }
 
+func TestRunOneUsesAbsentEnglishSource(t *testing.T) {
+	project := prepareRunProject(t)
+	wiki := `{|class="wikitable sortable"
+|-
+|1||1,000||style="text-align:left"|[[d:Q1|Alpha]]||0||0||0||0||[[de:Alpha|de:100,000]]
+|}
+`
+	if err := os.WriteFile(filepath.Join(project, wikiName), []byte(wiki), 0o644); err != nil {
+		t.Fatal(err)
+	}
+	if err := os.WriteFile(filepath.Join(project, absentName), []byte("#[[d:Q1|Alpha]]\n"), 0o644); err != nil {
+		t.Fatal(err)
+	}
+	fake := writeFakeOpenCode(t, false)
+	t.Setenv("OPENCODE_BIN", fake)
+	p := newPaths(project)
+	if err := runOne(p, "openai/gpt-6-sol#medium", "deepseek/deepseek-flash", time.Minute); err != nil {
+		t.Fatal(err)
+	}
+	entries, err := backlog.LoadCSV(p.dataset)
+	if err != nil {
+		t.Fatal(err)
+	}
+	entry := entries[0]
+	if entry.Status != backlog.StatusDone || entry.Origin != "absent" || entry.Priority != 0 {
+		t.Fatalf("absent priority/status not applied: %#v", entry)
+	}
+	if entry.PreferredLang != "en" || entry.SourceTitle != "Alpha" {
+		t.Fatalf("absent English source not filled: %#v", entry)
+	}
+}
+
 func TestRunOneFallsBackBeforeJobStarts(t *testing.T) {
 	project := prepareRunProject(t)
 	fake := writeFakeOpenCode(t, true)

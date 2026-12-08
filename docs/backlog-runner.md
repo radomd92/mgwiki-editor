@@ -35,13 +35,48 @@ considered, in this tie-break order:
 The preferred source is the one with the largest character count. The order above
 only breaks equal-size ties. Rows with none of those languages in the cell are
 marked `unsupported` and skipped; they are not guessed from another column. The
-current table produces 942 usable rows and 58 unsupported rows.
+current table produces 942 usable rows and 58 unsupported rows. After the
+`absent.txt` priority pass described below, the queue has 956 usable rows and 44
+unsupported rows.
+
+## Priority: absent.txt first
+
+`absent.txt` is read on every load and every `init`. Its 133 `QID` entries are
+placed ahead of the popular table in file order. All 133 currently also exist in
+the popular dataset, so they are prioritized, not duplicated.
+
+The CSV records:
+
+- `priority`: `0` for `absent.txt`, `1` for the popular table.
+- `queue_rank`: position inside that priority list.
+- `origin`: `absent` or `popular`.
+
+Existing execution state (`running`, `done`, `failed`, `timeout`,
+`needs-review`) is preserved. An `unsupported` absent row is promoted to `pending`
+with an English source; supported absent rows keep the source chosen from the
+popular table. Fourteen absent rows need this English promotion. Their labels are
+usually exact English Wikipedia titles; redirect labels use
+[`data/absent-english-titles.json`](../data/absent-english-titles.json):
+
+```json
+{
+  "Q25326": "Mollusca",
+  "Q5185": "Nematode",
+  "Q13217298": "Giza pyramid complex"
+}
+```
+
+The priority pass runs in memory for `status`, and is persisted by the next `run`
+or `init`. This makes the upgrade safe while an older runner process still owns the
+dataset lock: that process may rewrite the old schema, and the next invocation
+applies the priority columns again.
 
 ## Run state
 
-The CSV records `rank`, `qid`, `article`, `preferred_lang`, `source_title`,
-`source_chars`, `source_url`, the raw `largest` cell, `status`, `attempts`, the
-job directory, receipt, timestamps, last model and last error.
+The CSV records `rank`, `qid`, `article`, `priority`, `queue_rank`, `origin`,
+`preferred_lang`, `source_title`, `source_chars`, `source_url`, the raw `largest`
+cell, `status`, `attempts`, the job directory, receipt, timestamps, last model and
+last error.
 
 Statuses:
 

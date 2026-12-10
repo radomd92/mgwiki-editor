@@ -14,12 +14,12 @@ from pathlib import Path
 from mgwiki_editor.core import Wiki
 
 
-def main(job: Path, titles_file: Path) -> int:
+def main(job: Path, titles_file: Path, language: str = "en") -> int:
     titles = [t.strip() for t in titles_file.read_text(encoding="utf-8").splitlines() if t.strip()]
     titles = list(dict.fromkeys(titles))
     ev = job / "evidence"
     ev.mkdir(exist_ok=True)
-    site = Wiki().site("en")
+    site = Wiki().site(language)
     mapping: dict[str, str | None] = {}
     n = 0
     for i in range(0, len(titles), 50):
@@ -64,4 +64,4 @@ def main(job: Path, titles_file: Path) -> int:
 
 
 if __name__ == "__main__":
-    sys.exit(main(Path(sys.argv[1]), Path(sys.argv[2])))
+    sys.exit(main(Path(sys.argv[1]), Path(sys.argv[2]), sys.argv[3] if len(sys.argv) > 3 else "en"))

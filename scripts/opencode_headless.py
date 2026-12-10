@@ -5,7 +5,7 @@ Requires Python 3.10+, requests, and an installed/configured OpenCode V2 CLI.
 Install the Python dependency with: python -m pip install requests
 
 Example:
-    python opencode_headless.py --project /path/to/project \
+    python scripts/opencode_headless.py --project /path/to/project \
         --provider openai --model gpt-6.1-sol --variant high \
         --skill python-review --prompt 'Review the ingestion code for bugs.'
 

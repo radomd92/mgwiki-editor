@@ -32,8 +32,19 @@ CITATIONS = {
 }
 IDENTIFIERS = {"title", "titre", "url", "doi", "isbn", "journal", "publisher", "éditeur"}
 PROSE_FIELDS = {
-    "quote", "quotation", "citation", "extrait", "passage", "trans-quote",
-    "text", "texte", "note", "notes", "annotation", "commentaire", "postscript",
+    "quote",
+    "quotation",
+    "citation",
+    "extrait",
+    "passage",
+    "trans-quote",
+    "text",
+    "texte",
+    "note",
+    "notes",
+    "annotation",
+    "commentaire",
+    "postscript",
 }
 
 

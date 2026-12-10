@@ -215,7 +215,8 @@ def parser() -> argparse.ArgumentParser:
         help="Merge adjacent short sections up to this many source bytes; 0 keeps one per heading",
     )
     source_plan = commands.add_parser(
-        "sources-plan", help="Offline primary/secondary inventory; no automatic omissions",
+        "sources-plan",
+        help="Offline primary/secondary inventory; no automatic omissions",
     )
     source_plan.add_argument("--job", type=Path, required=True)
     source_plan.add_argument("--primary", default="source.wiki", help="Job-relative source")
@@ -224,20 +225,25 @@ def parser() -> argparse.ArgumentParser:
     source_plan.add_argument("--chunk-chars", type=int, default=600)
     source_plan.add_argument("--output", type=Path, required=True, help="New directory inside job")
     section_pack = commands.add_parser(
-        "section-pack", help="Offline protected bibliography + lossless worker reader",
+        "section-pack",
+        help="Offline protected bibliography + lossless worker reader",
     )
     section_pack.add_argument("--job", type=Path, required=True)
     section_pack.add_argument("--source", required=True, help="Job-relative section source")
     section_pack.add_argument("--chunk-chars", type=int, default=600)
     section_pack.add_argument("--output", type=Path, required=True, help="New directory inside job")
     section_restore = commands.add_parser(
-        "section-restore", help="Restore exact bibliography into a new section candidate",
+        "section-restore",
+        help="Restore exact bibliography into a new section candidate",
     )
     section_restore.add_argument("--job", type=Path, required=True)
     section_restore.add_argument("--packet", required=True, help="Job-relative packet.json")
     section_restore.add_argument("--translated", required=True, help="Job-relative worker output")
     section_restore.add_argument(
-        "--output", type=Path, required=True, help="New directory inside job",
+        "--output",
+        type=Path,
+        required=True,
+        help="New directory inside job",
     )
     assemble = commands.add_parser(
         "sections-assemble",
@@ -601,8 +607,12 @@ def main(argv: list[str] | None = None) -> int:
             )
         elif args.command == "sources-plan":
             result = plan_sources(
-                args.job, args.secondary, args.output, primary=args.primary,
-                level=args.level, chunk_chars=args.chunk_chars,
+                args.job,
+                args.secondary,
+                args.output,
+                primary=args.primary,
+                level=args.level,
+                chunk_chars=args.chunk_chars,
             )
         elif args.command == "section-pack":
             result = pack_section(args.job, args.source, args.output, chunk_chars=args.chunk_chars)

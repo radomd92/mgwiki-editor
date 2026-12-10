@@ -51,8 +51,16 @@ def test_gloss_boundary_limit_and_missing_db(archive, tmp_path):
 
 def test_output_refuses_to_overwrite_existing_evidence(archive, tmp_path):
     out = tmp_path / "result.json"
-    args = ["--database", str(archive), "--term", "gradient", "--language", "fr",
-            "--output", str(out)]
+    args = [
+        "--database",
+        str(archive),
+        "--term",
+        "gradient",
+        "--language",
+        "fr",
+        "--output",
+        str(out),
+    ]
     lookup.main(args)
     assert '"total_matches": 1' in out.read_text(encoding="utf-8")
     with pytest.raises(SystemExit) as exc:

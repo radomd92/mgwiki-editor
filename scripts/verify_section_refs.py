@@ -10,7 +10,18 @@ MATH = re.compile(r"<math\b[^>]*?>.*?</math>", re.S)
 
 
 def blocks(text):
-    return Counter(REF.findall(text))
+    # Note refs (group=...) carry translated prose; compare citation refs only.
+    # Named refs are compared by name+count because a definition can legitimately
+    # move from a flattened note to its first call site; unnamed refs are compared
+    # by normalized text. Whitespace before </ref> is not substantive.
+    norm = lambda b: re.sub(r"\s+", " ", b).replace(" </ref>", "</ref>").strip()
+    out = Counter()
+    for block in REF.findall(text):
+        if "group=" in block:
+            continue
+        name = re.search(r'name="([^"]+)"', block)
+        out[("name", name.group(1)) if name else ("text", norm(block))] += 1
+    return out
 
 
 def main(job: Path) -> int:

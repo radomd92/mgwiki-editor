@@ -19,7 +19,9 @@ MENU = """
 <tr title='teny 2'><td><a href='/bins/alphaLists?lang=mg&amp;range=b-c'>ba</a></td></tr>
 </table>
 """
-LANDING = MENU + """
+LANDING = (
+    MENU
+    + """
 <table class='menuLink'>
 <tr><td>Malagasy</td><td><a href='/bins/alphaLists?lang=en'>English</a></td></tr>
 <tr valign='top' class='menuLink'><td><a href='/bins/teny2/aba'><u>a</u>ba</a>
@@ -30,12 +32,16 @@ LANDING = MENU + """
 <td></td><td></td></tr>
 </table>
 """
-RANGE = MENU + """
+)
+RANGE = (
+    MENU
+    + """
 <table class='menuLink'>
 <tr valign='top' class='menuLink'><td><a href='/bins/teny2/za'>za</a></td>
 <td></td><td><a href='/bins/teny2/baobab'>baobab</a></td></tr>
 </table>
 """
+)
 
 
 def test_index_parser_preserves_rows_and_excludes_navigation():
@@ -45,8 +51,7 @@ def test_index_parser_preserves_rows_and_excludes_navigation():
         crawler.INDEX + "?lang=mg&range=b-c",
     ]
     assert rows == [
-        ("aba", crawler.BASE + "/bins/teny2/aba", "aba (baby)", "father (a)",
-         "père (un), papa"),
+        ("aba", crawler.BASE + "/bins/teny2/aba", "aba (baby)", "father (a)", "père (un), papa"),
         ("Aba", crawler.BASE + "/bins/teny2/aba", "Aba", "", ""),
     ]
 
@@ -59,12 +64,15 @@ def test_invalid_layout_and_external_links_rejected():
 
 
 def test_index_parser_handles_site_rows_with_unclosed_final_cell():
-    html = MENU + """
+    html = (
+        MENU
+        + """
     <tr valign='top' class='menuLink'><td><a href='/bins/teny2/a'>a</a></td>
     <td></td><td></tr>
     <tr valign='top' class='menuLink'><td><a href='/bins/teny2/aba'>aba</a></td>
     <td></td><td><a href='/bins/teny2/pere'>père</a></tr>
     """
+    )
     _, rows = crawler.parse_index(html)
     assert [row[0] for row in rows] == ["a", "aba"]
     assert rows[-1][-1] == "père"

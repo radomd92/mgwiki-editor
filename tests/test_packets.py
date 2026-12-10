@@ -24,12 +24,14 @@ def job(tmp_path: Path) -> Path:
     directory = tmp_path / "job"
     directory.mkdir()
     (directory / "source.wiki").write_bytes(
-        ("Lead Ω.  \r\n<ref name=book group=n>Explanatory note. "
-         "{{cite book |title=Títle |author=Author |isbn=978-0 |custom=Keep "
-         "|archive-url=https://example.invalid/archive |archive-date=2020-01-01}}"
-         " More note.</ref>\r\n== Body ==\r\n"
-         "Body.<ref>{{lien web|titre=Original|url=https://example.invalid/}}</ref>\r\n"
-         "== References ==\r\n<references /><references group=n />  ").encode()
+        (
+            "Lead Ω.  \r\n<ref name=book group=n>Explanatory note. "
+            "{{cite book |title=Títle |author=Author |isbn=978-0 |custom=Keep "
+            "|archive-url=https://example.invalid/archive |archive-date=2020-01-01}}"
+            " More note.</ref>\r\n== Body ==\r\n"
+            "Body.<ref>{{lien web|titre=Original|url=https://example.invalid/}}</ref>\r\n"
+            "== References ==\r\n<references /><references group=n />  "
+        ).encode()
     )
     (directory / "source-fr.wiki").write_bytes(
         "Introduction différente.\r\n== Body ==\r\nAjout distinct.\r\n"
@@ -41,11 +43,17 @@ def job(tmp_path: Path) -> Path:
 
 
 @pytest.mark.parametrize("chunk_chars", [80, 600, 1200])
-@pytest.mark.parametrize("text", [
-    "", "No newline  ", "\r\n\n", "é Ω 😀\r\nUnchanged \t\r\nLast  ",
-    'a"\\\t\x00' * 900 + "\r\n" + "Ω" * 3000,
-    "Ω\x85\u2028\u2029" * 80,
-])
+@pytest.mark.parametrize(
+    "text",
+    [
+        "",
+        "No newline  ",
+        "\r\n\n",
+        "é Ω 😀\r\nUnchanged \t\r\nLast  ",
+        'a"\\\t\x00' * 900 + "\r\n" + "Ω" * 3000,
+        "Ω\x85\u2028\u2029" * 80,
+    ],
+)
 def test_reader_exact_roundtrip_and_bounded_chunks(text: str, chunk_chars: int) -> None:
     rows = [json.loads(line) for line in lossless_reader(text, chunk_chars).splitlines()]
     assert "".join(row["text"] for row in rows).encode("utf-8") == text.encode("utf-8")
@@ -53,7 +61,7 @@ def test_reader_exact_roundtrip_and_bounded_chunks(text: str, chunk_chars: int) 
     for row in rows:
         assert row["offset"] == offset
         assert len(json.dumps(row["text"], ensure_ascii=False)) - 2 <= chunk_chars
-        assert row["text"] == text[offset:offset + len(row["text"])]
+        assert row["text"] == text[offset : offset + len(row["text"])]
         offset += len(row["text"])
     assert [row["line"] for row in rows] == sorted(row["line"] for row in rows)
 
@@ -96,26 +104,30 @@ def test_packet_restore_exact_bytes_and_prose_changes_only(job: Path) -> None:
     (job / "translated.wiki").write_bytes(translated)
     restore_section(job, "packet/packet.json", "translated.wiki", job / "candidate")
     assert (job / "candidate/section.wiki").read_bytes() == source.replace(
-        b"Explanatory note.", b"Fanazavana.",
+        b"Explanatory note.",
+        b"Fanazavana.",
     )
     assert all((job / name).read_bytes() == value for name, value in before.items())
 
 
-@pytest.mark.parametrize("text", [
-    "<ref>A prose note. {{citation|Quoted words|titre=Title}} More words.</ref>",
-    "{{cite book|title=Book|quote=Quoted material needing review}}",
-    "{{ouvrage|titre=Book|extrait=Visible passage}}",
-    "{{citation|titre=Title|texte=Visible quotation}}",
-    "{{cite book|title=Book|note=Visible explanation}}",
-    "{{cite book|title=Book|postscript=Visible explanation}}",
-    "{{citation|1=Quotation}}",
-    "{{unfamiliar|title=Do not guess}}",
-    "{{cite book|author=No identifiable work}}",
-    "<nowiki>{{cite web|title=Literal}}</nowiki>",
-    "<code>{{cite web|url=https://example.invalid/}}</code>",
-    "<!-- {{cite book|title=Comment}} -->",
-    "<ref name=x /> [[File:Image.svg|Caption]] /ɑ̃/ {{IPA|/ɑ̃/}}",
-])
+@pytest.mark.parametrize(
+    "text",
+    [
+        "<ref>A prose note. {{citation|Quoted words|titre=Title}} More words.</ref>",
+        "{{cite book|title=Book|quote=Quoted material needing review}}",
+        "{{ouvrage|titre=Book|extrait=Visible passage}}",
+        "{{citation|titre=Title|texte=Visible quotation}}",
+        "{{cite book|title=Book|note=Visible explanation}}",
+        "{{cite book|title=Book|postscript=Visible explanation}}",
+        "{{citation|1=Quotation}}",
+        "{{unfamiliar|title=Do not guess}}",
+        "{{cite book|author=No identifiable work}}",
+        "<nowiki>{{cite web|title=Literal}}</nowiki>",
+        "<code>{{cite web|url=https://example.invalid/}}</code>",
+        "<!-- {{cite book|title=Comment}} -->",
+        "<ref name=x /> [[File:Image.svg|Caption]] /ɑ̃/ {{IPA|/ɑ̃/}}",
+    ],
+)
 def test_notes_quotes_unknown_and_literal_markup_stay_visible(text: str) -> None:
     assert protect_citations(text) == (text, [])
 
@@ -159,7 +171,8 @@ def test_restore_rejects_marker_corruption_without_outputs(job: Path, corruption
 
 
 @pytest.mark.parametrize(
-    "change", ["source", "raw", "hash", "worker", "size", "kind", "shape", "schema"],
+    "change",
+    ["source", "raw", "hash", "worker", "size", "kind", "shape", "schema"],
 )
 def test_restore_rejects_changed_inputs_or_manifest(job: Path, change: str) -> None:
     pack_section(job, "source.wiki", job / "packet")
@@ -218,7 +231,8 @@ def test_frozen_job_never_modified(job: Path, operation: str, artifact: str) -> 
 
 @pytest.mark.parametrize("operation", ["pack", "restore", "sources"])
 @pytest.mark.parametrize(
-    "unsafe", ["outside", "traversal", "root", "existing", "symlink", "parent"],
+    "unsafe",
+    ["outside", "traversal", "root", "existing", "symlink", "parent"],
 )
 def test_outputs_fail_closed(job: Path, operation: str, unsafe: str) -> None:
     pack_section(job, "source.wiki", job / "packet")
@@ -264,8 +278,10 @@ def test_source_plan_complete_unreviewed_and_lossless(job: Path) -> None:
         inventory = manifest[role]
         raw = (job / inventory["path"]).read_bytes()
         assert inventory["sha256"] == digest(raw)
-        rows = [json.loads(line) for line in
-                (job / f"alignment/{role}-reader.jsonl").read_bytes().splitlines()]
+        rows = [
+            json.loads(line)
+            for line in (job / f"alignment/{role}-reader.jsonl").read_bytes().splitlines()
+        ]
         assert "".join(row["text"] for row in rows).encode("utf-8") == raw
         assert sum(row["bytes"] for row in inventory["sections"]) == len(raw)
         assert inventory["sections"][0]["start"] == 1
@@ -312,12 +328,15 @@ def test_packet_paths_survive_job_move(job: Path) -> None:
     assert (moved / "candidate/section.wiki").read_bytes() == (moved / "source.wiki").read_bytes()
 
 
-@pytest.mark.parametrize("text", [
-    MARKER_PREFIX + "0000000000000000-1⟧",
-    MARKER_PREFIX + "malformed",
-    "<nowiki>" + MARKER_PREFIX + "malformed</nowiki>",
-    "<math>" + MARKER_PREFIX + "malformed</math>",
-])
+@pytest.mark.parametrize(
+    "text",
+    [
+        MARKER_PREFIX + "0000000000000000-1⟧",
+        MARKER_PREFIX + "malformed",
+        "<nowiki>" + MARKER_PREFIX + "malformed</nowiki>",
+        "<math>" + MARKER_PREFIX + "malformed</math>",
+    ],
+)
 def test_unrestored_markers_fail_article_lint(text: str) -> None:
     assert any("Unrestored citation" in error for error in lint_wikitext(text))
 
@@ -327,29 +346,92 @@ def test_offline_cli_directory_outputs_no_second_write(job: Path, monkeypatch, c
         raise AssertionError("Offline commands must not construct Wiki")
 
     monkeypatch.setattr(cli, "Wiki", forbidden)
-    assert cli.main(["sources-plan", "--job", str(job), "--secondary", "source-fr.wiki",
-                     "--output", str(job / "alignment")]) == 0
+    assert (
+        cli.main(
+            [
+                "sources-plan",
+                "--job",
+                str(job),
+                "--secondary",
+                "source-fr.wiki",
+                "--output",
+                str(job / "alignment"),
+            ]
+        )
+        == 0
+    )
     assert json.loads(capsys.readouterr().out)["unreviewed"] == 3
-    assert cli.main(["section-pack", "--job", str(job), "--source", "source.wiki",
-                     "--output", str(job / "packet")]) == 0
+    assert (
+        cli.main(
+            [
+                "section-pack",
+                "--job",
+                str(job),
+                "--source",
+                "source.wiki",
+                "--output",
+                str(job / "packet"),
+            ]
+        )
+        == 0
+    )
     assert json.loads(capsys.readouterr().out)["protected_citations"] == 2
-    assert cli.main(["section-restore", "--job", str(job), "--packet", "packet/packet.json",
-                     "--translated", "packet/worker.wiki", "--output", str(job / "candidate")]) == 0
+    assert (
+        cli.main(
+            [
+                "section-restore",
+                "--job",
+                str(job),
+                "--packet",
+                "packet/packet.json",
+                "--translated",
+                "packet/worker.wiki",
+                "--output",
+                str(job / "candidate"),
+            ]
+        )
+        == 0
+    )
     assert json.loads(capsys.readouterr().out)["status"] == "candidate_only"
     before = (job / "candidate/section.wiki").read_bytes()
-    assert cli.main(["section-restore", "--job", str(job), "--packet", "packet/packet.json",
-                     "--translated", "packet/worker.wiki", "--output", str(job / "candidate")]) == 1
+    assert (
+        cli.main(
+            [
+                "section-restore",
+                "--job",
+                str(job),
+                "--packet",
+                "packet/packet.json",
+                "--translated",
+                "packet/worker.wiki",
+                "--output",
+                str(job / "candidate"),
+            ]
+        )
+        == 1
+    )
     assert (job / "candidate/section.wiki").read_bytes() == before
 
 
-@pytest.mark.parametrize("command,arguments", [
-    ("sources-plan", ["--secondary", "source-fr.wiki"]),
-    ("section-pack", ["--source", "source.wiki"]),
-    ("section-restore", ["--packet", "packet/packet.json", "--translated", "packet/worker.wiki"]),
-])
+@pytest.mark.parametrize(
+    "command,arguments",
+    [
+        ("sources-plan", ["--secondary", "source-fr.wiki"]),
+        ("section-pack", ["--source", "source.wiki"]),
+        (
+            "section-restore",
+            ["--packet", "packet/packet.json", "--translated", "packet/worker.wiki"],
+        ),
+    ],
+)
 @pytest.mark.parametrize("partial", [False, True])
 def test_configured_broker_never_falls_back(
-    job: Path, monkeypatch, capsys, command: str, arguments: list[str], partial: bool,
+    job: Path,
+    monkeypatch,
+    capsys,
+    command: str,
+    arguments: list[str],
+    partial: bool,
 ) -> None:
     monkeypatch.setenv("MGWIKI_BROKER_SOCKET", "/nonexistent/broker")
     if partial:
@@ -357,7 +439,8 @@ def test_configured_broker_never_falls_back(
     else:
         monkeypatch.setenv("MGWIKI_CAPABILITY_FILE", "/nonexistent/capability")
     monkeypatch.setattr(cli, "Wiki", lambda: pytest.fail("No Wiki construction allowed"))
-    assert cli.main([command, "--job", str(job), *arguments,
-                     "--output", str(job / "candidate")]) == 1
+    assert (
+        cli.main([command, "--job", str(job), *arguments, "--output", str(job / "candidate")]) == 1
+    )
     assert "no fallback" in capsys.readouterr().err
     assert not (job / "candidate").exists()

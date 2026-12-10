@@ -194,9 +194,12 @@ def citation(name: str, body: str) -> str:
         out.append(f"date={p.get('ano') or p.get('data')}")
     if p.get("isbn"):
         out.append(f"isbn={p['isbn']}")
-    pages = p.get("páginas") or p.get("paginas") or p.get("página") or p.get("pagina")
-    if pages:
-        out.append(f"pages={pages}")
+    pages_all = p.get("páginas") or p.get("paginas")
+    page_one = p.get("página") or p.get("pagina")
+    if pages_all:
+        out.append(f"pages={pages_all}")
+    if page_one:
+        out.append(f"page={page_one}")
     chapter = p.get("capítulo") or p.get("capitulo")
     if chapter:
         out.append(f"chapter={chapter}")

@@ -1,0 +1,17 @@
+{
+  "domain": "translation-workflow / source parsing",
+  "evidence": [
+    "section-ranges.json"
+  ],
+  "guidance": "Build the section plan from explicit contiguous line ranges and record the parser artifact as a source issue; do not edit the pinned source.",
+  "id": "TM-001",
+  "problem": "Unbalanced apostrophe/italic markup in a source (for example French d'''[[allographe]]s'') can make mwparserfromhell hide later headings, so automatic section splitting misses sections.",
+  "promoted_at": "2026-12-11T12:16:38.092924+00:00",
+  "scope": "general",
+  "source_job": "soratra-fr-rework-20261211",
+  "source_language": "fr",
+  "source_memory_sha256": "664a62dc124fddef6286e068ae516094bb7aba485279e3b3d5dc94d7425e92aa",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

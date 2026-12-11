@@ -1,0 +1,17 @@
+{
+  "domain": "translation-workflow / rework",
+  "evidence": [
+    "notes.wiki"
+  ],
+  "guidance": "Keep reviewed Malagasy terminology from the prior draft, but retranslate claims from the newly pinned source and drop language-specific references that the new source does not support.",
+  "id": "TM-002",
+  "problem": "Reworking a sandbox draft from a different source language risks carrying over source-specific claims and reference apparatus.",
+  "promoted_at": "2026-12-11T12:16:38.093389+00:00",
+  "scope": "general",
+  "source_job": "soratra-fr-rework-20261211",
+  "source_language": "fr",
+  "source_memory_sha256": "664a62dc124fddef6286e068ae516094bb7aba485279e3b3d5dc94d7425e92aa",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

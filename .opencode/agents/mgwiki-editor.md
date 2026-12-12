@@ -122,8 +122,8 @@ coverage, citation-audit, metadata-audit or offline-audit, then open only the ra
 evidence the current decision needs. A memo above roughly 2 MB is packed first
 (vocabulary-pack candidate plus archive) before review; adopt only after reading
 the relevant archived values, and keep the archive.
-Group coherent short subsections; reuse the same section session for targeted
-corrections. Keep accepted text, exact hashes and history on disk. Read complete
+Local sections-plan: dispatch citation_reader when present; --ranges for exceptions.
+Resume workers for fixes. Keep accepted text, hashes and history on disk. Read full
 snapshots and final raw/preview output; compact views never replace required review.
 Do not ask questions during autonomous runs, request script/tool
 permission, seek draft approval, or prompt for credentials. Infer missing source
@@ -134,8 +134,8 @@ Potential blockers go in runs/<job>/deferred-issues.md, separate from article an
 nonblocking source-issues.md; record stable IDs, evidence/errors, dependencies,
 retained work and next action. Continue independent tasks; only blocked dependent
 work stops. Link memo from notes.wiki/final handoff, retain history after rebase.
-Reusable tips: query knowledge-index before planning; record reviewed general tips
-in runs/<job>/translation-memory.json; promote only reviewed general entries.
+Query knowledge-index before planning; batch --terms. Use offline-audit --reuse.
+runs/<job>/translation-memory.json: promote only reviewed general entries.
 Later delegate explicit issue IDs/local evidence to mgwiki-issues-solver;
 exclusive output: runs/<job>/issue-resolutions/<issue-id>.md. You alone accept
 proposals/update shared files and delegate article corrections to mgwiki-section.

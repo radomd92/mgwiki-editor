@@ -34,18 +34,17 @@ BUDGET = {
     ".opencode/commands/mgtranslate.md": 5_400,
 }
 
-# A fresh section worker loads these before any article evidence. The cap keeps the
-# per-session fixed cost from creeping back up; article quality rules stay mandatory.
+# Workers read only the marked policy prefix, plus these files in full. Retain the
+# full-policy ceiling above for coordinators and the worker's fail-safe fallback.
 WORKER_FIXED = (
     "AGENTS.md",
-    "docs/mgwiki-editor-policy.md",
     ".opencode/skills/mgwiki-style/SKILL.md",
     ".opencode/skills/mgwiki-style/references/manual-of-style.wiki",
     ".opencode/skills/mgwiki-style/references/words-to-watch.wiki",
     ".opencode/skills/mg-vocab/SKILL.md",
     ".opencode/agents/mgwiki-section.md",
 )
-WORKER_FIXED_CAP = 96_500
+WORKER_FIXED_CAP = 77_500
 
 
 @pytest.mark.parametrize("name, ceiling", sorted(BUDGET.items()))
@@ -55,7 +54,13 @@ def test_always_loaded_rule_file_stays_within_budget(name: str, ceiling: int) ->
 
 
 def test_worker_fixed_context_stays_within_cap() -> None:
-    total = sum(len((ROOT / name).read_bytes()) for name in WORKER_FIXED)
+    worker = (ROOT / ".opencode/agents/mgwiki-section.md").read_text(encoding="utf-8")
+    policy = (ROOT / "docs/mgwiki-editor-policy.md").read_bytes()
+    prefix = b"".join(policy.splitlines(keepends=True)[:11])
+    assert "docs/mgwiki-editor-policy.md (offset=1, limit=11)" in worker
+    assert "if end marker missing, read in full" in worker
+    assert prefix.rstrip().endswith(b"<!-- end section-worker policy -->")
+    total = len(prefix) + sum(len((ROOT / name).read_bytes()) for name in WORKER_FIXED)
     assert total <= WORKER_FIXED_CAP, (
         f"worker fixed context is {total} bytes (cap {WORKER_FIXED_CAP}); "
         "remove duplication instead of adding a new copy of a rule"

@@ -30,14 +30,15 @@ The only flags are:
 Each row uses the `Largest Articles` cell. Only these source languages are
 considered, in this tie-break order:
 
-`en`, `fr`, `es`, `pt`, `zh`, `ko`, `ja`, `ar`.
+`en`, `fr`, `es`, `pt`, `de` (English, French, Spanish, Portuguese, German).
 
 The preferred source is the one with the largest character count. The order above
 only breaks equal-size ties. Rows with none of those languages in the cell are
-marked `unsupported` and skipped; they are not guessed from another column. The
-current table produces 942 usable rows and 58 unsupported rows. After the
-`absent.txt` priority pass described below, the queue has 956 usable rows and 44
-unsupported rows.
+marked `unsupported` and skipped; they are not guessed from another column.
+Counts depend on the input table and language list; inspect them with `status`
+after `init`. Existing CSV source selections are cached: changing the language
+list alone does not refresh them. Rebuilding the binary and rerunning `init`
+refreshes source selections; it does not rerun article jobs.
 
 ## Priority: absent.txt first
 
@@ -54,7 +55,7 @@ The CSV records:
 Existing execution state (`running`, `done`, `failed`, `timeout`,
 `needs-review`) is preserved. An `unsupported` absent row is promoted to `pending`
 with an English source; supported absent rows keep the source chosen from the
-popular table. Fourteen absent rows need this English promotion. Their labels are
+popular table. Labels for rows needing this English promotion are
 usually exact English Wikipedia titles; redirect labels use
 [`data/absent-english-titles.json`](../data/absent-english-titles.json):
 

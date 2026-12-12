@@ -39,7 +39,7 @@ target titles. Every Jereo koa entry must be a live [[translated title]] link,
 red links included. If no verified local infobox template exists, assemble a
 native table at 30% width, floated right, 5px spacing, 75% font size, centered
 image. Page large evidence (json-slice, vocabulary-view, audits); never load
-multi-megabyte artifacts. Group short sections (`sections-plan --group-max-bytes 4000`).
+multi-megabyte artifacts. Use local `sections-plan` defaults for coherent groups.
 Development/tests authorize no remote article operation. Only translation/edit
 requests permit checked Bot-Jagwar sandbox publication; inherit draft-only/no-save
 and every narrower user limit exactly.

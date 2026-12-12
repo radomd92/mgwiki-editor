@@ -83,6 +83,16 @@ func TestFallbackEligibleOnlyBeforeJobStarts(t *testing.T) {
 	if fallbackEligible(outcome, 3*time.Hour) {
 		t.Fatal("must not restart after job initialization because save state may be uncertain")
 	}
+	outcome.JobDir = ""
+	outcome.Run.TimedOut = true
+	if fallbackEligible(outcome, 3*time.Hour) {
+		t.Fatal("must not retry a timed-out attempt")
+	}
+	outcome.Run.TimedOut = false
+	outcome.Run.Started = time.Now().Add(-31 * time.Minute)
+	if fallbackEligible(outcome, 3*time.Hour) {
+		t.Fatal("must not retry an old attempt")
+	}
 }
 
 func TestReadTailIsBounded(t *testing.T) {
@@ -93,6 +103,35 @@ func TestReadTailIsBounded(t *testing.T) {
 	}
 	if got := readTail(path, 4); got != "6789" {
 		t.Fatalf("readTail = %q, want 6789", got)
+	}
+}
+
+func TestProviderFailureReason(t *testing.T) {
+	cases := []struct {
+		name, log, want string
+	}{
+		{"plain error", "provider error: rate limit exceeded\nshutdown complete\n", "rate limit exceeded"},
+		{"structured error", `{"type":"error","error":{"name":"APIError","data":{"message":"quota exceeded","statusCode":429}}}`, "quota exceeded"},
+		{"tool policy text", `{"type":"tool_use","part":{"state":{"output":"scripts obey rate-limit rules; preserve quotations"}}}`, ""},
+		{"model prose", `{"type":"text","part":{"text":"Provider unavailable is only an example"}}`, ""},
+		{"work before error", "{\"type\":\"tool_use\"}\n{\"type\":\"error\",\"error\":{\"message\":\"quota exceeded\"}}", ""},
+		{"work after diagnostic", "provider error: rate limit exceeded\n{\"type\":\"tool_use\"}", ""},
+	}
+	for _, tc := range cases {
+		t.Run(tc.name, func(t *testing.T) {
+			path := filepath.Join(t.TempDir(), "opencode.log")
+			if err := os.WriteFile(path, []byte(tc.log), 0o644); err != nil {
+				t.Fatal(err)
+			}
+			got := providerFailureReason(path)
+			if (tc.want == "" && got != "") || (tc.want != "" && !strings.Contains(got, tc.want)) {
+				t.Fatalf("reason = %q, want %q", got, tc.want)
+			}
+			outcome := attemptOutcome{Run: runResult{Started: time.Now(), LogPath: path}}
+			if fallbackEligible(outcome, time.Hour) != (tc.want != "") {
+				t.Fatal("fallback eligibility disagrees with provider evidence")
+			}
+		})
 	}
 }
 
@@ -133,7 +172,7 @@ func TestRunOneUsesAbsentEnglishSource(t *testing.T) {
 	project := prepareRunProject(t)
 	wiki := `{|class="wikitable sortable"
 |-
-|1||1,000||style="text-align:left"|[[d:Q1|Alpha]]||0||0||0||0||[[de:Alpha|de:100,000]]
+|1||1,000||style="text-align:left"|[[d:Q1|Alpha]]||0||0||0||0||[[zh:Alpha|zh:100,000]]
 |}
 `
 	if err := os.WriteFile(filepath.Join(project, wikiName), []byte(wiki), 0o644); err != nil {
@@ -182,6 +221,19 @@ func TestRunOneFallsBackBeforeJobStarts(t *testing.T) {
 	}
 	if entry.LastModel != "deepseek/deepseek-flash" {
 		t.Fatalf("last model = %q", entry.LastModel)
+	}
+	records, err := filepath.Glob(filepath.Join(p.runs, "backlog-control", "*", "attempt-1.json"))
+	if err != nil || len(records) != 1 {
+		t.Fatalf("primary attempt records = %v, error = %v", records, err)
+	}
+	var record struct {
+		Reason string `json:"provider_failure_reason"`
+	}
+	if err := readJSON(records[0], &record); err != nil {
+		t.Fatal(err)
+	}
+	if !strings.Contains(record.Reason, "rate limit") {
+		t.Fatalf("primary failure reason missing: %q", record.Reason)
 	}
 }
 

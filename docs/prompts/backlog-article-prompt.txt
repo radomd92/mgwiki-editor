@@ -25,8 +25,8 @@ SOURCE AND TITLE
 - Use the exact source language and source title above. The guarded CLI `init`
   must pin the complete source revision. Resolve redirects and verify the pinned
   page is the intended topic; record the resolved title and revision in the job.
-- The source may be English, French, Spanish, Portuguese, Chinese, Korean,
-  Japanese or Arabic. Translate from that pinned source; do not substitute a
+- The source may be English, French, Spanish, Portuguese or German.
+  Translate from that pinned source; do not substitute a
   different source page merely because an English article is more convenient.
 - Determine the Malagasy article title from verified local evidence. If a Malagasy
   mainspace article or Bot-Jagwar sandbox page for the same topic already exists,

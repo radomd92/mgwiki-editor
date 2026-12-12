@@ -4,10 +4,13 @@ from __future__ import annotations
 
 import hashlib
 import json
+import sys
 from pathlib import Path
 from typing import Any
 
-from .artifacts import evidence_path, write_new
+import mwparserfromhell
+
+from .artifacts import evidence_path, read_evidence, write_new
 from .citations import citation_audit
 from .core import GuardError, digest, json_bytes, lint_wikitext, lookup
 from .metadata import metadata_audit
@@ -83,6 +86,34 @@ def lookup_batch(
     }
 
 
+def _audit_engine() -> str:
+    """Invalidate old reports after tool, parser or Python changes."""
+    modules = {p.name: digest(p.read_bytes()) for p in Path(__file__).parent.glob('*.py')}
+    return digest(json_bytes([modules, sys.version, mwparserfromhell.__version__]))
+
+
+def _check_key(job: Path, check: str, names: list[str], engine: str) -> str:
+    files = []
+    for name in names:
+        path = evidence_path(job, name)
+        files.append([name, str(path), digest(path.read_bytes())])
+    return digest(json_bytes([engine, check, files]))
+
+
+def _previous_checks(job: Path, reuse: tuple[str, str] | None) -> dict:
+    if not reuse:
+        return {}
+    name, expected = reuse
+    previous = read_evidence(job, name)
+    data = previous.data
+    if (
+        previous.sha256 != expected or data.get('status') != 'reports_only'
+        or data.get('schema') != 1 or data.get('failed_checks') != []
+    ):
+        raise GuardError('Invalid or changed prior audit manifest.')
+    return {row['check']: row for row in data['checks'] if row['status'] == 'ok'}
+
+
 def offline_audit(
     job: Path,
     draft: str,
@@ -90,6 +121,7 @@ def offline_audit(
     *,
     evidence: list[str] | None = None,
     vocab_audit: bool = False,
+    reuse: tuple[str, str] | None = None,
 ) -> dict[str, Any]:
     """Run deterministic local checks in one turn; each full report written separately."""
     job = job.resolve()
@@ -99,9 +131,19 @@ def offline_audit(
     if output.exists() or output.is_symlink():
         raise GuardError("Audit manifest exists; preserve it.")
     stem = output.with_suffix("")
-    errors = lint_wikitext(_draft_text(job, draft))
+    previous = _previous_checks(job, reuse)
+    engine = _audit_engine()
+    extras = {
+        'coverage': ['source.wiki'], 'citation-audit': ['source.wiki'],
+        'metadata-audit': evidence or [], 'terminology-audit': ['vocabulary.json'],
+    }
+
+    def validate():
+        errors = lint_wikitext(_draft_text(job, draft))
+        return {"valid": not errors, "errors": errors}
+
     planned: dict[str, Any] = {
-        "validate": lambda: {"valid": not errors, "errors": errors},
+        "validate": validate,
         "coverage": lambda: coverage_report(job, _inside(job, draft)),
         "citation-audit": lambda: citation_audit(job, draft),
         "metadata-audit": lambda: metadata_audit(job, evidence or [], draft),
@@ -116,12 +158,25 @@ def offline_audit(
         if path.exists() or path.is_symlink():
             raise GuardError(f"Audit output exists; preserve it: {path}")
         try:
-            result = run()
-            raw = json_bytes(result)
+            # The mathematics audit also consults external SQLite state: always rerun it.
+            names = [draft, *extras.get(name, [])]
+            key = _check_key(job, name, names, engine)
+            prior = previous.get(name)
+            reused = bool(name != 'vocab-audit' and prior and prior.get('input_key') == key)
+            if reused:
+                raw = evidence_path(job, prior['output']).read_bytes()
+                if digest(raw) != prior['sha256']:
+                    raise GuardError(f'Prior audit report changed: {name}')
+            else:
+                raw = json_bytes(run())
+            if key != _check_key(job, name, names, engine):
+                raise GuardError(f'Audit input changed during check: {name}')
             outputs[path] = raw
             checks.append(
                 {
                     "check": name,
+                    "input_key": key,
+                    "reused": reused,
                     "output": path.relative_to(job).as_posix(),
                     "sha256": digest(raw),
                     "bytes": len(raw),
@@ -139,6 +194,7 @@ def offline_audit(
         "schema": 1,
         "status": "reports_only",
         "draft": draft,
+        "reuse": reuse,
         "checks": checks,
         "failed_checks": failed,
         "limits": "Deterministic local reports only; not editorial review or approval. Read "

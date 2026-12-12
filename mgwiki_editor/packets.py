@@ -12,7 +12,6 @@ import mwparserfromhell as mw
 from .artifacts import evidence_path, read_evidence, read_text, write_new
 from .core import GuardError, digest, json_bytes
 from .readers import lossless_reader
-from .workflow import _editable_job, _ranges, heading_ranges
 
 MARKER_PREFIX = "⟦MGWIKI-CITE-"
 MARKER_RE = re.compile(r"⟦MGWIKI-CITE-[0-9a-f]{16}-[0-9]+⟧")
@@ -65,7 +64,7 @@ def _new_output(job: Path, output: Path) -> Path:
     return resolved
 
 
-def protect_citations(text: str) -> tuple[str, list[dict[str, str]]]:
+def protect_citations(text: str, *, automatic: bool = False) -> tuple[str, list[dict[str, str]]]:
     """Mask only identifiable bibliography templates, not prose notes or quotes.
 
     Deliberately leave references' outer tags, name/group, notes, IPA, filenames,
@@ -97,9 +96,20 @@ def protect_citations(text: str) -> tuple[str, list[dict[str, str]]]:
                     or (name == "citation" and str(param.name).strip().isdecimal())
                     for param in node.params
                 )
+                if automatic and name in CITATIONS and (
+                    has_prose or any(
+                        not param.showkey or str(param.name).strip().isdecimal()
+                        or re.search(r"quote|quotation|passage|note|extrait|comment|annotation",
+                                     str(param.name), re.I)
+                        for param in node.params
+                    )
+                ):
+                    continue
                 if name in CITATIONS and identifiable and not has_prose:
                     raw = str(node)
                     marker = f"{MARKER_PREFIX}{namespace}-{len(records) + 1}⟧"
+                    if automatic and (len(raw) <= len(marker) or re.search(r"<ref\b", raw, re.I)):
+                        continue
                     records.append({"marker": marker, "raw": raw, "sha256": digest(raw.encode())})
                     part.replace(node, marker, recursive=False)
                     continue
@@ -108,6 +118,40 @@ def protect_citations(text: str) -> tuple[str, list[dict[str, str]]]:
 
     walk(code)
     return str(code), records
+
+
+def _marker_refs(text: str) -> dict[str, tuple[str, str]]:
+    """Keep citations in their original reference name/group; reject hidden markers."""
+    refs = {}
+    code = mw.parse(text)
+    for comment in code.filter_comments():
+        if MARKER_PREFIX in str(comment):
+            raise GuardError("Citation marker inside comment.")
+    for tag in code.filter_tags():
+        name = str(tag.tag).strip().casefold()
+        if name in LITERAL_TAGS and MARKER_PREFIX in str(tag):
+            raise GuardError("Citation marker inside literal markup.")
+        if name == "ref":
+            attrs = {str(a.name).strip().casefold(): str(a.value) for a in tag.attributes}
+            for marker in MARKER_RE.findall(str(tag.contents)):
+                refs[marker] = (attrs.get("name", ""), attrs.get("group", ""))
+    return refs
+
+
+def restore_markers(
+    text: str, protected: list[dict[str, str]], *, worker: str | None = None
+) -> str:
+    """Restore only recomputed records; automatic mode also checks order and ref scope."""
+    required = [row["marker"] for row in protected]
+    actual = MARKER_RE.findall(text)
+    if Counter(actual) != Counter(required):
+        raise GuardError("Missing, duplicated or unknown citation markers; reconcile section.")
+    if MARKER_PREFIX in MARKER_RE.sub("", text):
+        raise GuardError("Malformed reserved citation marker.")
+    if worker is not None and (actual != required or _marker_refs(worker) != _marker_refs(text)):
+        raise GuardError("Citation marker order or reference scope changed; reconcile section.")
+    raw = {row["marker"]: row["raw"] for row in protected}
+    return MARKER_RE.sub(lambda match: raw[match.group()], text)
 
 
 def _packet(job: Path, source: str, chunk_chars: int) -> tuple[str, dict[str, Any]]:
@@ -134,6 +178,8 @@ def pack_section(
     chunk_chars: int = 600,
 ) -> dict[str, Any]:
     """Write new opt-in inputs; source fragments and existing plan stay untouched."""
+    from .workflow import _editable_job
+
     job = job.resolve()
     _editable_job(job)
     output = _new_output(job, output)
@@ -161,6 +207,8 @@ def pack_section(
 
 def restore_section(job: Path, packet: str, translated: str, output: Path) -> dict[str, Any]:
     """Restore exact source metadata into a NEW candidate, never into root draft."""
+    from .workflow import _editable_job
+
     job = job.resolve()
     _editable_job(job)
     output = _new_output(job, output)
@@ -181,15 +229,7 @@ def restore_section(job: Path, packet: str, translated: str, output: Path) -> di
     path = evidence_path(job, translated)
     translated_bytes = path.read_bytes()
     text = translated_bytes.decode("utf-8")
-    required = Counter(row["marker"] for row in expected["protected"])
-    actual = Counter(MARKER_RE.findall(text))
-    if actual != required:
-        raise GuardError("Missing, duplicated or unknown citation markers; reconcile section.")
-    residue = MARKER_RE.sub("", text)
-    if MARKER_PREFIX in residue:
-        raise GuardError("Malformed reserved citation marker.")
-    for row in expected["protected"]:
-        text = text.replace(row["marker"], row["raw"])
+    text = restore_markers(text, expected["protected"])
     report = {
         "schema": 1,
         "status": "candidate_only",
@@ -199,7 +239,7 @@ def restore_section(job: Path, packet: str, translated: str, output: Path) -> di
         "translated": path.relative_to(job).as_posix(),
         "translated_sha256": digest(translated_bytes),
         "restored_sha256": digest(text.encode("utf-8")),
-        "restored_citations": len(required),
+        "restored_citations": len(expected["protected"]),
         "editorial_review": "pending",
         "limits": "Only bibliography bytes restored. Claim alignment, notes, reference graph, "
         "local template support and whole-article review still required.",
@@ -227,6 +267,8 @@ def plan_sources(
     Equal headings suggest places to compare, not equivalence of claims. No source
     section is selected, deleted, classified as controversial or translated here.
     """
+    from .workflow import _editable_job, _ranges, heading_ranges
+
     job = job.resolve()
     _editable_job(job)
     output = _new_output(job, output)

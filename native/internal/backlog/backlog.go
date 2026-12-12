@@ -63,7 +63,7 @@ const (
 
 // PreferredLanguages is the requested source preference order. It is used to
 // break ties between equally large source articles; character count wins.
-var PreferredLanguages = []string{"en", "fr", "es", "pt", "zh", "ko", "ja", "ar"}
+var PreferredLanguages = []string{"en", "fr", "es", "pt", "de"}
 
 // LanguageNames maps wiki language codes to names used in the agent prompt.
 var LanguageNames = map[string]string{
@@ -71,10 +71,7 @@ var LanguageNames = map[string]string{
 	"fr": "French",
 	"es": "Spanish",
 	"pt": "Portuguese",
-	"zh": "Chinese",
-	"ko": "Korean",
-	"ja": "Japanese",
-	"ar": "Arabic",
+	"de": "German",
 }
 
 var (

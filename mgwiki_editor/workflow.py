@@ -13,6 +13,7 @@ from .artifacts import evidence_path, read_text, write_new
 from .core import GuardError, digest, json_bytes, read_json
 from .links import adapt_links, load_link_map
 from .memos import vocabulary_records
+from .packets import MARKER_PREFIX, protect_citations, restore_markers
 from .readers import lossless_reader
 from .wikitext import (
     convert_citations,
@@ -60,7 +61,13 @@ def heading_ranges(source: str, level: int = 2) -> list[dict[str, Any]]:
     return ranges
 
 
-def group_ranges(source: str, ranges: list[dict[str, Any]], max_bytes: int) -> list[dict[str, Any]]:
+AUTO_GROUP_BYTES = 16_000
+AUTO_GROUP_HEADINGS = 4
+
+
+def group_ranges(
+    source: str, ranges: list[dict[str, Any]], max_bytes: int, *, automatic: bool = False
+) -> list[dict[str, Any]]:
     """Merge adjacent short sections into one worker assignment; keep every source byte.
 
     Fewer, coherent assignments reduce repeated fixed policy context per article.
@@ -76,6 +83,11 @@ def group_ranges(source: str, ranges: list[dict[str, Any]], max_bytes: int) -> l
     groups: list[dict[str, Any]] = []
     for row, size in zip(ranges, sizes, strict=True):
         previous = groups[-1] if groups else None
+        # Keep the lead (or first headed section) independent. Never automatically
+        # turn a multi-section article into a single worker assignment.
+        if automatic and previous is not None:
+            if len(groups) == 1 or len(previous["merged_ids"]) >= AUTO_GROUP_HEADINGS:
+                previous = None
         if previous is not None and previous["group_bytes"] + size <= max_bytes:
             previous["end"] = row["end"]
             previous["group_bytes"] += size
@@ -121,7 +133,8 @@ def plan_sections(
     *,
     ranges: Path | None = None,
     level: int = 2,
-    group_max_bytes: int = 0,
+    group_max_bytes: int | None = 0,
+    mask_citations: bool = False,
 ) -> dict[str, Any]:
     """Create exclusive worker inputs and portable plan; leave all existing artifacts alone."""
     job = job.resolve()
@@ -133,10 +146,15 @@ def plan_sections(
         raise GuardError("Section parent must not be a symlink.")
     rows = _ranges(source, read_json(ranges) if ranges else heading_ranges(source, level))
     headings = len(rows)
-    rows = group_ranges(source, rows, group_max_bytes)
+    # Only the local CLI opts in via None. Explicit ranges are editorial boundaries.
+    automatic = group_max_bytes is None and ranges is None
+    if group_max_bytes is None:
+        group_max_bytes = AUTO_GROUP_BYTES if automatic else 0
+    rows = group_ranges(source, rows, group_max_bytes, automatic=automatic)
     lines = source.splitlines(keepends=True)
     plan = []
     outputs = {}
+    protected_count = 0
     for row in rows:
         directory = f"sections/{row['id']}"
         if (job / directory).exists() or (job / directory).is_symlink():
@@ -144,15 +162,25 @@ def plan_sections(
         fragment = "".join(lines[row["start"] - 1 : row["end"]]).encode("utf-8")
         outputs[job / directory / "source.wiki"] = fragment
         reader_name = directory + "/source-reader.jsonl"
-        reader = lossless_reader(fragment.decode("utf-8"))
+        reader = lossless_reader(fragment.decode("utf-8"), pack_lines=True)
         outputs[job / reader_name] = reader
+        if mask_citations:
+            worker, protected = protect_citations(fragment.decode(), automatic=True)
+            if protected:
+                worker_path = directory + "/worker-reader.jsonl"
+                view = lossless_reader(worker, pack_lines=True)
+                outputs[job / worker_path] = view
+                row["citation_reader"] = {
+                    "path": worker_path, "sha256": digest(view), "count": len(protected),
+                }
+                protected_count += len(protected)
         plan.append(
             {
                 **row,
                 "directory": directory,
                 "source_sha256": digest(fragment),
                 "status": "pending",
-                "reader": {"path": reader_name, "sha256": digest(reader)},
+                "reader": {"path": reader_name, "sha256": digest(reader), "pack_lines": True},
             }
         )
     pinned = {"source.wiki": digest(source.encode("utf-8"))}
@@ -160,13 +188,17 @@ def plan_sections(
         if (job / name).is_file():
             pinned[name] = digest((job / name).read_bytes())
     outputs[job / "section-plan.json"] = json_bytes(plan)
-    outputs[job / "section-inputs.json"] = json_bytes({"schema": 1, "artifacts": pinned})
+    inputs = {"schema": 1, "artifacts": pinned}
+    if mask_citations:
+        inputs["mask_citations"] = True
+    outputs[job / "section-inputs.json"] = json_bytes(inputs)
     outputs[job / "source-inventory.json"] = json_bytes(inventory(source))
     write_new(outputs)
     return {
         "job": str(job),
         "sections": len(plan),
         "source_sections": headings,
+        "protected_citations": protected_count,
         "group_max_bytes": group_max_bytes,
         "status": "planned",
         "editorial_review": "pending",
@@ -174,11 +206,14 @@ def plan_sections(
     }
 
 
-def _load_plan(job: Path) -> list[dict[str, Any]]:
+def _load_plan(
+    job: Path, *, packets: dict[str, tuple[str, list[dict[str, str]]]] | None = None
+) -> list[dict[str, Any]]:
     inputs = read_json(job / "section-inputs.json")
     if (
         not isinstance(inputs, dict)
         or inputs.get("schema") != 1
+        or type(inputs.get("mask_citations", False)) is not bool
         or not isinstance(inputs.get("artifacts"), dict)
         or "source.wiki" not in inputs["artifacts"]
     ):
@@ -204,8 +239,28 @@ def _load_plan(job: Path) -> list[dict[str, Any]]:
             ):
                 raise GuardError(f"Invalid section reader: {row['id']}")
             view = evidence_path(job, reader["path"]).read_bytes()
-            if view != lossless_reader(raw.decode("utf-8")) or digest(view) != reader.get("sha256"):
+            packed = reader.get("pack_lines", False)
+            if type(packed) is not bool:
+                raise GuardError(f"Invalid section reader: {row['id']}")
+            expected_view = lossless_reader(raw.decode("utf-8"), pack_lines=packed)
+            if view != expected_view or digest(view) != reader.get("sha256"):
                 raise GuardError(f"Section reader changed: {row['id']}")
+        if not inputs.get("mask_citations"):
+            if "citation_reader" in row:
+                raise GuardError("Unexpected citation reader.")
+        else:
+            worker, protected = protect_citations(raw.decode(), automatic=True)
+            if protected:
+                path = row["directory"] + "/worker-reader.jsonl"
+                view = lossless_reader(worker, pack_lines=True)
+                if row.get("citation_reader") != {
+                    "path": path, "sha256": digest(view), "count": len(protected),
+                } or evidence_path(job, path).read_bytes() != view:
+                    raise GuardError(f"Citation reader changed: {row['id']}")
+                if packets is not None:
+                    packets[row["id"]] = (worker, protected)
+            elif "citation_reader" in row:
+                raise GuardError("Unexpected citation reader.")
         if row.get("status") in {"blocked", "failed"}:
             raise GuardError(f"Section incomplete: {row['id']}")
     return plan
@@ -249,9 +304,11 @@ def assemble_sections(
     if not output.is_relative_to(job) or output == job:
         raise GuardError("Assembly output must be a new directory inside the job.")
     _editable_job(job)
-    plan = _load_plan(job)
+    packets = {}
+    plan = _load_plan(job, packets=packets)
     pieces, notes, vocabulary, conversions, hatnotes = [], [], [], [], []
     category_conversions = []
+    restorations = []
     artifacts = {
         "section-plan.json": digest((job / "section-plan.json").read_bytes()),
         "section-inputs.json": digest((job / "section-inputs.json").read_bytes()),
@@ -269,6 +326,17 @@ def assemble_sections(
         handoff = read_text(directory / "notes.wiki")
         if not fragment.strip() or not handoff.strip():
             raise GuardError(f"Empty section or handoff: {row['id']}")
+        if "citation_reader" in row:
+            reader = row["citation_reader"]
+            artifacts[reader["path"]] = reader["sha256"]
+            worker, records = packets[row["id"]]
+            fragment = restore_markers(fragment, records, worker=worker)
+            restorations.append({
+                "section_id": row["id"], "restored_sha256": digest(fragment.encode()),
+                "citations": [{"marker": r["marker"], "sha256": r["sha256"]} for r in records],
+            })
+        elif MARKER_PREFIX in fragment:
+            raise GuardError(f"Unexpected citation marker: {row['id']}")
         # Map before citation conversion: original citation metadata stays protected.
         if mapping is not None:
             fragment, decisions = adapt_links(fragment, mapping)
@@ -323,6 +391,7 @@ def assemble_sections(
                 "inputs": artifacts,
                 "evidence_path_base": "job",
                 "native_citations": native_citations,
+                "citation_restorations": restorations,
                 "link_map": link_map,
             }
         ),
@@ -332,6 +401,7 @@ def assemble_sections(
         "output": str(output),
         "sections": len(plan),
         "vocabulary_entries": len(vocabulary),
+        "restored_citations": sum(len(r["citations"]) for r in restorations),
         "status": "candidate_only",
         "editorial_review": "pending",
     }

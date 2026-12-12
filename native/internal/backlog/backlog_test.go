@@ -17,7 +17,7 @@ const sampleWiki = `==Popular Articles==
 |-
 |2||45,650||style="text-align:left"|[[d:Q2|Beta]]||1||2||3||4||[[en:Beta|en:500,000]] -- [[fr:Bêta|fr:500,000]]
 |-
-|3||42,383||style="text-align:left"|[[d:Q3|Gamma]]||1||2||3||4||[[de:Gamma|de:600,000]] -- [[ru:Гамма|ru:500,000]]
+|3||42,383||style="text-align:left"|[[d:Q3|Gamma]]||1||2||3||4||[[ko:Gamma|ko:600,000]] -- [[ja:Gamma|ja:600,000]] -- [[ru:Гамма|ru:500,000]]
 |-
 |4||39,546||style="text-align:left"|[[d:Q4|Delta]]||1||2||3||4||[[zh-yue:Delta|zh-yue:900,000]] -- [[zh:德尔塔|zh:100,000]] -- [[en:Delta|en:200,000]]
 |-
@@ -33,13 +33,13 @@ func TestParseWikiSelectsPreferredLargestSource(t *testing.T) {
 		t.Fatalf("got %d entries, want 4", len(entries))
 	}
 	alpha := entries[0]
-	if alpha.PreferredLang != "zh" || alpha.SourceChars != 300000 {
-		t.Fatalf("Alpha source = %q/%d, want zh/300000 (tie broken by preference order)", alpha.PreferredLang, alpha.SourceChars)
+	if alpha.PreferredLang != "de" || alpha.SourceChars != 999999 {
+		t.Fatalf("Alpha source = %q/%d, want de/999999 (character count wins)", alpha.PreferredLang, alpha.SourceChars)
 	}
-	if alpha.SourceTitle != "阿尔法" {
+	if alpha.SourceTitle != "Alpha" {
 		t.Fatalf("Alpha source title = %q", alpha.SourceTitle)
 	}
-	if !strings.Contains(alpha.SourceURL, "zh.wikipedia.org/wiki/") {
+	if !strings.Contains(alpha.SourceURL, "de.wikipedia.org/wiki/") {
 		t.Fatalf("unexpected source URL %q", alpha.SourceURL)
 	}
 	beta := entries[1]
@@ -51,7 +51,37 @@ func TestParseWikiSelectsPreferredLargestSource(t *testing.T) {
 	}
 	delta := entries[3]
 	if delta.PreferredLang != "en" || delta.SourceChars != 200000 {
-		t.Fatalf("Delta source = %q/%d, want en/200000 (zh-yue is not standard zh)", delta.PreferredLang, delta.SourceChars)
+		t.Fatalf("Delta source = %q/%d, want en/200000", delta.PreferredLang, delta.SourceChars)
+	}
+}
+
+func TestSourceLanguageOrderAndNames(t *testing.T) {
+	want := []string{"en", "fr", "es", "pt", "de"}
+	if strings.Join(PreferredLanguages, ",") != strings.Join(want, ",") {
+		t.Fatalf("source languages = %v, want %v", PreferredLanguages, want)
+	}
+	if len(LanguageNames) != len(want) || LanguageNames["de"] != "German" {
+		t.Fatalf("language names = %v", LanguageNames)
+	}
+	for i, lang := range want {
+		if LanguageNames[lang] == "" {
+			t.Fatalf("missing language name for %s", lang)
+		}
+		entry := Entry{}
+		for j := len(want) - 1; j >= i; j-- {
+			entry.Largest += "[[" + want[j] + ":Alpha|" + want[j] + ":100]] "
+		}
+		selectSource(&entry)
+		if entry.PreferredLang != lang {
+			t.Fatalf("equal-size sources %q: got %s, want %s", entry.Largest, entry.PreferredLang, lang)
+		}
+	}
+	for _, lang := range []string{"zh", "ko", "ja", "ar"} {
+		entry := Entry{Largest: "[[" + lang + ":Alpha|" + lang + ":999,999]]"}
+		selectSource(&entry)
+		if entry.Status != StatusUnsupported || entry.PreferredLang != "" {
+			t.Fatalf("removed source language selected: %#v", entry)
+		}
 	}
 }
 

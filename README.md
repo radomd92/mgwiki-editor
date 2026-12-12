@@ -40,6 +40,9 @@ Wikidata write path. Installing or testing the harness never edits Wikipedia.
 
 ## How it works
 
+For read-only Malagasy sample-score recalculation, see
+[`docs/sample-score.md`](docs/sample-score.md).
+
 ```text
 request
   └─ mgwiki-editor (coordinator)

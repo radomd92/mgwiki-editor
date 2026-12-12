@@ -1,0 +1,6704 @@
+{
+  "schema": 1,
+  "weight": 1.0,
+  "source": "https://meta.wikimedia.org/w/index.php?title=List_of_articles_every_Wikipedia_should_have&oldid=31182226",
+  "method_source": "https://meta.wikimedia.org/w/index.php?title=List_of_Wikipedias_by_sample_of_articles/Source_code&oldid=31128391",
+  "resolver_verified_on": "2026-12-12",
+  "reference": {
+    "date": "2026-12-05",
+    "source": "https://meta.wikimedia.org/w/index.php?title=List_of_Wikipedias_by_sample_of_articles&oldid=31368253",
+    "mg_score": 19.81111111111111,
+    "other_scores": [
+      100.0,
+      100.0,
+      99.9,
+      99.9,
+      99.86,
+      99.63,
+      99.38,
+      98.94,
+      98.83,
+      98.32,
+      87.19,
+      86.69,
+      84.71,
+      84.36,
+      83.69,
+      78.88,
+      77.01,
+      76.91,
+      70.58,
+      67.73,
+      65.49,
+      62.77,
+      61.93,
+      61.46,
+      60.71,
+      59.21,
+      59.17,
+      58.4,
+      58.14,
+      57.97,
+      56.82,
+      56.72,
+      56.68,
+      56.33,
+      55.88,
+      54.91,
+      54.87,
+      53.89,
+      53.17,
+      51.86,
+      49.2,
+      47.56,
+      45.3,
+      45.24,
+      44.82,
+      43.14,
+      42.74,
+      42.66,
+      39.26,
+      38.57,
+      38.14,
+      37.63,
+      35.61,
+      35.09,
+      34.5,
+      34.38,
+      34.3,
+      32.7,
+      31.79,
+      31.64,
+      30.96,
+      29.79,
+      29.57,
+      29.47,
+      29.19,
+      28.92,
+      28.41,
+      28.23,
+      25.71,
+      24.38,
+      23.69,
+      23.53,
+      23.31,
+      22.43,
+      22.32,
+      22.29,
+      21.91,
+      21.51,
+      20.83,
+      20.72,
+      20.39,
+      19.98,
+      19.93,
+      19.68,
+      19.29,
+      18.93,
+      18.32,
+      17.54,
+      17.37,
+      16.81,
+      16.51,
+      16.47,
+      16.29,
+      16.07,
+      15.9,
+      15.38,
+      14.81,
+      14.62,
+      14.47,
+      14.41,
+      14.4,
+      14.39,
+      13.93,
+      13.9,
+      13.37,
+      13.31,
+      13.28,
+      12.91,
+      12.84,
+      12.76,
+      12.43,
+      12.3,
+      12.27,
+      12.2,
+      11.8,
+      11.8,
+      11.72,
+      11.33,
+      11.2,
+      11.12,
+      11.05,
+      10.96,
+      10.74,
+      10.59,
+      10.54,
+      10.47,
+      10.46,
+      10.39,
+      10.1,
+      10.03,
+      10.03,
+      10.01,
+      9.87,
+      9.63,
+      9.6,
+      9.54,
+      9.16,
+      9.1,
+      9.0,
+      9.0,
+      8.9,
+      8.9,
+      8.56,
+      8.52,
+      8.51,
+      8.41,
+      7.94,
+      7.89,
+      7.75,
+      7.75,
+      7.6,
+      7.53,
+      7.38,
+      7.38,
+      7.36,
+      7.33,
+      7.32,
+      7.21,
+      7.2,
+      7.09,
+      6.98,
+      6.98,
+      6.91,
+      6.9,
+      6.86,
+      6.78,
+      6.76,
+      6.74,
+      6.7,
+      6.6,
+      6.59,
+      6.57,
+      6.49,
+      6.41,
+      6.09,
+      6.04,
+      6.03,
+      5.85,
+      5.8,
+      5.8,
+      5.79,
+      5.72,
+      5.72,
+      5.67,
+      5.66,
+      5.6,
+      5.59,
+      5.58,
+      5.57,
+      5.54,
+      5.48,
+      5.43,
+      5.34,
+      5.33,
+      5.17,
+      5.13,
+      5.1,
+      4.89,
+      4.84,
+      4.7,
+      4.66,
+      4.64,
+      4.62,
+      4.34,
+      4.34,
+      4.33,
+      4.32,
+      4.3,
+      4.28,
+      4.26,
+      4.26,
+      4.22,
+      4.2,
+      4.18,
+      4.14,
+      4.13,
+      4.13,
+      4.12,
+      4.12,
+      4.08,
+      3.98,
+      3.93,
+      3.92,
+      3.74,
+      3.68,
+      3.64,
+      3.59,
+      3.5,
+      3.5,
+      3.48,
+      3.48,
+      3.48,
+      3.38,
+      3.38,
+      3.37,
+      3.36,
+      3.3,
+      3.28,
+      3.2,
+      3.18,
+      3.17,
+      3.16,
+      3.11,
+      3.08,
+      3.07,
+      3.0,
+      2.97,
+      2.96,
+      2.94,
+      2.9,
+      2.86,
+      2.86,
+      2.86,
+      2.8,
+      2.78,
+      2.76,
+      2.72,
+      2.69,
+      2.67,
+      2.64,
+      2.64,
+      2.56,
+      2.53,
+      2.46,
+      2.44,
+      2.43,
+      2.42,
+      2.41,
+      2.39,
+      2.37,
+      2.33,
+      2.3,
+      2.22,
+      2.22,
+      2.12,
+      2.11,
+      2.11,
+      2.1,
+      2.1,
+      2.1,
+      2.09,
+      2.06,
+      2.04,
+      2.02,
+      2.01,
+      1.96,
+      1.88,
+      1.82,
+      1.79,
+      1.7,
+      1.69,
+      1.67,
+      1.66,
+      1.66,
+      1.64,
+      1.62,
+      1.6,
+      1.58,
+      1.49,
+      1.48,
+      1.46,
+      1.44,
+      1.38,
+      1.38,
+      1.36,
+      1.33,
+      1.31,
+      1.3,
+      1.28,
+      1.27,
+      1.26,
+      1.24,
+      1.19,
+      1.17,
+      1.16,
+      1.13,
+      1.13,
+      1.11,
+      1.08,
+      1.03,
+      0.99,
+      0.97,
+      0.94,
+      0.87,
+      0.87,
+      0.78,
+      0.73,
+      0.72,
+      0.7,
+      0.7,
+      0.7,
+      0.66,
+      0.63,
+      0.58,
+      0.54,
+      0.53,
+      0.52,
+      0.49,
+      0.48,
+      0.47,
+      0.46,
+      0.4,
+      0.39,
+      0.29,
+      0.28,
+      0.09,
+      0.08
+    ]
+  },
+  "interwiki_languages": [
+    "ab",
+    "ace",
+    "ady",
+    "af",
+    "als",
+    "alt",
+    "am",
+    "ami",
+    "an",
+    "ang",
+    "ann",
+    "anp",
+    "ar",
+    "arc",
+    "ary",
+    "arz",
+    "as",
+    "ast",
+    "atj",
+    "av",
+    "avk",
+    "awa",
+    "ay",
+    "az",
+    "azb",
+    "ba",
+    "ban",
+    "bar",
+    "bat-smg",
+    "bbc",
+    "bcl",
+    "bdr",
+    "be",
+    "be-x-old",
+    "bew",
+    "bg",
+    "bh",
+    "bi",
+    "bjn",
+    "blk",
+    "bm",
+    "bn",
+    "bo",
+    "bpy",
+    "br",
+    "bs",
+    "btm",
+    "bug",
+    "bxr",
+    "ca",
+    "cbk-zam",
+    "cdo",
+    "ce",
+    "ceb",
+    "ch",
+    "chr",
+    "chy",
+    "ckb",
+    "co",
+    "cr",
+    "crh",
+    "cs",
+    "csb",
+    "cu",
+    "cv",
+    "cy",
+    "da",
+    "dag",
+    "de",
+    "dga",
+    "din",
+    "diq",
+    "dsb",
+    "dtp",
+    "dty",
+    "dv",
+    "dz",
+    "ee",
+    "el",
+    "eml",
+    "en",
+    "eo",
+    "es",
+    "et",
+    "eu",
+    "ext",
+    "fa",
+    "fat",
+    "ff",
+    "fi",
+    "fiu-vro",
+    "fj",
+    "fo",
+    "fon",
+    "fr",
+    "frp",
+    "frr",
+    "fur",
+    "fy",
+    "ga",
+    "gag",
+    "gan",
+    "gcr",
+    "gd",
+    "gl",
+    "glk",
+    "gn",
+    "gom",
+    "gor",
+    "got",
+    "gpe",
+    "gu",
+    "guc",
+    "gur",
+    "guw",
+    "gv",
+    "ha",
+    "hak",
+    "haw",
+    "he",
+    "hi",
+    "hif",
+    "hr",
+    "hsb",
+    "ht",
+    "hu",
+    "hy",
+    "hyw",
+    "ia",
+    "iba",
+    "id",
+    "ie",
+    "ig",
+    "igl",
+    "ik",
+    "ilo",
+    "inh",
+    "io",
+    "is",
+    "it",
+    "iu",
+    "ja",
+    "jam",
+    "jbo",
+    "jv",
+    "ka",
+    "kaa",
+    "kab",
+    "kbd",
+    "kbp",
+    "kcg",
+    "kg",
+    "kge",
+    "ki",
+    "kk",
+    "kl",
+    "km",
+    "kn",
+    "ko",
+    "koi",
+    "krc",
+    "ks",
+    "ksh",
+    "ku",
+    "kus",
+    "kv",
+    "kw",
+    "ky",
+    "la",
+    "lad",
+    "lb",
+    "lbe",
+    "lez",
+    "lfn",
+    "lg",
+    "li",
+    "lij",
+    "lld",
+    "lmo",
+    "ln",
+    "lo",
+    "lt",
+    "ltg",
+    "lv",
+    "mad",
+    "mai",
+    "map-bms",
+    "mdf",
+    "mg",
+    "mhr",
+    "mi",
+    "min",
+    "mk",
+    "ml",
+    "mn",
+    "mni",
+    "mnw",
+    "mos",
+    "mr",
+    "mrj",
+    "ms",
+    "mt",
+    "mwl",
+    "my",
+    "myv",
+    "mzn",
+    "nah",
+    "nap",
+    "nds",
+    "nds-nl",
+    "ne",
+    "new",
+    "nia",
+    "nl",
+    "nn",
+    "no",
+    "nov",
+    "nqo",
+    "nr",
+    "nrm",
+    "nso",
+    "nv",
+    "ny",
+    "oc",
+    "olo",
+    "om",
+    "or",
+    "os",
+    "pa",
+    "pag",
+    "pam",
+    "pap",
+    "pcd",
+    "pcm",
+    "pdc",
+    "pfl",
+    "pi",
+    "pih",
+    "pl",
+    "pms",
+    "pnb",
+    "pnt",
+    "ps",
+    "pt",
+    "pwn",
+    "qu",
+    "rm",
+    "rmy",
+    "rn",
+    "ro",
+    "roa-rup",
+    "roa-tara",
+    "rsk",
+    "ru",
+    "rue",
+    "rw",
+    "sa",
+    "sah",
+    "sat",
+    "sc",
+    "scn",
+    "sco",
+    "sd",
+    "se",
+    "sg",
+    "sh",
+    "shi",
+    "shn",
+    "si",
+    "simple",
+    "sk",
+    "skr",
+    "sl",
+    "sm",
+    "smn",
+    "sn",
+    "so",
+    "sq",
+    "sr",
+    "srn",
+    "ss",
+    "st",
+    "stq",
+    "su",
+    "sv",
+    "sw",
+    "szl",
+    "szy",
+    "ta",
+    "tay",
+    "tcy",
+    "tdd",
+    "te",
+    "tet",
+    "tg",
+    "th",
+    "ti",
+    "tk",
+    "tl",
+    "tly",
+    "tn",
+    "to",
+    "tpi",
+    "tr",
+    "trv",
+    "ts",
+    "tt",
+    "tum",
+    "tw",
+    "ty",
+    "tyv",
+    "udm",
+    "ug",
+    "uk",
+    "ur",
+    "uz",
+    "ve",
+    "vec",
+    "vep",
+    "vi",
+    "vls",
+    "vo",
+    "wa",
+    "war",
+    "wo",
+    "wuu",
+    "xal",
+    "xh",
+    "xmf",
+    "yi",
+    "yo",
+    "za",
+    "zea",
+    "zgh",
+    "zh",
+    "zh-classical",
+    "zh-min-nan",
+    "zh-yue",
+    "zu"
+  ],
+  "items": [
+    {
+      "item": "Q868",
+      "label": "Aristotle",
+      "language": "en",
+      "title": "Aristotle"
+    },
+    {
+      "item": "Q7197",
+      "label": "Beauvoir, Simone de",
+      "language": "en",
+      "title": "Simone de Beauvoir"
+    },
+    {
+      "item": "Q9045",
+      "label": "Chanakya",
+      "language": "en",
+      "title": "Chanakya"
+    },
+    {
+      "item": "Q4604",
+      "label": "Confucius",
+      "language": "en",
+      "title": "Confucius"
+    },
+    {
+      "item": "Q9191",
+      "label": "Descartes, René",
+      "language": "en",
+      "title": "René Descartes"
+    },
+    {
+      "item": "Q9215",
+      "label": "Freud, Sigmund",
+      "language": "en",
+      "title": "Sigmund Freud"
+    },
+    {
+      "item": "Q9235",
+      "label": "Hegel, Georg Wilhelm Friedrich",
+      "language": "en",
+      "title": "Georg Wilhelm Friedrich Hegel"
+    },
+    {
+      "item": "Q48301",
+      "label": "Heidegger, Martin",
+      "language": "en",
+      "title": "Martin Heidegger"
+    },
+    {
+      "item": "Q9294",
+      "label": "Ibn Khaldun",
+      "language": "en",
+      "title": "Ibn Khaldun"
+    },
+    {
+      "item": "Q9312",
+      "label": "Kant, Immanuel",
+      "language": "en",
+      "title": "Immanuel Kant"
+    },
+    {
+      "item": "Q9317",
+      "label": "Keynes, John Maynard",
+      "language": "en",
+      "title": "John Maynard Keynes"
+    },
+    {
+      "item": "Q9333",
+      "label": "Laozi",
+      "language": "en",
+      "title": "Laozi"
+    },
+    {
+      "item": "Q9353",
+      "label": "Locke, John",
+      "language": "en",
+      "title": "John Locke"
+    },
+    {
+      "item": "Q1399",
+      "label": "Machiavelli, Niccolò",
+      "language": "en",
+      "title": "Niccolò Machiavelli"
+    },
+    {
+      "item": "Q9061",
+      "label": "Marx, Karl",
+      "language": "en",
+      "title": "Karl Marx"
+    },
+    {
+      "item": "Q9358",
+      "label": "Nietzsche, Friedrich",
+      "language": "en",
+      "title": "Friedrich Nietzsche"
+    },
+    {
+      "item": "Q859",
+      "label": "Plato",
+      "language": "en",
+      "title": "Plato"
+    },
+    {
+      "item": "Q6527",
+      "label": "Rousseau, Jean-Jacques",
+      "language": "en",
+      "title": "Jean-Jacques Rousseau"
+    },
+    {
+      "item": "Q9364",
+      "label": "Sartre, Jean-Paul",
+      "language": "en",
+      "title": "Jean-Paul Sartre"
+    },
+    {
+      "item": "Q9372",
+      "label": "Sima Qian",
+      "language": "en",
+      "title": "Sima Qian"
+    },
+    {
+      "item": "Q9381",
+      "label": "Smith, Adam",
+      "language": "en",
+      "title": "Adam Smith"
+    },
+    {
+      "item": "Q913",
+      "label": "Socrates",
+      "language": "en",
+      "title": "Socrates"
+    },
+    {
+      "item": "Q9068",
+      "label": "Voltaire",
+      "language": "en",
+      "title": "Voltaire"
+    },
+    {
+      "item": "Q9387",
+      "label": "Weber, Max",
+      "language": "en",
+      "title": "Max Weber"
+    },
+    {
+      "item": "Q9391",
+      "label": "Wittgenstein, Ludwig",
+      "language": "en",
+      "title": "Ludwig Wittgenstein"
+    },
+    {
+      "item": "Q9397",
+      "label": "Zhu Xi",
+      "language": "en",
+      "title": "Zhu Xi"
+    },
+    {
+      "item": "Q9181",
+      "label": "Abraham",
+      "language": "en",
+      "title": "Abraham"
+    },
+    {
+      "item": "Q9438",
+      "label": "Aquinas, Thomas",
+      "language": "en",
+      "title": "Thomas Aquinas"
+    },
+    {
+      "item": "Q8018",
+      "label": "Augustine of Hippo",
+      "language": "en",
+      "title": "Augustine of Hippo"
+    },
+    {
+      "item": "Q9441",
+      "label": "The Buddha",
+      "language": "en",
+      "title": "The Buddha"
+    },
+    {
+      "item": "Q9546",
+      "label": "Al-Ghazali",
+      "language": "en",
+      "title": "Al-Ghazali"
+    },
+    {
+      "item": "Q302",
+      "label": "Jesus",
+      "language": "en",
+      "title": "Jesus"
+    },
+    {
+      "item": "Q9554",
+      "label": "Luther, Martin",
+      "language": "en",
+      "title": "Martin Luther"
+    },
+    {
+      "item": "Q9077",
+      "label": "Moses",
+      "language": "en",
+      "title": "Moses"
+    },
+    {
+      "item": "Q9458",
+      "label": "Muhammad",
+      "language": "en",
+      "title": "Muhammad"
+    },
+    {
+      "item": "Q171195",
+      "label": "Nagarjuna",
+      "language": "en",
+      "title": "Nagarjuna"
+    },
+    {
+      "item": "Q8597",
+      "label": "Akbar",
+      "language": "en",
+      "title": "Akbar"
+    },
+    {
+      "item": "Q8409",
+      "label": "Alexander the Great",
+      "language": "en",
+      "title": "Alexander the Great"
+    },
+    {
+      "item": "Q8589",
+      "label": "Ashoka",
+      "language": "en",
+      "title": "Ashoka"
+    },
+    {
+      "item": "Q5152",
+      "label": "Atatürk, Mustafa Kemal",
+      "language": "en",
+      "title": "Mustafa Kemal Atatürk"
+    },
+    {
+      "item": "Q1405",
+      "label": "Augustus",
+      "language": "en",
+      "title": "Augustus"
+    },
+    {
+      "item": "Q8442",
+      "label": "von Bismarck, Otto",
+      "language": "en",
+      "title": "Otto von Bismarck"
+    },
+    {
+      "item": "Q8605",
+      "label": "Bolívar, Simón",
+      "language": "en",
+      "title": "Simón Bolívar"
+    },
+    {
+      "item": "Q1048",
+      "label": "Caesar, Julius",
+      "language": "en",
+      "title": "Julius Caesar"
+    },
+    {
+      "item": "Q3044",
+      "label": "Charlemagne",
+      "language": "en",
+      "title": "Charlemagne"
+    },
+    {
+      "item": "Q8016",
+      "label": "Churchill, Winston",
+      "language": "en",
+      "title": "Winston Churchill"
+    },
+    {
+      "item": "Q8413",
+      "label": "Constantine the Great",
+      "language": "en",
+      "title": "Constantine the Great"
+    },
+    {
+      "item": "Q8423",
+      "label": "Cyrus the Great",
+      "language": "en",
+      "title": "Cyrus the Great"
+    },
+    {
+      "item": "Q2042",
+      "label": "de Gaulle, Charles",
+      "language": "en",
+      "title": "Charles de Gaulle"
+    },
+    {
+      "item": "Q7207",
+      "label": "Elizabeth I",
+      "language": "en",
+      "title": "Elizabeth I"
+    },
+    {
+      "item": "Q1001",
+      "label": "Gandhi, Mohandas Karamchand",
+      "language": "en",
+      "title": "Mahatma Gandhi"
+    },
+    {
+      "item": "Q720",
+      "label": "Genghis Khan",
+      "language": "en",
+      "title": "Genghis Khan"
+    },
+    {
+      "item": "Q5809",
+      "label": "Guevara, Che",
+      "language": "en",
+      "title": "Che Guevara"
+    },
+    {
+      "item": "Q352",
+      "label": "Hitler, Adolf",
+      "language": "en",
+      "title": "Adolf Hitler"
+    },
+    {
+      "item": "Q7226",
+      "label": "Joan of Arc",
+      "language": "en",
+      "title": "Joan of Arc"
+    },
+    {
+      "item": "Q8027",
+      "label": "King, Martin Luther, Jr.",
+      "language": "en",
+      "title": "Martin Luther King Jr."
+    },
+    {
+      "item": "Q1394",
+      "label": "Lenin, Vladimir",
+      "language": "en",
+      "title": "Vladimir Lenin"
+    },
+    {
+      "item": "Q91",
+      "label": "Lincoln, Abraham",
+      "language": "en",
+      "title": "Abraham Lincoln"
+    },
+    {
+      "item": "Q7742",
+      "label": "Louis XIV",
+      "language": "en",
+      "title": "Louis XIV"
+    },
+    {
+      "item": "Q7231",
+      "label": "Luxemburg, Rosa",
+      "language": "en",
+      "title": "Rosa Luxemburg"
+    },
+    {
+      "item": "Q517",
+      "label": "Napoleon",
+      "language": "en",
+      "title": "Napoleon"
+    },
+    {
+      "item": "Q8023",
+      "label": "Mandela, Nelson",
+      "language": "en",
+      "title": "Nelson Mandela"
+    },
+    {
+      "item": "Q5816",
+      "label": "Mao Zedong",
+      "language": "en",
+      "title": "Mao Zedong"
+    },
+    {
+      "item": "Q1047",
+      "label": "Nehru, Jawaharlal",
+      "language": "en",
+      "title": "Jawaharlal Nehru"
+    },
+    {
+      "item": "Q8620",
+      "label": "Nkrumah, Kwame",
+      "language": "en",
+      "title": "Kwame Nkrumah"
+    },
+    {
+      "item": "Q8479",
+      "label": "Peter the Great",
+      "language": "en",
+      "title": "Peter the Great"
+    },
+    {
+      "item": "Q7192",
+      "label": "Qin Shi Huang",
+      "language": "en",
+      "title": "Qin Shi Huang"
+    },
+    {
+      "item": "Q8007",
+      "label": "Roosevelt, Franklin D.",
+      "language": "en",
+      "title": "Franklin D. Roosevelt"
+    },
+    {
+      "item": "Q8581",
+      "label": "Saladin",
+      "language": "en",
+      "title": "Saladin"
+    },
+    {
+      "item": "Q855",
+      "label": "Stalin, Joseph",
+      "language": "en",
+      "title": "Joseph Stalin"
+    },
+    {
+      "item": "Q8474",
+      "label": "Suleiman the Magnificent",
+      "language": "en",
+      "title": "Suleiman the Magnificent"
+    },
+    {
+      "item": "Q8573",
+      "label": "Sun Yat-sen",
+      "language": "en",
+      "title": "Sun Yat-sen"
+    },
+    {
+      "item": "Q8462",
+      "label": "Tamerlane",
+      "language": "en",
+      "title": "Timur"
+    },
+    {
+      "item": "Q8467",
+      "label": "Umar",
+      "language": "en",
+      "title": "Umar"
+    },
+    {
+      "item": "Q23",
+      "label": "Washington, George",
+      "language": "en",
+      "title": "George Washington"
+    },
+    {
+      "item": "Q8739",
+      "label": "Archimedes",
+      "language": "en",
+      "title": "Archimedes"
+    },
+    {
+      "item": "Q8011",
+      "label": "Avicenna",
+      "language": "en",
+      "title": "Avicenna"
+    },
+    {
+      "item": "Q80",
+      "label": "Berners-Lee, Tim",
+      "language": "en",
+      "title": "Tim Berners-Lee"
+    },
+    {
+      "item": "Q202943",
+      "label": "Brahmagupta",
+      "language": "en",
+      "title": "Brahmagupta"
+    },
+    {
+      "item": "Q619",
+      "label": "Copernicus, Nicolaus",
+      "language": "en",
+      "title": "Nicolaus Copernicus"
+    },
+    {
+      "item": "Q7186",
+      "label": "Curie, Marie",
+      "language": "en",
+      "title": "Marie Curie"
+    },
+    {
+      "item": "Q1035",
+      "label": "Darwin, Charles",
+      "language": "en",
+      "title": "Charles Darwin"
+    },
+    {
+      "item": "Q8743",
+      "label": "Edison, Thomas",
+      "language": "en",
+      "title": "Thomas Edison"
+    },
+    {
+      "item": "Q937",
+      "label": "Einstein, Albert",
+      "language": "en",
+      "title": "Albert Einstein"
+    },
+    {
+      "item": "Q8747",
+      "label": "Euclid",
+      "language": "en",
+      "title": "Euclid"
+    },
+    {
+      "item": "Q7604",
+      "label": "Euler, Leonhard",
+      "language": "en",
+      "title": "Leonhard Euler"
+    },
+    {
+      "item": "Q8750",
+      "label": "Faraday, Michael",
+      "language": "en",
+      "title": "Michael Faraday"
+    },
+    {
+      "item": "Q8753",
+      "label": "Fermi, Enrico",
+      "language": "en",
+      "title": "Enrico Fermi"
+    },
+    {
+      "item": "Q8768",
+      "label": "Ford, Henry",
+      "language": "en",
+      "title": "Henry Ford"
+    },
+    {
+      "item": "Q8778",
+      "label": "Galen",
+      "language": "en",
+      "title": "Galen"
+    },
+    {
+      "item": "Q307",
+      "label": "Galileo Galilei",
+      "language": "en",
+      "title": "Galileo Galilei"
+    },
+    {
+      "item": "Q6722",
+      "label": "Gauss, Carl Friedrich",
+      "language": "en",
+      "title": "Carl Friedrich Gauss"
+    },
+    {
+      "item": "Q8958",
+      "label": "Gutenberg, Johannes",
+      "language": "en",
+      "title": "Johannes Gutenberg"
+    },
+    {
+      "item": "Q41585",
+      "label": "Hilbert, David",
+      "language": "en",
+      "title": "David Hilbert"
+    },
+    {
+      "item": "Q8962",
+      "label": "Joule, James Prescott",
+      "language": "en",
+      "title": "James Prescott Joule"
+    },
+    {
+      "item": "Q8963",
+      "label": "Kepler, Johannes",
+      "language": "en",
+      "title": "Johannes Kepler"
+    },
+    {
+      "item": "Q9038",
+      "label": "al-Khwarizmi, Muhammad ibn Musa",
+      "language": "en",
+      "title": "Al-Khwarizmi"
+    },
+    {
+      "item": "Q9047",
+      "label": "Leibniz, Gottfried Wilhelm",
+      "language": "en",
+      "title": "Gottfried Wilhelm Leibniz"
+    },
+    {
+      "item": "Q1043",
+      "label": "Linnaeus, Carl",
+      "language": "en",
+      "title": "Carl Linnaeus"
+    },
+    {
+      "item": "Q9095",
+      "label": "Maxwell, James Clerk",
+      "language": "en",
+      "title": "James Clerk Maxwell"
+    },
+    {
+      "item": "Q9106",
+      "label": "Mendeleev, Dmitri",
+      "language": "en",
+      "title": "Dmitri Mendeleev"
+    },
+    {
+      "item": "Q935",
+      "label": "Newton, Sir Isaac",
+      "language": "en",
+      "title": "Isaac Newton"
+    },
+    {
+      "item": "Q529",
+      "label": "Pasteur, Louis",
+      "language": "en",
+      "title": "Louis Pasteur"
+    },
+    {
+      "item": "Q9021",
+      "label": "Planck, Max",
+      "language": "en",
+      "title": "Max Planck"
+    },
+    {
+      "item": "Q9123",
+      "label": "Rutherford, Ernest",
+      "language": "en",
+      "title": "Ernest Rutherford"
+    },
+    {
+      "item": "Q9130",
+      "label": "Schrödinger, Erwin",
+      "language": "en",
+      "title": "Erwin Schrödinger"
+    },
+    {
+      "item": "Q9036",
+      "label": "Tesla, Nikola",
+      "language": "en",
+      "title": "Nikola Tesla"
+    },
+    {
+      "item": "Q7251",
+      "label": "Turing, Alan",
+      "language": "en",
+      "title": "Alan Turing"
+    },
+    {
+      "item": "Q9041",
+      "label": "Watt, James",
+      "language": "en",
+      "title": "James Watt"
+    },
+    {
+      "item": "Q4724",
+      "label": "Le Corbusier",
+      "language": "en",
+      "title": "Le Corbusier"
+    },
+    {
+      "item": "Q5577",
+      "label": "Dalí, Salvador",
+      "language": "en",
+      "title": "Salvador Dalí"
+    },
+    {
+      "item": "Q5580",
+      "label": "Dürer, Albrecht",
+      "language": "en",
+      "title": "Albrecht Dürer"
+    },
+    {
+      "item": "Q5582",
+      "label": "Gogh, Vincent van",
+      "language": "en",
+      "title": "Vincent van Gogh"
+    },
+    {
+      "item": "Q5432",
+      "label": "Goya, Francisco",
+      "language": "en",
+      "title": "Francisco Goya"
+    },
+    {
+      "item": "Q5586",
+      "label": "Hokusai",
+      "language": "en",
+      "title": "Hokusai"
+    },
+    {
+      "item": "Q5588",
+      "label": "Kahlo, Frida",
+      "language": "en",
+      "title": "Frida Kahlo"
+    },
+    {
+      "item": "Q762",
+      "label": "Leonardo da Vinci",
+      "language": "en",
+      "title": "Leonardo da Vinci"
+    },
+    {
+      "item": "Q5589",
+      "label": "Matisse, Henri",
+      "language": "en",
+      "title": "Henri Matisse"
+    },
+    {
+      "item": "Q5592",
+      "label": "Michelangelo",
+      "language": "en",
+      "title": "Michelangelo"
+    },
+    {
+      "item": "Q5593",
+      "label": "Picasso, Pablo",
+      "language": "en",
+      "title": "Pablo Picasso"
+    },
+    {
+      "item": "Q5597",
+      "label": "Raphael",
+      "language": "en",
+      "title": "Raphael"
+    },
+    {
+      "item": "Q5598",
+      "label": "Rembrandt",
+      "language": "en",
+      "title": "Rembrandt"
+    },
+    {
+      "item": "Q5599",
+      "label": "Rubens, Peter Paul",
+      "language": "en",
+      "title": "Peter Paul Rubens"
+    },
+    {
+      "item": "Q5600",
+      "label": "Sinan, Mimar",
+      "language": "en",
+      "title": "Mimar Sinan"
+    },
+    {
+      "item": "Q297",
+      "label": "Velázquez, Diego",
+      "language": "en",
+      "title": "Diego Velázquez"
+    },
+    {
+      "item": "Q5603",
+      "label": "Warhol, Andy",
+      "language": "en",
+      "title": "Andy Warhol"
+    },
+    {
+      "item": "Q5604",
+      "label": "Wright, Frank Lloyd",
+      "language": "en",
+      "title": "Frank Lloyd Wright"
+    },
+    {
+      "item": "Q1779",
+      "label": "Armstrong, Louis",
+      "language": "en",
+      "title": "Louis Armstrong"
+    },
+    {
+      "item": "Q1339",
+      "label": "Bach, Johann Sebastian",
+      "language": "en",
+      "title": "Johann Sebastian Bach"
+    },
+    {
+      "item": "Q1299",
+      "label": "Beatles, The",
+      "language": "en",
+      "title": "The Beatles"
+    },
+    {
+      "item": "Q255",
+      "label": "Beethoven, Ludwig van",
+      "language": "en",
+      "title": "Ludwig van Beethoven"
+    },
+    {
+      "item": "Q7294",
+      "label": "Brahms, Johannes",
+      "language": "en",
+      "title": "Johannes Brahms"
+    },
+    {
+      "item": "Q1268",
+      "label": "Chopin, Frédéric",
+      "language": "en",
+      "title": "Frédéric Chopin"
+    },
+    {
+      "item": "Q7298",
+      "label": "Dvořák, Antonín",
+      "language": "en",
+      "title": "Antonín Dvořák"
+    },
+    {
+      "item": "Q7302",
+      "label": "Handel, George Frideric",
+      "language": "en",
+      "title": "George Frideric Handel"
+    },
+    {
+      "item": "Q7349",
+      "label": "Haydn, Joseph",
+      "language": "en",
+      "title": "Joseph Haydn"
+    },
+    {
+      "item": "Q2831",
+      "label": "Jackson, Michael",
+      "language": "en",
+      "title": "Michael Jackson"
+    },
+    {
+      "item": "Q1110560",
+      "label": "Kulthum, Umm",
+      "language": "en",
+      "title": "Umm Kulthum"
+    },
+    {
+      "item": "Q7304",
+      "label": "Mahler, Gustav",
+      "language": "en",
+      "title": "Gustav Mahler"
+    },
+    {
+      "item": "Q254",
+      "label": "Mozart, Wolfgang Amadeus",
+      "language": "en",
+      "title": "Wolfgang Amadeus Mozart"
+    },
+    {
+      "item": "Q179277",
+      "label": "Palestrina, Giovanni Pierluigi da",
+      "language": "en",
+      "title": "Giovanni Pierluigi da Palestrina"
+    },
+    {
+      "item": "Q7311",
+      "label": "Puccini, Giacomo",
+      "language": "en",
+      "title": "Giacomo Puccini"
+    },
+    {
+      "item": "Q7312",
+      "label": "Schubert, Franz",
+      "language": "en",
+      "title": "Franz Schubert"
+    },
+    {
+      "item": "Q7314",
+      "label": "Stravinsky, Igor",
+      "language": "en",
+      "title": "Igor Stravinsky"
+    },
+    {
+      "item": "Q7315",
+      "label": "Tchaikovsky, Pyotr Ilyich",
+      "language": "en",
+      "title": "Pyotr Ilyich Tchaikovsky"
+    },
+    {
+      "item": "Q7317",
+      "label": "Verdi, Giuseppe",
+      "language": "en",
+      "title": "Giuseppe Verdi"
+    },
+    {
+      "item": "Q1340",
+      "label": "Vivaldi, Antonio",
+      "language": "en",
+      "title": "Antonio Vivaldi"
+    },
+    {
+      "item": "Q1511",
+      "label": "Wagner, Richard",
+      "language": "en",
+      "title": "Richard Wagner"
+    },
+    {
+      "item": "Q7546",
+      "label": "Bergman, Ingmar",
+      "language": "en",
+      "title": "Ingmar Bergman"
+    },
+    {
+      "item": "Q4605",
+      "label": "Bernhardt, Sarah",
+      "language": "en",
+      "title": "Sarah Bernhardt"
+    },
+    {
+      "item": "Q882",
+      "label": "Chaplin, Charlie",
+      "language": "en",
+      "title": "Charlie Chaplin"
+    },
+    {
+      "item": "Q4612",
+      "label": "Dietrich, Marlene",
+      "language": "en",
+      "title": "Marlene Dietrich"
+    },
+    {
+      "item": "Q8704",
+      "label": "Disney, Walt",
+      "language": "en",
+      "title": "Walt Disney"
+    },
+    {
+      "item": "Q8003",
+      "label": "Eisenstein, Sergei",
+      "language": "en",
+      "title": "Sergei Eisenstein"
+    },
+    {
+      "item": "Q7371",
+      "label": "Fellini, Federico",
+      "language": "en",
+      "title": "Federico Fellini"
+    },
+    {
+      "item": "Q7374",
+      "label": "Hitchcock, Alfred",
+      "language": "en",
+      "title": "Alfred Hitchcock"
+    },
+    {
+      "item": "Q2001",
+      "label": "Kubrick, Stanley",
+      "language": "en",
+      "title": "Stanley Kubrick"
+    },
+    {
+      "item": "Q8006",
+      "label": "Kurosawa, Akira",
+      "language": "en",
+      "title": "Akira Kurosawa"
+    },
+    {
+      "item": "Q4616",
+      "label": "Monroe, Marilyn",
+      "language": "en",
+      "title": "Marilyn Monroe"
+    },
+    {
+      "item": "Q8873",
+      "label": "Ray, Satyajit",
+      "language": "en",
+      "title": "Satyajit Ray"
+    },
+    {
+      "item": "Q5670",
+      "label": "Abu Nuwas",
+      "language": "en",
+      "title": "Abu Nuwas"
+    },
+    {
+      "item": "Q5673",
+      "label": "Andersen, Hans Christian",
+      "language": "en",
+      "title": "Hans Christian Andersen"
+    },
+    {
+      "item": "Q36322",
+      "label": "Austen, Jane",
+      "language": "en",
+      "title": "Jane Austen"
+    },
+    {
+      "item": "Q5676",
+      "label": "Bashō",
+      "language": "en",
+      "title": "Matsuo Bashō"
+    },
+    {
+      "item": "Q909",
+      "label": "Borges, Jorge Luis",
+      "language": "en",
+      "title": "Jorge Luis Borges"
+    },
+    {
+      "item": "Q5679",
+      "label": "Byron, George",
+      "language": "en",
+      "title": "Lord Byron"
+    },
+    {
+      "item": "Q5682",
+      "label": "Cervantes, Miguel de",
+      "language": "en",
+      "title": "Miguel de Cervantes"
+    },
+    {
+      "item": "Q5683",
+      "label": "Chaucer, Geoffrey",
+      "language": "en",
+      "title": "Geoffrey Chaucer"
+    },
+    {
+      "item": "Q5685",
+      "label": "Chekhov, Anton",
+      "language": "en",
+      "title": "Anton Chekhov"
+    },
+    {
+      "item": "Q1067",
+      "label": "Dante Alighieri",
+      "language": "en",
+      "title": "Dante Alighieri"
+    },
+    {
+      "item": "Q5686",
+      "label": "Dickens, Charles",
+      "language": "en",
+      "title": "Charles Dickens"
+    },
+    {
+      "item": "Q991",
+      "label": "Dostoyevsky, Fyodor",
+      "language": "en",
+      "title": "Fyodor Dostoevsky"
+    },
+    {
+      "item": "Q5878",
+      "label": "García Márquez, Gabriel",
+      "language": "en",
+      "title": "Gabriel García Márquez"
+    },
+    {
+      "item": "Q5879",
+      "label": "Goethe, Johann Wolfgang von",
+      "language": "en",
+      "title": "Johann Wolfgang von Goethe"
+    },
+    {
+      "item": "Q6240",
+      "label": "Hafez",
+      "language": "en",
+      "title": "Hafez"
+    },
+    {
+      "item": "Q6691",
+      "label": "Homer",
+      "language": "en",
+      "title": "Homer"
+    },
+    {
+      "item": "Q535",
+      "label": "Hugo, Victor",
+      "language": "en",
+      "title": "Victor Hugo"
+    },
+    {
+      "item": "Q6882",
+      "label": "Joyce, James",
+      "language": "en",
+      "title": "James Joyce"
+    },
+    {
+      "item": "Q905",
+      "label": "Kafka, Franz",
+      "language": "en",
+      "title": "Franz Kafka"
+    },
+    {
+      "item": "Q7011",
+      "label": "Kālidāsa",
+      "language": "en",
+      "title": "Kalidasa"
+    },
+    {
+      "item": "Q7071",
+      "label": "Li Bai",
+      "language": "en",
+      "title": "Li Bai"
+    },
+    {
+      "item": "Q7176",
+      "label": "Naguib Mahfouz",
+      "language": "en",
+      "title": "Naguib Mahfouz"
+    },
+    {
+      "item": "Q687",
+      "label": "Molière",
+      "language": "en",
+      "title": "Molière"
+    },
+    {
+      "item": "Q7198",
+      "label": "Ovid",
+      "language": "en",
+      "title": "Ovid"
+    },
+    {
+      "item": "Q7199",
+      "label": "Proust, Marcel",
+      "language": "en",
+      "title": "Marcel Proust"
+    },
+    {
+      "item": "Q7200",
+      "label": "Pushkin, Alexander",
+      "language": "en",
+      "title": "Alexander Pushkin"
+    },
+    {
+      "item": "Q692",
+      "label": "Shakespeare, William",
+      "language": "en",
+      "title": "William Shakespeare"
+    },
+    {
+      "item": "Q7235",
+      "label": "Sophocles",
+      "language": "en",
+      "title": "Sophocles"
+    },
+    {
+      "item": "Q7241",
+      "label": "Tagore, Rabindranath",
+      "language": "en",
+      "title": "Rabindranath Tagore"
+    },
+    {
+      "item": "Q7243",
+      "label": "Tolstoy, Leo",
+      "language": "en",
+      "title": "Leo Tolstoy"
+    },
+    {
+      "item": "Q7245",
+      "label": "Twain, Mark",
+      "language": "en",
+      "title": "Mark Twain"
+    },
+    {
+      "item": "Q1398",
+      "label": "Virgil",
+      "language": "en",
+      "title": "Virgil"
+    },
+    {
+      "item": "Q926",
+      "label": "Amundsen, Roald",
+      "language": "en",
+      "title": "Roald Amundsen"
+    },
+    {
+      "item": "Q1615",
+      "label": "Armstrong, Neil",
+      "language": "en",
+      "title": "Neil Armstrong"
+    },
+    {
+      "item": "Q7321",
+      "label": "Cartier, Jacques",
+      "language": "en",
+      "title": "Jacques Cartier"
+    },
+    {
+      "item": "Q7322",
+      "label": "Columbus, Christopher",
+      "language": "en",
+      "title": "Christopher Columbus"
+    },
+    {
+      "item": "Q7324",
+      "label": "Cook, James",
+      "language": "en",
+      "title": "James Cook"
+    },
+    {
+      "item": "Q7326",
+      "label": "Cortés, Hernán",
+      "language": "en",
+      "title": "Hernán Cortés"
+    },
+    {
+      "item": "Q7327",
+      "label": "Gagarin, Yuri",
+      "language": "en",
+      "title": "Yuri Gagarin"
+    },
+    {
+      "item": "Q7328",
+      "label": "da Gama, Vasco",
+      "language": "en",
+      "title": "Vasco da Gama"
+    },
+    {
+      "item": "Q7331",
+      "label": "Ibn Battuta",
+      "language": "en",
+      "title": "Ibn Battuta"
+    },
+    {
+      "item": "Q1496",
+      "label": "Magellan, Ferdinand",
+      "language": "en",
+      "title": "Ferdinand Magellan"
+    },
+    {
+      "item": "Q6101",
+      "label": "Polo, Marco",
+      "language": "en",
+      "title": "Marco Polo"
+    },
+    {
+      "item": "Q7333",
+      "label": "Zheng He",
+      "language": "en",
+      "title": "Zheng He"
+    },
+    {
+      "item": "Q7066",
+      "label": "Atheism",
+      "language": "en",
+      "title": "Atheism"
+    },
+    {
+      "item": "Q7242",
+      "label": "Beauty",
+      "language": "en",
+      "title": "Beauty"
+    },
+    {
+      "item": "Q9581",
+      "label": "Confucianism",
+      "language": "en",
+      "title": "Confucianism"
+    },
+    {
+      "item": "Q9453",
+      "label": "Dialectic",
+      "language": "en",
+      "title": "Dialectic"
+    },
+    {
+      "item": "Q9465",
+      "label": "Ethics",
+      "language": "en",
+      "title": "Ethics"
+    },
+    {
+      "item": "Q9471",
+      "label": "Epistemology",
+      "language": "en",
+      "title": "Epistemology"
+    },
+    {
+      "item": "Q9476",
+      "label": "Free will",
+      "language": "en",
+      "title": "Free will"
+    },
+    {
+      "item": "Q9081",
+      "label": "Knowledge",
+      "language": "en",
+      "title": "Knowledge"
+    },
+    {
+      "item": "Q8078",
+      "label": "Logic",
+      "language": "en",
+      "title": "Logic"
+    },
+    {
+      "item": "Q7081",
+      "label": "Materialism",
+      "language": "en",
+      "title": "Materialism"
+    },
+    {
+      "item": "Q5891",
+      "label": "Philosophy",
+      "language": "en",
+      "title": "Philosophy"
+    },
+    {
+      "item": "Q9510",
+      "label": "Reality",
+      "language": "en",
+      "title": "Reality"
+    },
+    {
+      "item": "Q7949",
+      "label": "Truth",
+      "language": "en",
+      "title": "Truth"
+    },
+    {
+      "item": "Q9149",
+      "label": "Fundamentalism",
+      "language": "en",
+      "title": "Fundamentalism"
+    },
+    {
+      "item": "Q190",
+      "label": "God",
+      "language": "en",
+      "title": "God"
+    },
+    {
+      "item": "Q9159",
+      "label": "Monotheism",
+      "language": "en",
+      "title": "Monotheism"
+    },
+    {
+      "item": "Q9163",
+      "label": "Polytheism",
+      "language": "en",
+      "title": "Polytheism"
+    },
+    {
+      "item": "Q9134",
+      "label": "Mythology",
+      "language": "fr",
+      "title": "Mythologie"
+    },
+    {
+      "item": "Q128593",
+      "label": "Reincarnation",
+      "language": "en",
+      "title": "Reincarnation"
+    },
+    {
+      "item": "Q9174",
+      "label": "Religion",
+      "language": "en",
+      "title": "Religion"
+    },
+    {
+      "item": "Q9165",
+      "label": "Soul",
+      "language": "en",
+      "title": "Soul"
+    },
+    {
+      "item": "Q748",
+      "label": "Buddhism",
+      "language": "en",
+      "title": "Buddhism"
+    },
+    {
+      "item": "Q5043",
+      "label": "Christianity",
+      "language": "en",
+      "title": "Christianity"
+    },
+    {
+      "item": "Q9592",
+      "label": "Catholic Church",
+      "language": "en",
+      "title": "Catholic Church"
+    },
+    {
+      "item": "Q23540",
+      "label": "Protestantism",
+      "language": "en",
+      "title": "Protestantism"
+    },
+    {
+      "item": "Q9089",
+      "label": "Hinduism",
+      "language": "en",
+      "title": "Hinduism"
+    },
+    {
+      "item": "Q432",
+      "label": "Islam",
+      "language": "en",
+      "title": "Islam"
+    },
+    {
+      "item": "Q9585",
+      "label": "Shia Islam",
+      "language": "en",
+      "title": "Shia Islam"
+    },
+    {
+      "item": "Q483654",
+      "label": "Sunni Islam",
+      "language": "en",
+      "title": "Sunni Islam"
+    },
+    {
+      "item": "Q9232",
+      "label": "Jainism",
+      "language": "en",
+      "title": "Jainism"
+    },
+    {
+      "item": "Q9268",
+      "label": "Judaism",
+      "language": "en",
+      "title": "Judaism"
+    },
+    {
+      "item": "Q812767",
+      "label": "Shinto",
+      "language": "en",
+      "title": "Shinto"
+    },
+    {
+      "item": "Q9316",
+      "label": "Sikhism",
+      "language": "en",
+      "title": "Sikhism"
+    },
+    {
+      "item": "Q9598",
+      "label": "Taoism",
+      "language": "en",
+      "title": "Taoism"
+    },
+    {
+      "item": "Q9601",
+      "label": "Zoroastrianism",
+      "language": "en",
+      "title": "Zoroastrianism"
+    },
+    {
+      "item": "Q8425",
+      "label": "Society",
+      "language": "en",
+      "title": "Society"
+    },
+    {
+      "item": "Q8432",
+      "label": "Civilization",
+      "language": "en",
+      "title": "Civilization"
+    },
+    {
+      "item": "Q8434",
+      "label": "Education",
+      "language": "en",
+      "title": "Education"
+    },
+    {
+      "item": "Q9332",
+      "label": "Behavior",
+      "language": "en",
+      "title": "Behavior"
+    },
+    {
+      "item": "Q9415",
+      "label": "Emotion",
+      "language": "en",
+      "title": "Emotion"
+    },
+    {
+      "item": "Q316",
+      "label": "Love",
+      "language": "en",
+      "title": "Love"
+    },
+    {
+      "item": "Q450",
+      "label": "Mind",
+      "language": "en",
+      "title": "Mind"
+    },
+    {
+      "item": "Q9418",
+      "label": "Psychology",
+      "language": "en",
+      "title": "Psychology"
+    },
+    {
+      "item": "Q9420",
+      "label": "Thought",
+      "language": "en",
+      "title": "Thought"
+    },
+    {
+      "item": "Q8436",
+      "label": "Family",
+      "language": "en",
+      "title": "Family"
+    },
+    {
+      "item": "Q7569",
+      "label": "Child",
+      "language": "en",
+      "title": "Child"
+    },
+    {
+      "item": "Q8441",
+      "label": "Man",
+      "language": "en",
+      "title": "Man"
+    },
+    {
+      "item": "Q8445",
+      "label": "Marriage",
+      "language": "en",
+      "title": "Marriage"
+    },
+    {
+      "item": "Q467",
+      "label": "Woman",
+      "language": "en",
+      "title": "Woman"
+    },
+    {
+      "item": "Q7163",
+      "label": "Politics",
+      "language": "en",
+      "title": "Politics"
+    },
+    {
+      "item": "Q7167",
+      "label": "Colonialism",
+      "language": "en",
+      "title": "Colonialism"
+    },
+    {
+      "item": "Q1889",
+      "label": "Diplomacy",
+      "language": "en",
+      "title": "Diplomacy"
+    },
+    {
+      "item": "Q7188",
+      "label": "Government",
+      "language": "en",
+      "title": "Government"
+    },
+    {
+      "item": "Q7174",
+      "label": "Democracy",
+      "language": "en",
+      "title": "Democracy"
+    },
+    {
+      "item": "Q317",
+      "label": "Dictatorship",
+      "language": "en",
+      "title": "Dictatorship"
+    },
+    {
+      "item": "Q7269",
+      "label": "Monarchy",
+      "language": "en",
+      "title": "Monarchy"
+    },
+    {
+      "item": "Q7270",
+      "label": "Republic",
+      "language": "en",
+      "title": "Republic"
+    },
+    {
+      "item": "Q7257",
+      "label": "Ideology",
+      "language": "en",
+      "title": "Ideology"
+    },
+    {
+      "item": "Q6199",
+      "label": "Anarchism",
+      "language": "en",
+      "title": "Anarchism"
+    },
+    {
+      "item": "Q6206",
+      "label": "Capitalism",
+      "language": "en",
+      "title": "Capitalism"
+    },
+    {
+      "item": "Q6186",
+      "label": "Communism",
+      "language": "en",
+      "title": "Communism"
+    },
+    {
+      "item": "Q7169",
+      "label": "Conservatism",
+      "language": "en",
+      "title": "Conservatism"
+    },
+    {
+      "item": "Q6223",
+      "label": "Fascism",
+      "language": "en",
+      "title": "Fascism"
+    },
+    {
+      "item": "Q6216",
+      "label": "Liberalism",
+      "language": "en",
+      "title": "Liberalism"
+    },
+    {
+      "item": "Q7264",
+      "label": "Marxism",
+      "language": "en",
+      "title": "Marxism"
+    },
+    {
+      "item": "Q6235",
+      "label": "Nationalism",
+      "language": "en",
+      "title": "Nationalism"
+    },
+    {
+      "item": "Q7272",
+      "label": "Socialism",
+      "language": "en",
+      "title": "Socialism"
+    },
+    {
+      "item": "Q7260",
+      "label": "Imperialism",
+      "language": "en",
+      "title": "Imperialism"
+    },
+    {
+      "item": "Q7275",
+      "label": "State (polity)",
+      "language": "en",
+      "title": "State (polity)"
+    },
+    {
+      "item": "Q7278",
+      "label": "Political party",
+      "language": "en",
+      "title": "Political party"
+    },
+    {
+      "item": "Q7281",
+      "label": "Propaganda",
+      "language": "en",
+      "title": "Propaganda"
+    },
+    {
+      "item": "Q8134",
+      "label": "Economics",
+      "language": "en",
+      "title": "Economics"
+    },
+    {
+      "item": "Q8137",
+      "label": "Capital",
+      "language": "en",
+      "title": "Capital (economics)"
+    },
+    {
+      "item": "Q8142",
+      "label": "Currency",
+      "language": "en",
+      "title": "Currency"
+    },
+    {
+      "item": "Q4916",
+      "label": "Euro",
+      "language": "en",
+      "title": "Euro"
+    },
+    {
+      "item": "Q4917",
+      "label": "United States dollar",
+      "language": "en",
+      "title": "United States dollar"
+    },
+    {
+      "item": "Q8148",
+      "label": "Industrial sector",
+      "language": "fr",
+      "title": "Industrie"
+    },
+    {
+      "item": "Q1368",
+      "label": "Money",
+      "language": "en",
+      "title": "Money"
+    },
+    {
+      "item": "Q8161",
+      "label": "Tax",
+      "language": "en",
+      "title": "Tax"
+    },
+    {
+      "item": "Q601401",
+      "label": "Trade",
+      "language": "en",
+      "title": "Trade"
+    },
+    {
+      "item": "Q7748",
+      "label": "Law",
+      "language": "en",
+      "title": "Law"
+    },
+    {
+      "item": "Q7755",
+      "label": "Constitution",
+      "language": "en",
+      "title": "Constitution"
+    },
+    {
+      "item": "Q7159",
+      "label": "African Union",
+      "language": "en",
+      "title": "African Union"
+    },
+    {
+      "item": "Q7172",
+      "label": "Arab League",
+      "language": "en",
+      "title": "Arab League"
+    },
+    {
+      "item": "Q7768",
+      "label": "ASEAN",
+      "language": "en",
+      "title": "ASEAN"
+    },
+    {
+      "item": "Q7785",
+      "label": "Commonwealth of Nations",
+      "language": "en",
+      "title": "Commonwealth of Nations"
+    },
+    {
+      "item": "Q458",
+      "label": "European Union",
+      "language": "en",
+      "title": "European Union"
+    },
+    {
+      "item": "Q7178",
+      "label": "International Red Cross and Red Crescent Movement",
+      "language": "en",
+      "title": "International Red Cross and Red Crescent Movement"
+    },
+    {
+      "item": "Q7184",
+      "label": "NATO",
+      "language": "en",
+      "title": "NATO"
+    },
+    {
+      "item": "Q7191",
+      "label": "Nobel Prize",
+      "language": "en",
+      "title": "Nobel Prize"
+    },
+    {
+      "item": "Q7795",
+      "label": "OPEC",
+      "language": "en",
+      "title": "OPEC"
+    },
+    {
+      "item": "Q1065",
+      "label": "United Nations",
+      "language": "en",
+      "title": "United Nations"
+    },
+    {
+      "item": "Q7801",
+      "label": "International Court of Justice",
+      "language": "en",
+      "title": "International Court of Justice"
+    },
+    {
+      "item": "Q7804",
+      "label": "International Monetary Fund",
+      "language": "en",
+      "title": "International Monetary Fund"
+    },
+    {
+      "item": "Q7809",
+      "label": "UNESCO",
+      "language": "en",
+      "title": "UNESCO"
+    },
+    {
+      "item": "Q7817",
+      "label": "World Health Organization",
+      "language": "en",
+      "title": "World Health Organization"
+    },
+    {
+      "item": "Q7164",
+      "label": "World Bank",
+      "language": "fr",
+      "title": "Banque mondiale"
+    },
+    {
+      "item": "Q7825",
+      "label": "World Trade Organization",
+      "language": "en",
+      "title": "World Trade Organization"
+    },
+    {
+      "item": "Q8473",
+      "label": "Military",
+      "language": "en",
+      "title": "Military"
+    },
+    {
+      "item": "Q454",
+      "label": "Peace",
+      "language": "en",
+      "title": "Peace"
+    },
+    {
+      "item": "Q7283",
+      "label": "Terrorism",
+      "language": "en",
+      "title": "Terrorism"
+    },
+    {
+      "item": "Q198",
+      "label": "War",
+      "language": "en",
+      "title": "War"
+    },
+    {
+      "item": "Q8465",
+      "label": "Civil war",
+      "language": "en",
+      "title": "Civil war"
+    },
+    {
+      "item": "Q8452",
+      "label": "Abortion",
+      "language": "en",
+      "title": "Abortion"
+    },
+    {
+      "item": "Q8454",
+      "label": "Capital punishment",
+      "language": "en",
+      "title": "Capital punishment"
+    },
+    {
+      "item": "Q169207",
+      "label": "Discrimination",
+      "language": "en",
+      "title": "Discrimination"
+    },
+    {
+      "item": "Q8461",
+      "label": "Racism",
+      "language": "en",
+      "title": "Racism"
+    },
+    {
+      "item": "Q7252",
+      "label": "Feminism",
+      "language": "en",
+      "title": "Feminism"
+    },
+    {
+      "item": "Q7181",
+      "label": "Globalization",
+      "language": "en",
+      "title": "Globalization"
+    },
+    {
+      "item": "Q8458",
+      "label": "Human rights",
+      "language": "en",
+      "title": "Human rights"
+    },
+    {
+      "item": "Q10294",
+      "label": "Poverty",
+      "language": "en",
+      "title": "Poverty"
+    },
+    {
+      "item": "Q8463",
+      "label": "Slavery",
+      "language": "en",
+      "title": "Slavery"
+    },
+    {
+      "item": "Q315",
+      "label": "Language",
+      "language": "en",
+      "title": "Language"
+    },
+    {
+      "item": "Q13955",
+      "label": "Arabic",
+      "language": "en",
+      "title": "Arabic"
+    },
+    {
+      "item": "Q9610",
+      "label": "Bengali",
+      "language": "en",
+      "title": "Bengali language"
+    },
+    {
+      "item": "Q7850",
+      "label": "Chinese",
+      "language": "en",
+      "title": "Chinese language"
+    },
+    {
+      "item": "Q1860",
+      "label": "English",
+      "language": "en",
+      "title": "English language"
+    },
+    {
+      "item": "Q150",
+      "label": "French",
+      "language": "en",
+      "title": "French language"
+    },
+    {
+      "item": "Q188",
+      "label": "German",
+      "language": "en",
+      "title": "German language"
+    },
+    {
+      "item": "Q9129",
+      "label": "Greek",
+      "language": "en",
+      "title": "Greek language"
+    },
+    {
+      "item": "Q9288",
+      "label": "Hebrew",
+      "language": "en",
+      "title": "Hebrew language"
+    },
+    {
+      "item": "Q11051",
+      "label": "Hindi-Urdu",
+      "language": "en",
+      "title": "Hindustani language"
+    },
+    {
+      "item": "Q9176",
+      "label": "Korean",
+      "language": "en",
+      "title": "Korean language"
+    },
+    {
+      "item": "Q5287",
+      "label": "Japanese",
+      "language": "en",
+      "title": "Japanese language"
+    },
+    {
+      "item": "Q397",
+      "label": "Latin",
+      "language": "en",
+      "title": "Latin"
+    },
+    {
+      "item": "Q9168",
+      "label": "Persian",
+      "language": "en",
+      "title": "Persian language"
+    },
+    {
+      "item": "Q5146",
+      "label": "Portuguese",
+      "language": "en",
+      "title": "Portuguese language"
+    },
+    {
+      "item": "Q7737",
+      "label": "Russian",
+      "language": "en",
+      "title": "Russian language"
+    },
+    {
+      "item": "Q11059",
+      "label": "Sanskrit",
+      "language": "en",
+      "title": "Sanskrit"
+    },
+    {
+      "item": "Q1321",
+      "label": "Spanish",
+      "language": "en",
+      "title": "Spanish language"
+    },
+    {
+      "item": "Q7838",
+      "label": "Swahili",
+      "language": "en",
+      "title": "Swahili"
+    },
+    {
+      "item": "Q256",
+      "label": "Turkish",
+      "language": "en",
+      "title": "Turkish language"
+    },
+    {
+      "item": "Q8162",
+      "label": "Linguistics",
+      "language": "en",
+      "title": "Linguistics"
+    },
+    {
+      "item": "Q8091",
+      "label": "Grammar",
+      "language": "en",
+      "title": "Grammar"
+    },
+    {
+      "item": "Q8171",
+      "label": "Word",
+      "language": "en",
+      "title": "Word"
+    },
+    {
+      "item": "Q8183",
+      "label": "Phoneme",
+      "language": "en",
+      "title": "Phoneme"
+    },
+    {
+      "item": "Q8188",
+      "label": "Syllable",
+      "language": "en",
+      "title": "Syllable"
+    },
+    {
+      "item": "Q8192",
+      "label": "Writing system",
+      "language": "en",
+      "title": "Writing system"
+    },
+    {
+      "item": "Q1828555",
+      "label": "Arabic script",
+      "language": "en",
+      "title": "Arabic script"
+    },
+    {
+      "item": "Q8201",
+      "label": "Chinese characters",
+      "language": "en",
+      "title": "Chinese characters"
+    },
+    {
+      "item": "Q8209",
+      "label": "Cyrillic script",
+      "language": "en",
+      "title": "Cyrillic script"
+    },
+    {
+      "item": "Q8216",
+      "label": "Greek alphabet",
+      "language": "en",
+      "title": "Greek alphabet"
+    },
+    {
+      "item": "Q8229",
+      "label": "Latin script",
+      "language": "en",
+      "title": "Latin script"
+    },
+    {
+      "item": "Q8236",
+      "label": "Literacy",
+      "language": "en",
+      "title": "Literacy"
+    },
+    {
+      "item": "Q7553",
+      "label": "Translation",
+      "language": "en",
+      "title": "Translation"
+    },
+    {
+      "item": "Q8242",
+      "label": "Literature",
+      "language": "en",
+      "title": "Literature"
+    },
+    {
+      "item": "Q676",
+      "label": "Prose",
+      "language": "en",
+      "title": "Prose"
+    },
+    {
+      "item": "Q8251",
+      "label": "The Art of War",
+      "language": "en",
+      "title": "The Art of War"
+    },
+    {
+      "item": "Q8253",
+      "label": "Fiction",
+      "language": "en",
+      "title": "Fiction"
+    },
+    {
+      "item": "Q8258",
+      "label": "One Thousand and One Nights",
+      "language": "en",
+      "title": "One Thousand and One Nights"
+    },
+    {
+      "item": "Q8261",
+      "label": "Novel",
+      "language": "en",
+      "title": "Novel"
+    },
+    {
+      "item": "Q8269",
+      "label": "The Tale of Genji",
+      "language": "en",
+      "title": "The Tale of Genji"
+    },
+    {
+      "item": "Q482",
+      "label": "Poetry",
+      "language": "en",
+      "title": "Poetry"
+    },
+    {
+      "item": "Q8272",
+      "label": "Epic of Gilgamesh",
+      "language": "en",
+      "title": "Epic of Gilgamesh"
+    },
+    {
+      "item": "Q8275",
+      "label": "Iliad",
+      "language": "en",
+      "title": "Iliad"
+    },
+    {
+      "item": "Q8279",
+      "label": "Shāhnāma",
+      "language": "en",
+      "title": "Shahnameh"
+    },
+    {
+      "item": "Q1845",
+      "label": "Bible",
+      "language": "en",
+      "title": "Bible"
+    },
+    {
+      "item": "Q8276",
+      "label": "Mahābhārata",
+      "language": "en",
+      "title": "Mahabharata"
+    },
+    {
+      "item": "Q12453",
+      "label": "Measurement",
+      "language": "en",
+      "title": "Measurement"
+    },
+    {
+      "item": "Q12457",
+      "label": "International System of Units",
+      "language": "en",
+      "title": "International System of Units"
+    },
+    {
+      "item": "Q11570",
+      "label": "Kilogram",
+      "language": "en",
+      "title": "Kilogram"
+    },
+    {
+      "item": "Q11582",
+      "label": "Litre",
+      "language": "en",
+      "title": "Litre"
+    },
+    {
+      "item": "Q11573",
+      "label": "Metre",
+      "language": "en",
+      "title": "Metre"
+    },
+    {
+      "item": "Q12132",
+      "label": "Calendar",
+      "language": "en",
+      "title": "Calendar"
+    },
+    {
+      "item": "Q12138",
+      "label": "Gregorian calendar",
+      "language": "en",
+      "title": "Gregorian calendar"
+    },
+    {
+      "item": "Q376",
+      "label": "Clock",
+      "language": "en",
+      "title": "Clock"
+    },
+    {
+      "item": "Q11574",
+      "label": "Second",
+      "language": "en",
+      "title": "Second"
+    },
+    {
+      "item": "Q573",
+      "label": "Day",
+      "language": "en",
+      "title": "Day"
+    },
+    {
+      "item": "Q577",
+      "label": "Year",
+      "language": "en",
+      "title": "Year"
+    },
+    {
+      "item": "Q12143",
+      "label": "Time zone",
+      "language": "en",
+      "title": "Time zone"
+    },
+    {
+      "item": "Q336",
+      "label": "Science",
+      "language": "en",
+      "title": "Science"
+    },
+    {
+      "item": "Q7860",
+      "label": "Nature",
+      "language": "en",
+      "title": "Nature"
+    },
+    {
+      "item": "Q333",
+      "label": "Astronomy",
+      "language": "en",
+      "title": "Astronomy"
+    },
+    {
+      "item": "Q3863",
+      "label": "Asteroid",
+      "language": "en",
+      "title": "Asteroid"
+    },
+    {
+      "item": "Q323",
+      "label": "Big Bang",
+      "language": "en",
+      "title": "Big Bang"
+    },
+    {
+      "item": "Q589",
+      "label": "Black hole",
+      "language": "en",
+      "title": "Black hole"
+    },
+    {
+      "item": "Q3559",
+      "label": "Comet",
+      "language": "en",
+      "title": "Comet"
+    },
+    {
+      "item": "Q318",
+      "label": "Galaxy",
+      "language": "en",
+      "title": "Galaxy"
+    },
+    {
+      "item": "Q321",
+      "label": "Milky Way",
+      "language": "en",
+      "title": "Milky Way"
+    },
+    {
+      "item": "Q405",
+      "label": "Moon",
+      "language": "en",
+      "title": "Moon"
+    },
+    {
+      "item": "Q634",
+      "label": "Planet",
+      "language": "en",
+      "title": "Planet"
+    },
+    {
+      "item": "Q308",
+      "label": "Mercury",
+      "language": "en",
+      "title": "Mercury (planet)"
+    },
+    {
+      "item": "Q313",
+      "label": "Venus",
+      "language": "en",
+      "title": "Venus"
+    },
+    {
+      "item": "Q2",
+      "label": "Earth",
+      "language": "en",
+      "title": "Earth"
+    },
+    {
+      "item": "Q111",
+      "label": "Mars",
+      "language": "en",
+      "title": "Mars"
+    },
+    {
+      "item": "Q319",
+      "label": "Jupiter",
+      "language": "en",
+      "title": "Jupiter"
+    },
+    {
+      "item": "Q193",
+      "label": "Saturn",
+      "language": "en",
+      "title": "Saturn"
+    },
+    {
+      "item": "Q324",
+      "label": "Uranus",
+      "language": "en",
+      "title": "Uranus"
+    },
+    {
+      "item": "Q332",
+      "label": "Neptune",
+      "language": "en",
+      "title": "Neptune"
+    },
+    {
+      "item": "Q544",
+      "label": "Solar System",
+      "language": "en",
+      "title": "Solar System"
+    },
+    {
+      "item": "Q5916",
+      "label": "Spaceflight",
+      "language": "en",
+      "title": "Spaceflight"
+    },
+    {
+      "item": "Q523",
+      "label": "Star",
+      "language": "en",
+      "title": "Star"
+    },
+    {
+      "item": "Q525",
+      "label": "Sun",
+      "language": "en",
+      "title": "Sun"
+    },
+    {
+      "item": "Q1",
+      "label": "Universe",
+      "language": "en",
+      "title": "Universe"
+    },
+    {
+      "item": "Q420",
+      "label": "Biology",
+      "language": "en",
+      "title": "Biology"
+    },
+    {
+      "item": "Q7430",
+      "label": "DNA",
+      "language": "en",
+      "title": "DNA"
+    },
+    {
+      "item": "Q8047",
+      "label": "Enzyme",
+      "language": "en",
+      "title": "Enzyme"
+    },
+    {
+      "item": "Q11364",
+      "label": "Hormone",
+      "language": "en",
+      "title": "Hormone"
+    },
+    {
+      "item": "Q8054",
+      "label": "Protein",
+      "language": "en",
+      "title": "Protein"
+    },
+    {
+      "item": "Q441",
+      "label": "Botany",
+      "language": "en",
+      "title": "Botany"
+    },
+    {
+      "item": "Q4",
+      "label": "Death",
+      "language": "en",
+      "title": "Death"
+    },
+    {
+      "item": "Q10737",
+      "label": "Suicide",
+      "language": "en",
+      "title": "Suicide"
+    },
+    {
+      "item": "Q7150",
+      "label": "Ecology",
+      "language": "en",
+      "title": "Ecology"
+    },
+    {
+      "item": "Q11394",
+      "label": "Endangered species",
+      "language": "en",
+      "title": "Endangered species"
+    },
+    {
+      "item": "Q3",
+      "label": "Life",
+      "language": "en",
+      "title": "Life"
+    },
+    {
+      "item": "Q11398",
+      "label": "Biological classification",
+      "language": "fr",
+      "title": "Classification scientifique des espèces"
+    },
+    {
+      "item": "Q7432",
+      "label": "Species",
+      "language": "en",
+      "title": "Species"
+    },
+    {
+      "item": "Q1057",
+      "label": "Metabolism",
+      "language": "en",
+      "title": "Metabolism"
+    },
+    {
+      "item": "Q11978",
+      "label": "Digestion",
+      "language": "en",
+      "title": "Digestion"
+    },
+    {
+      "item": "Q11982",
+      "label": "Photosynthesis",
+      "language": "en",
+      "title": "Photosynthesis"
+    },
+    {
+      "item": "Q472287",
+      "label": "Respiration",
+      "language": "fr",
+      "title": "Respiration"
+    },
+    {
+      "item": "Q1063",
+      "label": "Evolution",
+      "language": "en",
+      "title": "Evolution"
+    },
+    {
+      "item": "Q11990",
+      "label": "Reproduction",
+      "language": "fr",
+      "title": "Reproduction (biologie)"
+    },
+    {
+      "item": "Q11995",
+      "label": "Pregnancy",
+      "language": "en",
+      "title": "Pregnancy"
+    },
+    {
+      "item": "Q290",
+      "label": "Sex",
+      "language": "fr",
+      "title": "Sexe"
+    },
+    {
+      "item": "Q7239",
+      "label": "Organism",
+      "language": "en",
+      "title": "Organism"
+    },
+    {
+      "item": "Q729",
+      "label": "Animal",
+      "language": "en",
+      "title": "Animal"
+    },
+    {
+      "item": "Q5185",
+      "label": "Nematode",
+      "language": "en",
+      "title": "Nematode"
+    },
+    {
+      "item": "Q25326",
+      "label": "Mollusca",
+      "language": "en",
+      "title": "Mollusca"
+    },
+    {
+      "item": "Q1360",
+      "label": "Arthropod",
+      "language": "en",
+      "title": "Arthropod"
+    },
+    {
+      "item": "Q1390",
+      "label": "Insect",
+      "language": "en",
+      "title": "Insect"
+    },
+    {
+      "item": "Q7386",
+      "label": "Ant",
+      "language": "en",
+      "title": "Ant"
+    },
+    {
+      "item": "Q7391",
+      "label": "Bee",
+      "language": "en",
+      "title": "Bee"
+    },
+    {
+      "item": "Q7367",
+      "label": "Mosquito",
+      "language": "en",
+      "title": "Mosquito"
+    },
+    {
+      "item": "Q1357",
+      "label": "Spider",
+      "language": "en",
+      "title": "Spider"
+    },
+    {
+      "item": "Q10908",
+      "label": "Amphibian",
+      "language": "en",
+      "title": "Amphibian"
+    },
+    {
+      "item": "Q5113",
+      "label": "Bird",
+      "language": "en",
+      "title": "Bird"
+    },
+    {
+      "item": "Q780",
+      "label": "Chicken",
+      "language": "en",
+      "title": "Chicken"
+    },
+    {
+      "item": "Q10856",
+      "label": "Pigeons and doves",
+      "language": "en",
+      "title": "Columbidae"
+    },
+    {
+      "item": "Q152",
+      "label": "Fish",
+      "language": "en",
+      "title": "Fish"
+    },
+    {
+      "item": "Q7372",
+      "label": "Shark",
+      "language": "en",
+      "title": "Shark"
+    },
+    {
+      "item": "Q7377",
+      "label": "Mammal",
+      "language": "en",
+      "title": "Mammal"
+    },
+    {
+      "item": "Q7375",
+      "label": "Camel",
+      "language": "en",
+      "title": "Camel"
+    },
+    {
+      "item": "Q146",
+      "label": "Cat",
+      "language": "en",
+      "title": "Cat"
+    },
+    {
+      "item": "Q830",
+      "label": "Cattle",
+      "language": "en",
+      "title": "Cattle"
+    },
+    {
+      "item": "Q160",
+      "label": "Cetacea",
+      "language": "en",
+      "title": "Cetacean"
+    },
+    {
+      "item": "Q144",
+      "label": "Dog",
+      "language": "en",
+      "title": "Dog"
+    },
+    {
+      "item": "Q726",
+      "label": "Horse",
+      "language": "en",
+      "title": "Horse"
+    },
+    {
+      "item": "Q7368",
+      "label": "Sheep",
+      "language": "en",
+      "title": "Sheep"
+    },
+    {
+      "item": "Q10850",
+      "label": "Rodent",
+      "language": "en",
+      "title": "Rodent"
+    },
+    {
+      "item": "Q787",
+      "label": "Domestic pig",
+      "language": "en",
+      "title": "Pig"
+    },
+    {
+      "item": "Q7380",
+      "label": "Primate",
+      "language": "en",
+      "title": "Primate"
+    },
+    {
+      "item": "Q5",
+      "label": "Human",
+      "language": "en",
+      "title": "Human"
+    },
+    {
+      "item": "Q10811",
+      "label": "Reptile",
+      "language": "en",
+      "title": "Reptile"
+    },
+    {
+      "item": "Q430",
+      "label": "Dinosaur",
+      "language": "en",
+      "title": "Dinosaur"
+    },
+    {
+      "item": "Q2102",
+      "label": "Snake",
+      "language": "en",
+      "title": "Snake"
+    },
+    {
+      "item": "Q37868",
+      "label": "Algae",
+      "language": "en",
+      "title": "Algae"
+    },
+    {
+      "item": "Q10872",
+      "label": "Archaea",
+      "language": "en",
+      "title": "Archaea"
+    },
+    {
+      "item": "Q10876",
+      "label": "Bacteria",
+      "language": "en",
+      "title": "Bacteria"
+    },
+    {
+      "item": "Q764",
+      "label": "Fungus",
+      "language": "en",
+      "title": "Fungus"
+    },
+    {
+      "item": "Q756",
+      "label": "Plant",
+      "language": "en",
+      "title": "Plant"
+    },
+    {
+      "item": "Q506",
+      "label": "Flower",
+      "language": "en",
+      "title": "Flower"
+    },
+    {
+      "item": "Q1364",
+      "label": "Fruit",
+      "language": "fr",
+      "title": "Fruit (botanique)"
+    },
+    {
+      "item": "Q10884",
+      "label": "Tree",
+      "language": "en",
+      "title": "Tree"
+    },
+    {
+      "item": "Q10892",
+      "label": "Protist",
+      "language": "en",
+      "title": "Protist"
+    },
+    {
+      "item": "Q514",
+      "label": "Anatomy",
+      "language": "en",
+      "title": "Anatomy"
+    },
+    {
+      "item": "Q7868",
+      "label": "Cell",
+      "language": "en",
+      "title": "Cell (biology)"
+    },
+    {
+      "item": "Q11068",
+      "label": "Circulatory system",
+      "language": "en",
+      "title": "Circulatory system"
+    },
+    {
+      "item": "Q7873",
+      "label": "Blood",
+      "language": "en",
+      "title": "Blood"
+    },
+    {
+      "item": "Q1072",
+      "label": "Heart",
+      "language": "en",
+      "title": "Heart"
+    },
+    {
+      "item": "Q11078",
+      "label": "Endocrine system",
+      "language": "en",
+      "title": "Endocrine system"
+    },
+    {
+      "item": "Q9649",
+      "label": "Human gastrointestinal tract",
+      "language": "en",
+      "title": "Human digestive system"
+    },
+    {
+      "item": "Q11083",
+      "label": "Large intestine",
+      "language": "en",
+      "title": "Large intestine"
+    },
+    {
+      "item": "Q11090",
+      "label": "Small intestine",
+      "language": "en",
+      "title": "Small intestine"
+    },
+    {
+      "item": "Q9368",
+      "label": "Liver",
+      "language": "en",
+      "title": "Liver"
+    },
+    {
+      "item": "Q7365",
+      "label": "Muscle",
+      "language": "en",
+      "title": "Muscle"
+    },
+    {
+      "item": "Q9404",
+      "label": "Nervous system",
+      "language": "en",
+      "title": "Nervous system"
+    },
+    {
+      "item": "Q1073",
+      "label": "Brain",
+      "language": "en",
+      "title": "Brain"
+    },
+    {
+      "item": "Q9620",
+      "label": "Nerve",
+      "language": "en",
+      "title": "Nerve"
+    },
+    {
+      "item": "Q11101",
+      "label": "Sensory system",
+      "language": "en",
+      "title": "Sensory nervous system"
+    },
+    {
+      "item": "Q7362",
+      "label": "Ear",
+      "language": "en",
+      "title": "Ear"
+    },
+    {
+      "item": "Q7363",
+      "label": "Nose",
+      "language": "en",
+      "title": "Nose"
+    },
+    {
+      "item": "Q7364",
+      "label": "Eye",
+      "language": "en",
+      "title": "Eye"
+    },
+    {
+      "item": "Q124794",
+      "label": "Taste",
+      "language": "en",
+      "title": "Taste"
+    },
+    {
+      "item": "Q7895",
+      "label": "Reproductive system",
+      "language": "en",
+      "title": "Reproductive system"
+    },
+    {
+      "item": "Q7891",
+      "label": "Respiratory system",
+      "language": "en",
+      "title": "Respiratory system"
+    },
+    {
+      "item": "Q7881",
+      "label": "Skeleton",
+      "language": "en",
+      "title": "Skeleton"
+    },
+    {
+      "item": "Q1074",
+      "label": "Skin",
+      "language": "en",
+      "title": "Skin"
+    },
+    {
+      "item": "Q11190",
+      "label": "Medicine",
+      "language": "en",
+      "title": "Medicine"
+    },
+    {
+      "item": "Q12128",
+      "label": "Dentistry",
+      "language": "en",
+      "title": "Dentistry"
+    },
+    {
+      "item": "Q12136",
+      "label": "Disease",
+      "language": "en",
+      "title": "Disease"
+    },
+    {
+      "item": "Q12140",
+      "label": "Medication",
+      "language": "en",
+      "title": "Medication"
+    },
+    {
+      "item": "Q12187",
+      "label": "Antibiotic",
+      "language": "en",
+      "title": "Antibiotic"
+    },
+    {
+      "item": "Q12147",
+      "label": "Health",
+      "language": "en",
+      "title": "Health"
+    },
+    {
+      "item": "Q1059",
+      "label": "Immune system",
+      "language": "en",
+      "title": "Immune system"
+    },
+    {
+      "item": "Q12171",
+      "label": "Menstruation",
+      "language": "en",
+      "title": "Menstruation"
+    },
+    {
+      "item": "Q12184",
+      "label": "Pandemic",
+      "language": "en",
+      "title": "Pandemic"
+    },
+    {
+      "item": "Q134808",
+      "label": "Vaccine",
+      "language": "en",
+      "title": "Vaccine"
+    },
+    {
+      "item": "Q808",
+      "label": "Virus",
+      "language": "en",
+      "title": "Virus"
+    },
+    {
+      "item": "Q12029",
+      "label": "Addiction",
+      "language": "en",
+      "title": "Addiction"
+    },
+    {
+      "item": "Q153",
+      "label": "Ethanol",
+      "language": "en",
+      "title": "Ethanol"
+    },
+    {
+      "item": "Q1566",
+      "label": "Tobacco",
+      "language": "en",
+      "title": "Tobacco"
+    },
+    {
+      "item": "Q11081",
+      "label": "Alzheimer's disease",
+      "language": "en",
+      "title": "Alzheimer's disease"
+    },
+    {
+      "item": "Q12078",
+      "label": "Cancer",
+      "language": "en",
+      "title": "Cancer"
+    },
+    {
+      "item": "Q199804",
+      "label": "Chronic obstructive pulmonary disease",
+      "language": "en",
+      "title": "Chronic obstructive pulmonary disease"
+    },
+    {
+      "item": "Q12125",
+      "label": "Common cold",
+      "language": "en",
+      "title": "Common cold"
+    },
+    {
+      "item": "Q12131",
+      "label": "Disability",
+      "language": "en",
+      "title": "Disability"
+    },
+    {
+      "item": "Q10874",
+      "label": "Blindness",
+      "language": "fr",
+      "title": "Cécité"
+    },
+    {
+      "item": "Q12133",
+      "label": "Deafness",
+      "language": "en",
+      "title": "Deafness"
+    },
+    {
+      "item": "Q12135",
+      "label": "Mental disorder",
+      "language": "en",
+      "title": "Mental disorder"
+    },
+    {
+      "item": "Q41571",
+      "label": "Epilepsy",
+      "language": "en",
+      "title": "Epilepsy"
+    },
+    {
+      "item": "Q156103",
+      "label": "Gastroenteritis",
+      "language": "en",
+      "title": "Gastroenteritis"
+    },
+    {
+      "item": "Q86",
+      "label": "Headache",
+      "language": "en",
+      "title": "Headache"
+    },
+    {
+      "item": "Q12152",
+      "label": "Heart attack",
+      "language": "en",
+      "title": "Myocardial infarction"
+    },
+    {
+      "item": "Q2840",
+      "label": "Influenza",
+      "language": "en",
+      "title": "Influenza"
+    },
+    {
+      "item": "Q12156",
+      "label": "Malaria",
+      "language": "en",
+      "title": "Malaria"
+    },
+    {
+      "item": "Q12167",
+      "label": "Malnutrition",
+      "language": "en",
+      "title": "Malnutrition"
+    },
+    {
+      "item": "Q12174",
+      "label": "Obesity",
+      "language": "en",
+      "title": "Obesity"
+    },
+    {
+      "item": "Q12192",
+      "label": "Pneumonia",
+      "language": "en",
+      "title": "Pneumonia"
+    },
+    {
+      "item": "Q12195",
+      "label": "Poliomyelitis",
+      "language": "en",
+      "title": "Polio"
+    },
+    {
+      "item": "Q12198",
+      "label": "Sexually transmitted disease",
+      "language": "en",
+      "title": "Sexually transmitted infection"
+    },
+    {
+      "item": "Q12199",
+      "label": "AIDS",
+      "language": "en",
+      "title": "HIV/AIDS"
+    },
+    {
+      "item": "Q12214",
+      "label": "Smallpox",
+      "language": "en",
+      "title": "Smallpox"
+    },
+    {
+      "item": "Q12202",
+      "label": "Stroke",
+      "language": "en",
+      "title": "Stroke"
+    },
+    {
+      "item": "Q12204",
+      "label": "Tuberculosis",
+      "language": "en",
+      "title": "Tuberculosis"
+    },
+    {
+      "item": "Q12206",
+      "label": "Diabetes mellitus",
+      "language": "en",
+      "title": "Diabetes"
+    },
+    {
+      "item": "Q2329",
+      "label": "Chemistry",
+      "language": "en",
+      "title": "Chemistry"
+    },
+    {
+      "item": "Q11165",
+      "label": "Inorganic chemistry",
+      "language": "en",
+      "title": "Inorganic chemistry"
+    },
+    {
+      "item": "Q7094",
+      "label": "Biochemistry",
+      "language": "en",
+      "title": "Biochemistry"
+    },
+    {
+      "item": "Q11173",
+      "label": "Chemical compound",
+      "language": "en",
+      "title": "Chemical compound"
+    },
+    {
+      "item": "Q11158",
+      "label": "Acid",
+      "language": "en",
+      "title": "Acid"
+    },
+    {
+      "item": "Q11193",
+      "label": "Base (chemistry)",
+      "language": "en",
+      "title": "Base (chemistry)"
+    },
+    {
+      "item": "Q12370",
+      "label": "Salt",
+      "language": "en",
+      "title": "Salt (chemistry)"
+    },
+    {
+      "item": "Q11344",
+      "label": "Chemical element",
+      "language": "en",
+      "title": "Chemical element"
+    },
+    {
+      "item": "Q10693",
+      "label": "Periodic table",
+      "language": "en",
+      "title": "Periodic table"
+    },
+    {
+      "item": "Q663",
+      "label": "Aluminium",
+      "language": "en",
+      "title": "Aluminium"
+    },
+    {
+      "item": "Q623",
+      "label": "Carbon",
+      "language": "en",
+      "title": "Carbon"
+    },
+    {
+      "item": "Q753",
+      "label": "Copper",
+      "language": "en",
+      "title": "Copper"
+    },
+    {
+      "item": "Q897",
+      "label": "Gold",
+      "language": "en",
+      "title": "Gold"
+    },
+    {
+      "item": "Q556",
+      "label": "Hydrogen",
+      "language": "en",
+      "title": "Hydrogen"
+    },
+    {
+      "item": "Q677",
+      "label": "Iron",
+      "language": "en",
+      "title": "Iron"
+    },
+    {
+      "item": "Q627",
+      "label": "Nitrogen",
+      "language": "en",
+      "title": "Nitrogen"
+    },
+    {
+      "item": "Q629",
+      "label": "Oxygen",
+      "language": "en",
+      "title": "Oxygen"
+    },
+    {
+      "item": "Q1090",
+      "label": "Silver",
+      "language": "en",
+      "title": "Silver"
+    },
+    {
+      "item": "Q1096",
+      "label": "Tin",
+      "language": "en",
+      "title": "Tin"
+    },
+    {
+      "item": "Q11351",
+      "label": "Organic chemistry",
+      "language": "en",
+      "title": "Organic chemistry"
+    },
+    {
+      "item": "Q156",
+      "label": "Alcohol",
+      "language": "en",
+      "title": "Alcohol (chemistry)"
+    },
+    {
+      "item": "Q11358",
+      "label": "Carbohydrate",
+      "language": "en",
+      "title": "Carbohydrate"
+    },
+    {
+      "item": "Q11367",
+      "label": "Lipid",
+      "language": "en",
+      "title": "Lipid"
+    },
+    {
+      "item": "Q11369",
+      "label": "Molecule",
+      "language": "en",
+      "title": "Molecule"
+    },
+    {
+      "item": "Q2346",
+      "label": "Analytical chemistry",
+      "language": "en",
+      "title": "Analytical chemistry"
+    },
+    {
+      "item": "Q11372",
+      "label": "Physical chemistry",
+      "language": "en",
+      "title": "Physical chemistry"
+    },
+    {
+      "item": "Q7937",
+      "label": "Climate",
+      "language": "en",
+      "title": "Climate"
+    },
+    {
+      "item": "Q81041",
+      "label": "Earth water cycle",
+      "language": "en",
+      "title": "Water cycle"
+    },
+    {
+      "item": "Q7939",
+      "label": "El Niño–Southern Oscillation",
+      "language": "fr",
+      "title": "El Niño"
+    },
+    {
+      "item": "Q7942",
+      "label": "Global warming",
+      "language": "en",
+      "title": "Global warming"
+    },
+    {
+      "item": "Q7944",
+      "label": "Earthquake",
+      "language": "en",
+      "title": "Earthquake"
+    },
+    {
+      "item": "Q1069",
+      "label": "Geology",
+      "language": "en",
+      "title": "Geology"
+    },
+    {
+      "item": "Q7946",
+      "label": "Mineral",
+      "language": "en",
+      "title": "Mineral"
+    },
+    {
+      "item": "Q5283",
+      "label": "Diamond",
+      "language": "en",
+      "title": "Diamond"
+    },
+    {
+      "item": "Q7950",
+      "label": "Plate tectonics",
+      "language": "en",
+      "title": "Plate tectonics"
+    },
+    {
+      "item": "Q8063",
+      "label": "Rock",
+      "language": "en",
+      "title": "Rock (geology)"
+    },
+    {
+      "item": "Q8065",
+      "label": "Natural disaster",
+      "language": "en",
+      "title": "Natural disaster"
+    },
+    {
+      "item": "Q8068",
+      "label": "Flood",
+      "language": "en",
+      "title": "Flood"
+    },
+    {
+      "item": "Q8070",
+      "label": "Tsunami",
+      "language": "en",
+      "title": "Tsunami"
+    },
+    {
+      "item": "Q8072",
+      "label": "Volcano",
+      "language": "en",
+      "title": "Volcano"
+    },
+    {
+      "item": "Q11663",
+      "label": "Weather",
+      "language": "en",
+      "title": "Weather"
+    },
+    {
+      "item": "Q8074",
+      "label": "Cloud",
+      "language": "en",
+      "title": "Cloud"
+    },
+    {
+      "item": "Q7925",
+      "label": "Rain",
+      "language": "en",
+      "title": "Rain"
+    },
+    {
+      "item": "Q7561",
+      "label": "Snow",
+      "language": "en",
+      "title": "Snow"
+    },
+    {
+      "item": "Q8081",
+      "label": "Tornado",
+      "language": "en",
+      "title": "Tornado"
+    },
+    {
+      "item": "Q8092",
+      "label": "Tropical cyclone",
+      "language": "en",
+      "title": "Tropical cyclone"
+    },
+    {
+      "item": "Q8094",
+      "label": "Wind",
+      "language": "en",
+      "title": "Wind"
+    },
+    {
+      "item": "Q413",
+      "label": "Physics",
+      "language": "en",
+      "title": "Physics"
+    },
+    {
+      "item": "Q11376",
+      "label": "Acceleration",
+      "language": "en",
+      "title": "Acceleration"
+    },
+    {
+      "item": "Q9121",
+      "label": "Atom",
+      "language": "en",
+      "title": "Atom"
+    },
+    {
+      "item": "Q11379",
+      "label": "Energy",
+      "language": "en",
+      "title": "Energy"
+    },
+    {
+      "item": "Q11382",
+      "label": "Conservation of energy",
+      "language": "en",
+      "title": "Conservation of energy"
+    },
+    {
+      "item": "Q12969754",
+      "label": "Electromagnetic radiation",
+      "language": "en",
+      "title": "Electromagnetic radiation"
+    },
+    {
+      "item": "Q11388",
+      "label": "Infrared",
+      "language": "en",
+      "title": "Infrared"
+    },
+    {
+      "item": "Q11391",
+      "label": "Ultraviolet",
+      "language": "en",
+      "title": "Ultraviolet"
+    },
+    {
+      "item": "Q9128",
+      "label": "Light",
+      "language": "en",
+      "title": "Light"
+    },
+    {
+      "item": "Q1075",
+      "label": "Color",
+      "language": "en",
+      "title": "Color"
+    },
+    {
+      "item": "Q11397",
+      "label": "Classical mechanics",
+      "language": "en",
+      "title": "Classical mechanics"
+    },
+    {
+      "item": "Q11402",
+      "label": "Force",
+      "language": "en",
+      "title": "Force"
+    },
+    {
+      "item": "Q849919",
+      "label": "Electromagnetic force",
+      "language": "en",
+      "title": "Electromagnetic interaction"
+    },
+    {
+      "item": "Q11408",
+      "label": "Magnetic field",
+      "language": "en",
+      "title": "Magnetic field"
+    },
+    {
+      "item": "Q11412",
+      "label": "Gravitation",
+      "language": "en",
+      "title": "Gravity"
+    },
+    {
+      "item": "Q11415",
+      "label": "Strong interaction",
+      "language": "en",
+      "title": "Strong interaction"
+    },
+    {
+      "item": "Q11418",
+      "label": "Weak interaction",
+      "language": "en",
+      "title": "Weak interaction"
+    },
+    {
+      "item": "Q11421",
+      "label": "Magnet",
+      "language": "en",
+      "title": "Magnet"
+    },
+    {
+      "item": "Q11423",
+      "label": "Mass",
+      "language": "en",
+      "title": "Mass"
+    },
+    {
+      "item": "Q11426",
+      "label": "Metal",
+      "language": "en",
+      "title": "Metal"
+    },
+    {
+      "item": "Q11427",
+      "label": "Steel",
+      "language": "en",
+      "title": "Steel"
+    },
+    {
+      "item": "Q11429",
+      "label": "Nuclear fission",
+      "language": "en",
+      "title": "Nuclear fission"
+    },
+    {
+      "item": "Q11430",
+      "label": "State of matter",
+      "language": "en",
+      "title": "State of matter"
+    },
+    {
+      "item": "Q11432",
+      "label": "Gas",
+      "language": "en",
+      "title": "Gas"
+    },
+    {
+      "item": "Q11435",
+      "label": "Liquid",
+      "language": "en",
+      "title": "Liquid"
+    },
+    {
+      "item": "Q10251",
+      "label": "Plasma",
+      "language": "en",
+      "title": "Plasma (physics)"
+    },
+    {
+      "item": "Q11438",
+      "label": "Solid",
+      "language": "en",
+      "title": "Solid"
+    },
+    {
+      "item": "Q944",
+      "label": "Quantum mechanics",
+      "language": "en",
+      "title": "Quantum mechanics"
+    },
+    {
+      "item": "Q11448",
+      "label": "Radioactive decay",
+      "language": "fr",
+      "title": "Radioactivité"
+    },
+    {
+      "item": "Q11452",
+      "label": "General relativity",
+      "language": "en",
+      "title": "General relativity"
+    },
+    {
+      "item": "Q11455",
+      "label": "Special relativity",
+      "language": "en",
+      "title": "Special relativity"
+    },
+    {
+      "item": "Q11456",
+      "label": "Semiconductor",
+      "language": "en",
+      "title": "Semiconductor"
+    },
+    {
+      "item": "Q11461",
+      "label": "Sound",
+      "language": "en",
+      "title": "Sound"
+    },
+    {
+      "item": "Q11465",
+      "label": "Velocity",
+      "language": "en",
+      "title": "Velocity"
+    },
+    {
+      "item": "Q2111",
+      "label": "Speed of light",
+      "language": "en",
+      "title": "Speed of light"
+    },
+    {
+      "item": "Q11466",
+      "label": "Temperature",
+      "language": "en",
+      "title": "Temperature"
+    },
+    {
+      "item": "Q11471",
+      "label": "Time",
+      "language": "en",
+      "title": "Time"
+    },
+    {
+      "item": "Q11473",
+      "label": "Thermodynamics",
+      "language": "en",
+      "title": "Thermodynamics"
+    },
+    {
+      "item": "Q11475",
+      "label": "Vacuum",
+      "language": "en",
+      "title": "Vacuum"
+    },
+    {
+      "item": "Q395",
+      "label": "Mathematics",
+      "language": "en",
+      "title": "Mathematics"
+    },
+    {
+      "item": "Q11205",
+      "label": "Arithmetic",
+      "language": "en",
+      "title": "Arithmetic"
+    },
+    {
+      "item": "Q11197",
+      "label": "Logarithm",
+      "language": "en",
+      "title": "Logarithm"
+    },
+    {
+      "item": "Q11563",
+      "label": "Number",
+      "language": "en",
+      "title": "Number"
+    },
+    {
+      "item": "Q12479",
+      "label": "Number theory",
+      "language": "en",
+      "title": "Number theory"
+    },
+    {
+      "item": "Q3968",
+      "label": "Algebra",
+      "language": "en",
+      "title": "Algebra"
+    },
+    {
+      "item": "Q11567",
+      "label": "Complex number",
+      "language": "en",
+      "title": "Complex number"
+    },
+    {
+      "item": "Q11345",
+      "label": "Equation",
+      "language": "en",
+      "title": "Equation"
+    },
+    {
+      "item": "Q82571",
+      "label": "Linear algebra",
+      "language": "en",
+      "title": "Linear algebra"
+    },
+    {
+      "item": "Q8087",
+      "label": "Geometry",
+      "language": "en",
+      "title": "Geometry"
+    },
+    {
+      "item": "Q11352",
+      "label": "Angle",
+      "language": "en",
+      "title": "Angle"
+    },
+    {
+      "item": "Q11500",
+      "label": "Area",
+      "language": "en",
+      "title": "Area"
+    },
+    {
+      "item": "Q11210",
+      "label": "Coordinate system",
+      "language": "en",
+      "title": "Coordinate system"
+    },
+    {
+      "item": "Q167",
+      "label": "Pi",
+      "language": "en",
+      "title": "Pi"
+    },
+    {
+      "item": "Q11518",
+      "label": "Pythagorean theorem",
+      "language": "en",
+      "title": "Pythagorean theorem"
+    },
+    {
+      "item": "Q12485",
+      "label": "Symmetry",
+      "language": "en",
+      "title": "Symmetry"
+    },
+    {
+      "item": "Q8084",
+      "label": "Trigonometry",
+      "language": "en",
+      "title": "Trigonometry"
+    },
+    {
+      "item": "Q7754",
+      "label": "Mathematical analysis",
+      "language": "en",
+      "title": "Mathematical analysis"
+    },
+    {
+      "item": "Q11214",
+      "label": "Differential equation",
+      "language": "en",
+      "title": "Differential equation"
+    },
+    {
+      "item": "Q11216",
+      "label": "Numerical analysis",
+      "language": "en",
+      "title": "Numerical analysis"
+    },
+    {
+      "item": "Q9492",
+      "label": "Probability",
+      "language": "en",
+      "title": "Probability"
+    },
+    {
+      "item": "Q12483",
+      "label": "Statistics",
+      "language": "en",
+      "title": "Statistics"
+    },
+    {
+      "item": "Q11348",
+      "label": "Function (mathematics)",
+      "language": "en",
+      "title": "Function (mathematics)"
+    },
+    {
+      "item": "Q205",
+      "label": "Infinity",
+      "language": "en",
+      "title": "Infinity"
+    },
+    {
+      "item": "Q11538",
+      "label": "Mathematical proof",
+      "language": "en",
+      "title": "Mathematical proof"
+    },
+    {
+      "item": "Q12482",
+      "label": "Set theory",
+      "language": "en",
+      "title": "Set theory"
+    },
+    {
+      "item": "Q11451",
+      "label": "Agriculture",
+      "language": "en",
+      "title": "Agriculture"
+    },
+    {
+      "item": "Q11453",
+      "label": "Irrigation",
+      "language": "en",
+      "title": "Irrigation"
+    },
+    {
+      "item": "Q11464",
+      "label": "Plough",
+      "language": "en",
+      "title": "Plough"
+    },
+    {
+      "item": "Q11395",
+      "label": "Domestication",
+      "language": "en",
+      "title": "Domestication"
+    },
+    {
+      "item": "Q2095",
+      "label": "Food",
+      "language": "en",
+      "title": "Food"
+    },
+    {
+      "item": "Q7802",
+      "label": "Bread",
+      "language": "en",
+      "title": "Bread"
+    },
+    {
+      "item": "Q12117",
+      "label": "Cereal",
+      "language": "en",
+      "title": "Cereal"
+    },
+    {
+      "item": "Q11577",
+      "label": "Barley",
+      "language": "en",
+      "title": "Barley"
+    },
+    {
+      "item": "Q11575",
+      "label": "Maize",
+      "language": "en",
+      "title": "Maize"
+    },
+    {
+      "item": "Q5090",
+      "label": "Rice",
+      "language": "en",
+      "title": "Rice"
+    },
+    {
+      "item": "Q332062",
+      "label": "Sorghum bicolor",
+      "language": "en",
+      "title": "Sorghum"
+    },
+    {
+      "item": "Q15645384",
+      "label": "Wheat",
+      "language": "en",
+      "title": "Wheat"
+    },
+    {
+      "item": "Q10943",
+      "label": "Cheese",
+      "language": "en",
+      "title": "Cheese"
+    },
+    {
+      "item": "Q195",
+      "label": "Chocolate",
+      "language": "en",
+      "title": "Chocolate"
+    },
+    {
+      "item": "Q10987",
+      "label": "Honey",
+      "language": "en",
+      "title": "Honey"
+    },
+    {
+      "item": "Q89",
+      "label": "Apple",
+      "language": "en",
+      "title": "Apple"
+    },
+    {
+      "item": "Q503",
+      "label": "Banana",
+      "language": "en",
+      "title": "Banana"
+    },
+    {
+      "item": "Q81513",
+      "label": "Citrus",
+      "language": "en",
+      "title": "Citrus"
+    },
+    {
+      "item": "Q10978",
+      "label": "Grape",
+      "language": "en",
+      "title": "Grape"
+    },
+    {
+      "item": "Q11009",
+      "label": "Nut (fruit)",
+      "language": "en",
+      "title": "Nut (fruit)"
+    },
+    {
+      "item": "Q11006",
+      "label": "Soybean",
+      "language": "en",
+      "title": "Soybean"
+    },
+    {
+      "item": "Q10990",
+      "label": "Meat",
+      "language": "en",
+      "title": "Meat"
+    },
+    {
+      "item": "Q11002",
+      "label": "Sugar",
+      "language": "en",
+      "title": "Sugar"
+    },
+    {
+      "item": "Q42527",
+      "label": "Spice",
+      "language": "en",
+      "title": "Spice"
+    },
+    {
+      "item": "Q11254",
+      "label": "Table salt",
+      "language": "en",
+      "title": "Salt"
+    },
+    {
+      "item": "Q11004",
+      "label": "Vegetable",
+      "language": "en",
+      "title": "Vegetable"
+    },
+    {
+      "item": "Q10998",
+      "label": "Potato",
+      "language": "en",
+      "title": "Potato"
+    },
+    {
+      "item": "Q44",
+      "label": "Beer",
+      "language": "en",
+      "title": "Beer"
+    },
+    {
+      "item": "Q8486",
+      "label": "Coffee",
+      "language": "en",
+      "title": "Coffee"
+    },
+    {
+      "item": "Q8492",
+      "label": "Juice",
+      "language": "en",
+      "title": "Juice"
+    },
+    {
+      "item": "Q8495",
+      "label": "Milk",
+      "language": "en",
+      "title": "Milk"
+    },
+    {
+      "item": "Q6097",
+      "label": "Tea",
+      "language": "en",
+      "title": "Tea"
+    },
+    {
+      "item": "Q283",
+      "label": "Water",
+      "language": "en",
+      "title": "Water"
+    },
+    {
+      "item": "Q282",
+      "label": "Wine",
+      "language": "en",
+      "title": "Wine"
+    },
+    {
+      "item": "Q11016",
+      "label": "Technology",
+      "language": "en",
+      "title": "Technology"
+    },
+    {
+      "item": "Q7108",
+      "label": "Biotechnology",
+      "language": "en",
+      "title": "Biotechnology"
+    },
+    {
+      "item": "Q11460",
+      "label": "Clothing",
+      "language": "en",
+      "title": "Clothing"
+    },
+    {
+      "item": "Q11457",
+      "label": "Cotton",
+      "language": "en",
+      "title": "Cotton"
+    },
+    {
+      "item": "Q11023",
+      "label": "Engineering",
+      "language": "en",
+      "title": "Engineering"
+    },
+    {
+      "item": "Q11019",
+      "label": "Machine",
+      "language": "en",
+      "title": "Machine"
+    },
+    {
+      "item": "Q11012",
+      "label": "Robot",
+      "language": "en",
+      "title": "Robot"
+    },
+    {
+      "item": "Q11022",
+      "label": "Screw",
+      "language": "en",
+      "title": "Screw"
+    },
+    {
+      "item": "Q446",
+      "label": "Wheel",
+      "language": "en",
+      "title": "Wheel"
+    },
+    {
+      "item": "Q11467",
+      "label": "Metallurgy",
+      "language": "en",
+      "title": "Metallurgy"
+    },
+    {
+      "item": "Q11468",
+      "label": "Nanotechnology",
+      "language": "en",
+      "title": "Nanotechnology"
+    },
+    {
+      "item": "Q11024",
+      "label": "Communication",
+      "language": "en",
+      "title": "Communication"
+    },
+    {
+      "item": "Q11028",
+      "label": "Information",
+      "language": "en",
+      "title": "Information"
+    },
+    {
+      "item": "Q5292",
+      "label": "Encyclopedia",
+      "language": "en",
+      "title": "Encyclopedia"
+    },
+    {
+      "item": "Q11030",
+      "label": "Journalism",
+      "language": "en",
+      "title": "Journalism"
+    },
+    {
+      "item": "Q11032",
+      "label": "Newspaper",
+      "language": "en",
+      "title": "Newspaper"
+    },
+    {
+      "item": "Q7075",
+      "label": "Library",
+      "language": "en",
+      "title": "Library"
+    },
+    {
+      "item": "Q571",
+      "label": "Book",
+      "language": "en",
+      "title": "Book"
+    },
+    {
+      "item": "Q11034",
+      "label": "Printing",
+      "language": "en",
+      "title": "Printing"
+    },
+    {
+      "item": "Q11035",
+      "label": "Telephone",
+      "language": "en",
+      "title": "Telephone"
+    },
+    {
+      "item": "Q11650",
+      "label": "Electronics",
+      "language": "en",
+      "title": "Electronics"
+    },
+    {
+      "item": "Q11651",
+      "label": "Electric current",
+      "language": "en",
+      "title": "Electric current"
+    },
+    {
+      "item": "Q11652",
+      "label": "Frequency",
+      "language": "en",
+      "title": "Frequency"
+    },
+    {
+      "item": "Q5322",
+      "label": "Capacitor",
+      "language": "en",
+      "title": "Capacitor"
+    },
+    {
+      "item": "Q5325",
+      "label": "Inductor",
+      "language": "en",
+      "title": "Inductor"
+    },
+    {
+      "item": "Q5339",
+      "label": "Transistor",
+      "language": "en",
+      "title": "Transistor"
+    },
+    {
+      "item": "Q11656",
+      "label": "Diode",
+      "language": "en",
+      "title": "Diode"
+    },
+    {
+      "item": "Q5321",
+      "label": "Resistor",
+      "language": "en",
+      "title": "Resistor"
+    },
+    {
+      "item": "Q11658",
+      "label": "Transformer",
+      "language": "en",
+      "title": "Transformer"
+    },
+    {
+      "item": "Q68",
+      "label": "Computer",
+      "language": "en",
+      "title": "Computer"
+    },
+    {
+      "item": "Q4439",
+      "label": "Hard disk drive",
+      "language": "en",
+      "title": "Hard disk drive"
+    },
+    {
+      "item": "Q5300",
+      "label": "Central processing unit",
+      "language": "en",
+      "title": "Central processing unit"
+    },
+    {
+      "item": "Q11660",
+      "label": "Artificial intelligence",
+      "language": "en",
+      "title": "Artificial intelligence"
+    },
+    {
+      "item": "Q11661",
+      "label": "Information technology",
+      "language": "en",
+      "title": "Information technology"
+    },
+    {
+      "item": "Q8366",
+      "label": "Algorithm",
+      "language": "en",
+      "title": "Algorithm"
+    },
+    {
+      "item": "Q75",
+      "label": "Internet",
+      "language": "en",
+      "title": "Internet"
+    },
+    {
+      "item": "Q9158",
+      "label": "Email",
+      "language": "en",
+      "title": "Email"
+    },
+    {
+      "item": "Q466",
+      "label": "World Wide Web",
+      "language": "en",
+      "title": "World Wide Web"
+    },
+    {
+      "item": "Q9135",
+      "label": "Operating system",
+      "language": "en",
+      "title": "Operating system"
+    },
+    {
+      "item": "Q9143",
+      "label": "Programming language",
+      "language": "en",
+      "title": "Programming language"
+    },
+    {
+      "item": "Q7397",
+      "label": "Software",
+      "language": "en",
+      "title": "Software"
+    },
+    {
+      "item": "Q12705",
+      "label": "Renewable energy",
+      "language": "en",
+      "title": "Renewable energy"
+    },
+    {
+      "item": "Q12725",
+      "label": "Electricity",
+      "language": "en",
+      "title": "Electricity"
+    },
+    {
+      "item": "Q12739",
+      "label": "Nuclear power",
+      "language": "en",
+      "title": "Nuclear power"
+    },
+    {
+      "item": "Q12748",
+      "label": "Fossil fuel",
+      "language": "en",
+      "title": "Fossil fuel"
+    },
+    {
+      "item": "Q12757",
+      "label": "Internal combustion engine",
+      "language": "en",
+      "title": "Internal combustion engine"
+    },
+    {
+      "item": "Q12760",
+      "label": "Steam engine",
+      "language": "en",
+      "title": "Steam engine"
+    },
+    {
+      "item": "Q3196",
+      "label": "Fire",
+      "language": "en",
+      "title": "Fire"
+    },
+    {
+      "item": "Q11469",
+      "label": "Glass",
+      "language": "en",
+      "title": "Glass"
+    },
+    {
+      "item": "Q11472",
+      "label": "Paper",
+      "language": "en",
+      "title": "Paper"
+    },
+    {
+      "item": "Q11474",
+      "label": "Plastic",
+      "language": "en",
+      "title": "Plastic"
+    },
+    {
+      "item": "Q287",
+      "label": "Wood",
+      "language": "en",
+      "title": "Wood"
+    },
+    {
+      "item": "Q7590",
+      "label": "Transport",
+      "language": "en",
+      "title": "Transport"
+    },
+    {
+      "item": "Q11436",
+      "label": "Aircraft",
+      "language": "en",
+      "title": "Aircraft"
+    },
+    {
+      "item": "Q11442",
+      "label": "Bicycle",
+      "language": "en",
+      "title": "Bicycle"
+    },
+    {
+      "item": "Q1420",
+      "label": "Car",
+      "language": "en",
+      "title": "Car"
+    },
+    {
+      "item": "Q2811",
+      "label": "Submarine",
+      "language": "en",
+      "title": "Submarine"
+    },
+    {
+      "item": "Q11446",
+      "label": "Ship",
+      "language": "en",
+      "title": "Ship"
+    },
+    {
+      "item": "Q870",
+      "label": "Train",
+      "language": "en",
+      "title": "Train"
+    },
+    {
+      "item": "Q728",
+      "label": "Weapon",
+      "language": "en",
+      "title": "Weapon"
+    },
+    {
+      "item": "Q12791",
+      "label": "Sword",
+      "language": "en",
+      "title": "Sword"
+    },
+    {
+      "item": "Q12796",
+      "label": "Firearm",
+      "language": "en",
+      "title": "Firearm"
+    },
+    {
+      "item": "Q12800",
+      "label": "Machine gun",
+      "language": "en",
+      "title": "Machine gun"
+    },
+    {
+      "item": "Q12802",
+      "label": "Nuclear weapon",
+      "language": "en",
+      "title": "Nuclear weapon"
+    },
+    {
+      "item": "Q12876",
+      "label": "Tank",
+      "language": "en",
+      "title": "Tank"
+    },
+    {
+      "item": "Q12870",
+      "label": "Explosive material",
+      "language": "en",
+      "title": "Explosive"
+    },
+    {
+      "item": "Q12861",
+      "label": "Gunpowder",
+      "language": "en",
+      "title": "Gunpowder"
+    },
+    {
+      "item": "Q11042",
+      "label": "Culture",
+      "language": "en",
+      "title": "Culture"
+    },
+    {
+      "item": "Q735",
+      "label": "Art",
+      "language": "en",
+      "title": "Art"
+    },
+    {
+      "item": "Q1004",
+      "label": "Comics",
+      "language": "en",
+      "title": "Comics"
+    },
+    {
+      "item": "Q11629",
+      "label": "Painting",
+      "language": "en",
+      "title": "Painting"
+    },
+    {
+      "item": "Q11633",
+      "label": "Photography",
+      "language": "en",
+      "title": "Photography"
+    },
+    {
+      "item": "Q11634",
+      "label": "Sculpture",
+      "language": "en",
+      "title": "Sculpture"
+    },
+    {
+      "item": "Q11642",
+      "label": "Pottery",
+      "language": "en",
+      "title": "Pottery"
+    },
+    {
+      "item": "Q11639",
+      "label": "Dance",
+      "language": "en",
+      "title": "Dance"
+    },
+    {
+      "item": "Q12684",
+      "label": "Fashion",
+      "language": "en",
+      "title": "Fashion"
+    },
+    {
+      "item": "Q11635",
+      "label": "Theatre",
+      "language": "en",
+      "title": "Theatre"
+    },
+    {
+      "item": "Q12681",
+      "label": "Calligraphy",
+      "language": "en",
+      "title": "Calligraphy"
+    },
+    {
+      "item": "Q12271",
+      "label": "Architecture",
+      "language": "en",
+      "title": "Architecture"
+    },
+    {
+      "item": "Q12277",
+      "label": "Arch",
+      "language": "en",
+      "title": "Arch"
+    },
+    {
+      "item": "Q12280",
+      "label": "Bridge",
+      "language": "en",
+      "title": "Bridge"
+    },
+    {
+      "item": "Q12284",
+      "label": "Canal",
+      "language": "en",
+      "title": "Canal"
+    },
+    {
+      "item": "Q12323",
+      "label": "Dam",
+      "language": "en",
+      "title": "Dam"
+    },
+    {
+      "item": "Q12493",
+      "label": "Dome",
+      "language": "en",
+      "title": "Dome"
+    },
+    {
+      "item": "Q3947",
+      "label": "House",
+      "language": "en",
+      "title": "House"
+    },
+    {
+      "item": "Q43473",
+      "label": "Angkor Wat",
+      "language": "en",
+      "title": "Angkor Wat"
+    },
+    {
+      "item": "Q10285",
+      "label": "Colosseum",
+      "language": "en",
+      "title": "Colosseum"
+    },
+    {
+      "item": "Q12501",
+      "label": "Great Wall of China",
+      "language": "en",
+      "title": "Great Wall of China"
+    },
+    {
+      "item": "Q243",
+      "label": "Eiffel Tower",
+      "language": "en",
+      "title": "Eiffel Tower"
+    },
+    {
+      "item": "Q9188",
+      "label": "Empire State Building",
+      "language": "en",
+      "title": "Empire State Building"
+    },
+    {
+      "item": "Q12506",
+      "label": "Hagia Sophia",
+      "language": "en",
+      "title": "Hagia Sophia"
+    },
+    {
+      "item": "Q10288",
+      "label": "Parthenon",
+      "language": "en",
+      "title": "Parthenon"
+    },
+    {
+      "item": "Q13217298",
+      "label": "Giza Pyramid Complex",
+      "language": "fr",
+      "title": "Nécropole de Gizeh"
+    },
+    {
+      "item": "Q12512",
+      "label": "St. Peter's Basilica",
+      "language": "en",
+      "title": "St. Peter's Basilica"
+    },
+    {
+      "item": "Q9202",
+      "label": "Statue of Liberty",
+      "language": "en",
+      "title": "Statue of Liberty"
+    },
+    {
+      "item": "Q9141",
+      "label": "Taj Mahal",
+      "language": "en",
+      "title": "Taj Mahal"
+    },
+    {
+      "item": "Q12514",
+      "label": "Three Gorges Dam",
+      "language": "en",
+      "title": "Three Gorges Dam"
+    },
+    {
+      "item": "Q12516",
+      "label": "Pyramid",
+      "language": "en",
+      "title": "Pyramid"
+    },
+    {
+      "item": "Q12518",
+      "label": "Tower",
+      "language": "en",
+      "title": "Tower"
+    },
+    {
+      "item": "Q11424",
+      "label": "Film",
+      "language": "en",
+      "title": "Film"
+    },
+    {
+      "item": "Q11425",
+      "label": "Animation",
+      "language": "en",
+      "title": "Animation"
+    },
+    {
+      "item": "Q872",
+      "label": "Radio",
+      "language": "en",
+      "title": "Radio"
+    },
+    {
+      "item": "Q289",
+      "label": "Television",
+      "language": "en",
+      "title": "Television"
+    },
+    {
+      "item": "Q638",
+      "label": "Music",
+      "language": "en",
+      "title": "Music"
+    },
+    {
+      "item": "Q7366",
+      "label": "Song",
+      "language": "en",
+      "title": "Song"
+    },
+    {
+      "item": "Q9759",
+      "label": "Blues",
+      "language": "en",
+      "title": "Blues"
+    },
+    {
+      "item": "Q9730",
+      "label": "Classical music",
+      "language": "en",
+      "title": "Classical music"
+    },
+    {
+      "item": "Q1344",
+      "label": "Opera",
+      "language": "en",
+      "title": "Opera"
+    },
+    {
+      "item": "Q9734",
+      "label": "Symphony",
+      "language": "en",
+      "title": "Symphony"
+    },
+    {
+      "item": "Q9778",
+      "label": "Electronic music",
+      "language": "en",
+      "title": "Electronic music"
+    },
+    {
+      "item": "Q9764",
+      "label": "Flamenco",
+      "language": "en",
+      "title": "Flamenco"
+    },
+    {
+      "item": "Q11401",
+      "label": "Hip hop",
+      "language": "en",
+      "title": "Hip-hop"
+    },
+    {
+      "item": "Q8341",
+      "label": "Jazz",
+      "language": "en",
+      "title": "Jazz"
+    },
+    {
+      "item": "Q9794",
+      "label": "Reggae",
+      "language": "en",
+      "title": "Reggae"
+    },
+    {
+      "item": "Q11399",
+      "label": "Rock music",
+      "language": "en",
+      "title": "Rock music"
+    },
+    {
+      "item": "Q11403",
+      "label": "Samba",
+      "language": "en",
+      "title": "Samba"
+    },
+    {
+      "item": "Q11404",
+      "label": "Drum",
+      "language": "en",
+      "title": "Drum"
+    },
+    {
+      "item": "Q11405",
+      "label": "Flute",
+      "language": "en",
+      "title": "Flute"
+    },
+    {
+      "item": "Q6607",
+      "label": "Guitar",
+      "language": "en",
+      "title": "Guitar"
+    },
+    {
+      "item": "Q5994",
+      "label": "Piano",
+      "language": "en",
+      "title": "Piano"
+    },
+    {
+      "item": "Q8338",
+      "label": "Trumpet",
+      "language": "en",
+      "title": "Trumpet"
+    },
+    {
+      "item": "Q8355",
+      "label": "Violin",
+      "language": "en",
+      "title": "Violin"
+    },
+    {
+      "item": "Q11410",
+      "label": "Game",
+      "language": "en",
+      "title": "Game"
+    },
+    {
+      "item": "Q11411",
+      "label": "Backgammon",
+      "language": "en",
+      "title": "Backgammon"
+    },
+    {
+      "item": "Q718",
+      "label": "Chess",
+      "language": "en",
+      "title": "Chess"
+    },
+    {
+      "item": "Q11413",
+      "label": "Go (game)",
+      "language": "en",
+      "title": "Go (game)"
+    },
+    {
+      "item": "Q7889",
+      "label": "Video game",
+      "language": "en",
+      "title": "Video game"
+    },
+    {
+      "item": "Q11416",
+      "label": "Gambling",
+      "language": "en",
+      "title": "Gambling"
+    },
+    {
+      "item": "Q11417",
+      "label": "Martial arts",
+      "language": "en",
+      "title": "Martial arts"
+    },
+    {
+      "item": "Q11420",
+      "label": "Judo",
+      "language": "en",
+      "title": "Judo"
+    },
+    {
+      "item": "Q5389",
+      "label": "Olympic Games",
+      "language": "en",
+      "title": "Olympic Games"
+    },
+    {
+      "item": "Q349",
+      "label": "Sport",
+      "language": "en",
+      "title": "Sport"
+    },
+    {
+      "item": "Q542",
+      "label": "Athletics",
+      "language": "en",
+      "title": "Sport of athletics"
+    },
+    {
+      "item": "Q5369",
+      "label": "Baseball",
+      "language": "en",
+      "title": "Baseball"
+    },
+    {
+      "item": "Q5372",
+      "label": "Basketball",
+      "language": "en",
+      "title": "Basketball"
+    },
+    {
+      "item": "Q5375",
+      "label": "Cricket",
+      "language": "en",
+      "title": "Cricket"
+    },
+    {
+      "item": "Q2736",
+      "label": "Association football",
+      "language": "en",
+      "title": "Association football"
+    },
+    {
+      "item": "Q5377",
+      "label": "Golf",
+      "language": "en",
+      "title": "Golf"
+    },
+    {
+      "item": "Q5378",
+      "label": "Rugby",
+      "language": "en",
+      "title": "Rugby football"
+    },
+    {
+      "item": "Q847",
+      "label": "Tennis",
+      "language": "en",
+      "title": "Tennis"
+    },
+    {
+      "item": "Q6388",
+      "label": "Swimming",
+      "language": "en",
+      "title": "Swimming"
+    },
+    {
+      "item": "Q11422",
+      "label": "Toy",
+      "language": "en",
+      "title": "Toy"
+    },
+    {
+      "item": "Q309",
+      "label": "History",
+      "language": "en",
+      "title": "History"
+    },
+    {
+      "item": "Q11768",
+      "label": "Ancient Egypt",
+      "language": "en",
+      "title": "Ancient Egypt"
+    },
+    {
+      "item": "Q11772",
+      "label": "Ancient Greece",
+      "language": "en",
+      "title": "Ancient Greece"
+    },
+    {
+      "item": "Q11761",
+      "label": "Bronze Age",
+      "language": "en",
+      "title": "Bronze Age"
+    },
+    {
+      "item": "Q11774",
+      "label": "Gupta Empire",
+      "language": "en",
+      "title": "Gupta Empire"
+    },
+    {
+      "item": "Q7209",
+      "label": "Han Dynasty",
+      "language": "en",
+      "title": "Han dynasty"
+    },
+    {
+      "item": "Q11764",
+      "label": "Iron Age",
+      "language": "en",
+      "title": "Iron Age"
+    },
+    {
+      "item": "Q28567",
+      "label": "Mayan Civilization",
+      "language": "en",
+      "title": "Maya civilization"
+    },
+    {
+      "item": "Q11767",
+      "label": "Mesopotamia",
+      "language": "en",
+      "title": "Mesopotamia"
+    },
+    {
+      "item": "Q11756",
+      "label": "Prehistory",
+      "language": "en",
+      "title": "Prehistory"
+    },
+    {
+      "item": "Q2277",
+      "label": "Roman Empire",
+      "language": "en",
+      "title": "Roman Empire"
+    },
+    {
+      "item": "Q35355",
+      "label": "Sumer",
+      "language": "en",
+      "title": "Sumer"
+    },
+    {
+      "item": "Q11759",
+      "label": "Stone Age",
+      "language": "en",
+      "title": "Stone Age"
+    },
+    {
+      "item": "Q9683",
+      "label": "Tang Dynasty",
+      "language": "en",
+      "title": "Tang dynasty"
+    },
+    {
+      "item": "Q12536",
+      "label": "Abbasid Caliphate",
+      "language": "en",
+      "title": "Abbasid Caliphate"
+    },
+    {
+      "item": "Q12542",
+      "label": "Aztec",
+      "language": "en",
+      "title": "Aztecs"
+    },
+    {
+      "item": "Q12544",
+      "label": "Byzantine Empire",
+      "language": "en",
+      "title": "Byzantine Empire"
+    },
+    {
+      "item": "Q12546",
+      "label": "Crusades",
+      "language": "en",
+      "title": "Crusades"
+    },
+    {
+      "item": "Q12548",
+      "label": "Holy Roman Empire",
+      "language": "en",
+      "title": "Holy Roman Empire"
+    },
+    {
+      "item": "Q28573",
+      "label": "Inca",
+      "language": "en",
+      "title": "Inca Empire"
+    },
+    {
+      "item": "Q184536",
+      "label": "Mali Empire",
+      "language": "en",
+      "title": "Mali Empire"
+    },
+    {
+      "item": "Q12554",
+      "label": "Middle Ages",
+      "language": "en",
+      "title": "Middle Ages"
+    },
+    {
+      "item": "Q9903",
+      "label": "Ming Dynasty",
+      "language": "en",
+      "title": "Ming dynasty"
+    },
+    {
+      "item": "Q12557",
+      "label": "Mongol Empire",
+      "language": "en",
+      "title": "Mongol Empire"
+    },
+    {
+      "item": "Q12560",
+      "label": "Ottoman Empire",
+      "language": "en",
+      "title": "Ottoman Empire"
+    },
+    {
+      "item": "Q4692",
+      "label": "Renaissance",
+      "language": "en",
+      "title": "Renaissance"
+    },
+    {
+      "item": "Q12567",
+      "label": "Vikings",
+      "language": "en",
+      "title": "Vikings"
+    },
+    {
+      "item": "Q12539",
+      "label": "Age of Enlightenment",
+      "language": "en",
+      "title": "Age of Enlightenment"
+    },
+    {
+      "item": "Q8676",
+      "label": "American Civil War",
+      "language": "en",
+      "title": "American Civil War"
+    },
+    {
+      "item": "Q8669",
+      "label": "Arab-Israeli conflict",
+      "language": "en",
+      "title": "Arab–Israeli conflict"
+    },
+    {
+      "item": "Q11409",
+      "label": "Apartheid",
+      "language": "en",
+      "title": "Apartheid"
+    },
+    {
+      "item": "Q8680",
+      "label": "British Empire",
+      "language": "en",
+      "title": "British Empire"
+    },
+    {
+      "item": "Q8683",
+      "label": "Cold War",
+      "language": "en",
+      "title": "Cold War"
+    },
+    {
+      "item": "Q6534",
+      "label": "French Revolution",
+      "language": "en",
+      "title": "French Revolution"
+    },
+    {
+      "item": "Q8698",
+      "label": "Great Depression",
+      "language": "en",
+      "title": "Great Depression"
+    },
+    {
+      "item": "Q2763",
+      "label": "The Holocaust",
+      "language": "en",
+      "title": "The Holocaust"
+    },
+    {
+      "item": "Q2269",
+      "label": "Industrial Revolution",
+      "language": "en",
+      "title": "Industrial Revolution"
+    },
+    {
+      "item": "Q7318",
+      "label": "Nazi Germany",
+      "language": "en",
+      "title": "Nazi Germany"
+    },
+    {
+      "item": "Q8707",
+      "label": "Meiji Restoration",
+      "language": "en",
+      "title": "Meiji Restoration"
+    },
+    {
+      "item": "Q12562",
+      "label": "Reformation",
+      "language": "en",
+      "title": "Reformation"
+    },
+    {
+      "item": "Q8729",
+      "label": "Russian Revolution",
+      "language": "en",
+      "title": "Russian Revolution"
+    },
+    {
+      "item": "Q8733",
+      "label": "Qing Dynasty",
+      "language": "en",
+      "title": "Qing dynasty"
+    },
+    {
+      "item": "Q15180",
+      "label": "Soviet Union",
+      "language": "en",
+      "title": "Soviet Union"
+    },
+    {
+      "item": "Q8740",
+      "label": "Vietnam War",
+      "language": "en",
+      "title": "Vietnam War"
+    },
+    {
+      "item": "Q361",
+      "label": "World War I",
+      "language": "en",
+      "title": "World War I"
+    },
+    {
+      "item": "Q362",
+      "label": "World War II",
+      "language": "en",
+      "title": "World War II"
+    },
+    {
+      "item": "Q1071",
+      "label": "Geography",
+      "language": "en",
+      "title": "Geography"
+    },
+    {
+      "item": "Q515",
+      "label": "City",
+      "language": "en",
+      "title": "City"
+    },
+    {
+      "item": "Q5107",
+      "label": "Continent",
+      "language": "en",
+      "title": "Continent"
+    },
+    {
+      "item": "Q4421",
+      "label": "Forest",
+      "language": "en",
+      "title": "Forest"
+    },
+    {
+      "item": "Q8502",
+      "label": "Mountain",
+      "language": "en",
+      "title": "Mountain"
+    },
+    {
+      "item": "Q8514",
+      "label": "Desert",
+      "language": "en",
+      "title": "Desert"
+    },
+    {
+      "item": "Q934",
+      "label": "North Pole",
+      "language": "en",
+      "title": "North Pole"
+    },
+    {
+      "item": "Q9430",
+      "label": "Ocean",
+      "language": "en",
+      "title": "Ocean"
+    },
+    {
+      "item": "Q4022",
+      "label": "River",
+      "language": "en",
+      "title": "River"
+    },
+    {
+      "item": "Q165",
+      "label": "Sea",
+      "language": "en",
+      "title": "Sea"
+    },
+    {
+      "item": "Q933",
+      "label": "South Pole",
+      "language": "en",
+      "title": "South Pole"
+    },
+    {
+      "item": "Q15",
+      "label": "Africa",
+      "language": "en",
+      "title": "Africa"
+    },
+    {
+      "item": "Q51",
+      "label": "Antarctica",
+      "language": "en",
+      "title": "Antarctica"
+    },
+    {
+      "item": "Q48",
+      "label": "Asia",
+      "language": "en",
+      "title": "Asia"
+    },
+    {
+      "item": "Q46",
+      "label": "Europe",
+      "language": "en",
+      "title": "Europe"
+    },
+    {
+      "item": "Q7204",
+      "label": "Middle East",
+      "language": "en",
+      "title": "Middle East"
+    },
+    {
+      "item": "Q49",
+      "label": "North America",
+      "language": "en",
+      "title": "North America"
+    },
+    {
+      "item": "Q55643",
+      "label": "Oceania",
+      "language": "en",
+      "title": "Oceania"
+    },
+    {
+      "item": "Q18",
+      "label": "South America",
+      "language": "en",
+      "title": "South America"
+    },
+    {
+      "item": "Q262",
+      "label": "Algeria",
+      "language": "en",
+      "title": "Algeria"
+    },
+    {
+      "item": "Q974",
+      "label": "Democratic Republic of the Congo",
+      "language": "en",
+      "title": "Democratic Republic of the Congo"
+    },
+    {
+      "item": "Q79",
+      "label": "Egypt",
+      "language": "en",
+      "title": "Egypt"
+    },
+    {
+      "item": "Q115",
+      "label": "Ethiopia",
+      "language": "en",
+      "title": "Ethiopia"
+    },
+    {
+      "item": "Q1033",
+      "label": "Nigeria",
+      "language": "en",
+      "title": "Nigeria"
+    },
+    {
+      "item": "Q258",
+      "label": "South Africa",
+      "language": "en",
+      "title": "South Africa"
+    },
+    {
+      "item": "Q1049",
+      "label": "Sudan",
+      "language": "en",
+      "title": "Sudan"
+    },
+    {
+      "item": "Q924",
+      "label": "Tanzania",
+      "language": "en",
+      "title": "Tanzania"
+    },
+    {
+      "item": "Q889",
+      "label": "Afghanistan",
+      "language": "en",
+      "title": "Afghanistan"
+    },
+    {
+      "item": "Q902",
+      "label": "Bangladesh",
+      "language": "en",
+      "title": "Bangladesh"
+    },
+    {
+      "item": "Q148",
+      "label": "China",
+      "language": "en",
+      "title": "China"
+    },
+    {
+      "item": "Q668",
+      "label": "India",
+      "language": "en",
+      "title": "India"
+    },
+    {
+      "item": "Q252",
+      "label": "Indonesia",
+      "language": "en",
+      "title": "Indonesia"
+    },
+    {
+      "item": "Q794",
+      "label": "Iran",
+      "language": "en",
+      "title": "Iran"
+    },
+    {
+      "item": "Q796",
+      "label": "Iraq",
+      "language": "en",
+      "title": "Iraq"
+    },
+    {
+      "item": "Q801",
+      "label": "Israel",
+      "language": "en",
+      "title": "Israel"
+    },
+    {
+      "item": "Q17",
+      "label": "Japan",
+      "language": "en",
+      "title": "Japan"
+    },
+    {
+      "item": "Q843",
+      "label": "Pakistan",
+      "language": "en",
+      "title": "Pakistan"
+    },
+    {
+      "item": "Q928",
+      "label": "Philippines",
+      "language": "en",
+      "title": "Philippines"
+    },
+    {
+      "item": "Q851",
+      "label": "Saudi Arabia",
+      "language": "en",
+      "title": "Saudi Arabia"
+    },
+    {
+      "item": "Q884",
+      "label": "South Korea",
+      "language": "en",
+      "title": "South Korea"
+    },
+    {
+      "item": "Q869",
+      "label": "Thailand",
+      "language": "en",
+      "title": "Thailand"
+    },
+    {
+      "item": "Q43",
+      "label": "Turkey",
+      "language": "en",
+      "title": "Turkey"
+    },
+    {
+      "item": "Q881",
+      "label": "Vietnam",
+      "language": "en",
+      "title": "Vietnam"
+    },
+    {
+      "item": "Q40",
+      "label": "Austria",
+      "language": "en",
+      "title": "Austria"
+    },
+    {
+      "item": "Q142",
+      "label": "France",
+      "language": "en",
+      "title": "France"
+    },
+    {
+      "item": "Q183",
+      "label": "Germany",
+      "language": "en",
+      "title": "Germany"
+    },
+    {
+      "item": "Q38",
+      "label": "Italy",
+      "language": "en",
+      "title": "Italy"
+    },
+    {
+      "item": "Q55",
+      "label": "Netherlands",
+      "language": "en",
+      "title": "Netherlands"
+    },
+    {
+      "item": "Q36",
+      "label": "Poland",
+      "language": "en",
+      "title": "Poland"
+    },
+    {
+      "item": "Q45",
+      "label": "Portugal",
+      "language": "en",
+      "title": "Portugal"
+    },
+    {
+      "item": "Q159",
+      "label": "Russia",
+      "language": "en",
+      "title": "Russia"
+    },
+    {
+      "item": "Q29",
+      "label": "Spain",
+      "language": "en",
+      "title": "Spain"
+    },
+    {
+      "item": "Q39",
+      "label": "Switzerland",
+      "language": "en",
+      "title": "Switzerland"
+    },
+    {
+      "item": "Q212",
+      "label": "Ukraine",
+      "language": "en",
+      "title": "Ukraine"
+    },
+    {
+      "item": "Q145",
+      "label": "United Kingdom",
+      "language": "en",
+      "title": "United Kingdom"
+    },
+    {
+      "item": "Q237",
+      "label": "Vatican City",
+      "language": "en",
+      "title": "Vatican City"
+    },
+    {
+      "item": "Q16",
+      "label": "Canada",
+      "language": "en",
+      "title": "Canada"
+    },
+    {
+      "item": "Q241",
+      "label": "Cuba",
+      "language": "en",
+      "title": "Cuba"
+    },
+    {
+      "item": "Q96",
+      "label": "Mexico",
+      "language": "en",
+      "title": "Mexico"
+    },
+    {
+      "item": "Q30",
+      "label": "United States",
+      "language": "en",
+      "title": "United States"
+    },
+    {
+      "item": "Q414",
+      "label": "Argentina",
+      "language": "en",
+      "title": "Argentina"
+    },
+    {
+      "item": "Q155",
+      "label": "Brazil",
+      "language": "en",
+      "title": "Brazil"
+    },
+    {
+      "item": "Q739",
+      "label": "Colombia",
+      "language": "en",
+      "title": "Colombia"
+    },
+    {
+      "item": "Q408",
+      "label": "Australia",
+      "language": "en",
+      "title": "Australia"
+    },
+    {
+      "item": "Q85",
+      "label": "Cairo",
+      "language": "en",
+      "title": "Cairo"
+    },
+    {
+      "item": "Q5465",
+      "label": "Cape Town",
+      "language": "en",
+      "title": "Cape Town"
+    },
+    {
+      "item": "Q3838",
+      "label": "Kinshasa",
+      "language": "en",
+      "title": "Kinshasa"
+    },
+    {
+      "item": "Q8673",
+      "label": "Lagos",
+      "language": "en",
+      "title": "Lagos"
+    },
+    {
+      "item": "Q3870",
+      "label": "Nairobi",
+      "language": "en",
+      "title": "Nairobi"
+    },
+    {
+      "item": "Q1530",
+      "label": "Baghdad",
+      "language": "en",
+      "title": "Baghdad"
+    },
+    {
+      "item": "Q1861",
+      "label": "Bangkok",
+      "language": "en",
+      "title": "Bangkok"
+    },
+    {
+      "item": "Q956",
+      "label": "Beijing",
+      "language": "en",
+      "title": "Beijing"
+    },
+    {
+      "item": "Q3766",
+      "label": "Damascus",
+      "language": "en",
+      "title": "Damascus"
+    },
+    {
+      "item": "Q1353",
+      "label": "Delhi",
+      "language": "en",
+      "title": "Delhi"
+    },
+    {
+      "item": "Q1354",
+      "label": "Dhaka",
+      "language": "en",
+      "title": "Dhaka"
+    },
+    {
+      "item": "Q612",
+      "label": "Dubai",
+      "language": "en",
+      "title": "Dubai"
+    },
+    {
+      "item": "Q8646",
+      "label": "Hong Kong",
+      "language": "en",
+      "title": "Hong Kong"
+    },
+    {
+      "item": "Q3630",
+      "label": "Jakarta",
+      "language": "en",
+      "title": "Jakarta"
+    },
+    {
+      "item": "Q1218",
+      "label": "Jerusalem",
+      "language": "en",
+      "title": "Jerusalem"
+    },
+    {
+      "item": "Q8660",
+      "label": "Karachi",
+      "language": "en",
+      "title": "Karachi"
+    },
+    {
+      "item": "Q1348",
+      "label": "Kolkata",
+      "language": "en",
+      "title": "Kolkata"
+    },
+    {
+      "item": "Q5806",
+      "label": "Mecca",
+      "language": "en",
+      "title": "Mecca"
+    },
+    {
+      "item": "Q1156",
+      "label": "Mumbai",
+      "language": "en",
+      "title": "Mumbai"
+    },
+    {
+      "item": "Q8684",
+      "label": "Seoul",
+      "language": "en",
+      "title": "Seoul"
+    },
+    {
+      "item": "Q8686",
+      "label": "Shanghai",
+      "language": "en",
+      "title": "Shanghai"
+    },
+    {
+      "item": "Q334",
+      "label": "Singapore",
+      "language": "en",
+      "title": "Singapore"
+    },
+    {
+      "item": "Q3616",
+      "label": "Tehran",
+      "language": "en",
+      "title": "Tehran"
+    },
+    {
+      "item": "Q1490",
+      "label": "Tokyo",
+      "language": "en",
+      "title": "Tokyo"
+    },
+    {
+      "item": "Q727",
+      "label": "Amsterdam",
+      "language": "en",
+      "title": "Amsterdam"
+    },
+    {
+      "item": "Q1524",
+      "label": "Athens",
+      "language": "en",
+      "title": "Athens"
+    },
+    {
+      "item": "Q64",
+      "label": "Berlin",
+      "language": "en",
+      "title": "Berlin"
+    },
+    {
+      "item": "Q239",
+      "label": "Brussels",
+      "language": "en",
+      "title": "City of Brussels"
+    },
+    {
+      "item": "Q406",
+      "label": "Istanbul",
+      "language": "en",
+      "title": "Istanbul"
+    },
+    {
+      "item": "Q84",
+      "label": "London",
+      "language": "en",
+      "title": "London"
+    },
+    {
+      "item": "Q2807",
+      "label": "Madrid",
+      "language": "en",
+      "title": "Madrid"
+    },
+    {
+      "item": "Q649",
+      "label": "Moscow",
+      "language": "en",
+      "title": "Moscow"
+    },
+    {
+      "item": "Q90",
+      "label": "Paris",
+      "language": "en",
+      "title": "Paris"
+    },
+    {
+      "item": "Q220",
+      "label": "Rome",
+      "language": "en",
+      "title": "Rome"
+    },
+    {
+      "item": "Q656",
+      "label": "Saint Petersburg",
+      "language": "en",
+      "title": "Saint Petersburg"
+    },
+    {
+      "item": "Q1741",
+      "label": "Vienna",
+      "language": "en",
+      "title": "Vienna"
+    },
+    {
+      "item": "Q65",
+      "label": "Los Angeles",
+      "language": "en",
+      "title": "Los Angeles"
+    },
+    {
+      "item": "Q1489",
+      "label": "Mexico City",
+      "language": "en",
+      "title": "Mexico City"
+    },
+    {
+      "item": "Q60",
+      "label": "New York City",
+      "language": "en",
+      "title": "New York City"
+    },
+    {
+      "item": "Q61",
+      "label": "Washington, D.C.",
+      "language": "en",
+      "title": "Washington, D.C."
+    },
+    {
+      "item": "Q2841",
+      "label": "Bogotá",
+      "language": "en",
+      "title": "Bogotá"
+    },
+    {
+      "item": "Q1486",
+      "label": "Buenos Aires",
+      "language": "en",
+      "title": "Buenos Aires"
+    },
+    {
+      "item": "Q8678",
+      "label": "Rio de Janeiro",
+      "language": "en",
+      "title": "Rio de Janeiro"
+    },
+    {
+      "item": "Q174",
+      "label": "São Paulo",
+      "language": "en",
+      "title": "São Paulo"
+    },
+    {
+      "item": "Q3130",
+      "label": "Sydney",
+      "language": "en",
+      "title": "Sydney"
+    },
+    {
+      "item": "Q3783",
+      "label": "Amazon River",
+      "language": "en",
+      "title": "Amazon River"
+    },
+    {
+      "item": "Q788",
+      "label": "Arctic Ocean",
+      "language": "en",
+      "title": "Arctic Ocean"
+    },
+    {
+      "item": "Q97",
+      "label": "Atlantic Ocean",
+      "language": "en",
+      "title": "Atlantic Ocean"
+    },
+    {
+      "item": "Q545",
+      "label": "Baltic Sea",
+      "language": "en",
+      "title": "Baltic Sea"
+    },
+    {
+      "item": "Q166",
+      "label": "Black Sea",
+      "language": "en",
+      "title": "Black Sea"
+    },
+    {
+      "item": "Q1247",
+      "label": "Caribbean Sea",
+      "language": "en",
+      "title": "Caribbean Sea"
+    },
+    {
+      "item": "Q5484",
+      "label": "Caspian Sea",
+      "language": "en",
+      "title": "Caspian Sea"
+    },
+    {
+      "item": "Q3503",
+      "label": "Congo River",
+      "language": "en",
+      "title": "Congo River"
+    },
+    {
+      "item": "Q1653",
+      "label": "Danube",
+      "language": "en",
+      "title": "Danube"
+    },
+    {
+      "item": "Q5089",
+      "label": "Ganges",
+      "language": "en",
+      "title": "Ganges"
+    },
+    {
+      "item": "Q7343",
+      "label": "Great Barrier Reef",
+      "language": "en",
+      "title": "Great Barrier Reef"
+    },
+    {
+      "item": "Q7347",
+      "label": "Great Lakes",
+      "language": "en",
+      "title": "Great Lakes"
+    },
+    {
+      "item": "Q1239",
+      "label": "Indian Ocean",
+      "language": "en",
+      "title": "Indian Ocean"
+    },
+    {
+      "item": "Q7348",
+      "label": "Indus River",
+      "language": "en",
+      "title": "Indus River"
+    },
+    {
+      "item": "Q5513",
+      "label": "Lake Baikal",
+      "language": "en",
+      "title": "Lake Baikal"
+    },
+    {
+      "item": "Q5505",
+      "label": "Lake Victoria",
+      "language": "en",
+      "title": "Lake Victoria"
+    },
+    {
+      "item": "Q4918",
+      "label": "Mediterranean Sea",
+      "language": "en",
+      "title": "Mediterranean Sea"
+    },
+    {
+      "item": "Q1497",
+      "label": "Mississippi River",
+      "language": "en",
+      "title": "Mississippi River"
+    },
+    {
+      "item": "Q3542",
+      "label": "Niger River",
+      "language": "en",
+      "title": "Niger River"
+    },
+    {
+      "item": "Q3392",
+      "label": "Nile",
+      "language": "en",
+      "title": "Nile"
+    },
+    {
+      "item": "Q1693",
+      "label": "North Sea",
+      "language": "en",
+      "title": "North Sea"
+    },
+    {
+      "item": "Q98",
+      "label": "Pacific Ocean",
+      "language": "en",
+      "title": "Pacific Ocean"
+    },
+    {
+      "item": "Q7350",
+      "label": "Panama Canal",
+      "language": "en",
+      "title": "Panama Canal"
+    },
+    {
+      "item": "Q584",
+      "label": "Rhine",
+      "language": "en",
+      "title": "Rhine"
+    },
+    {
+      "item": "Q37660",
+      "label": "South China Sea",
+      "language": "en",
+      "title": "South China Sea"
+    },
+    {
+      "item": "Q899",
+      "label": "Suez Canal",
+      "language": "en",
+      "title": "Suez Canal"
+    },
+    {
+      "item": "Q7354",
+      "label": "Southern Ocean",
+      "language": "en",
+      "title": "Southern Ocean"
+    },
+    {
+      "item": "Q626",
+      "label": "Volga River",
+      "language": "en",
+      "title": "Volga"
+    },
+    {
+      "item": "Q5413",
+      "label": "Yangtze River",
+      "language": "en",
+      "title": "Yangtze"
+    },
+    {
+      "item": "Q7355",
+      "label": "Yellow River",
+      "language": "en",
+      "title": "Yellow River"
+    },
+    {
+      "item": "Q1286",
+      "label": "Alps",
+      "language": "en",
+      "title": "Alps"
+    },
+    {
+      "item": "Q5456",
+      "label": "Andes",
+      "language": "en",
+      "title": "Andes"
+    },
+    {
+      "item": "Q5451",
+      "label": "Himalayas",
+      "language": "en",
+      "title": "Himalayas"
+    },
+    {
+      "item": "Q513",
+      "label": "Mount Everest",
+      "language": "en",
+      "title": "Mount Everest"
+    },
+    {
+      "item": "Q7296",
+      "label": "Mount Kilimanjaro",
+      "language": "en",
+      "title": "Mount Kilimanjaro"
+    },
+    {
+      "item": "Q5463",
+      "label": "Rocky Mountains",
+      "language": "en",
+      "title": "Rocky Mountains"
+    },
+    {
+      "item": "Q6583",
+      "label": "Sahara",
+      "language": "en",
+      "title": "Sahara"
+    }
+  ]
+}

@@ -7,8 +7,9 @@ import re
 from pathlib import Path
 from typing import Any
 
-from .artifacts import evidence_path, write_new
+from .artifacts import evidence_path, read_evidence, write_new
 from .core import GuardError, digest, json_bytes, now
+from .memos import vocabulary_records
 
 STATUSES = {"candidate", "reviewed", "rejected"}
 SCOPES = {"general", "article"}
@@ -115,7 +116,45 @@ def promote_memory(
         }
     output_dir = output_dir.resolve()
     outputs = {}
+    vocabulary = None
     for entry in eligible:
+        if "term_candidates" in entry or "vocabulary_sha256" in entry:
+            raise GuardError("Derived terminology fields cannot be supplied in memory.")
+        if "vocabulary_indices" in entry:
+            indices = entry["vocabulary_indices"]
+            if (
+                entry["target_language"] != "mg" or not isinstance(indices, list) or not indices
+                or any(type(i) is not int or i < 0 for i in indices)
+                or len(set(indices)) != len(indices)
+            ):
+                raise GuardError("Expected distinct reviewed Malagasy vocabulary indices.")
+            if vocabulary is None:
+                vocabulary = read_evidence(job, "vocabulary.json")
+                records = vocabulary_records(vocabulary.data)
+            if entry.get("reviewed_vocabulary_sha256") != vocabulary.sha256:
+                raise GuardError("Vocabulary changed since review; check selected senses again.")
+            candidates = []
+            for index in indices:
+                if index >= len(records):
+                    raise GuardError("Unknown vocabulary index.")
+                row = records[index]
+                files = row.get("evidence_files")
+                if (
+                    row.get("source_language") != entry["source_language"]
+                    or row.get("domain") != entry["domain"]
+                    or row.get("status") not in {"verified", "descriptive"}
+                    or not isinstance(files, list) or not files
+                ):
+                    raise GuardError(f"Ineligible vocabulary record: {index}")
+                for name in files:
+                    evidence_path(job, name)
+                candidates.append({
+                    "index": index, "status": row["status"],
+                    "term": _text(row, "source_term"), "sense": _text(row, "source_sense"),
+                    "expression": _text(row, "chosen_expression"),
+                })
+            entry["term_candidates"] = candidates
+            entry["vocabulary_sha256"] = vocabulary.sha256
         path = output_dir / f"{entry['id']}.json"
         outputs[path] = json_bytes(
             {
@@ -135,6 +174,60 @@ def promote_memory(
         "skipped": skipped,
         "limits": "Advisory reviewed tips only. Not policy, dictionary evidence, source "
         "verification, or publication approval. Article-specific drafts are not copied.",
+    }
+
+
+def term_index(root: Path, terms: Path, domain: str | None, language: str | None) -> dict:
+    """Return exact, sense-separated suggestions, never an automatic substitution."""
+    requested = json.loads(terms.read_bytes())
+    if not domain or not language or not isinstance(requested, list) or not requested:
+        raise GuardError("Term matching needs domain, source language and a JSON term list.")
+    if any(not isinstance(t, str) or not t.strip() for t in requested):
+        raise GuardError("Terms must be nonempty strings.")
+    wanted = set(requested)
+    matches = {}
+    origins = {}
+    if not root.is_dir():
+        raise GuardError("Translation-memory directory is missing.")
+    for path in sorted(root.glob("*.json")):
+        if path.is_symlink():
+            raise GuardError("Unsafe terminology entry path.")
+        raw = path.read_bytes()
+        entry = validate_entry(json.loads(raw))
+        if (
+            entry["scope"] != "general" or entry["status"] != "reviewed"
+            or entry["source_language"] != language or entry["target_language"] != "mg"
+            or entry["domain"] != domain or not entry.get("term_candidates")
+        ):
+            continue
+        if (
+            entry["id"] != path.stem
+            or not re.fullmatch(r"[a-f0-9]{64}", entry.get("vocabulary_sha256", ""))
+            or entry["vocabulary_sha256"] != entry.get("reviewed_vocabulary_sha256")
+        ):
+            raise GuardError(f"Invalid terminology provenance: {path.name}")
+        for row in entry["term_candidates"]:
+            term = _text(row, "term")
+            if term not in wanted:
+                continue
+            if row["status"] not in {"verified", "descriptive"}:
+                raise GuardError("Unresolved term in shared memory.")
+            origins[path.stem] = digest(raw)
+            key = (term, _text(row, "sense"))
+            options = matches.setdefault(key, {})
+            options.setdefault(_text(row, "expression"), []).append(
+                [path.stem, row["index"], row["status"]]
+            )
+    return {
+        "status": "advisory_only", "domain": domain, "source_language": language,
+        "entry_sha256": origins,
+        "matches": [
+            {"term": term, "sense": sense, "options": options, "conflict": len(options) > 1}
+            for (term, sense), options in sorted(matches.items())
+        ],
+        "missing": sorted(wanted - {term for term, _ in matches}),
+        "limits": "Origins: entry ID, record index, original status. Verify current sense and "
+        "evidence independently; no status transfer, automatic substitutions or approval.",
     }
 
 

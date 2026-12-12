@@ -1,0 +1,78 @@
+# Recalculate Malagasy's sample score
+
+Read-only script; no wiki edits. Uses `mgwiki_editor.core.Wiki` and its shared
+transport: **at least five seconds between request starts**, including ancillary
+Pywikibot requests. Server cooldowns take precedence. No internal retry loop.
+
+From the repository root, using the existing Python environment:
+
+```bash
+python3 -m mgwiki_editor.sample_score --output runs/sample-score-2026-12-12
+```
+
+Equivalent script: `python3 scripts/recalculate_mg_sample.py --output PATH`.
+Use a **new output directory for each fresh measurement**. Existing directories
+are refused unless explicitly resuming or rescoring offline.
+
+After interruption or HTTP 429, wait until the server cooldown expires, then:
+
+```bash
+python3 -m mgwiki_editor.sample_score --output runs/sample-score-2026-12-12 --resume
+```
+
+Resume reuses successful reads; it does not refresh them. The report records the
+first and last retrieval timestamps, so a resumed run may span several dates.
+Do not loop retries or bypass transport denials/cooldowns.
+
+Recompute entirely from a completed cache, with no network or credentials:
+
+```bash
+python3 -m mgwiki_editor.sample_score --output runs/sample-score-2026-12-12 --offline
+```
+
+## Outputs
+
+- `sample.json`: pinned manifest, checked on resume.
+- `query-<sha256>.json`: request, response, retrieval time and response digest.
+- `report.json`: score, class counts, excluded-English count, provenance and
+  comparison against the dated reference ranking.
+- `articles.json`, `articles.csv`: all 1,000 items, current Malagasy targets,
+  revision IDs, timestamps, character counts and classifications.
+
+Incomplete reads, hidden revisions, non-mainspace targets, changed resolver IDs,
+API warnings/continuations and corrupt caches abort instead of inventing absences.
+Reports are written only after every item is accounted for. Existing artifacts
+are not overwritten with different bytes. Preserve a stopped run; use a new
+directory if its cache is damaged or the manifest changes.
+
+## Pinned sample and method
+
+`data/wikipedia-sample-1000.json` contains the 1,000 Wikidata IDs from Meta sample
+revision **31182226**, source-method revision **31128391**, and resolver titles
+verified **12 December 2026**. No runtime Meta/Wikidata transport or raw HTTP is
+needed: English/French Wikipedia `pageprops` verifies each exact item ID;
+`langlinks` supplies its current Malagasy title. Resolver queries deliberately
+do **not** follow redirects: some sample IDs are attached to redirect pages.
+Malagasy article redirects are resolved explicitly by the API.
+
+This is a fixed-sample comparison, not automatic tracking of future Meta sample
+changes. To update the sample, separately research the new Meta revision and
+verify all 1,000 IDs/resolvers; pass the validated manifest with `--sample PATH`
+and start a new output directory. If one resolver stops matching its pinned ID,
+verify a replacement English/French title rather than counting the item absent.
+
+Malagasy weight: **1.0**. Counts use Unicode characters, not UTF-8 bytes or rendered
+prose. Comments/interwiki handling reproduces the linked historical script,
+including its comment-delimiter quirk. English-copy detection likewise retains
+the original word list and thresholds. Classes: zero = absent; 1–9,999 = stub;
+10,000–29,999 = article; 30,000+ = long article. Only linked mainspace pages count,
+never sandbox drafts.
+
+Raw score = `stubs + 4*articles + 9*longarticles`. The historical source excludes
+English-flagged entries from both class counts and the denominator; `score`
+reproduces that behavior. `score_fixed_1000 = raw_score / 90` also reports the
+fixed-1,000 denominator described on Meta's main page. They agree when no entries
+are flagged. Scores measure length/coverage, not editorial quality.
+
+Reference rank is against **5 December 2026** scores; other Wikipedias are **not**
+refreshed. It is not a new official global ranking. This script never updates Meta.

@@ -26,16 +26,25 @@ or reasoning downgrade. Article prose never shortened for token targets.
   Do not fork an active or uncertain operation. Missing essential handoff → retain
   work/defer; never infer a successful save from child/session completion.
 - Article coordinator reads complete source/existing/sandbox and full required
-  skills/guides. Workers load style + vocab and full local style references once
-  per section session; no coordinator-only edition/recovery/broker setup.
+  skills/guides. Section workers read the marked offline block at the start of
+  `docs/mgwiki-editor-policy.md`, their role prompt, style + vocab and both full
+  local style references once per session. Do not paste coordinator policy into
+  assignments. Provide all article-specific decisions and evidence paths.
 - Group coherent short subsections/appendices where dependencies permit. Never
   whole-article generation. Preserve planned lead/body/appendix/local coverage.
-  `sections-plan --group-max-bytes 4000` merges only adjacent short sections up to
-  that many source bytes; every heading, byte and line range is retained, the first
-  ID names the group, and the plan records `source_sections`, `group_bytes`,
-  `headings` and `merged_ids`. Default 0 keeps one assignment per heading; grouped
-  plans assemble through the unchanged gates; configured broker planning stays
-  ungrouped.
+  Local CLI `sections-plan` keeps the first section separate and groups up to four
+  adjacent remaining plan entries within 16,000 UTF-8 bytes. Larger sections stay
+  intact. Before planning, use `--ranges` for sensitive, dense, unrelated or
+  dependency-heavy material needing separate review. Custom ranges and broker
+  plans stay separate by default. `--group-max-bytes 0` disables grouping; an
+  explicit positive cap retains legacy packing (check for a single group before
+  dispatch). The first ID names each group; `headings`, `merged_ids`, line ranges
+  and complete source bytes remain available. Verify each heading's coverage,
+  citations and local additions against worker notes and actual output at integration.
+- Batch independent setup reads. Dispatch by ID, paths, local ranges and decisions;
+  avoid copying guides, source bodies and raw reports into prompts. Read one full
+  lossless view per input per role; use the reader for long lines, check any
+  truncation, reopen originals for ambiguities, changes and required re-review.
 - Targeted fix → same section worker/session, changed inputs plus affected context.
   Accepted unrelated sections retained. No new whole-article generation.
 - Turn-reducing commands: `lookup-batch` (per-word evidence files, one turn),
@@ -45,6 +54,43 @@ or reasoning downgrade. Article prose never shortened for token targets.
   pending 502 evidence retained, resumed later per policy, never polled.
 
 ## Reusable local commands
+
+### Reuse reviewed terminology and audit results
+
+For new local articles, batch distinct source spellings by domain/language before
+dispatch. Save a JSON array of strings and query once per batch:
+
+```bash
+python3 -m mgwiki_editor knowledge-index --terms runs/JOB/terms.json --language en --domain medicine
+```
+
+Exact case and accents matter. Send workers only relevant senses and pinned local
+evidence. Review conflicts, ambiguous senses and missing terms; do not choose by
+frequency. Shared candidates are advisory. Verify current meaning and preserve
+all required technical, Kajy and dictionary checks. Reuse an already pinned lookup
+within a job only when its edition, term and evidence still apply.
+
+After reviewing reusable senses, use `vocabulary-view` record indices and full
+file SHA-256. Add `vocabulary_indices` (distinct zero-based integers) and
+`reviewed_vocabulary_sha256` to a reviewed general `translation-memory.json`
+entry with matching domain and source language, target `mg`. Use a fresh ID.
+Run normal `knowledge-promote`; it stores only term, sense, expression, original
+status and index for those records. Select verified/descriptive records with
+job-local evidence only. No mass import of past jobs. Empty store means no hits.
+
+```bash
+python3 -m mgwiki_editor offline-audit --job runs/JOB --output runs/JOB/a1.json
+python3 -m mgwiki_editor offline-audit --job runs/JOB --reuse a1.json SHA256 --output runs/JOB/a2.json
+```
+
+For follow-ups pass the previous successful manifest's printed hash and repeat
+all required flags (including metadata `--evidence` and `--vocab-audit`). Reuse
+only previously reviewed, unchanged reports. Every check depends on the draft;
+source changes invalidate coverage and citations, evidence changes invalidate
+metadata, vocabulary changes invalidate terminology. SQLite math checks always
+run when requested. Tool changes invalidate reuse. Read new/changed reports and
+any still-open findings. A successful check means execution completed, not that
+findings were cleared. Retain full final editorial, raw and preview reviews.
 
 ### Primary base + secondary additions (opt-in)
 
@@ -56,7 +102,7 @@ still needs full preservation/merge review.
 
 ```bash
 python3 -m mgwiki_editor sources-plan --job runs/JOB --secondary source-fr.wiki --output runs/JOB/alignment-v1
-python3 -m mgwiki_editor sections-plan --job runs/JOB --group-max-bytes 4000
+python3 -m mgwiki_editor sections-plan --job runs/JOB
 ```
 
 `sources-plan`: new `alignment.json`, `primary-reader.jsonl`,
@@ -79,6 +125,9 @@ Configured broker retains its existing plan/worker contract and raw source input
 this rollout does not add reader or packet operations to broker capabilities.
 
 Readers contain JSONL records `{ "line": N, "offset": N, "text": "..." }`.
+New section readers mark `pack_lines: true` in the plan: adjacent short lines
+share one record. `line` and `offset` identify the first character in the
+fragment for that record. Older readers retain their original layout and hashes.
 Read every record. Decode JSON and concatenate `text` values in order, with no
 separators, to reconstruct exact source UTF-8, including CRLF, trailing whitespace
 and absent final newline. Offsets count Unicode characters, not bytes. Escaped
@@ -86,7 +135,26 @@ text chunks default to 600 characters (80–1200 via packet/source-plan
 `--chunk-chars`); record labels add overhead. These are complete views, not
 summaries or article wikitext. Retain raw sources for citation/context review.
 
-### Protected citation packets (opt-in)
+### Automatic citation protection
+
+New local CLI `sections-plan` runs protect eligible bibliography templates by
+default. Dispatch each row's `citation_reader.path` (`worker-reader.jsonl`)
+when present, otherwise `reader.path`. Both are packed JSONL. The coordinator
+reads the full original; workers use the complete assigned view plus relevant raw
+evidence. Preserve each marker exactly once in order, attached to its claim and
+reference. Translate surrounding prose and notes. Short citations, positional
+parameters, nested refs and detected quote/note fields stay visible.
+
+`sections-assemble` regenerates masked inputs from pinned source, verifies the
+reader and marker inventory, checks order and ref name/group, then restores exact
+template bytes before link and optional native citation conversion. Inspect
+`assembly.json` → `citation_restorations` for section and citation hashes. Review
+claim alignment, local template support, archive-copy removal and final output;
+marker checks cannot establish meaning. Fix marker errors in the same worker
+session. For intentional citation edits/reordering plan a fresh local job with
+`sections-plan --no-mask-citations`. Broker and legacy plans use raw inputs.
+
+### Manual citation packets (opt-in; use separately from automatic protection)
 
 Coordinator creates packet before dispatch; worker receives assigned section
 context, relevant terminology and complete reader. Never replace a whole article

@@ -3,6 +3,7 @@
 package main
 
 import (
+	"bufio"
 	"bytes"
 	"context"
 	"encoding/json"
@@ -403,7 +404,10 @@ func runOneWithChecker(p paths, model, fallbackModel string, timeout time.Durati
 
 	if outcome.Status != backlog.StatusDone && fallbackModel != "" &&
 		fallbackEligible(outcome, timeout) {
-		fmt.Printf("primary model unavailable before work started; trying fallback model=%s\n", fallbackModel)
+		reason := providerFailureReason(outcome.Run.LogPath)
+		fmt.Printf("primary model=%s failed before work started: reason=%q exit_code=%d duration=%s log=%s; trying fallback model=%s\n",
+			model, reason, outcome.Run.ExitCode, outcome.Run.Duration.Round(time.Second),
+			relativePath(p.project, outcome.Run.LogPath), fallbackModel)
 		entry.Attempts++
 		entry.LastModel = fallbackModel
 		fallbackStarted := time.Now()
@@ -490,19 +494,20 @@ func performAttempt(p paths, entry *backlog.Entry, jobID, model string, started 
 	jobDir := findJobDir(p, entry, jobID, started)
 	status, receiptPath, revisionID, message := evaluate(jobDir, run)
 	record := map[string]any{
-		"job_id":       jobID,
-		"model":        model,
-		"started_at":   run.Started.Format(time.RFC3339),
-		"duration_sec": int(run.Duration.Seconds()),
-		"exit_code":    run.ExitCode,
-		"timed_out":    run.TimedOut,
-		"session_id":   run.SessionID,
-		"log":          relativePath(p.project, logPath),
-		"job_dir":      relativePath(p.project, jobDir),
-		"status":       status,
-		"receipt":      relativePath(p.project, receiptPath),
-		"revision_id":  revisionID,
-		"error":        message,
+		"job_id":                  jobID,
+		"model":                   model,
+		"started_at":              run.Started.Format(time.RFC3339),
+		"duration_sec":            int(run.Duration.Seconds()),
+		"exit_code":               run.ExitCode,
+		"timed_out":               run.TimedOut,
+		"session_id":              run.SessionID,
+		"log":                     relativePath(p.project, logPath),
+		"job_dir":                 relativePath(p.project, jobDir),
+		"status":                  status,
+		"receipt":                 relativePath(p.project, receiptPath),
+		"revision_id":             revisionID,
+		"error":                   message,
+		"provider_failure_reason": providerFailureReason(logPath),
 	}
 	_ = writeJSON(filepath.Join(controlDir, "attempt-"+strconv.Itoa(entry.Attempts)+".json"), record)
 	return attemptOutcome{
@@ -695,8 +700,50 @@ func fallbackEligible(outcome attemptOutcome, timeout time.Duration) bool {
 	if time.Since(run.Started) > 30*time.Minute || run.Duration > timeout {
 		return false
 	}
-	logText := readTail(run.LogPath, 128*1024)
-	return providerFailure.MatchString(logText)
+	return providerFailureReason(run.LogPath) != ""
+}
+
+// Only transport error events (or plain CLI diagnostics) establish provider
+// failure. Tool output and model prose can quote policy, source text or errors
+// unrelated to the provider. Any tool execution means work already started.
+func providerFailureReason(path string) string {
+	file, err := os.Open(path)
+	if err != nil {
+		return ""
+	}
+	defer file.Close()
+	scanner := bufio.NewScanner(file)
+	scanner.Buffer(make([]byte, 64*1024), 1024*1024)
+	reason := ""
+	for scanner.Scan() {
+		line := scanner.Text()
+		var event struct {
+			Type  string          `json:"type"`
+			Error json.RawMessage `json:"error"`
+		}
+		if json.Unmarshal([]byte(line), &event) == nil {
+			if event.Type == "tool_use" {
+				return ""
+			}
+			if event.Type != "error" || len(event.Error) == 0 {
+				continue
+			}
+			line = string(event.Error)
+		}
+		if match := providerFailure.FindStringIndex(line); match != nil {
+			// Center on evidence rather than truncating a long JSON prefix.
+			start := match[0] - 100
+			if start < 0 {
+				start = 0
+			}
+			reason = truncate(strings.TrimSpace(line[start:]), 1000)
+		}
+	}
+	if scanner.Err() != nil {
+		// Incomplete evidence must not authorize another attempt.
+		return ""
+	}
+	return reason
 }
 
 var providerFailure = regexp.MustCompile(`(?i)(model[^\n]{0,80}(not found|unavailable|unknown|invalid|does not exist|disabled)|(unknown|invalid|unsupported)[^\n]{0,40}model|provider[^\n]{0,80}(not found|unavailable|error|disabled)|rate.?limit|usage.?limit|quota|insufficient|overloaded|over capacity|capacity exceeded|authentication|unauthorized|forbidden|api.?key|no available|connection refused|temporarily unavailable|429)`)

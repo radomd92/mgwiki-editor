@@ -1,5 +1,15 @@
 # mgwiki-editor role policy
 
+Offline `mgwiki-section` role exception: read through this block only; follow
+shared guards, worker prompt and pinned assignment. Load `mgwiki-style` and
+`mg-vocab`, read local style references fully once per session. Use supplied
+terminology and country evidence; technical terms require coordinator's
+`tenymalagasy.sqlite` lookup first. Report gaps; never guess or run tools
+reserved to coordinators. Preserve full coverage, citations and local content.
+Only assigned outputs; no network, shell, delegation, publishing or gate waiver.
+Coordinators read this policy in full, including edition/recovery/broker rules.
+<!-- end section-worker policy -->
+
 This project translates Wikipedia articles into Malagasy, saving only to
 `Mpikambana:Bot-Jagwar/<article-title>` on `mg.wikipedia.org`, using the fixed
 `Bot-Jagwar` account.
@@ -117,8 +127,7 @@ would misstate the source. Above 100 distinct
 uncertain English vocabulary items, keep a job-local unknown-vocabulary.wiki
 linked through vocabulary.json evidence_files. Accurate descriptive wording may
 resolve lexical uncertainty; unresolved material meanings still block publication.
-Technical terms: query `tenymalagasy.sqlite` first; see
-`docs/terminology-consistency.md`.
+Technical terms: coordinator queries `tenymalagasy.sqlite` first.
 Do not browse external reference links or use web searches, or ask permission
 merely to do so, unless the user explicitly requests external research. Required
 Wikipedia CLI operations and read-only dictionary lookups remain allowed.
@@ -178,10 +187,6 @@ completion; retain successful work and retry only the affected section, never
 silently fall back to whole-article generation.
 
 Coordinators load `mgwiki-style`, `mgwiki-edition`, and `mg-vocab` before translating.
-Offline `mgwiki-section` role exception: load `mgwiki-style` and `mg-vocab`, read
-local style references fully once per session; do not load coordinator-only
-edition/recovery/broker procedures. Worker assignment/prompt retains all offline,
-exclusive-output, coverage and editorial restrictions. No gate or save waiver.
 Batch: up to six background article coordinators; refill free slots, never stall siblings.
 Primary queue only, delegates one fresh `mgwiki-article`
 coordinator per article; each delegates `mgwiki-section` workers. No cross-article
@@ -239,18 +244,14 @@ for any job-relative JSON), `coverage`, `citation-audit`, `metadata-audit`,
 file. Read pinned source, existing and sandbox snapshots and the final raw draft
 in full; those are the article, not evidence noise. Keep the queue and coordinators
 free of article bodies and group coherent short subsections
-(`sections-plan --group-max-bytes 4000`, adjacent short sections only), so fewer
+(`sections-plan` local default; use `--ranges` for exceptions), so fewer
 worker sessions repeat this policy context. Compact between stages, then re-read
 pinned artifacts; a compacted summary is never review evidence.
 
-Persistent tool memory: local Python scripts are available in this project.
-Default execution uses the existing guarded CLI or mgwiki_editor.core.Wiki with
-unchanged external Pywikibot authentication/credentials. Trusted broker deployment,
-socket and capability token are optional, not prerequisites for normal article work.
-Missing optional broker configuration alone must not block publication. If broker
-routing is explicitly configured, retain fail-closed handling: no silent fallback,
-unsetting settings, or bypass of a denial/cooldown. Do not claim strict isolation or
-capability enforcement for ordinary CLI execution. Every mode retains editorial,
+Use guarded CLI or mgwiki_editor.core.Wiki with existing external Pywikibot credentials.
+Broker/socket/token optional; absence alone never blocks publication. Explicit broker
+routing stays fail-closed: no fallback, unsetting or denial/cooldown bypass. Ordinary
+CLI implies no strict isolation or capability enforcement. Every mode retains editorial,
 account, sandbox, revision, proposal, receipt, uncertain-save and transport guards.
 Inspect/run/create task-relevant helpers with `python3 ./name.py` or
 `python3 scripts/name.py`, without asking permission. Wikipedia helpers must use

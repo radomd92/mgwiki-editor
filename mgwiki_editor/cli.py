@@ -23,7 +23,7 @@ from .core import (
     prepare,
     publish,
 )
-from .knowledge import knowledge_index, promote_memory
+from .knowledge import knowledge_index, promote_memory, term_index
 from .licenses import file_name, license_evidence, license_report
 from .links import build_link_map
 from .memos import (
@@ -157,7 +157,9 @@ def parser() -> argparse.ArgumentParser:
     )
     knowledge.add_argument("--domain")
     knowledge.add_argument("--language")
-    knowledge.add_argument("--query")
+    search = knowledge.add_mutually_exclusive_group()
+    search.add_argument("--query")
+    search.add_argument("--terms", type=Path, help="JSON term list; requires --language, --domain")
     knowledge.add_argument("--output", type=Path)
     native_inventory_parser = commands.add_parser(
         "native-inventory",
@@ -209,10 +211,15 @@ def parser() -> argparse.ArgumentParser:
     )
     section_plan.add_argument("--level", type=int, choices=range(1, 7), default=2)
     section_plan.add_argument(
+        "--no-mask-citations", action="store_true",
+        help="Use raw section readers for manual citation editing (local plans only)",
+    )
+    section_plan.add_argument(
         "--group-max-bytes",
         type=int,
-        default=0,
-        help="Merge adjacent short sections up to this many source bytes; 0 keeps one per heading",
+        help="Local default: separate first section, group up to 4 headings/16000 bytes; "
+        "custom ranges and broker stay separate. Explicit byte cap uses legacy grouping; "
+        "0 keeps one per heading",
     )
     source_plan = commands.add_parser(
         "sources-plan",
@@ -409,6 +416,7 @@ def parser() -> argparse.ArgumentParser:
     audit_bundle.add_argument("--draft", default="draft.wiki", help="Job-relative draft path")
     audit_bundle.add_argument("--evidence", action="append", default=[])
     audit_bundle.add_argument("--vocab-audit", action="store_true")
+    audit_bundle.add_argument("--reuse", nargs=2, metavar=("JOB_RELATIVE_MANIFEST", "SHA256"))
     audit_bundle.add_argument("--output", type=Path, required=True, help="Audit manifest")
     pin = commands.add_parser(
         "evidence-pin",
@@ -584,6 +592,8 @@ def main(argv: list[str] | None = None) -> int:
             result = audit_terminology(args.job, args.draft)
         elif args.command == "knowledge-promote":
             result = promote_memory(args.job, args.memory, args.output_dir)
+        elif args.command == "knowledge-index" and args.terms:
+            result = term_index(args.root, args.terms, args.domain, args.language)
         elif args.command == "knowledge-index":
             result = knowledge_index(
                 args.root,
@@ -603,7 +613,9 @@ def main(argv: list[str] | None = None) -> int:
             result = merge_vocabulary(args.job, args.output)
         elif args.command == "sections-plan":
             result = plan_sections(
-                args.job, ranges=args.ranges, level=args.level, group_max_bytes=args.group_max_bytes
+                args.job, ranges=args.ranges, level=args.level,
+                group_max_bytes=args.group_max_bytes,
+                mask_citations=not args.no_mask_citations,
             )
         elif args.command == "sources-plan":
             result = plan_sources(
@@ -686,6 +698,7 @@ def main(argv: list[str] | None = None) -> int:
                 args.output,
                 evidence=args.evidence,
                 vocab_audit=args.vocab_audit,
+                reuse=tuple(args.reuse) if args.reuse else None,
             )
             if result["failed_checks"]:
                 # Reports are retained; a failed check must not read as success.
@@ -717,6 +730,14 @@ def main(argv: list[str] | None = None) -> int:
             "section-restore",
         }:
             write_new({args.output: json_bytes(result)})
+            if args.command == "offline-audit" and not args.summary:
+                result = {
+                    **result, "manifest": str(args.output), "sha256": digest(json_bytes(result)),
+                }
+                if args.reuse:
+                    result["reused"] = [r["check"] for r in result["checks"] if r["reused"]]
+                    result["checks"] = [r for r in result["checks"] if not r["reused"]]
+                    result.pop("reuse")
         strict_audit = (
             args.command in {"transcription-audit", "terminology-audit"}
             and getattr(args, "strict", False)

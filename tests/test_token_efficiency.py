@@ -521,6 +521,38 @@ def test_offline_audit_refuses_existing_outputs(job):
         offline_audit(job, "draft.wiki", manifest)
 
 
+def test_incremental_reports_reuse_only_identical_inputs(job, capsys, monkeypatch):
+    (job / "draft.wiki").write_bytes(b"'''Text'''\n")
+    args = ["offline-audit", "--job", str(job)]
+    first = job / "first.json"
+    assert cli.main([*args, "--output", str(first)]) == 0
+    original = json.loads(capsys.readouterr().out)
+    assert original["sha256"] == digest(first.read_bytes())
+    reuse = (first.name, original["sha256"])
+    with monkeypatch.context() as m:
+        m.setattr(batching, "lint_wikitext", lambda *_: pytest.fail("repeated lint"))
+        assert cli.main([*args, "--reuse", *reuse, "--output", str(job / "second.json")]) == 0
+        summary = json.loads(capsys.readouterr().out)
+        assert len(summary["reused"]) == 6 and not summary["checks"]
+    for filename, changed in [
+        ("vocabulary.json", {"terminology-audit"}),
+        ("source.wiki", {"coverage", "citation-audit"}),
+        ("draft.wiki", {r["check"] for r in original["checks"]}),
+    ]:
+        path = job / filename
+        before = path.read_bytes()
+        path.write_bytes(before + b" ")
+        result = offline_audit(job, "draft.wiki", job / f"{filename}-next.json", reuse=reuse)
+        assert not result["failed_checks"]
+        assert {r["check"] for r in result["checks"] if not r["reused"]} == changed
+        path.write_bytes(before)
+    with pytest.raises(GuardError, match="manifest"):
+        offline_audit(job, "draft.wiki", job / "bad.json", reuse=(first.name, "stale"))
+    (job / original["checks"][0]["output"]).write_bytes(b"{}")
+    result = offline_audit(job, "draft.wiki", job / "changed.json", reuse=reuse)
+    assert result["failed_checks"] == ["validate"]
+
+
 def test_evidence_pin_and_verify_roundtrip(job, monkeypatch, capsys):
     monkeypatch.setattr(cli, "Wiki", lambda: pytest.fail("No Wiki"))
     (job / "draft.wiki").write_bytes(b"before")

@@ -78,9 +78,10 @@ EDITORIAL OUTPUT CONTRACT: Use MediaWiki wikitext only for Malagasy translation/
 article content: draft.wiki, section.wiki, and raw article text explicitly requested
 by the user. Article content uses wiki headings, emphasis, links, tables and
 citations, never Markdown or prose wrappers. Never compress article prose.
-Article categories are live [[Sokajy:Name]] links, not inert [[:Sokajy:Name]]
-links; source Main/Main article/Further/Details hatnotes use
-{{lahatsoratra antsipirihany|Target}}, one call per verified Malagasy target title.
+Categories: live [[Sokajy:Name]], not inert [[:Sokajy:Name]].
+Main/Main article/Further/Details hatnotes use
+{{lahatsoratra antsipirihany|Target}}: local title or faithful translated red link
+per target. See docs/editorial-fallbacks.md.
 Every Jereo koa (See also) entry is a live [[translated title]] link, even when
 the target page does not exist yet (red link); never plain text or omission.
 Infoboxes use a verified local template when one exists; otherwise a native table

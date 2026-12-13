@@ -120,14 +120,12 @@ consistency/first-use/grammar contract, not the full guide.
   definition in the vocabulary memo, then translate its meaning into Malagasy.
   A clear descriptive expression is acceptable without a confirmed one-word
   equivalent; record editorial definitions honestly, not as dictionary evidence.
-- For medical terms use `[Malagasy transcription] (na [Malagasy explanation])`
-  on first mention. Base a new transcription on the French medical term when one
-  exists, because French is the more familiar foreign language for Malagasy
-  readers; give the French original in parentheses when useful. Use an English
-  base only when French offers no suitable term, English is the established
-  Malagasy usage, or the French form would misstate the source. Use `asma` for
-  asthma. Explain the condition simply without adding unsupported medical claims
-  about the subject or inventing an established spelling.
+- Medical first use: `[Malagasy transcription] (na [Malagasy explanation])`, or
+  descriptive Malagasy + original term if pronunciation is unavailable. New
+  transcriptions: French-first; English only if French is unsuitable, unavailable,
+  misleading, or English is established Malagasy usage. Use `asma` for asthma.
+  Sense-reviewed user forms are preferences, not dictionary proof. Explain without
+  unsupported claims or invented established spellings. Apply docs/editorial-fallbacks.md.
 - Resolve ambiguity by sense and subject domain, not surface resemblance. Check
   both dictionary editions for non-trivial vocabulary. Dictionary misses do not
   prove that a word is wrong; machine-generated definitions may themselves err.
@@ -237,8 +235,9 @@ consistency/first-use/grammar contract, not the full guide.
   Category: links stay inert or are removed. Record additions and conversions in
   notes.wiki.
 - Render Main/Main article/Further/Details hatnotes with
-  {{lahatsoratra antsipirihany|Target}}, one call per verified Malagasy target,
-  in order; never the English source title. Unresolved targets go to review;
+  {{lahatsoratra antsipirihany|Target}}, one call per source target in order;
+  verified same-topic local title or faithful translated red link (no existing
+  page required). Do not invent topic identity;
   do not leave the English template or a bare link.
   Avoid live interwiki language
   links, DEFAULTSORT, redirects, and templates that categorize the sandbox.

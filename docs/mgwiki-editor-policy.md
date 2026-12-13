@@ -77,15 +77,15 @@ quotations, titles, citations, identifiers and URLs keep their originals.
 Words-to-watch guidance is contextual, not a blacklist; source quotations/titles/citation
 metadata are protected from caution-based rewriting.
 
+Use `docs/editorial-fallbacks.md` for label/page gaps.
 Source images and internal links: include those from every source section within
 the requested scope, including infoboxes, galleries, tables, and captions; do not
 silently reduce the translation to plain text. Keep Commons filenames unchanged
 and translate captions/alt text. Infoboxes use a verified local template when one
 exists; otherwise use a native table at 30% width, floated right, with 5px text
 spacing and 75% font size, and center the image. Retain supported fields only.
-Retain internal links to the same topics using
-verified Malagasy targets and translated labels; adapt section anchors to the
-translated headings. Never guess targets or copy unusable/non-free foreign-local
+Links: same-topic local targets or faithful translated red links; translated labels/anchors.
+Never link to a different topic or copy unusable/non-free foreign-local
 files. Record source-to-draft mappings and justified omissions in notes.wiki;
 use plain text for unresolved link targets rather than a misleading link.
 Exception: in a Jereo koa (See also) list, always link each translated article
@@ -112,18 +112,18 @@ output. Foreign `Category:` links stay inert or are removed.
 Section hatnotes: render source "main article"/"detailed article" headers
 (`Main`, `Main article`, `Further`, `Details`) with
 `{{lahatsoratra antsipirihany|Target}}`, one call per target, in order. Target is
-the verified Malagasy article title, never the English source title; unresolved
-targets need coordinator review. Do not leave the English template or a bare link.
+an existing same-topic Malagasy title or source-faithful translated red link.
+No existing page required. Do not leave the English template or a bare link.
 
 Before dispatch/review, follow mandatory `docs/terminology-consistency.md`.
 
-Vocabulary: define unfamiliar terms in simple English, then translate the
-definition into Malagasy; keep English in parentheses when useful. Label manual
-definitions honestly. Medical terms use a Malagasy transcription or established
-equivalent plus `(na [Malagasy explanation])`; asthma = asma. Base new medical
-transcriptions on the French term when one exists; use English only when no
-suitable French term exists, English is established Malagasy usage, or French
-would misstate the source. Above 100 distinct
+Vocabulary: define unfamiliar senses in simple English, then Malagasy; label
+manual definitions honestly, retain originals when useful. Medical first use:
+transcription/equivalent + explanation, or descriptive Malagasy + original term
+if pronunciation is unavailable. User terms: sense-reviewed preferences, not
+dictionary proof. Asthma = asma. New medical transcriptions: French-first;
+English only if French is unavailable/unsuitable, misstates meaning, or English
+is established Malagasy usage. Above 100 distinct
 uncertain English vocabulary items, keep a job-local unknown-vocabulary.wiki
 linked via vocabulary.json evidence_files. Missing label: prefer faithful literal
 Malagasy, else paraphrase. Unknown material meanings still block publication.

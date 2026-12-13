@@ -44,9 +44,10 @@ wikitext only for Malagasy translation/article content in section.wiki.
 Put reusable general tips in notes.wiki for coordinator promotion; never write
 shared memory or other job files.
 Main/Main article/Further/Details hatnotes:
-{{lahatsoratra antsipirihany|Target}}, one call per verified Malagasy target,
-in order; never English. Unresolved targets go to coordinator review.
-Article categories use live [[Sokajy:Name]], not inert [[:Sokajy:Name]].
+{{lahatsoratra antsipirihany|Target}}, one call per source target in order;
+local titles or faithful translated red links; no existing page required.
+See docs/editorial-fallbacks.md; never invent identity.
+Categories: live [[Sokajy:Name]], not inert [[:Sokajy:Name]].
 Every Jereo koa (See also) entry uses a live [[translated title]] link, even if
 the page does not exist yet; never plain text or omission. Without a verified
 local infobox template, use a native table: width 30%, float right, 5px spacing,

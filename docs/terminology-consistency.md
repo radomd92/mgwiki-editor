@@ -191,12 +191,14 @@ evidence; do not silently discard bibliographic/access data. Source live/dead st
 is not a fresh availability check. Compare values/reference graph/URLs and inspect
 actual rendered references. No external reference/resource fetch is authorized.
 
-Resolve Main/detailed-article targets through permitted local evidence. A missing
-langlink alone is not proof no local page exists. Never leave an empty heading
-silently after removing its only navigation: record the unavailable target; use a
-source-supported concise paragraph where appropriate, without inventing content or
-target identity. Every See-also title remains linked, including approved red links.
-Do not weaken verified-target or publication guards to supply a requested hatnote.
+Apply docs/editorial-fallbacks.md to Main/detailed-article targets: use a verified
+existing same-topic title or faithful translated red link when no local target
+is established. No existing page required; missing langlinks do not prove absence.
+Record topic/title mapping and red-link status, preserving source navigation and
+order; never invent topic identity or silently remove its only navigation.
+Every See-also title remains linked, including approved red links. Topic/merge
+ambiguity and publication guards remain; missing local labels/pages alone do not
+block a source-faithful translation.
 
 ## 5. Evidence required before review gates
 

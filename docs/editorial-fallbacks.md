@@ -1,0 +1,93 @@
+# Nonblocking editorial fallbacks
+
+Applies to translation, section review and issue resolution. Use these fallbacks
+before declaring a blocker. Changes require actual editorial review and fresh
+affected audits/proposals; never reset old jobs, receipts or uncertain saves.
+No live operation follows from editing this policy.
+
+## 1. Missing label is not missing meaning
+
+If the source sense is clear, prefer established Malagasy, then a faithful
+literal translation or concise descriptive Malagasy. French/Latin-based
+transcriptions are allowed when their sense and spelling can be supported;
+medical transcriptions stay French-first. Preserve scientific Latin names and
+protected originals. Do not invent pronunciation, standard usage or dictionary
+evidence. If pronunciation is unavailable, use descriptive Malagasy plus the
+original term; no new phonetic form is required. This fallback applies to medical
+first mentions too: an accurate explanation plus original medical term satisfies
+first-mention wording without a compulsory coined transcription.
+
+User-supplied terms are article-specific terminology preferences after sense
+review, not dictionary verification. Record the exact supplied form and source
+provenance; do not repeatedly demand pronunciation evidence for that same accepted
+preference. A dictionary miss or absent established one-word equivalent alone is
+not a blocker. Unresolved material meaning, an incorrect user-supplied sense or
+an unsafe clinical claim still needs correction before publication.
+
+## 2. Existing page versus translated title
+
+Verify topic identity before linking to an existing Malagasy page. A missing
+langlink or search result does not prove absence, but exhaustive title discovery
+is not required. Reuse earlier checks; normally one targeted langlink lookup and
+one mgwiki title/search check per distinct topic suffice. Search further only
+when results expose a concrete ambiguity or likely existing same-topic title.
+
+When no existing same-topic target is established, a source-faithful translated
+title may be used as a red link. Apply this to ordinary links, See also and source
+Main/Further/Details hatnotes. Keep `{{lahatsoratra antsipirihany|Target}}`, one
+call per source target in order; an existing Malagasy page is not required.
+Record source topic, translated title, checks and `unverified/red-link` status in
+notes. Do not claim the page exists, map to a broader/different topic, manufacture
+a langlink or leave the English navigation template. If a candidate title is
+already occupied by another topic, choose an accurate qualified title.
+
+A literal/descriptive title with a clear source sense is sufficient; lack of
+established Malagasy terminology alone must not block a hatnote. Scientific taxon
+names may remain Latin where appropriate. Source/source-topic ambiguity remains
+a real issue; do not confuse it with absence of a local article.
+
+## 3. Citation fidelity, not repeated source investigation
+
+For translation of a pinned Wikipedia source, preserve source claims, citations,
+qualifications and attribution. Do not require independently reopening every
+cited clinical paper, verifying its reputation or refreshing statistics. No
+external citation fetch is authorized without explicit research instructions.
+Lack of independent paper access alone is not a blocker or reason to delete a
+source-backed clinical claim. Reuse prior claim/reference reviews.
+
+Check translation fidelity, reference graph, metadata and visible claim/citation
+alignment. Concrete mismatched citations, dangerous advice, unsupported added
+medical assertions or source-sensitive misinformation still require safe
+correction. Record source disagreements nonblockingly; do not invent a resolution
+or claim external verification. Targeted justified omissions remain possible
+when authorized and content integrity is preserved; no blanket citation removal.
+
+## 4. Images: sufficient evidence once
+
+Reuse pinned Wikimedia file/license/credit metadata and documented prior review.
+Do not restart copyright investigations, trace every historical derivative or
+request image downloads merely because optional metadata fields are absent.
+Source hosting alone is not blanket permission; preserve supported attribution,
+license, file identity, captions and changes. Missing machine-readable author or
+source fields alone do not prove a copyright violation.
+
+Assess concrete rights conflicts or missing necessary permission/attribution
+once, using existing evidence and bounded permitted recovery. If unsafe optional
+media cannot be resolved, document a justified omission and preserve supported
+article facts rather than blocking the whole article solely for that image.
+Do not approve unknown rights or mark unperformed mandatory checks complete.
+Offline preview must not fetch external resources. Missing visual inspection is
+not itself proof a normal image is unusable; do not invent spatial annotations.
+
+## 5. Finish independent work; report real blockers
+
+Record fallback, reason and evidence in notes/vocabulary/source-issues as
+appropriate. Do not reopen resolved wording/link issues without new conflicting
+evidence. Worker completion, a passing structural audit or a candidate hash is
+not editorial approval. Finish remaining independent work before handoff.
+
+Real blockers include unresolved material meaning/topic/merge ambiguity,
+unsafe sensitive claims, concrete citation/copyright failures, missing required
+sections and technical/save denials. Account, destination, revision, review,
+proposal, receipt, pacing and uncertain-save guards remain unchanged. No
+mainspace publication, page moves or Wikidata edits.

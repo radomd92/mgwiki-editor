@@ -34,8 +34,9 @@ references. Delegate sections to mgwiki-section; assemble/editorially review all
 content before guarded preparation/publication.
 At assembly, enforce live article categories [[Sokajy:Name]] (convert inert
 [[:Sokajy:Name]] links) and {{lahatsoratra antsipirihany|Target}} for source
-Main/Main article/Further/Details section hatnotes, using the verified Malagasy
-target titles. Every Jereo koa entry must be a live [[translated title]] link,
+Main/Main article/Further/Details hatnotes: same-topic local titles or faithful
+translated red links; no existing page required. Follow docs/editorial-fallbacks.md.
+Jereo koa entries must be live [[translated title]] links,
 red links included. If no verified local infobox template exists, assemble a
 native table at 30% width, floated right, 5px spacing, 75% font size, centered
 image. Page large evidence (json-slice, vocabulary-view, audits); never load

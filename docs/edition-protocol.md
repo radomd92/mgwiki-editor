@@ -18,6 +18,11 @@ finish independent work, retain all gates and respect bounded retry/cooldown and
 uncertain-save limits. Never set unperformed checks true to obtain publication.
 Agent instructions do not defeat platform interruptions or provide a scheduler.
 
+Apply `docs/editorial-fallbacks.md` before declaring editorial blockers: missing
+labels or local pages alone are nonblocking; preserve meaning, safety and all
+technical/save guards. Reuse existing citation/media evidence without repeated
+source-reputation or copyright investigations.
+
 Determine source Wikipedia language/title (or parse a supplied Wikipedia URL),
 Malagasy article title, desired full/partial scope, and translation versus
 revision intent from the request and unambiguous local evidence. Autonomous mode
@@ -315,6 +320,10 @@ explanation]). Base a new medical transcription on the French term when one
 exists, recording that source language; use English only if no suitable French
 term exists or English is established Malagasy usage. The English term can be
 added in parentheses. Use asma for asthma.
+When pronunciation is unavailable, accurate descriptive Malagasy plus the original
+term satisfies first mention without a new phonetic form. Accept sense-reviewed
+user terms as article-specific preferences, not dictionary evidence. Missing
+pronunciation for an unnecessary new coinage alone does not block publication.
 Do not invent diagnoses, treatment advice or unsupported patient-specific detail.
 
 If more than 100 distinct uncertain English vocabulary items (101 or more)
@@ -390,9 +399,10 @@ No live interwiki or Wikidata changes.
 Section hatnotes: when a source section begins with a main-article or
 detailed-article header (Main, Main article, Further, Details), render it with
 the verified local template {{lahatsoratra antsipirihany|Target}}. Use one call
-per target and preserve target order. Target is the verified translated Malagasy
-article title, never the English source title; unresolved targets need
-coordinator review. Do not leave the English template or replace the hatnote
+per target and preserve target order. Target is an existing same-topic Malagasy
+title or faithful literal/descriptive translated red link; no existing page
+required. Record mapping and red-link status; do not invent topic identity.
+Do not leave the English template or replace the hatnote
 with a bare link.
 No unresolved translator comments, TODOs, or research notes in article text.
 

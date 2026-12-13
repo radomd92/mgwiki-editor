@@ -434,9 +434,15 @@ The transport guards actual HTTP attempts, including Pywikibot retries, sharing
 a locked state file across CLI processes and languages at
 $XDG_STATE_HOME/mgwiki-editor/wikimedia-requests.json (default ~/.local/state/…).
 Only required HTTPS Wikipedia APIs and central-auth API endpoints are allowed;
-redirects are rejected. Requests are spaced by 5 seconds;
-edits are at least 10 seconds apart. Longer
-server cooldowns take precedence. Dictionary requests share pacing because they may
+redirects are rejected. Requests are spaced by 5 seconds; non-mgwiki API
+requests share an additional 10-second minimum gap across hosts/jobs.
+Edits are at least 10 seconds apart. Malagasy-title discovery fetches only the
+Malagasy language link (`lllang=mg`), without constructing unrelated wiki sites. Longer
+server cooldowns take precedence. Each translation gateway binds one source:
+only that wiki and mgwiki may be queried. The transport blocks unrelated wiki
+hosts before HTTP, including ancillary Pywikibot traffic. Central login remains
+available for authentication, not article discovery.
+Dictionary requests share pacing because they may
 cause upstream reads. Up to six independent article translation tasks may run concurrently;
 each coordinator keeps remote operations serial through the same shared gate.
 Reuse job evidence/caches; no within-job parallel fetching or per-paragraph rendering.

@@ -97,8 +97,13 @@ that transport automatically. Do not use an unguarded standalone Pywikibot bot.
   ~/.local/state/mgwiki-editor/wikimedia-requests.json). Do not delete/reset the
   state or switch identity/host/process to evade cooldowns.
 * Pace actual HTTP attempts, not only CLI invocations: 5 seconds between
-  requests and at
-  least 10 seconds between edits. Longer server cooldowns take precedence. Dictionary
+  requests, an additional shared minimum of 10 seconds between non-mgwiki API
+  requests (across hosts/jobs), and at least 10 seconds between edits.
+  Malagasy-link discovery queries only `lllang=mg`; never enumerate foreign sites
+  just to find the Malagasy title. Query only the selected source Wikipedia and
+  mgwiki; block other wiki hosts, including incidental Pywikibot requests, before
+  HTTP. Central login is allowed for authentication, not article discovery.
+  Longer server cooldowns take precedence. Dictionary
   calls also take a shared request slot because the service can read upstream.
 * Reuse pinned source/existing/sandbox text, completed dictionary evidence and
   the country cache. Finish local translation/review before prepare; do not

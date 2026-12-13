@@ -944,17 +944,70 @@ def test_gateway_sandbox_read_identity(monkeypatch: pytest.MonkeyPatch) -> None:
 
 
 def test_gateway_prefers_malagasy_interlanguage_link(monkeypatch: pytest.MonkeyPatch) -> None:
-    """Do not assume that the source title is the existing Malagasy title."""
+    """Resolve only the Malagasy link; never construct unrelated Pywikibot sites."""
     wiki = Wiki()
-    link = SimpleNamespace(
-        title="Rano madio",
-        site=SimpleNamespace(
-            code="mg",
-            family=SimpleNamespace(name="wikipedia"),
+    calls = []
+
+    def site(language):
+        assert language == "en"
+
+        def request(**kwargs):
+            calls.append(kwargs)
+            return SimpleNamespace(
+                submit=lambda: {
+                    "query": {"pages": [{"langlinks": [{"lang": "mg", "title": "Rano madio"}]}]}
+                }
+            )
+
+        return SimpleNamespace(simple_request=request)
+
+    monkeypatch.setattr(wiki, "site", site)
+    monkeypatch.setattr(wiki, "page", lambda *args: pytest.fail("Broad langlink lookup"))
+    assert wiki.existing_title("en", "Water", "Rano") == "Rano madio"
+    assert calls == [
+        {
+            "action": "query",
+            "titles": "Water",
+            "redirects": 1,
+            "prop": "langlinks",
+            "lllang": "mg",
+            "lllimit": "max",
+            "formatversion": 2,
+        }
+    ]
+
+
+@pytest.mark.parametrize("page", [{"missing": True}, {"invalid": True}, {"langlinks": []}])
+def test_gateway_existing_title_falls_back_without_malagasy_link(monkeypatch, page):
+    """Missing Malagasy links keep the caller's title; no broad discovery fallback."""
+    wiki = Wiki()
+    monkeypatch.setattr(
+        wiki,
+        "site",
+        lambda language: SimpleNamespace(
+            simple_request=lambda **kwargs: SimpleNamespace(
+                submit=lambda: {"query": {"pages": [page]}}
+            )
         ),
     )
-    monkeypatch.setattr(wiki, "page", lambda *args: SimpleNamespace(langlinks=lambda: [link]))
-    assert wiki.existing_title("en", "Water", "Rano") == "Rano madio"
+    assert wiki.existing_title("en", "Water", "Rano") == "Rano"
+
+
+@pytest.mark.parametrize("pages", [[], [{}, {}], [None], [{"langlinks": {}}]])
+def test_gateway_existing_title_rejects_malformed_response(monkeypatch, pages):
+    """Malformed title discovery fails closed rather than guessing a destination."""
+    wiki = Wiki()
+    monkeypatch.setattr(
+        wiki,
+        "site",
+        lambda language: SimpleNamespace(
+            simple_request=lambda **kwargs: SimpleNamespace(
+                submit=lambda: {"query": {"pages": pages}}
+            )
+        ),
+    )
+    with pytest.raises(GuardError, match="langlink query"):
+        wiki.existing_title("en", "Water", "Rano")
 
 
 def test_gateway_existing_article_measures_linked_target(monkeypatch: pytest.MonkeyPatch) -> None:
@@ -1019,6 +1072,43 @@ def test_gateway_site_creation_is_lazy(monkeypatch: pytest.MonkeyPatch) -> None:
     assert calls == [(("mg", "wikipedia"), {"user": "Bot-Jagwar"})]
     with pytest.raises(GuardError):
         wiki.site("http://evil.example")
+
+
+def test_gateway_cannot_switch_translation_source(monkeypatch):
+    """A translation gateway binds one source; even another allowed source is refused."""
+    import pywikibot
+
+    calls = []
+    monkeypatch.setattr(pywikibot, "Site", lambda *a, **k: calls.append(a) or object())
+    monkeypatch.setattr("mgwiki_editor.core.install_wikimedia_transport", lambda: None)
+    wiki = Wiki()
+    wiki.site("en")
+    wiki.site("mg")
+    with pytest.raises(GuardError, match="selected source Wikipedia and mgwiki"):
+        wiki.site("fr")
+    assert calls == [("en", "wikipedia"), ("mg", "wikipedia")]
+    assert wiki.source_language == "en"
+
+
+def test_gateway_blocks_ancillary_site_requests_before_http(monkeypatch, tmp_path):
+    """Restriction is active before Pywikibot can instantiate a foreign site."""
+    import pywikibot
+
+    from mgwiki_editor.network import NetworkPolicyError, RequestGate, guarded_send
+
+    calls = []
+    gate = RequestGate(tmp_path / "requests.json")
+    guarded = guarded_send(lambda *a, **k: calls.append(a), gate)
+
+    def site(*args, **kwargs):
+        guarded(SimpleNamespace(url="https://af.wikipedia.org/w/api.php", body=None))
+
+    monkeypatch.setattr(pywikibot, "Site", site)
+    monkeypatch.setattr("mgwiki_editor.core.install_wikimedia_transport", lambda: None)
+    with pytest.raises(NetworkPolicyError, match="selected source Wikipedia and mgwiki"):
+        Wiki().site("en")
+    assert calls == []
+    assert not gate.path.exists()
 
 
 def test_gateway_defaults_to_external_credentials(monkeypatch: pytest.MonkeyPatch) -> None:

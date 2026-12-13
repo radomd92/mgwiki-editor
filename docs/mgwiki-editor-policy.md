@@ -10,7 +10,7 @@ Only assigned outputs; no network, shell, delegation, publishing or gate waiver.
 Coordinators read this policy in full, including edition/recovery/broker rules.
 <!-- end section-worker policy -->
 
-This project translates Wikipedia articles into Malagasy, saving only to
+Translate Wikipedia into Malagasy; save only to
 `Mpikambana:Bot-Jagwar/<article-title>` on `mg.wikipedia.org`, using the fixed
 `Bot-Jagwar` account.
 
@@ -260,15 +260,16 @@ Historical scripts in scripts/legacy/ are archive only: reuse their method via
 docs/legacy-script-patterns.md, never import or batch-run them.
 Native Go scanner (make native) is optional read-only triage for large artifacts:
 native-summary/inventory/compare/search. Python audits remain authoritative; no network.
-Up to six independent articles may run concurrently; each coordinator
-keeps its own Wikipedia operations serial. All jobs share FIFO pacing across processes/languages (5s
-between requests; >=10s
-between edits), reuse snapshots and lookup/cache
-files, honor Retry-After and persisted exponential cooldowns for 429/503/maxlag.
+Six articles max; serial Wikipedia operations per coordinator.
+Query only selected source wiki + mgwiki; central login for auth only. Block
+unrelated wiki HTTP, including ancillary Pywikibot traffic. Discovery: `lllang=mg`.
+Shared FIFO pacing: 5s between requests; >=10s between non-mgwiki API requests
+across hosts/jobs; >=10s between edits. Reuse snapshots/lookup caches; honor
+Retry-After and persisted exponential cooldowns for 429/503/maxlag.
 Do not immediately rerun a rate-limited command or retry an uncertain save.
-Three consecutive overloads open a 15-minute circuit. The shared transport is
-the only normal pacing authority; no native process-multiplied delays or native
-retry loops. Shared-slot contention may wait up to 1800s total per gate; extensions
+Three consecutive overloads open a 15-minute circuit. Shared transport alone controls
+pacing; no native process-multiplied delays/retry loops. Shared-slot contention
+may wait up to 1800s total per gate; extensions
 do not reset that budget. Server cooldown waits retain a separate 10s gate limit;
 longer cooldowns/circuits defer, preserving deadlines. No manual shell
 sleep/poll loops. Tool stderr reports actual request progress and wait reasons.

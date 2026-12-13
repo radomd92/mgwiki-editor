@@ -22,6 +22,9 @@ AUTHORITY LIMITS
   guards. Never blind-retry an uncertain save.
 
 SOURCE AND TITLE
+- Query only the assigned source Wikipedia and mgwiki. Never query other wikis,
+  including through automatic interlanguage-site discovery. Central login is
+  for authentication only; configured read-only dictionary lookups stay permitted.
 - Use the exact source language and source title above. The guarded CLI `init`
   must pin the complete source revision. Resolve redirects and verify the pinned
   page is the intended topic; record the resolved title and revision in the job.

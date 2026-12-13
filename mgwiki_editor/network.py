@@ -13,6 +13,7 @@ import time
 import uuid
 from collections.abc import Callable, Iterator
 from contextlib import contextmanager
+from contextvars import ContextVar
 from datetime import UTC
 from email.utils import parsedate_to_datetime
 from pathlib import Path
@@ -24,15 +25,36 @@ from urllib.request import HTTPRedirectHandler, ProxyHandler, Request, build_ope
 from . import observations
 
 REQUEST_INTERVAL = 5
+NON_MGWIKI_INTERVAL = 10
 EDIT_INTERVAL = 10
 MAX_GATE_WAIT = 1800
 MAX_COOLDOWN_WAIT = 10
 WAITER_LEASE = 60
 QUEUE_CHECK_INTERVAL = 5
 
+_wiki_source: ContextVar[str | None] = ContextVar("mgwiki_source_language", default=None)
+
 
 class NetworkPolicyError(RuntimeError):
     """Network use was blocked, deferred, or exhausted its bounded wait budget."""
+
+
+def select_wiki_source(language: str | None) -> None:
+    """Bind transport to the explicitly selected source plus mgwiki; no discovery hosts."""
+    if language is not None and not re.fullmatch(r"[a-z]{2,12}(?:-[a-z0-9]{1,12})*", language):
+        raise NetworkPolicyError("Invalid source Wikipedia language.")
+    _wiki_source.set(language)
+
+
+@contextmanager
+def wiki_source_scope(language: str | None) -> Iterator[None]:
+    """Restore the previous source restriction after a bounded operation or offline test."""
+    previous = _wiki_source.get()
+    select_wiki_source(language)
+    try:
+        yield
+    finally:
+        _wiki_source.set(previous)
 
 
 def report_progress(event: dict[str, Any]) -> None:
@@ -94,7 +116,13 @@ class RequestGate:
                     not isinstance(state.get(key, 0), (int, float))
                     or not math.isfinite(state.get(key, 0))
                     or state.get(key, 0) < 0
-                    for key in ("next_request", "next_write", "failures", "cooldown_until")
+                    for key in (
+                        "next_request",
+                        "next_non_mgwiki",
+                        "next_write",
+                        "failures",
+                        "cooldown_until",
+                    )
                 ):
                     raise NetworkPolicyError("Invalid request pacing state; no request sent.")
                 queue = state.get("waiters", [])
@@ -122,19 +150,19 @@ class RequestGate:
             finally:
                 fcntl.flock(stream, fcntl.LOCK_UN)
 
-    def wait(self, *, write: bool = False) -> None:
+    def wait(self, *, write: bool = False, non_mgwiki: bool = False) -> None:
         """Admit FIFO across jobs, with bounded leases and no relaxed server cooldowns."""
         started = self.monotonic()
         ticket = uuid.uuid4().hex
         try:
-            self._wait_turn(ticket, write=write, started=started)
+            self._wait_turn(ticket, write=write, non_mgwiki=non_mgwiki, started=started)
         finally:
             # Cancellation, overload and budget exhaustion must not strand the next job.
             with self.state() as state:
                 if "waiters" in state:
                     state["waiters"] = [row for row in state["waiters"] if row["id"] != ticket]
 
-    def _wait_turn(self, ticket: str, *, write: bool, started: float) -> None:
+    def _wait_turn(self, ticket: str, *, write: bool, non_mgwiki: bool, started: float) -> None:
         waited = cooldown_waited = 0.0
         while True:
             with self.state() as state:
@@ -149,6 +177,7 @@ class RequestGate:
                     own["expires_at"] = now + WAITER_LEASE
                 ready = max(
                     state.get("next_request", 0),
+                    state.get("next_non_mgwiki", 0) if non_mgwiki else 0,
                     state.get("next_write", 0) if write else 0,
                     state.get("cooldown_until", 0),
                 )
@@ -167,6 +196,8 @@ class RequestGate:
                     and cooldown_waited <= MAX_COOLDOWN_WAIT
                 ):
                     state["next_request"] = now + REQUEST_INTERVAL
+                    if non_mgwiki:
+                        state["next_non_mgwiki"] = now + NON_MGWIKI_INTERVAL
                     if write:
                         state["next_write"] = now + EDIT_INTERVAL
                     queue.pop(0)
@@ -270,6 +301,16 @@ def guarded_send(
             raise NetworkPolicyError(
                 "Only approved Wikimedia API URLs are allowed by this transport.",
             )
+        host = urlsplit(prepared.url).hostname
+        source = _wiki_source.get()
+        allowed_hosts = {"mg.wikipedia.org", "login.wikimedia.org"}
+        if source is not None:
+            allowed_hosts.add(f"{source}.wikipedia.org")
+        if host not in allowed_hosts:
+            raise NetworkPolicyError(
+                "Only the selected source Wikipedia and mgwiki may be queried; "
+                "unrelated wiki request blocked before sending."
+            )
         parameters = parse_qs(urlsplit(prepared.url).query)
         if prepared.body:
             body = (
@@ -293,6 +334,16 @@ def guarded_send(
         }
         if actions and (len(actions) != 1 or actions[0] not in allowed):
             raise NetworkPolicyError("Forbidden/ambiguous API action.")
+        if host == "login.wikimedia.org" and (
+            actions not in (["query"], ["login"], ["clientlogin"], ["paraminfo"], ["help"])
+            or any(
+                key in parameters
+                for key in ("titles", "pageids", "revids", "prop", "list", "generator")
+            )
+        ):
+            raise NetworkPolicyError(
+                "Central login is for authentication only, not article queries."
+            )
         write = parameters.get("action") == ["edit"]
         safe_read = bool(
             actions
@@ -307,7 +358,9 @@ def guarded_send(
             }
         )
         observations.before(prepared.url, safe_read=safe_read)
-        active_gate.wait(write=write)
+        active_gate.wait(
+            write=write, non_mgwiki=urlsplit(prepared.url).hostname != "mg.wikipedia.org"
+        )
         # Never print titles, request bodies, arbitrary action values, or tokens.
         action = parameters.get("action", [""])[0]
         action = action if action in {"query", "parse", "edit", "login", "clientlogin"} else "api"

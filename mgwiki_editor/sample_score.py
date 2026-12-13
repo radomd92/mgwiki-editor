@@ -92,6 +92,10 @@ class Collector:
 
     def __init__(self, output: Path, sample: dict, *, resume=False, offline=False, wiki=None):
         self.output, self.offline, self.wiki = output, offline, wiki
+        # This explicitly multi-wiki read-only report is not a translation.
+        # Each query uses its own source-bound gateway so incidental discovery
+        # still cannot contact other wikis.
+        self._query_wikis: dict[str, Wiki] = {}
         self.times: list[str] = []
         if output.exists():
             if not resume and not offline:
@@ -133,9 +137,12 @@ class Collector:
         else:
             if self.offline:
                 raise GuardError(f"Offline cache incomplete: {name}")
-            if self.wiki is None:
-                self.wiki = Wiki()
-            response = self.wiki.site(language).simple_request(**parameters).submit()
+            wiki = self.wiki
+            if wiki is None:
+                if language not in self._query_wikis:
+                    self._query_wikis[language] = Wiki()
+                wiki = self._query_wikis[language]
+            response = wiki.site(language).simple_request(**parameters).submit()
             if "error" in response or "continue" in response or "warnings" in response:
                 raise GuardError("Incomplete API response; refusing partial score.")
             record = {

@@ -24,6 +24,7 @@ from .network import (
     dictionary_open,
     dictionary_word,
     install_wikimedia_transport,
+    select_wiki_source,
 )
 
 ACCOUNT = "Bot-Jagwar"
@@ -389,11 +390,19 @@ class Wiki:
         # Reuse the external configuration; never copy or modify credentials.
         os.environ.setdefault("PYWIKIBOT_DIR", PYWIKIBOT_DIR)
         self.sites: dict[str, Any] = {}
+        self.source_language: str | None = None
 
     def site(self, language: str) -> Any:
         """Return a Wikipedia site, never a Wiktionary or arbitrary host."""
         if not re.fullmatch(r"[a-z]{2,12}(?:-[a-z0-9]{1,12})*", language):
             raise GuardError("Invalid Wikipedia language code.")
+        if language != "mg":
+            if self.source_language not in {None, language}:
+                raise GuardError("Only the selected source Wikipedia and mgwiki may be queried.")
+            self.source_language = language
+        # Set before Site construction: ancillary Pywikibot traffic must obey
+        # the same source restriction as explicit article reads.
+        select_wiki_source(self.source_language)
         if language not in self.sites:
             import pywikibot
 
@@ -452,13 +461,10 @@ class Wiki:
 
     def existing_title(self, language: str, source_title: str, fallback: str) -> str:
         """Prefer a source's Malagasy interlanguage target when available."""
-        for link in self.page(language, source_title).langlinks():
-            if link.site.code == "mg" and link.site.family.name == "wikipedia":
-                return link.title
-        return fallback
+        return self._malagasy_title(language, source_title) or fallback
 
-    def existing_article(self, language: str, source_title: str) -> dict[str, Any]:
-        """Measure a source page's linked Malagasy article without writing."""
+    def _malagasy_title(self, language: str, source_title: str) -> str | None:
+        """Query only the Malagasy link, without instantiating unrelated wiki sites."""
         source_title = title(source_title)
         data = (
             self.site(language)
@@ -478,15 +484,7 @@ class Wiki:
             raise GuardError("Source langlink query returned an unexpected page set.")
         page = pages[0]
         if page.get("invalid") or page.get("missing"):
-            return {
-                "source_language": language,
-                "source_title": source_title,
-                "target_title": None,
-                "revision_id": None,
-                "exists": False,
-                "chars": 0,
-                "url": None,
-            }
+            return None
         links = page.get("langlinks", [])
         if not isinstance(links, list):
             raise GuardError("Source langlink query returned invalid links.")
@@ -498,6 +496,12 @@ class Wiki:
             ),
             None,
         )
+        return title(target_title) if target_title else None
+
+    def existing_article(self, language: str, source_title: str) -> dict[str, Any]:
+        """Measure a source page's linked Malagasy article without writing."""
+        source_title = title(source_title)
+        target_title = self._malagasy_title(language, source_title)
         if not target_title:
             return {
                 "source_language": language,

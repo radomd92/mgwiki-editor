@@ -95,6 +95,114 @@ def test_edits_remain_ten_seconds_apart_with_reads_between(
     assert clock.sleeps == [5, 5]
 
 
+def test_non_mgwiki_spacing_shared_across_gate_instances(gate):
+    """Separate jobs share one ten-second non-mgwiki budget, not one per host."""
+    first, clock = gate
+    second = RequestGate(
+        first.path,
+        clock=clock.time,
+        sleep=clock.sleep,
+        monotonic=clock.time,
+    )
+    start = clock.now
+    first.wait(non_mgwiki=True)
+    second.wait(non_mgwiki=True)
+    assert clock.now - start == 10
+    assert json.loads(first.path.read_text())["next_non_mgwiki"] == clock.now + 10
+
+
+def test_mgwiki_reads_do_not_reset_non_mgwiki_budget(gate):
+    """An mgwiki read can start at five seconds without shortening the foreign gap."""
+    limiter, clock = gate
+    start = clock.now
+    limiter.wait(non_mgwiki=True)
+    limiter.wait()
+    assert clock.now - start == 5
+    limiter.wait(non_mgwiki=True)
+    assert clock.now - start == 10
+    assert clock.sleeps == [5, 5]
+
+
+def test_non_mgwiki_transport_classifies_hosts_and_applies_spacing(gate):
+    """Actual ancillary HTTP requests use ten seconds, including different hosts."""
+    limiter, clock = gate
+    admissions = []
+
+    def send(*args, **kwargs):
+        admissions.append(clock.now)
+        return response()
+
+    guarded = guarded_send(send, limiter)
+    for host in ["en.wikipedia.org", "mg.wikipedia.org", "fr.wikipedia.org", "login.wikimedia.org"]:
+        # Separate explicit source operations still share the same pacing state.
+        source = host.split(".")[0] if host.endswith(".wikipedia.org") else None
+        with network.wiki_source_scope(source):
+            guarded(SimpleNamespace(url=f"https://{host}/w/api.php?action=query", body=None))
+    assert [t - admissions[0] for t in admissions] == [0, 5, 10, 20]
+
+
+@pytest.mark.parametrize("source, blocked", [("en", "af"), ("en", "fr"), (None, "en")])
+def test_unrelated_wiki_blocked_before_gate_or_http(gate, source, blocked):
+    """Only the operation's source and mgwiki are allowed, not the whole source list."""
+    limiter, clock = gate
+    calls = []
+    guarded = guarded_send(lambda *args, **kwargs: calls.append(args), limiter)
+    with (
+        network.wiki_source_scope(source),
+        pytest.raises(NetworkPolicyError, match="selected source Wikipedia and mgwiki"),
+    ):
+        guarded(SimpleNamespace(url=f"https://{blocked}.wikipedia.org/w/api.php", body=None))
+    assert calls == []
+    assert clock.sleeps == []
+    assert not limiter.path.exists()
+
+
+@pytest.mark.parametrize("host", ["en.wikipedia.org", "mg.wikipedia.org", "login.wikimedia.org"])
+def test_selected_source_mgwiki_and_central_auth_allowed(gate, host):
+    """Central auth remains available; other Wikipedia article hosts are blocked."""
+    limiter, _ = gate
+    calls = []
+
+    def send(*args, **kwargs):
+        calls.append(args)
+        return response()
+
+    with network.wiki_source_scope("en"):
+        guarded_send(send, limiter)(
+            SimpleNamespace(url=f"https://{host}/w/api.php?action=query", body=None)
+        )
+    assert len(calls) == 1
+
+
+@pytest.mark.parametrize("body", ["action=parse", "action=query&prop=revisions&titles=Water"])
+def test_central_login_not_an_article_query_escape(gate, body):
+    """The authentication exception cannot be used to query article content."""
+    limiter, _ = gate
+    calls = []
+    with (
+        network.wiki_source_scope("en"),
+        pytest.raises(NetworkPolicyError, match="authentication only"),
+    ):
+        guarded_send(lambda *a, **k: calls.append(a), limiter)(
+            SimpleNamespace(url="https://login.wikimedia.org/w/api.php", body=body)
+        )
+    assert calls == []
+    assert not limiter.path.exists()
+
+
+def test_non_mgwiki_spacing_honors_longer_server_cooldown(gate):
+    """The ten-second ordinary gap never overrides a server backoff or circuit."""
+    limiter, clock = gate
+    limiter.wait(non_mgwiki=True)
+    limiter.backoff("120")
+    before = limiter.path.read_text()
+    with pytest.raises(NetworkPolicyError, match="server_cooldown"):
+        limiter.wait(non_mgwiki=True)
+    assert clock.sleeps == []
+    assert json.loads(limiter.path.read_text())["cooldown_until"] == clock.now + 120
+    assert json.loads(before)["next_non_mgwiki"] == clock.now + 10
+
+
 def test_five_second_spacing_reserves_jitter_for_backoff(tmp_path: Path) -> None:
     """Ordinary request gaps are 5 seconds; overload backoff still includes jitter."""
     clock = Clock()
@@ -166,7 +274,15 @@ def test_success_does_not_clear_another_process_cooldown(gate: tuple[RequestGate
 
 
 @pytest.mark.parametrize(
-    "state", ["not json", "[]", '{"next_request": -1}', '{"next_request": "tomorrow"}']
+    "state",
+    [
+        "not json",
+        "[]",
+        '{"next_request": -1}',
+        '{"next_request": "tomorrow"}',
+        '{"next_non_mgwiki": -1}',
+        '{"next_non_mgwiki": "tomorrow"}',
+    ],
 )
 def test_corrupt_pacing_state_fails_closed(
     gate: tuple[RequestGate, Clock],

@@ -2,7 +2,8 @@
 
 Read-only script; no wiki edits. Uses `mgwiki_editor.core.Wiki` and its shared
 transport: **at least five seconds between request starts**, including ancillary
-Pywikibot requests. Server cooldowns take precedence. No internal retry loop.
+Pywikibot requests, plus a shared ten-second minimum between non-mgwiki API
+requests across hosts/jobs. Server cooldowns take precedence. No internal retry loop.
 
 From the repository root, using the existing Python environment:
 

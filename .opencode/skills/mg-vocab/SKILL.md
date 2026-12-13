@@ -54,17 +54,15 @@ For each non-trivial term record:
    as candidates only, not authoritative one-to-one equivalents.
 5. Record the selected sense, raw evidence path, lookup URL/time, reasoning,
    chosen wording, and confidence/status. Keep evidence files as returned.
-6. If no established equivalent is supported, use a clear descriptive Malagasy
-   phrase; the English term may follow in parentheses in MediaWiki italics, e.g.
+6. Clear sense but no established equivalent: use a literal Malagasy translation
+   with natural grammar. If misleading, paraphrase. Optionally add the original:
    `(''foreign term'')`. Foreign acronym tokens keep their established letters
    and get a Malagasy translation/expansion in parentheses on first mention.
    Follow mgwiki-style for agency names, name order and protected source wording.
-   Mark an
-   editorial explanation descriptive, not dictionary-verified. A missing or
-   failed lookup alone does not make an otherwise clear meaning unresolved;
-   preserve the error evidence, review the definition against the pinned source
-   context, and record the reasoning. Genuine uncertainty about material meaning
-    remains unresolved and blocks preparation/publication.
+   Mark either fallback descriptive, not dictionary-verified. Record literal
+   choices in reason. Keep failed lookup evidence; check against pinned context.
+   A missing label alone never blocks. Unknown material meaning remains
+   unresolved and blocks preparation/publication.
 
 Coordinator reads `docs/terminology-consistency.md`; workers use its supplied
 contract/choices, not the full guide.
@@ -146,8 +144,8 @@ hashes, source row numbers, and original cell text are cached with the pairs.
    dictionary verification. Reuse already pinned results for the same sense.
 3. Choose the grounded Malagasy expression; define/explain the intended meaning
    and record selected source_number(s), reason, adaptations and evidence_files
-   in the job memo. If a usable one-word label is unavailable, use an accurate
-   descriptive Malagasy explanation; retain an italic original term only when
+   in the job memo. Without an established label, apply step 6 above (literal
+   first, then explanation); retain an italic original term only when
    useful for precision. A miss does not authorize a guess or blanket deletion.
 4. Delegate substitutions to the assigned section workers using the pinned query
    evidence and shared decisions. Workers patch all inventoried occurrences in

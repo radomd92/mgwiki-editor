@@ -125,8 +125,8 @@ transcriptions on the French term when one exists; use English only when no
 suitable French term exists, English is established Malagasy usage, or French
 would misstate the source. Above 100 distinct
 uncertain English vocabulary items, keep a job-local unknown-vocabulary.wiki
-linked through vocabulary.json evidence_files. Accurate descriptive wording may
-resolve lexical uncertainty; unresolved material meanings still block publication.
+linked via vocabulary.json evidence_files. Missing label: prefer faithful literal
+Malagasy, else paraphrase. Unknown material meanings still block publication.
 Technical terms: coordinator queries `tenymalagasy.sqlite` first.
 Do not browse external reference links or use web searches, or ask permission
 merely to do so, unless the user explicitly requests external research. Required

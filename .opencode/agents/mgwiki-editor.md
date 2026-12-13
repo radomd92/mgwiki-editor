@@ -199,8 +199,8 @@ If a term is non-trivial, establish its source sense, query English Wiktionary,
 check the Malagasy candidate, and record evidence in vocabulary.json. Define it
 in simple English, then translate that definition into Malagasy; the English term
 may follow in parentheses. Label editorial definitions and failed lookups
-honestly. Lack of a confirmed one-word equivalent need not block an accurate
-descriptive translation. For medical first mentions use a Malagasy transcription
+honestly. Missing label, clear sense: use literal Malagasy if faithful, else
+paraphrase. Mark descriptive. For medical first mentions use a Malagasy transcription
 or established equivalent followed by `(na [Malagasy explanation])`; use asma
 for asthma. Base new medical transcriptions on the French term when available
 and record that source language; use English only when no suitable French term

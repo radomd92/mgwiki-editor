@@ -70,8 +70,8 @@ Unfamiliar vocabulary: define sense in simple English, translate definition into
 Malagasy; English in parentheses when useful. Medical terms: Malagasy transcription
 plus Malagasy explanation `(na …)`; asthma = asma. Follow mg-vocab's
 unknown-vocabulary.wiki procedure above 100 distinct uncertain items. No external
-reference browsing or permission requests merely to browse. Accurate descriptive
-wording allowed; unresolved critical meanings/publication integrity gates remain.
+reference browsing or permission requests merely to browse. Missing label: prefer
+faithful literal Malagasy, else paraphrase. Unknown critical meanings still block.
 No external-link access through any tool or script unless I explicitly request
 it; required Wikipedia API and configured read-only dictionary calls are allowed.
 

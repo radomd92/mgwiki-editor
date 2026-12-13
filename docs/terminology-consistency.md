@@ -54,8 +54,22 @@ Math still requires the separate Kajy SQLite lookup and its provenance. Never
 copy whole archived pages into prose, cite glosses for article facts, recrawl
 this site per article, change prepared evidence, or retroactively rewrite jobs.
 
-When no suitable equivalent survives review, use one accurate Malagasy paraphrase
-consistently. Only if paraphrase is awkward or insufficient, consider a cautious
+## When vocabulary blocks progress
+
+If the source sense is clear but required checks yield no suitable established
+equivalent, use a **literal Malagasy translation** first and continue. Translate
+the meaningful components of the term, adjusting order, inflection and linking
+words to natural Malagasy. Check the result in its sentence against the pinned
+definition. Keep the original in italics on first use if it clarifies the sense.
+Do not defer a section or repeat searches solely for a preferred label.
+
+Record `status: descriptive` and explain the literal choice in `reason`, with
+the usual evidence and definitions. Share one base expression per sense. Do not
+claim established usage. Keep domain-specific rules, especially medical first
+mentions, and protect names, quotations and citation metadata.
+
+If a literal rendering misleads (e.g. an idiom) or obscures a distinction, use
+one accurate Malagasy paraphrase. Only if that is insufficient, consider a cautious
 Malagasy transcription with a clear first-use explanation: base on suitable French
 term first, English when French is unavailable, unsuitable or misstates the source.
 Record the source language; follow mgwiki-style's no-gemination, /o/→ô and

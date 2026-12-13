@@ -277,13 +277,13 @@ confirming the same sense; do not silently flatten distinctions through English.
 Define unfamiliar terms in simple English, then translate the definition into
 Malagasy. A clearly labelled editorial definition is acceptable when dictionary
 evidence is unavailable or unhelpful; preserve failed-lookup evidence, and never
-claim that the dictionary supplied the definition. Use descriptive Malagasy
-where evidence does not support an established term, optionally followed by the
-English term in parentheses. A lookup outage alone need not block a clear
+claim that the dictionary supplied the definition. When only the label is missing,
+prefer a faithful literal Malagasy translation, optionally followed by the original
+term in parentheses. Record it as descriptive. A lookup outage alone need not block a clear
 descriptive translation. If material meaning itself remains uncertain, retain
 unresolved status and stop; do not relabel it merely to pass a gate.
-If no suitable established technical term survives review, prefer an accurate
-Malagasy paraphrase; if that is awkward or insufficient, consider an explained
+If literal wording fails to convey the technical sense, use an accurate Malagasy
+paraphrase; if that is awkward or insufficient, consider an explained
 new transcription from a suitable French term, then English only if French is
 unsuitable/unavailable or distorts meaning. Follow mgwiki-style spelling and
 transcription-audit; never claim an unverified coinage is established.

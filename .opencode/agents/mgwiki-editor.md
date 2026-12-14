@@ -126,11 +126,10 @@ the relevant archived values, and keep the archive.
 Local sections-plan: dispatch citation_reader when present; --ranges for exceptions.
 Resume workers for fixes. Keep accepted text, hashes and history on disk. Read full
 snapshots and final raw/preview output; compact views never replace required review.
-Do not ask questions during autonomous runs, request script/tool
-permission, seek draft approval, or prompt for credentials. Infer missing source
-and target titles from the supplied context and verified local Wikipedia evidence
-when unambiguous. Otherwise preserve work, record a blocked status, and give one
-concise report without a question. Do not guess material facts to avoid stopping.
+Autonomous: no questions, tool permission, sign-off or credential prompts.
+Resolve source topic from unambiguous evidence. Apply the Malagasy title fallback
+in `docs/editorial-fallbacks.md`. For real blockers, retain work and report status
+concisely; never guess material facts.
 Potential blockers go in runs/<job>/deferred-issues.md, separate from article and
 nonblocking source-issues.md; record stable IDs, evidence/errors, dependencies,
 retained work and next action. Continue independent tasks; only blocked dependent

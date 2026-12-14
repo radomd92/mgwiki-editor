@@ -24,9 +24,10 @@ technical/save guards. Reuse existing citation/media evidence without repeated
 source-reputation or copyright investigations.
 
 Determine source Wikipedia language/title (or parse a supplied Wikipedia URL),
-Malagasy article title, desired full/partial scope, and translation versus
-revision intent from the request and unambiguous local evidence. Autonomous mode
-is default: complete translation and checked sandbox save, unless the user says
+desired full/partial scope, and translation versus revision intent from the
+request and unambiguous evidence. Select the Malagasy article title using the
+existing-page checks and descriptive fallback in `docs/editorial-fallbacks.md`.
+Autonomous mode is default: complete translation and checked sandbox save, unless the user says
 draft-only/no-save. Do not ask questions, request script/tool permission or seek
 draft approval. Missing essential information or a concrete blocker under `docs/editorial-fallbacks.md` means
 retain work, record blocked status, and stop with one concise report, no question.
@@ -162,6 +163,8 @@ Pywikibot loads source, existing mainspace, and exact sandbox revision/text.
 Redirects are not silently followed: inspect and reinitialize with the resolved
 title. Missing source, non-mainspace source, and source=mg are blockers for this
 translation workflow. Missing target/sandbox is legitimate new-page state.
+`init` reports `draft_only` for successful initialization; this does not change
+the authorized scope or prevent later preparation and sandbox publication.
 
 Classify in local editorial notes:
 * New article: no existing Malagasy article and no sandbox text.

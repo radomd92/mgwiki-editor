@@ -15,7 +15,7 @@ not requested.
 
 AUTHORITY LIMITS
 - Create or edit only the Malagasy sandbox page
-  Mpikambana:Bot-Jagwar/<verified Malagasy title> on mg.wikipedia.org.
+  Mpikambana:Bot-Jagwar/<Malagasy article title> on mg.wikipedia.org.
 - Mainspace writes, page moves, Wikidata edits, Wiktionary edits, account changes
   and credential/setup changes remain prohibited.
 - Never bypass exact-byte, proposal, revision, receipt, cooldown or uncertain-save
@@ -31,9 +31,13 @@ SOURCE AND TITLE
 - The source may be English, French, Spanish, Portuguese or German.
   Translate from that pinned source; do not substitute a
   different source page merely because an English article is more convenient.
-- Determine the Malagasy article title from verified local evidence. If a Malagasy
-  mainspace article or Bot-Jagwar sandbox page for the same topic already exists,
-  treat it as user work: merge and improve it rather than creating a duplicate.
+- Follow the article-title fallback in `docs/editorial-fallbacks.md`. Prefer a
+  verified same-topic Malagasy title; preserve and merge any existing mainspace
+  or sandbox work. If bounded local discovery finds no same-topic page and the
+  source topic is clear, use a faithful literal or descriptive Malagasy title.
+  Use the pinned mainspace and sandbox snapshots to check for collisions. Record
+  the checks and title rationale in `notes.wiki`, then continue. Do not block
+  solely because no established Malagasy title or langlink was found.
 - Preserve the source's facts, names, numbers, dates, units, citations, images,
   links, tables, quotations, uncertainty and attributions. Translate the complete
   article, not a summary.

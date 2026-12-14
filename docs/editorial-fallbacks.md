@@ -60,6 +60,19 @@ established Malagasy terminology alone must not block a hatnote. Scientific taxo
 names may remain Latin where appropriate. Source/source-topic ambiguity remains
 a real issue; do not confuse it with absence of a local article.
 
+For the sandbox article itself, prefer a verified same-topic Malagasy title and
+merge existing same-topic mainspace or sandbox work. If bounded discovery finds
+no such page and the source topic is clear, choose a faithful literal or concise
+descriptive Malagasy title. Check the exact mainspace and sandbox destinations
+using guarded snapshots (reuse `init` snapshots); a missing langlink alone does
+not establish that either is vacant. If occupied by an unrelated topic, use a
+faithful qualified title and check both destinations again. Record the chosen
+title, rationale and lookup results in `notes.wiki` as a descriptive choice, not
+an established local name. Continue translation, review and guarded sandbox
+publication without waiting for title attestation. Unresolved topic identity,
+destination conflicts or unavailable required snapshots still block the affected
+work. Do not overwrite or retarget prepared or uncertain-save jobs.
+
 ## 3. Citation fidelity, not repeated source investigation
 
 Treat inherited citations in pinned source and local article snapshots as

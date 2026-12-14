@@ -27,7 +27,12 @@ func TestPromptTemplateRenders(t *testing.T) {
 	if err != nil {
 		t.Fatal(err)
 	}
-	for _, expected := range []string{"United States", "Q30", "English", "384909", "backlog-q30-united-states-20261208-a1"} {
+	for _, expected := range []string{
+		"United States", "Q30", "English", "384909", "backlog-q30-united-states-20261208-a1",
+		"Mpikambana:Bot-Jagwar/<Malagasy article title>",
+		"faithful literal or descriptive Malagasy title",
+		"pinned mainspace and sandbox snapshots to check for collisions",
+	} {
 		if !strings.Contains(text, expected) {
 			t.Fatalf("rendered prompt missing %q", expected)
 		}

@@ -1,0 +1,22 @@
+{
+  "artifacts": {
+    "vocabulary.json": "37517e5f3dc66819f61f5a7bb8ace1921282415f10551d2defa5c3eb0985b570"
+  },
+  "dictionary": {
+    "artifacts": {},
+    "limits": "Exact lookup identities only; case, accents, plurals and senses not merged. Found, missing, malformed and failed replies do not verify a translation.",
+    "lookups": [],
+    "schema": 1,
+    "status": "indexed_only"
+  },
+  "distinct_uncertain_english_terms": 0,
+  "limits": "Records/statuses unchanged. Dictionary index is not sense verification. Unclassified language/term/sense records excluded from grouping. Count excludes only explicitly verified English terms; names/idioms and source disagreements need coordinator classification. No memo created, approval granted, source issue erased, or publication attempted.",
+  "missing_fields": [],
+  "records": [],
+  "schema": 1,
+  "sense_groups": [],
+  "status": "review_required",
+  "unclassified_record_indices": [],
+  "unknown_vocabulary_memo_required": false,
+  "unresolved_record_indices": []
+}

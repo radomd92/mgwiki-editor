@@ -11,7 +11,7 @@ Potential blockers → `runs/<job>/deferred-issues.md`, separate from article pr
 `vocabulary.json`, and nonblocking `source-issues.md`. Before successful init, use
 `runs/<run-id>/deferred-issues.md`; do not fabricate `job.json` or pinned snapshots.
 Keep existing work; continue independent tasks. Stop only dependent work when
-critical input, meaning, identity, safety, citation, or save state remains unknown.
+there is missing critical input or a concrete blocker under `docs/editorial-fallbacks.md`.
 Missing sections still block full-article completion; skipped never means complete.
 
 Each issue records:
@@ -22,7 +22,7 @@ Each issue records:
 - Resolution history, evidence, coordinator acceptance; never erase prior failures.
 
 Link memo from `notes.wiki` and final handoff; retain after publication/rebase.
-Unknown material meanings remain unresolved in `vocabulary.json` too; memo never
+Record vocabulary that meets both blocker conditions as unresolved in `vocabulary.json`; memo never
 waives gates. Source disagreements stay nonblocking in `source-issues.md`; link
 their IDs rather than relabeling them as blockers. Markdown/plain text, caveman
 ultra commentary; machine data and verbatim evidence exact. No secrets in memos.

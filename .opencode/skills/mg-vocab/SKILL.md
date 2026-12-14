@@ -18,8 +18,8 @@ and Malagasy definitions/chosen article wording remain intact and uncompressed.
 Source inconsistencies and article contradictions belong in the coordinator's
 runs/<job>/source-issues.md (workers' section notes.wiki), not unresolved vocabulary
 entries. They are nonblocking review issues and must not halt publication or fail
-review gates merely because accounts disagree. Unknown translation meaning remains
-a separate blocker; never invent a sense or reconciliation.
+review gates merely because accounts disagree. Never invent a sense or
+reconciliation. Apply the two-condition vocabulary test below.
 
 For each non-trivial term record:
 
@@ -61,8 +61,11 @@ For each non-trivial term record:
    Follow mgwiki-style for agency names, name order and protected source wording.
    Mark either fallback descriptive, not dictionary-verified. Record literal
    choices in reason. Keep failed lookup evidence; check against pinned context.
-   A missing label alone never blocks. Unknown material meaning remains
-   unresolved and blocks preparation/publication.
+   If no usable wording exists, try supported transcription. A required term
+   blocks if and only if no usable expression exists and supported transcription
+   fails or cannot faithfully be attempted. Record both findings as unresolved;
+   record residual preferences for usable wording in notes, not as unresolved
+   entries. See `docs/editorial-fallbacks.md`.
 
 Coordinator reads `docs/terminology-consistency.md`; workers use its supplied
 contract/choices, not the full guide.
@@ -114,8 +117,8 @@ hashes, source row numbers, and original cell text are cached with the pairs.
   typos in source evidence. Never blindly replace established job terminology.
 - Still perform normal read-only dictionary/sense checks. An unusable candidate
   need not block an accurate descriptive translation. Source inconsistencies stay
-  nonblocking in source-issues.md; genuinely unknown translation meanings remain
-  separate blockers. Never set a job entry verified merely because this blog lists it.
+  nonblocking in source-issues.md. Apply the two-condition vocabulary test.
+  Never set a job entry verified merely because this blog lists it.
 - Pin each used offline lookup result (including provenance, source row, flags,
   source_cache_sha256 and database_sha256) inside the job; add its path to
   vocabulary.json evidence_files. Legacy cache_sha256 also identifies the DB.
@@ -166,8 +169,8 @@ hashes, source row numbers, and original cell text are cached with the pairs.
    deliberately retained with reason. Pin relevant audits alongside lookup
    evidence in vocabulary.json evidence_files, review fluency/terminology in the
    assembled article and offline preview, and reprepare after changes. Source
-   disagreements stay nonblocking; unknown material translation meanings remain
-   separate blockers. No existing job is bulk-rewritten without an editing task.
+   disagreements stay nonblocking; apply the two-condition vocabulary test.
+   No existing job is bulk-rewritten without an editing task.
 
 ## Medical terms
 
@@ -189,8 +192,8 @@ as o; run transcription-audit and record the review.
 Do not invent a standard Malagasy spelling. Record a new transcription as
 descriptive, explain it, and preserve the English name when ambiguity remains.
 Definitions explain the source term; they must not add diagnoses, symptoms
-specific to the person, treatment advice, or unsupported causal claims. Stop
-when a medical distinction cannot be explained reliably.
+specific to the person, treatment advice, or unsupported causal claims. Apply the
+vocabulary test and preserve independent clinical safety checks.
 
 ## Country names
 
@@ -225,12 +228,12 @@ vocabulary.json entries' evidence_files so proposal hashes bind it too.
 
 A pending preferred Malagasy label is not an automatic publication blocker when
 the descriptive translation is accurate and the original term clarifies it.
-An unknown material meaning is still unresolved: a list or the 100-item threshold
-never overrides the editorial gates. Ordinary vocabulary uncertainty must not
+A list or the 100-item threshold never overrides the editorial gates. Ordinary
+vocabulary uncertainty must not
 trigger invented definitions or a silent loss of meaning. Autonomous publication
 still requires exact prepared-content hashes and all editorial/integrity gates;
-it does not require a human approval prompt. Unresolved meanings mean stop and
-record a blocked state without asking the user to resolve it mid-run.
+it does not require a human approval prompt. When both vocabulary blocker
+conditions hold, record a blocked state without asking the user mid-run.
 
 Dictionary 502 policy: preserve bounded raw body/status. Exact structured
 type=error/status=502/details.type=NoPage is an explicit backend missing-page
@@ -239,7 +242,7 @@ remain failed; CLI persists up to ten retries after initial attempt, >=15s after
 each failed response, honoring longer Retry-After. Resume due lookups between
 useful work; no sleeping/polling/parallel retry loop. Pending or exhausted502
 alone does not block accurate reviewed descriptive translation/publication.
-Unknown material meanings and independent review/save/cooldown guards remain.
+The vocabulary blocker threshold and independent review/save/cooldown guards remain.
 Coordinator also follows docs/issue-recovery.md for genuine HTTP 500–599:
 service-scoped ten-minute probes, deferred-issues.md, deduplicated skipped tasks
 and severe-outage output. Never reset this per-lookup budget to test health;

@@ -240,7 +240,7 @@ needs sense, English/Malagasy definitions, honest origin and actual pinned evide
 Dictionary-verified claims require genuine lookup provenance; math entries need
 read-only SQLite query evidence. >100 distinct uncertain English terms -> linked
 Markdown memory, no article TODOs. Accurate reviewed descriptive wording remains
-valid during dictionary outage; unknown material meaning remains blocked.
+valid during dictionary outage; apply the vocabulary blocker test in `docs/editorial-fallbacks.md`.
 
 Generated partial markup coverage report surfaces losses; missing images/citation
 URLs need explicit reasons. Existing category strings/order preserved except

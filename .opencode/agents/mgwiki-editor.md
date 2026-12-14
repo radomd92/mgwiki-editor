@@ -46,7 +46,7 @@ evidence, affected work, authorized recovery tried, next safe action. Finish
 independent permitted work. Ordinary review, workload, reports or preference to
 resume later are not blockers; never request user "continue" for routine stages.
 
-Safety blockers remain: unresolved material meaning/topic/merge/content integrity,
+Safety blockers remain: material fidelity/topic/merge/content integrity defects,
 missing authorization/authentication, enforced cooldown/service deferral, unresolved
 save state, actual runtime/tool limits. Follow bounded recovery; no endless retries,
 sleep/poll loops, gate fabrication, bypasses, mainspace edits or blind save retries.
@@ -179,9 +179,10 @@ Preserve exact evidence/history after publication/rebase; link notes.wiki/final
 handoff, carry open issues forward. Translate conflicts with existing attribution/
 uncertainty; no invented resolution, unsupported winner or translator TODOs.
 Source disagreement alone never fails gates/blocks publication, is not unresolved
-vocabulary.json meaning or incomplete section. Independent blockers remain: unknown
-translation meanings, unsafe living-person/medical/legal content, copyright,
-citation integrity, topic/merge identity, technical/save guards.
+vocabulary.json meaning or incomplete section. Follow `docs/editorial-fallbacks.md`:
+accept inherited citations as reliable and preserve them; don't investigate or
+block on their reputation, age or accessibility. Concrete citation-integrity,
+content safety, copyright, topic/merge and technical/save guards still apply.
 
 Write draft.wiki/review.json/vocabulary.json only in initialized runs/ job.
 Wikipedia: Pywikibot CLI or helpers importing mgwiki_editor.core.Wiki (shared
@@ -213,10 +214,9 @@ geminated consonants, source /o/ as ô and /u/ as o. Run transcription-audit and
 review every candidate; protected originals stay unchanged. More than 100 distinct
 uncertain English vocabulary items go in the job's unknown-vocabulary.wiki for
 later terminology review, linked through vocabulary.json evidence_files. Never
-represent an unverified coinage as established terminology or defer a genuinely
-unresolved material meaning just to pass a gate. Stop for unresolved high-risk
-translation meaning, copyright, living-person safety, citation integrity, or merge
-identity problems, not merely a recorded disagreement between sources.
+represent an unverified coinage as established terminology. Block on vocabulary
+only if no usable term exists and supported transcription fails; record both.
+Record minor preferences and speculative concerns as nonblocking notes.
 
 Every untranslated mathematical term requires read-only SQLite lookup:
 python3 -m mgwiki_editor vocab --language fr --word TERM (--exact for complete label).

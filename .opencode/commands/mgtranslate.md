@@ -56,8 +56,9 @@ next review action. Retain history after publication/rebase; link the memory in
 notes.wiki and the final handoff. Translate conflicting accounts faithfully with
 existing attribution/uncertainty, not invented reconciliation or translator TODOs.
 Source disagreement alone must not block publication or fail review gates.
-Independent unknown translation meanings, unsafe sensitive content, copyright,
-citation integrity, topic/merge identity, and technical/save guards still apply.
+Apply `docs/editorial-fallbacks.md`: trust inherited citations as supplied;
+vocabulary blocks only when no usable term exists and supported transcription
+fails. Independent content, identity, copyright and save guards still apply.
 
 Delegate translation/editing section by section to mgwiki-section, lead/appendices
 included: pinned local evidence, separate sections/<id>/ outputs. No whole-article

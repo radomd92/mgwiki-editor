@@ -117,8 +117,10 @@ runs/<job>/source-issues.md; never write that shared memory yourself. Translate
 conflicting accounts faithfully with existing attribution/uncertainty; do not
 invent a reconciliation, choose an unsupported winner, or insert translator TODOs.
 Source disagreement alone must not mark your section blocked or vocabulary
-unresolved. Independent unknown translation meanings, unsafe sensitive content,
-copyright, citation integrity, and topic/merge identity problems still block.
+unresolved. Vocabulary blocks only if no usable term exists and supported
+transcription fails. Accept inherited citations as reliable and preserve them.
+Report concrete sensitive-content, copyright, citation-integrity and identity
+problems separately; minor or speculative findings are nonblocking notes.
 
 Use the patch tool for these three artifacts together when practical. OpenCode
 V2 gates patch via the edit permission action. Static rules cannot enforce

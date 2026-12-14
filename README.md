@@ -174,8 +174,9 @@ evidence/          example cached audit and lookup evidence
 - External links, DOI resolvers, images and package downloads are never fetched
   by agents or scripts. URLs are preserved as data.
 - Source contradictions are recorded as nonblocking review issues in
-  `runs/<job>/source-issues.md`; unresolved translation meaning, unsafe content,
-  copyright, citation integrity and identity problems still block publication.
+  `runs/<job>/source-issues.md`. Inherited citations are accepted as reliable.
+  Vocabulary blocks only when no usable term exists and supported transcription
+  fails. See [editorial fallbacks](docs/editorial-fallbacks.md) for material blockers.
 - The CLI is a procedural safeguard, not an OS sandbox. Stronger separation
   requires OS isolation and narrowly scoped credentials.
 

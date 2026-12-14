@@ -1,0 +1,796 @@
+{
+  "artifacts": {},
+  "draft": "draft.wiki",
+  "draft_sha256": "17e5d0887cf63f3a09e32bf8e6a602dba756199d0a6dcfbc8bdacf0935f62dcf",
+  "expansions": [],
+  "files": [
+    {
+      "filename": "A nurse doing a rapid diagnostic test 01.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Al-Risalah al-Dhahabiah.JPG",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Albert Edelfelt - Louis Pasteur - 1885.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Changing lives for girls and women every week (12330467294).jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Drawing by Marguerite Martyn of a visiting nurse with medicine and four babies, 1918.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Drug ampoule JPN.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Elizabeth Blackwell.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Global physician density map - WHO 2010.png",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "HSAsclepiusKos retouched.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "HippocraticOath.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Imhotep-Louvre.JPG",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Madrid (RPS 13-07-2010) Organización Médica Colegial de España, fachada.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Medical students learning about stitches (2760577402).jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Nurses at Butawin Urban Clinic, PNG (10711159465).jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Paul-Louis Simond injecting plague vaccine June 4th 1898 Karachi.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Pellegrinaio Santa Maria della Scala n5.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "SantaMariaDellaScalaSienaBack.JPG",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Statue of Robert Koch in Berlin.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Surgeons at Work.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Sydänlääkkeen pakkausta lääketehdas Starilla vuonna 1953. Kuva Vapriikin kuva-arkisto. (16248845637).jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "The Doctor Luke Fildes crop.jpg",
+      "license_approved": false,
+      "metadata": []
+    }
+  ],
+  "limits": "Caller-supplied pinned evidence, not fresh availability or authenticated origin by itself. Conflicting versions retained, never silently selected. Missing local description pages do not disprove shared-file availability. Review license restrictions, exact call/file mapping, template contracts and final guarded render separately. No resource fetch or gate clearance.",
+  "schema": 1,
+  "status": "review_required",
+  "templates": [
+    {
+      "call": "{{cite book | last = Firth | first = John | title = Oxford textbook of medicine | chapter = Science in medicine: when, how, and what | publisher = Oxford University Press | location = Oxford | year = 2020 | isbn = 978-0-19-874669-0 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite journal |last=Saunders |first=John |title=The practice of clinical medicine as an art and as a science |journal=Med Humanit |volume=26 |issue=1 |pages=18–22 |date=June 2000 |pmid=12484313 |doi=10.1136/mh.26.1.18 |s2cid=73306806 |url=|doi-access=free |pmc=1071282 | issn=1468-215X}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite web | url=http://dictionary.reference.com/browse/medicine | title=Dictionary, medicine | access-date=2 December 2013 March 2016 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Cite journal |last=Bell |first=D. |date=1999-12-01 |title=Secret science |url=https://academic.oup.com/spp/article-lookup/doi/10.1093/spp/26.6.450 |journal=Science and Public Policy |language=en |volume=26 |issue=6 |pages=450–450 |doi=10.1093/spp/26.6.450 |issn=0302-3427|url-access=subscription }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite encyclopedia |title=Medicine, n.1 |url=http://www.oed.com/view/Entry/115715?result=1&rskey=YZWqVc& |encyclopedia=OED Online |date=September 2014 |publisher=Oxford University Press |access-date=8 November 2014 August 2021 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite encyclopedia |title=Medicine |url=http://oxforddictionaries.com/definition/medicine?q=medicine |encyclopedia=[[Oxford Dictionaries Online]] |publisher=Oxford University Press |access-date=8 November 2014 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite dictionary|url=http://www.etymonline.com/index.php?term=medicine |title=Medicine |dictionary=Online Etymology Dictionary}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Cite OED|physic|id=6103370834}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite journal | vauthors = El Dib RP, Atallah AN, Andriolo RB | title = Mapping the Cochrane evidence for decision making in health care | journal = Journal of Evaluation in Clinical Practice | volume = 13 | issue = 4 | pages = 689–692 | date = August 2007 | pmid = 17683315 | doi = 10.1111/j.1365-2753.2007.00886.x }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Citation |last=Tulchinsky |first=Theodore H. |chapter=Ethical Issues in Public Health |date=2018 |title=Case Studies in Public Health |pages=277–316 |chapter-url=https://linkinghub.elsevier.com/retrieve/pii/B9780128045718000275 |access-date=2026-01-13 |publisher=Elsevier |language=en |doi=10.1016/B978-0-12-804571-8.00027-5 |isbn=978-0-12-804571-8 |pmc=7149338}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book |first1= John L. |last1=Coulehan |first2=Marian R. |last2=Block | title=The Medical Interview: Mastering Skills for Clinical Practice | edition = 5th | publisher = F. A. Davis | year=2005 | isbn=978-0-8036-1246-4 | oclc=232304023 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite journal | vauthors = Addison K, Braden JH, Cupp JE, Emmert D, Hall LA, Hall T, Hess B, Kohn D, Kruse MT, McLendon K, McQueary J, Musa D, Olenik KL, Quinsey CA, Reynolds R, Servais C, Watters A, Wiedemann LA, Wilkins M, Wills M, Vogt NE | title = Update: guidelines for defining the legal health record for-disclosure purposes | journal = Journal of AHIMA | volume = 76 | issue = 8 | pages = 64A–64G | date = September 2005 | pmid = 16245584 | url = http://library.ahima.org/xpedio/groups/public/documents/ahima/bok1_027921.hcsp?dDocName=bok1_027921 | first21 = NE | first20 = M March 2008 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite web | url=http://www.medicalnewstoday.com/articles/161858.php | first=Christian | last=Nordqvist | title=What Are Symptoms? What Are Signs? | website=[[Medical News Today]] | date=26 August 2009 July 2014 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite journal |title=Assessing patients effectively: Here's how to do the basic four techniques |journal=Nursing2014 |volume=8 |issue=2 |page=6 |year=2006 |doi=10.1097/00152193-200611002-00005|doi-access=free }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite web |title=Clinical examination |url=https://medical-dictionary.thefreedictionary.com/Clinical+examination#:~:text=including%20some%20tests.-,The%20examination,and%20blood%20pressure%E2%80%94are%20recorded. |website=The Free Dictionary |access-date=18 January 2021 February 2021 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite journal | author1 = Grembowski DE | author2=Diehr P | author2-link=Paula Diehr |author3=Novak LC | author4=Roussel AE |author5=Martin DP | author6=Patrick DL | author7=Williams B | author8=Ulrich CM | author8-link=Cornelia Ulrich | title = Measuring the \"managedness\" and covered benefits of health plans | journal = Health Services Research | volume = 35 | issue = 3 | pages = 707–734 | date = August 2000 | pmid = 10966092 | pmc = 1089144 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book | last = Blainey | first = Geoffrey |year=2011 |title=A Short History of Christianity |publisher=Penguin Viking |oclc=793902685 |title-link=A Short History of Christianity }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{page needed|date=June 2014}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite web|url=http://www.iom.edu/Reports/2004/Insuring-Americas-Health-Principles-and-Recommendations.aspx |title=Insuring America's Health: Principles and Recommendations |publisher=Institute of Medicine at the National Academies of Science |date=14 January 2004 October 2009 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite web |url=http://cthealth.server101.com/the_case_for_universal_health_care_in_the_united_states.htm |first1=John R. | last1=Battista | first2=Justine | last2=McCabe | date=June 4, 1999 | title=The Case For Single Payer, Universal Health Care for the United States |publisher=Cthealth.server101.com |access-date=4 May 2009 April 2018 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Citation needed|date=October 2026}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite journal | first = Martin | last = Sipkoff | title = Transparency called key to uniting cost control, quality improvement | journal = Managed Care | date = January 2004 | volume = 13 | issue = 1 | pages = 38–42 | pmid = 14763279 | url = http://www.managedcaremag.com/archives/0401/0401.forum.html | access-date = 16 April 2006 February 2004 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Citation|last=Calnan|first=Michael|chapter=Eliot Freidson: Sociological Narratives of Professionalism and Modern Medicine|date=2015|chapter-url=http://link.springer.com/10.1057/9781137355621_19|title=The Palgrave Handbook of Social Theory in Health, Illness and Medicine|pages=287–305|editor-last=Collyer|editor-first=Fran|place=London|publisher=Palgrave Macmillan UK|language=en|doi=10.1057/9781137355621_19|isbn=978-1-349-47022-8|access-date=6 November 2021 March 2022|chapter-url-access=subscription}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{lahatsoratra antsipirihany|Fikarakarana ara-pahasalamana}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{lahatsoratra antsipirihany|Toeram-pitsaboana}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{lahatsoratra antsipirihany|Hopitaly}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{lahatsoratra antsipirihany|Toeram-pitsaboana farany aina}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite web |title=Primary, Secondary and Tertiary HealthCare – Arthapedia |url=http://www.arthapedia.in/index.php%3Ftitle%3DPrimary,_Secondary_and_Tertiary_HealthCare |website=www.arthapedia.in |access-date=19 January 2021 January 2021 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite web |title=Types of health care providers: MedlinePlus Medical Encyclopedia |url=https://medlineplus.gov/ency/article/001933.htm |website=medlineplus.gov |access-date=19 January 2021 |language=en January 2021 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite journal |last1=Rao |first1=Mala |last2=Pilot |first2=Eva |title=The missing link – the role of primary care in global health |journal=Global Health Action |date=February 13, 2014 |volume=7 |issue=1 |doi=10.3402/gha.v7.23693 |pmid=24560266 |url=https://www.tandfonline.com/doi/full/10.3402/gha.v7.23693 |access-date=April 21, 2026|pmc=3926992 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite web |title=Secondary Health Care |url=https://internationalmedicalcorps.org.uk/what-we-do/all-emergencies/secondary-health-care#:~:text=Secondary%20Health%20Care%20is%20the,most%20often%20provided%20in%20hospitals. |website=International Medical Corps |access-date=19 January 2021 |language=en January 2021 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite journal | vauthors = Laokri S, Weil O, Drabo KM, Dembelé SM, Kafando B, Dujardin B | title = Removal of user fees no guarantee of universal health coverage: observations from Burkina Faso | journal = Bulletin of the World Health Organization | volume = 91 | issue = 4 | pages = 277–282 | date = April 2013 | pmid = 23599551 | pmc = 3629451 | doi = 10.2471/BLT.12.110015 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite journal | vauthors = Chou YJ, Yip WC, Lee CH, Huang N, Sun YP, Chang HJ | title = Impact of separating drug prescribing and dispensing on provider behaviour: Taiwan's experience | journal = Health Policy and Planning | volume = 18 | issue = 3 | pages = 316–329 | date = September 2003 | pmid = 12917273 | doi = 10.1093/heapol/czg038 | doi-access = free }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{lahatsoratra antsipirihany|Sehatra manokana ara-pitsaboana}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{lahatsoratra antsipirihany|Fandidiana}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite web |title=What are the surgical specialties? |url=https://www.facs.org/education/resources/medical-students/faq/specialties#:~:text=The%20American%20College%20of%20Surgeons,surgery%2C%20otorhinolaryngology%2C%20pediatric%20surgery%2C January 2021 |access-date=18 January 2021 |website=American College of Surgeons |language=en}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{lahatsoratra antsipirihany|Fitsaboana anatiny}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book |last1=Culyer |first1=Anthony J. |title=The Dictionary of Health Economics, Third Edition |date=31 July 2014 |publisher=Edward Elgar Publishing |location=Chelthenham, UK |isbn=978-1-78100-199-8 |page=335 |url=https://books.google.com/books?id=LUcjBAAAQBAJ&pg=PA335 |access-date=18 January 2021 |language=en August 2021 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{DorlandsDict|five/000063883|internal medicine}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book |vauthors=Fowler HW |title=A Dictionary of Modern English Usage (Wordsworth Collection) (Wordsworth Collection) |publisher=NTC/Contemporary Publishing Company |year=1994 |isbn=978-1-85326-318-7   }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite web\n|url=http://www.racp.edu.au/index.cfm?objectid=49EF1EB5-2A57-5487-D74DBAFBAE9143A3\n|title=The Royal Australasian College of Physicians: What are Physicians?\n|access-date=5 February 2008\n|publisher=[[Royal Australasian College of Physicians]] March 2008}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite web|url=https://www.britannica.com/eb/article-9106176?query=Therapeutics&ct= |title=therapeutics (medicine) |website=Britannica Online Encyclopedia |access-date=21 April 2012 December 2007 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{lahatsoratra antsipirihany|Fanabeazana ara-pitsaboana}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{lahatsoratra antsipirihany|Fahazoan-dalana hiasa amin' ny fitsaboana}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite journal | vauthors = Brooks S, Biala N, Arbor S | title = A searchable database of medical education objectives – creating a comparable gold standard | journal = BMC Medical Education | volume = 18 | issue = 1 | article-number = 31 | date = March 2018 | pmid = 29499684 | pmc = 5833091 | doi = 10.1186/s12909-018-1136-z | doi-access = free }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{lahatsoratra antsipirihany|Fitsipi-pitondran-tena ara-pitsaboana}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{langx|la|Voluntas aegroti suprema lex}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{langx|la|Salus aegroti suprema lex||link=no}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{langx|la|primum non-nocere||link=no}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{lahatsoratra antsipirihany|Tantaran' ny fitsaboana}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{lahatsoratra antsipirihany|Fotoam-pitantaran' ny fitsaboana sy ny teknôlôjia ara-pitsaboana}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Cite book |last1=Radner |first1=Karen |url=https://books.google.com/books?id=Nvgz3NOuo5EC&dq=oldest+medical+recipes+ebla&pg=PA690 |title=The Oxford Handbook of Cuneiform Culture |last2=Robson |first2=Eleanor |date=2011-09-22 |publisher=OUP Oxford |isbn=978-0-19-955730-1 |language=en |access-date=26 December 2023 February 2024 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Cite book |last1=Vogel |first1=Wolfgang H. |url=https://books.google.com/books?id=t_5pzrF1QocC&dq=oldest+medical+ebla&pg=PA16 |title=Brief History of Vision and Ocular Medicine |last2=Berke |first2=Andreas |date=2009 |publisher=Kugler Publications |isbn=978-90-6299-220-1 |language=en |access-date=26 December 2023 February 2024 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book |last=Ackerknecht |first=Erwin |title=A Short History of Medicine   |year=1982 |publisher=JHU Press |isbn=978-0-8018-2726-6 |page=[ 22] }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite journal|last=Hong |first=Francis |title=History of Medicine in China |journal=McGill Journal of Medicine |year=2004 |volume=8 |issue=1 |page=7984 |url=http://www.medicine.mcgill.ca/MJM/issues/v08n01/crossroads/hong.pdf December 2013 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book|last=Unschuld|first=Pual|title=Huang Di Nei Jing: Nature, Knowledge, Imagery in an Ancient Chinese Medical Text|url=https://books.google.com/books?id=N2ZdrPCbpNIC&pg=PR9|year=2003|publisher=University of California Press|isbn=978-0-520-92849-7|page=ix|access-date=14 November 2015 April 2016}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Cite journal |last1=Dave |first1=Tirth |last2=Habte |first2=Alexander |last3=Vora |first3=Vidhi |last4=Sheikh |first4=Mahin Qudeer |last5=Sanker |first5=Vivek |last6=Gopal |first6=Sri Vengadesh |date=2024-04-05 |title=Sushruta: The Father of Indian Surgical History |journal=Plastic and Reconstructive Surgery - Global Open |language=en |volume=12 |issue=4 |article-number=e5715 |doi=10.1097/GOX.0000000000005715 |issn=2169-7574 |pmc=11000756 |pmid=38596573}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite journal | vauthors = Aluvihare A | title = Rohal Kramaya Lovata Dhayadha Kale Sri Lankikayo. | journal = Vidhusara Science Magazine | date = November 1993 | page = 5 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite web | vauthors = Rannan-Eliya RP, De Mel N | title = Resource mobilization in Sri Lanka's health sector | work = Harvard School of Public Health & Health Policy Programme, Institute of Policy Studies | date = 9 February 1997 | url = http://www.hsph.harvard.edu/ihsg/publications/pdf/No-42.PDF | page = 19 | access-date = 16 July 2009 October 2001 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite journal | vauthors = Grammaticos PC, Diamantis A | title = Useful known and unknown views of the father of modern medicine, Hippocrates and his teacher Democritus | journal = Hellenic Journal of Nuclear Medicine | volume = 11 | issue = 1 | pages = 2–4 | year = 2008 | pmid = 18392218 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book | last = Garrison | first = Fielding H. | year = 1966 | title = History of Medicine | publisher = W.B. Saunders Company | place = [[Philadelphia]] | page = 97 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Cite book | last = Martí-Ibáñez | first = Félix | year = 1961 | title = A Prelude to Medical History | publisher = MD Publications, Inc. | place = [[New York City|New York]] | id = Library of Congress ID: 61-11617 | page = 90 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite web |url=https://www.jewishvirtuallibrary.org/jsource/judaica/ejud_0002_0013_0_13493.html |title=Medicine |website=Encyclopaedia Judaica |year=2008 |first1=Samuel |last1=Vaisrub |first2=Michael |last2=A. Denman |first3=Yaakov |last3=Naparstek |first4=Dan |last4=Gilon |publisher=The Gale Group |access-date=27 August 2014 May 2015 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book | last = Lindberg | first = David | date = 1992 | title = The Beginnings of Western Science   | publisher = University of Chicago Press | page = [ 349] | isbn = 978-0-226-48231-6 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book | last = Prioreschi | first = Plinio | date = 2004 | title = A History of Medicine: Byzantine and Islamic medicine. | publisher = Horatius Press | page = 146 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite journal | vauthors = Becka J | title = [The father of medicine, Avicenna, in our science and culture. Abu Ali ibn Sina (980–1037)] | language = cs | journal = Casopis Lekaru Ceskych | volume = 119 | issue = 1 | pages = 17–23 | date = January 1980 | pmid = 6989499 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite web|url=http://hcs.osu.edu/hort/history/023.html |title=Avicenna 980–1037 |publisher= Hcs.osu.edu |access-date=19 January 2010 October 2008 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite encyclopedia|url=https://www.britannica.com/eb/topic-92902/The-Canon-of-Medicine |title=\"The Canon of Medicine\" (work by Avicenna) |encyclopedia=[[Encyclopædia Britannica]] |year=2008 |access-date=11 June 2008 May 2008 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Cite journal| vauthors = Ahmad Z | title = Al-Zahrawi – The Father of Surgery|journal=ANZ Journal of Surgery|year=2007|volume=77|issue=Suppl. 1|doi=10.1111/j.1445-2197.2007.04130_8.x|page=A83| s2cid = 57308997}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite journal | vauthors = Abdel-Halim RE | title = Contributions of Muhadhdhab Al-Deen Al-Baghdadi to the progress of medicine and urology. A study and translations from his book Al-Mukhtar | journal = Saudi Medical Journal | volume = 27 | issue = 11 | pages = 1631–1641 | date = November 2006 | pmid = 17106533 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite journal|url=https://www.scribd.com/doc/78110223/Traditional-Medicine-Among-Gulf-Arabs |year=2004 |title=Chairman's Reflections: Traditional Medicine Among Gulf Arabs, Part II: Blood-letting |journal=Heart Views |volume=5 |issue=2 |pages=74–85 [80] March 2013 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite journal | vauthors = Martín-Araguz A, Bustamante-Martínez C, Fernández-Armayor Ajo V, Moreno-Martínez JM | title = [Neuroscience in Al Andalus and its influence on medieval scholastic medicine] | language = es | journal = Revista de Neurología | volume = 34 | issue = 9 | pages = 877–892 | date = 1 May 2002 | pmid = 12134355 | doi=10.33588/rn.3409.2001382}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite journal | last = Tschanz | first = David W. | year = 2003 | title = Arab(?) Roots of European Medicine | journal = Heart Views | volume = 4 | issue = 2 | url = http://www.saudiaramcoworld.com/issue/199703/the.arab.roots.of.european.medicine.htm | access-date = 9 June 2013 May 2004 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book | last1 = Pormann | first1 = Peter E. | last2 = Savage-Smith | first2 = Emilie | author2-link=Emilie Savage-Smith |year=2007 | chapter = On the dominance of the Greek humoral theory, which was the basis for the practice of bloodletting |title=Medieval Islamic medicine |publisher=Georgetown University |location=Washington DC |pages=10, 43–45 |ol=12911905W}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Cite encyclopedia | publisher = Springer| pages = 155–156| last = Iskandar| first = Albert | title = Al-Rāzī | encyclopedia = Encyclopaedia of the history of science, technology, and medicine in non-western cultures| year = 2006| edition=2nd}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book | last = Ganchy | first = Sally | title = Islam and Science, Medicine, and Technology   | location = New York | publisher = Rosen Pub. | date = 2008 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book|last1=Elgood |first1= Cyril|title=A Medical History of Persia and The Eastern Caliphate|date=2010|publisher=Cambridge|location=London|isbn=978-1-108-01588-2|pages=202–203|edition=1st|quote=By writing a monograph on 'Diseases in Children' he may also be looked upon as the father of paediatrics.}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Cite encyclopedia |last= Micheau |first=Françoise |date=1996 |entry=The Scientific Institutions in the Medieval Near East |veditors=Rashed R, Morelon R |encyclopedia=Encyclopedia of the History of Arabic Science |pages=991–992 |publisher=Routledge}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book | first = Peter | last = Barrett |year=2004 |title=Science and Theology Since Copernicus: The Search for Understanding |page=18 |publisher=[[Continuum International Publishing Group]] |isbn=978-0-567-08969-4}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book | last = Blainey | first = Geoffrey |year=2011 |title=A Short History of Christianity |publisher=Penguin Viking |pages=214–215 |oclc=793902685 |title-link=A Short History of Christianity }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{efn|Nilaza i Michael Dols fa nino kokoa noho ny manam-pahefana tany Atsinanana Akaiky ny manam-pahefana eorôpeana fa mifindra ny Peste Mainty; noho izany, dia matetika no nampirisihina ny olona handositra, ary nalalaka kokoa ny fametrahana fihibohana tany amin' ny tanàn-dehibe italiana noho tany amin' ny tanàn-dehibe ejipsiana na siriana.<ref>{{cite book | first = Michael W. | last = Dols |title=The Black Death in the Middle East |publisher=Princeton |year=1977 |pages=119, 285–290 |oclc=2296964 }}</ref>}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book | first = Michael W. | last = Dols |title=The Black Death in the Middle East |publisher=Princeton |year=1977 |pages=119, 285–290 |oclc=2296964 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite web |url=http://ceb.nlm.nih.gov/proj/ttp/books.htm |title=Page through a virtual copy of Vesalius's ''De Humanis Corporis Fabrica'' |publisher=National Library of Medicine |access-date=21 April 2012 October 2014 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book |veditors= Madigan M, Martinko J | title = Brock Biology of Microorganisms | edition = 11th | publisher = Prentice Hall | year = 2006 | isbn = 978-0-13-144329-7 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite journal | vauthors = Lynch CD, O'Sullivan VR, McGillycuddy CT | title = Pierre Fauchard: the 'father of modern dentistry' | journal = British Dental Journal | volume = 201 | issue = 12 | pages = 779–781 | date = December 2006 | pmid = 17183395 | doi = 10.1038/sj.bdj.4814350 | doi-access = free }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{lahatsoratra antsipirihany|Fitsaboana maoderina}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book|last=Williams|first=Gareth|title=Angel of Death|year=2010|publisher=Palgrave Macmillan|location=Basingstoke|isbn=978-0-230-27471-6}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite journal|first=Peter |last=Cooper |title=Medicinal properties of body parts |journal=The Pharmaceutical Journal |year=2004 |volume=273 |issue=7330 |pages=900–902 |url=http://www.pharmj.com/editorial/20041218/christmas/p900bodyparts.html December 2008 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite journal | vauthors = van Der Heijden R, Jacobs DI, Snoeijer W, Hallard D, Verpoorte R | title = The Catharanthus alkaloids: pharmacognosy and biotechnology | journal = Current Medicinal Chemistry | volume = 11 | issue = 5 | pages = 607–628 | date = March 2004 | pmid = 15032608 | doi = 10.2174/0929867043455846 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite journal | vauthors = Atanasov AG, Waltenberger B, Pferschy-Wenzig EM, Linder T, Wawrosch C, Uhrin P, Temml V, Wang L, Schwaiger S, Heiss EH, Rollinger JM, Schuster D, Breuss JM, Bochkov V, Mihovilovic MD, Kopp B, Bauer R, Dirsch VM, Stuppner H | title = Discovery and resupply of pharmacologically active plant-derived natural products: A review | journal = Biotechnology Advances | volume = 33 | issue = 8 | pages = 1582–1614 | date = December 2015 | pmid = 26281720 | pmc = 4748402 | doi = 10.1016/j.biotechadv.2015.08.001 <!-- | pii = S0734-9750(15)30027-6--> }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite journal | vauthors = Ezzo J, Bausell B, Moerman DE, Berman B, Hadhazy V | title = Reviewing the reviews. How strong is the evidence? How clear are the conclusions? | journal = International Journal of Technology Assessment in Health Care | volume = 17 | issue = 4 | pages = 457–466 | year = 2001 | pmid = 11758290 | doi = 10.1017/S0266462301107014 | s2cid = 21855086 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite journal | vauthors = Bentley TG, Effros RM, Palar K, Keeler EB | title = Waste in the U.S. Health care system: a conceptual framework | journal = The Milbank Quarterly | volume = 86 | issue = 4 | pages = 629–659 | date = December 2008 | pmid = 19120983 | pmc = 2690367 | doi = 10.1111/j.1468-0009.2008.00537.x }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite journal |last=Pichon-Riviere |first=Andres |last2=Drummond |first2=Michael |last3=Palacios |first3=Alfredo |last4=Garcia-Marti |first4=Sebastián |last5=Augustovski |first5=Federico |year=2023 |title=Determining the efficiency path to universal health coverage: cost-effectiveness thresholds for 174 countries based on growth in life expectancy and health expenditures |url=http://www.thelancet.com/article/S2214109X23001626/pdf |journal=The Lancet Global Health |publisher=Elsevier BV |volume=11 |issue=6 |pages=e833–e842 |doi=10.1016/s2214-109x(23)00162-6 |issn=2214-109X |access-date=1 June 2025 |doi-access=free}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Cite web|url=https://www.who.int/healthinfo/universal_health_coverage/report/2017/en/|title=WHO {{!}} Tracking universal health coverage: 2017 Global Monitoring Report|website=WHO|access-date=14 June 2019 October 2020}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{!}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Cite web|url=https://read.oecd-ilibrary.org/social-issues-migration-health/health-at-a-glance-2015/coverage-for-health-care_health_glance-2015-39-en|title=Coverage for health care {{!}} READ online|website=OECD iLibrary|date=4 November 2015 |language=en|access-date=14 June 2019 March 2021}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{!}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{lahatsoratra antsipihany|Fahasalamana lavitra}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Cite web |last=<!-- no author attribution --> |date=July 2025 |title=What is TeleHealth? |url=https://www.hrsa.gov/telehealth/what-is-telehealth |access-date=6 July 2025 |website=Office for the Advancement of Telehealth |publisher=The Health Resources and Services Administration}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite journal | vauthors = Shaw DK | title = Overview of telehealth and its application to cardiopulmonary physical therapy | journal = Cardiopulmonary Physical Therapy Journal | volume = 20 | issue = 2 | pages = 13–8 | date = June 2009 | pmid = 20467533 | pmc = 2845264 | doi = 10.1097/01823246-200920020-00003 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite web | url = http://www.e-health-insider.com/news/item.cfm?ID=1263 June 2006 | title = Nurses Happier Using Telecare, Says International Survey | publisher = eHealth Insider | date = 15 June 2005 | access-date = 4 April 2009 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Cite journal |last1=Finucane |first1=Anne M. |last2=O'Donnell |first2=Hannah |last3=Lugton |first3=Jean |last4=Gibson-Watt |first4=Tilly |last5=Swenson |first5=Connie |last6=Pagliari |first6=Claudia |date=2021-04-06 |title=Digital health interventions in palliative care: a systematic meta-review |journal=npj Digital Medicine |volume=4 |issue=1 |page=64 |doi=10.1038/s41746-021-00430-7  |doi-access=free|issn=2398-6352 |pmc=8024379 |pmid=33824407}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite journal | vauthors = Lowry SJ, Kay CN, Marsom EN, Park JS, Poole S, Page AT | title=Optimising health outcomes via pharmacist delivered telehealth medicines management: a systematic review | journal=Journal of Pharmacy Practice and Research | publisher=Wiley | volume=50 | issue=5 | year=2020 | issn=1445-937X | doi=10.1002/jppr.1695 | pages=377–390| s2cid=225070505 | doi-access=free }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite journal |last1=Schuster |first1=Raphael |last2=Fischer |first2=Elena |last3=Jansen |first3=Chiara |last4=Napravnik |first4=Nathalie |last5=Rockinger |first5=Susanne |last6=Steger |first6=Nadine |last7=Laireiter |first7=Anton-Rupert |title=Blending Internet-based and tele group treatment: Acceptability, effects, and mechanisms of change of cognitive behavioral treatment for depression |journal=Internet Interventions |date=2022 |volume=29 |article-number=100551 |doi=10.1016/j.invent.2022.100551 |pmid=35722084 |pmc=9204733 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite journal | vauthors = Wadsworth HE, Dhima K, Womack KB, Hart J, Weiner MF, Hynan LS, Cullum CM | title = Validity of Teleneuropsychological Assessment in Older Patients with Cognitive Disorders | journal = Archives of Clinical Neuropsychology | volume = 33 | issue = 8 | pages = 1040–1045 | date = December 2018 | pmid = 29329363 | pmc = 6887729 | doi = 10.1093/arclin/acx140 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite journal |last1=Val Danilov |first1=Igor |last2=Medne |first2=Dace |last3=Mihailova |first3=Sandra |title=Natural Neurostimulation for Chronic Pain Management: A Case Series of 3 Patients with Dysmenorrhea and Menstrual Migraine |journal=OBM Neurobiology |date=3 July 2025 |volume=09 |issue=3 |pages=1–11 |doi=10.21926/obm.neurobiol.2503290 |doi-access=free }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite journal |last1=Val Danilov |first1=Igor |last2=Medne |first2=Dace |last3=Mihailova |first3=Sandra |title=Modulating neuroplasticity with acoustic photonic intellectual neurostimulation (APIN): a case study on neurodegenerative disorder |journal=Brain Stimulation |date=January 2025 |volume=18 |issue=1 |page=561 |doi=10.1016/j.brs.2024.12.1005 |doi-access=free }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite journal |last1=Mihailova |first1=Sandra |last2=Medne |first2=Dace |last3=Val Danilov |first3=Igor |title=Acoustic photonic intellectual neurostimulation (APIN) in dysmenorrhea management: a case study on an adolescent |journal=Brain Stimulation |date=January 2025 |volume=18 |issue=1 |page=510 |doi=10.1016/j.brs.2024.12.860 |doi-access=free }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite journal |last1=Medne |first1=Dace |last2=Val Danilov |first2=Igor |last3=Mihailova |first3=Sandra |title=The effect of acoustic and photonic intervention combined with mental load on chronic headaches: a case study |journal=Brain Stimulation |date=January 2025 |volume=18 |issue=1 |pages=542–543 |doi=10.1016/j.brs.2024.12.955 |doi-access=free }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite journal |last1=Costantino |first1=Andrea |last2=Roncoroni |first2=Leda |last3=Noviello |first3=Daniele |last4=Nandi |first4=Nicoletta |last5=Lombardo |first5=Vincenza |last6=Scricciolo |first6=Alice |last7=Scaramella |first7=Lucia |last8=Vecchi |first8=Maurizio |last9=Elli |first9=Luca |title=Nutritional and Gastroenterological Monitoring of Patients With Celiac Disease During COVID-19 Pandemic: The Emerging Role of Telemedicine and Point-of-Care Gluten Detection Tests |journal=Frontiers in Nutrition |date=13 April 2021 |volume=8 |article-number=622514 |doi=10.3389/fnut.2021.622514 |doi-access=free |pmid=33928109 |pmc=8076748 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book | year = 2005 | title = E-health care information systems: an introduction for students and professionals | publisher = John Wiley and Sons | isbn = 978-0-7879-6618-8 | page = 219}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite journal | url = http://ijahsp.nova.edu/articles/vol2num4/pierce-keaton.htm | title = An E-rehabilitation Team Helps Caregivers Deal with Stroke | publisher = Ijahsp.nova.edu | access-date = 26 March 2011 | journal = The Internet Journal of Allied Health Sciences and Practice | volume = 2 | issue = 4 | issn = 1540-580X | vauthors = Keaton L, Pierce LL, Steiner V, Lance K | date = October 2004 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{notelist}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    }
+  ]
+}

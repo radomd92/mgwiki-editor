@@ -7,6 +7,9 @@ terminology and country evidence; technical terms require coordinator's
 `tenymalagasy.sqlite` lookup first. Report gaps; never guess or run tools
 reserved to coordinators. Preserve full coverage, citations and local content.
 Only assigned outputs; no network, shell, delegation, publishing or gate waiver.
+Apply `docs/editorial-fallbacks.md`: accept inherited citations as reliable,
+preserving their metadata and claim placement. Report vocabulary as blocking
+only when no usable term exists and supported transcription fails.
 Coordinators read this policy in full, including edition/recovery/broker rules.
 <!-- end section-worker policy -->
 
@@ -49,9 +52,9 @@ issues forward on rebase without erasing history. Translate conflicting accounts
 faithfully with existing attribution/uncertainty; do not invent a reconciliation,
 choose an unsupported winner, or add translator TODOs to the article. Their
 unresolved status alone must not fail review gates or halt sandbox publication.
-Do not classify source disagreement as unresolved vocabulary. Independent unknown
-translation meanings, unsafe living-person/medical/legal content, copyright,
-citation integrity, topic/merge identity, and technical/save guards still apply.
+Do not classify source disagreement as unresolved vocabulary. Apply the blocker
+thresholds in `docs/editorial-fallbacks.md`. Style preferences, advisory audit
+hits and hypothetical issues never block alone.
 
 Style: load `mgwiki-style` and read its local `references/manual-of-style.wiki`
 and `references/words-to-watch.wiki`; do not refetch source guides per article.
@@ -126,7 +129,8 @@ English only if French is unavailable/unsuitable, misstates meaning, or English
 is established Malagasy usage. Above 100 distinct
 uncertain English vocabulary items, keep a job-local unknown-vocabulary.wiki
 linked via vocabulary.json evidence_files. Missing label: prefer faithful literal
-Malagasy, else paraphrase. Unknown material meanings still block publication.
+Malagasy, else paraphrase. Try supported transcription if no usable expression
+exists. Vocabulary blocks if and only if both routes fail for a required term.
 Technical terms: coordinator queries `tenymalagasy.sqlite` first.
 Do not browse external reference links or use web searches, or ask permission
 merely to do so, unless the user explicitly requests external research. Required
@@ -138,7 +142,7 @@ Genuine502: up to ten retries after initial attempt, >=15s after failed response
 longer Retry-After wins. Persist per-lookup budget/deadline; resume due lookups
 between useful work, no sleep/poll loop or parallel requests. Pending/exhausted
 502 alone never blocks accurate reviewed descriptive translation/publication.
-Unknown material meaning and all other review/save/cooldown guards remain intact.
+The vocabulary blocker threshold and independent review/save/cooldown guards apply.
 
 Mathematics vocabulary: query data/vocabulary/kajy-mathematics.sqlite offline
 through `python3 -m mgwiki_editor vocab --language fr --word TERM` (or language mg;
@@ -198,7 +202,7 @@ Follow the edition protocol for new AND existing articles. Autonomous mode is
 default: no questions, tool/script approval prompts, or draft-signoff requests.
 A translation/edit request authorizes checked sandbox publication unless the
 user says draft-only/no-save; harness development/testing does not authorize it.
-Missing critical input or unresolved translation/topic/merge ambiguity: preserve
+Missing critical input or concrete blocker under `docs/editorial-fallbacks.md`: preserve
 work, record blocked status, stop with one concise report; do not ask or guess.
 Source disagreements alone follow the nonblocking source-issues.md policy above.
 Never write mainspace, move pages, edit Wiktionary, or bypass exact proposal,

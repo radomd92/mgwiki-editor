@@ -1,6 +1,26 @@
 {
   "$schema": "https://opencode.ai/config.json",
   "default_agent": "mgwiki-editor",
+  "providers": {
+    "openai": {
+      "models": {
+        "gpt-6-luna-healthcare": { "disabled": true },
+        "gpt-6-luna-healthcare-fast": { "disabled": true },
+        "gpt-6-astra-healthcare": { "disabled": true },
+        "gpt-6-astra-healthcare-fast": { "disabled": true },
+        "gpt-6.1-sol-healthcare": { "disabled": true },
+        "gpt-6.1-sol-healthcare-fast": { "disabled": true },
+        "gpt-6.1-terra-healthcare": { "disabled": true },
+        "gpt-6.1-terra-healthcare-fast": { "disabled": true },
+        "gpt-6.2-sol-healthcare": { "disabled": true },
+        "gpt-6.2-sol-healthcare-fast": { "disabled": true },
+        "gpt-6.2-astra-healthcare": { "disabled": true },
+        "gpt-6.2-astra-healthcare-fast": { "disabled": true },
+        "gpt-6.3-astra-healthcare": { "disabled": true },
+        "gpt-6.3-astra-healthcare-fast": { "disabled": true }
+      }
+    }
+  },
   "experimental": {
     "subagent_depth": 2
   }

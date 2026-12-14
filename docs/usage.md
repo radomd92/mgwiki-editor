@@ -210,8 +210,8 @@ draft handling, and next review action. Workers report issues in their notes.wik
 the coordinator consolidates the memory before prepare and links it in the handoff.
 Open issues survive publication and rebase, with history intact. Translate accounts
 faithfully with existing attribution/uncertainty; never invent a reconciliation.
-Independent unsafe content, copyright, citation integrity, unresolved translation
-meaning, topic/merge identity, and technical/save guards remain mandatory.
+Accept inherited citations as reliable. Concrete unsafe content, copyright,
+citation-integrity, topic/merge identity and technical/save guards still apply.
 Potential blockers go separately in runs/<job>/deferred-issues.md; independent
 tasks continue. Later assign issues/local evidence to mgwiki-issues-solver;
 coordinator alone accepts its issue-resolutions/<issue-id>.md proposals. See
@@ -252,8 +252,8 @@ For unfamiliar terms, define the intended sense in simple English and translate
 that definition into Malagasy. If a lookup fails or supplies no suitable word,
 use an accurate descriptive expression with the English term in parentheses
 when useful. Record definition_origin as dictionary or editorial_simple_english;
-never claim a manual definition came from a dictionary. A missing preferred word
-alone need not block a draft; genuinely unresolved material meanings still do.
+never claim a manual definition came from a dictionary. A required term blocks
+only if no usable term exists and supported transcription fails.
 
 Medical terms use a Malagasy transcription or established equivalent followed
 by (na [Malagasy explanation]); asthma is asma. Base new medical transcriptions
@@ -298,8 +298,8 @@ useful translation/review work; no hidden retry, sleep, polling, or parallel wor
 loop. Ordinary successful/missing replies end only that lookup's retry streak.
 HTTP 429/503 and Wikimedia cooldown/circuit guards remain unchanged. A 502 alone,
 pending retry, or exhausted retry budget does not block reviewed, accurate
-descriptive translation; unresolved material meaning and other editorial/save
-guards remain independent blockers. No automatic review attestation/publication.
+descriptive translation. Apply `docs/editorial-fallbacks.md` and independent save
+guards. No automatic review attestation/publication.
 
 ## Mathematics vocabulary cache
 The user-requested Kajy post, "ireo voambolana matematika malagasy" (19 April

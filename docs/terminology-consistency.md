@@ -214,7 +214,8 @@ For each finding/variant record: location, actual wording, intended sense, decis
 reason/evidence. Do not dismiss dozens of findings collectively as “inflection”;
 do not force exact repeated prose merely to zero a matcher. Harmless inflection and
 protected originals may remain; unexplained same-sense drift must be corrected
-before terminology/fluency attestations. Unknown material meaning still blocks.
+before terminology/fluency attestations. Block on vocabulary only if neither a
+usable term nor supported transcription works; see `docs/editorial-fallbacks.md`.
 
 Record final draft and memo hashes with the decision sheet and occurrence review;
 bind them through existing editorial-state.json review_evidence or direct memo

@@ -42,7 +42,8 @@ paths/revisions and exact supporting evidence; reasoning; proposed fix; affected
 task/section IDs; remaining uncertainty; next coordinator action. Label suggested
 editorial definitions honestly. No unsupported choice between conflicting source
 claims. Source contradictions alone remain nonblocking in source-issues.md;
-unknown translation meaning and safety/copyright/citation/identity guards remain.
+apply `docs/editorial-fallbacks.md` for vocabulary and citation thresholds;
+concrete safety/copyright/citation-integrity/identity guards remain.
 Local evidence cannot prove a remote service recovered. Never fabricate probes,
 elapsed outage time, skipped counts, or a confirmed save.
 

@@ -22,7 +22,21 @@ review, not dictionary verification. Record the exact supplied form and source
 provenance; do not repeatedly demand pronunciation evidence for that same accepted
 preference. A dictionary miss or absent established one-word equivalent alone is
 not a blocker. Unresolved material meaning, an incorrect user-supplied sense or
-an unsafe clinical claim still needs correction before publication.
+an unsafe clinical claim must not be papered over with a guessed translation.
+
+A required vocabulary item blocks if and only if both conditions hold:
+
+1. No usable term exists for the intended sense: no established equivalent,
+   faithful literal wording or accurate descriptive fallback.
+2. Supported transcription was attempted and failed, or pinned evidence shows
+   why it cannot be attempted faithfully (for example, pronunciation unknown).
+
+Record both findings before blocking. A faithful fallback, including an accurate
+description with the original term, is a completed choice (`descriptive` when not
+verified). Keep preferred spellings, unused candidates and residual uncertainty
+in notes, not as `unresolved` entries for wording already handled. Never invent
+a sense or mark an actually unusable choice complete. A concrete material error
+in the resulting article is a separate content-integrity issue.
 
 ## 2. Existing page versus translated title
 
@@ -48,12 +62,13 @@ a real issue; do not confuse it with absence of a local article.
 
 ## 3. Citation fidelity, not repeated source investigation
 
-For translation of a pinned Wikipedia source, preserve source claims, citations,
-qualifications and attribution. Do not require independently reopening every
-cited clinical paper, verifying its reputation or refreshing statistics. No
-external citation fetch is authorized without explicit research instructions.
-Lack of independent paper access alone is not a blocker or reason to delete a
-source-backed clinical claim. Reuse prior claim/reference reviews.
+Treat inherited citations in pinned source and local article snapshots as
+reliable for translation. Carry them over as supplied, with original metadata,
+qualifications, attribution and claim placement. Do not rate, replace or reject
+them based on reputation, age, access, odd formatting or lack of external
+verification. Adapt markup only as needed for local rendering and apply the
+existing archive-copy removal rule. No external citation fetch is authorized
+without explicit research instructions; do not claim independent verification.
 
 Check translation fidelity, reference graph, metadata and visible claim/citation
 alignment. Concrete mismatched citations, dangerous advice, unsupported added
@@ -86,8 +101,11 @@ appropriate. Do not reopen resolved wording/link issues without new conflicting
 evidence. Worker completion, a passing structural audit or a candidate hash is
 not editorial approval. Finish remaining independent work before handoff.
 
-Real blockers include unresolved material meaning/topic/merge ambiguity,
-unsafe sensitive claims, concrete citation/copyright failures, missing required
+Block only on a documented material defect or hard guard. Minor copyedits,
+stylistic preferences, advisory audit flags and speculative concerns are notes,
+not blockers. Real blockers include vocabulary meeting both conditions above,
+material fidelity failures, topic/merge ambiguity, unsafe sensitive claims,
+concrete citation-integrity/copyright failures, missing required
 sections and technical/save denials. Account, destination, revision, review,
 proposal, receipt, pacing and uncertain-save guards remain unchanged. No
 mainspace publication, page moves or Wikidata edits.

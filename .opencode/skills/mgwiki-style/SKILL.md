@@ -130,8 +130,9 @@ consistency/first-use/grammar contract, not the full guide.
   both dictionary editions for non-trivial vocabulary. Dictionary misses do not
   prove that a word is wrong; machine-generated definitions may themselves err.
   A failed lookup can be recorded while a clear editorial definition is used;
-  genuinely unresolved material meanings still stop the publication gate. Follow
-  mg-vocab's unknown-vocabulary.wiki procedure above 100 distinct uncertain items.
+  vocabulary blocks only if no usable term exists and supported transcription
+  fails. Follow mg-vocab's unknown-vocabulary.wiki procedure above 100 distinct
+  uncertain items.
 - Keep names, taxonomic binomials, formulae, official titles, quoted originals,
   identifiers, and bibliographic titles accurate. Translate descriptive prose,
   captions, and headings; never fabricate Malagasy forms of proper names.
@@ -167,9 +168,10 @@ consistency/first-use/grammar contract, not the full guide.
   Translate conflicting accounts faithfully with existing attribution/uncertainty;
   do not invent a reconciliation, pick an unsupported winner, or add translator
   TODOs. Source disagreement alone must not fail review gates or block publication.
-  Independent unknown translation meanings, unsafe sensitive content, copyright,
-  citation integrity, topic/merge identity, and technical/save guards still apply.
-- Preserve citations at the claims they support, named references and reuse,
+  Concrete unsafe sensitive content, copyright, citation-integrity, topic/merge
+  identity and technical/save guards still apply.
+- Accept inherited citations as reliable without independently evaluating them.
+  Preserve citations at the claims they support, named references and reuse,
   bibliography, URLs, DOI/ISBN identifiers, page numbers, and access dates.
   Citation metadata keeps original titles; translations may supplement them only
   through verified supported fields. Never claim to have read an inaccessible

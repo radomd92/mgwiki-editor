@@ -262,5 +262,6 @@ Record apostrophe spacing, acronym/agency glosses, foreign/title italics, verifi
 name order, quotation/citation exceptions, source fidelity and neutral wording in
 notes.wiki. Set existing fluency/terminology/neutrality/citations review gates true
 only after those checks. Automated structural lint is not a language-style proof.
-Unresolved material identity or meaning stops autonomous publication; do not ask
-questions, invent evidence, or relax conflict/network guards to finish the task.
+Accept inherited citations as reliable. Vocabulary blocks only when no usable term
+exists and supported transcription fails. Do not invent evidence or relax identity,
+fidelity, conflict or network guards to finish the task.

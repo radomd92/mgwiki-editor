@@ -274,8 +274,8 @@ in archive, with per-record field mappings. Every original direct evidence path
 retained; archive path added to each record, so existing proposal hashing binds
 archive AND raw dependencies. No new implicit/transitive manifest format.
 No status upgrade or semantic deduplication. Archive source hash retains lineage.
-Coordinator reviews relevant archived fields before adopting; unknown material
-meaning still blocks even when an auxiliary field describes uncertainty. Do not
+Coordinator reviews relevant archived fields before adopting; apply the vocabulary
+blocker threshold in `docs/editorial-fallbacks.md`. Do not
 blindly adopt a compact view as a review. Exact archive values + current records
 allow original-record reconstruction (remove packed_details/archive evidence
 suffix, restore mapped fields). Raw source file itself remains unchanged.

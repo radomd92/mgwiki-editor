@@ -1,0 +1,209 @@
+{
+  "draft": {
+    "empty": false,
+    "references": {
+      "anonymous_count": 80,
+      "conflicts": [],
+      "errors": [],
+      "groups": [
+        ""
+      ],
+      "missing_renderers": [],
+      "named": [
+        {
+          "body": "{{cite journal |last1=Val Danilov |first1=Igor |last2=Medne |first2=Dace |last3=Mihailova |first3=Sandra |title=Natural Neurostimulation for Chronic Pain Management: A Case Series of 3 Patients with Dysmenorrhea and Menstrual Migraine |journal=OBM Neurobiology |date=3 July 2025 |volume=09 |issue=3 |pages=1–11 |doi=10.21926/obm.neurobiol.2503290 |doi-access=free }}",
+          "calls": 2,
+          "group": "",
+          "name": "2503290_2025"
+        },
+        {
+          "body": "{{Cite web |last=<!-- no author attribution --> |date=July 2025 |title=What is TeleHealth? |url=https://www.hrsa.gov/telehealth/what-is-telehealth |access-date=6 July 2025 |website=Office for the Advancement of Telehealth |publisher=The Health Resources and Services Administration}}",
+          "calls": 1,
+          "group": "",
+          "name": ":0"
+        },
+        {
+          "body": "{{cite journal | vauthors = Shaw DK | title = Overview of telehealth and its application to cardiopulmonary physical therapy | journal = Cardiopulmonary Physical Therapy Journal | volume = 20 | issue = 2 | pages = 13–8 | date = June 2009 | pmid = 20467533 | pmc = 2845264 | doi = 10.1097/01823246-200920020-00003 }}",
+          "calls": 1,
+          "group": "",
+          "name": ":1"
+        },
+        {
+          "body": "{{cite journal |last1=Medne |first1=Dace |last2=Val Danilov |first2=Igor |last3=Mihailova |first3=Sandra |title=The effect of acoustic and photonic intervention combined with mental load on chronic headaches: a case study |journal=Brain Stimulation |date=January 2025 |volume=18 |issue=1 |pages=542–543 |doi=10.1016/j.brs.2024.12.955 |doi-access=free }}",
+          "calls": 1,
+          "group": "",
+          "name": "Medne et al_2025"
+        },
+        {
+          "body": "{{cite journal |last1=Mihailova |first1=Sandra |last2=Medne |first2=Dace |last3=Val Danilov |first3=Igor |title=Acoustic photonic intellectual neurostimulation (APIN) in dysmenorrhea management: a case study on an adolescent |journal=Brain Stimulation |date=January 2025 |volume=18 |issue=1 |page=510 |doi=10.1016/j.brs.2024.12.860 |doi-access=free }}",
+          "calls": 1,
+          "group": "",
+          "name": "Mihailova et al_2025"
+        },
+        {
+          "body": "{{cite journal |last1=Val Danilov |first1=Igor |last2=Medne |first2=Dace |last3=Mihailova |first3=Sandra |title=Modulating neuroplasticity with acoustic photonic intellectual neurostimulation (APIN): a case study on neurodegenerative disorder |journal=Brain Stimulation |date=January 2025 |volume=18 |issue=1 |page=561 |doi=10.1016/j.brs.2024.12.1005 |doi-access=free }}",
+          "calls": 1,
+          "group": "",
+          "name": "Val Danilov et al_2025"
+        },
+        {
+          "body": "{{cite journal |last=Pichon-Riviere |first=Andres |last2=Drummond |first2=Michael |last3=Palacios |first3=Alfredo |last4=Garcia-Marti |first4=Sebastián |last5=Augustovski |first5=Federico |year=2023 |title=Determining the efficiency path to universal health coverage: cost-effectiveness thresholds for 174 countries based on growth in life expectancy and health expenditures |url=http://www.thelancet.com/article/S2214109X23001626/pdf |journal=The Lancet Global Health |publisher=Elsevier BV |volume=11 |issue=6 |pages=e833–e842 |doi=10.1016/s2214-109x(23)00162-6 |issn=2214-109X |access-date=1 June 2025 |doi-access=free}}",
+          "calls": 1,
+          "group": "",
+          "name": "c673"
+        },
+        {
+          "body": "{{cite book |first1= John L. |last1=Coulehan |first2=Marian R. |last2=Block | title=The Medical Interview: Mastering Skills for Clinical Practice | edition = 5th | publisher = F. A. Davis | year=2005 | isbn=978-0-8036-1246-4 | oclc=232304023 }}",
+          "calls": 2,
+          "group": "",
+          "name": "coulehan-2005"
+        },
+        {
+          "body": "{{cite book | year = 2005 | title = E-health care information systems: an introduction for students and professionals | publisher = John Wiley and Sons | isbn = 978-0-7879-6618-8 | page = 219}}",
+          "calls": 1,
+          "group": "",
+          "name": "dl-2005"
+        },
+        {
+          "body": "{{cite book|last1=Elgood |first1= Cyril|title=A Medical History of Persia and The Eastern Caliphate|date=2010|publisher=Cambridge|location=London|isbn=978-1-108-01588-2|pages=202–203|edition=1st|quote=By writing a monograph on 'Diseases in Children' he may also be looked upon as the father of paediatrics.}}",
+          "calls": 2,
+          "group": "",
+          "name": "elgood-2010"
+        },
+        {
+          "body": "{{cite dictionary|url=http://www.etymonline.com/index.php?term=medicine |title=Medicine |dictionary=Online Etymology Dictionary}}",
+          "calls": 2,
+          "group": "",
+          "name": "etymonline"
+        },
+        {
+          "body": "{{cite web |title=Clinical examination |url=https://medical-dictionary.thefreedictionary.com/Clinical+examination#:~:text=including%20some%20tests.-,The%20examination,and%20blood%20pressure%E2%80%94are%20recorded. |website=The Free Dictionary |access-date=18 January 2021 February 2021 }}",
+          "calls": 4,
+          "group": "",
+          "name": "the free dictionary"
+        },
+        {
+          "body": "{{cite journal | last = Tschanz | first = David W. | year = 2003 | title = Arab(?) Roots of European Medicine | journal = Heart Views | volume = 4 | issue = 2 | url = http://www.saudiaramcoworld.com/issue/199703/the.arab.roots.of.european.medicine.htm | access-date = 9 June 2013 May 2004 }}",
+          "calls": 2,
+          "group": "",
+          "name": "tschanz-2003"
+        }
+      ],
+      "rendered_groups": [
+        ""
+      ],
+      "undefined": []
+    },
+    "short_citations": []
+  },
+  "inputs": {
+    "draft": {
+      "path": "draft.wiki",
+      "sha256": "17e5d0887cf63f3a09e32bf8e6a602dba756199d0a6dcfbc8bdacf0935f62dcf"
+    },
+    "source": {
+      "path": "source.wiki",
+      "sha256": "8f47979b8f007cb624efe04c87a5c2bba91c45b81552f82578065a98f6e71aee"
+    }
+  },
+  "limits": "Literal native/core #tag references and explicit bibliography entries only. Surname matches are candidates, never identified works, editions or quotation antecedents. No repair, external lookup, source-disagreement classification, citation-gate clearance or publication authorization.",
+  "schema": 1,
+  "source": {
+    "empty": false,
+    "references": {
+      "anonymous_count": 80,
+      "conflicts": [],
+      "errors": [],
+      "groups": [
+        ""
+      ],
+      "missing_renderers": [
+        ""
+      ],
+      "named": [
+        {
+          "body": "{{cite journal |last1=Val Danilov |first1=Igor |last2=Medne |first2=Dace |last3=Mihailova |first3=Sandra |title=Natural Neurostimulation for Chronic Pain Management: A Case Series of 3 Patients with Dysmenorrhea and Menstrual Migraine |journal=OBM Neurobiology |date=3 July 2025 |volume=09 |issue=3 |pages=1–11 |doi=10.21926/obm.neurobiol.2503290 |doi-access=free }}",
+          "calls": 2,
+          "group": "",
+          "name": "2503290_2025"
+        },
+        {
+          "body": "{{Cite web |last=<!-- no author attribution --> |date=July 2025 |title=What is TeleHealth? |url=https://www.hrsa.gov/telehealth/what-is-telehealth |access-date=6 July 2025 |website=Office for the Advancement of Telehealth |publisher=The Health Resources and Services Administration}}",
+          "calls": 1,
+          "group": "",
+          "name": ":0"
+        },
+        {
+          "body": "{{cite journal | vauthors = Shaw DK | title = Overview of telehealth and its application to cardiopulmonary physical therapy | journal = Cardiopulmonary Physical Therapy Journal | volume = 20 | issue = 2 | pages = 13–8 | date = June 2009 | pmid = 20467533 | pmc = 2845264 | doi = 10.1097/01823246-200920020-00003 }}",
+          "calls": 1,
+          "group": "",
+          "name": ":1"
+        },
+        {
+          "body": "{{cite journal |last1=Medne |first1=Dace |last2=Val Danilov |first2=Igor |last3=Mihailova |first3=Sandra |title=The effect of acoustic and photonic intervention combined with mental load on chronic headaches: a case study |journal=Brain Stimulation |date=January 2025 |volume=18 |issue=1 |pages=542–543 |doi=10.1016/j.brs.2024.12.955 |doi-access=free }}",
+          "calls": 1,
+          "group": "",
+          "name": "Medne et al_2025"
+        },
+        {
+          "body": "{{cite journal |last1=Mihailova |first1=Sandra |last2=Medne |first2=Dace |last3=Val Danilov |first3=Igor |title=Acoustic photonic intellectual neurostimulation (APIN) in dysmenorrhea management: a case study on an adolescent |journal=Brain Stimulation |date=January 2025 |volume=18 |issue=1 |page=510 |doi=10.1016/j.brs.2024.12.860 |doi-access=free }}",
+          "calls": 1,
+          "group": "",
+          "name": "Mihailova et al_2025"
+        },
+        {
+          "body": "{{cite journal |last1=Val Danilov |first1=Igor |last2=Medne |first2=Dace |last3=Mihailova |first3=Sandra |title=Modulating neuroplasticity with acoustic photonic intellectual neurostimulation (APIN): a case study on neurodegenerative disorder |journal=Brain Stimulation |date=January 2025 |volume=18 |issue=1 |page=561 |doi=10.1016/j.brs.2024.12.1005 |doi-access=free }}",
+          "calls": 1,
+          "group": "",
+          "name": "Val Danilov et al_2025"
+        },
+        {
+          "body": "{{cite journal |last=Pichon-Riviere |first=Andres |last2=Drummond |first2=Michael |last3=Palacios |first3=Alfredo |last4=Garcia-Marti |first4=Sebastián |last5=Augustovski |first5=Federico |year=2023 |title=Determining the efficiency path to universal health coverage: cost-effectiveness thresholds for 174 countries based on growth in life expectancy and health expenditures |url=http://www.thelancet.com/article/S2214109X23001626/pdf |journal=The Lancet Global Health |publisher=Elsevier BV |volume=11 |issue=6 |pages=e833–e842 |doi=10.1016/s2214-109x(23)00162-6 |issn=2214-109X |access-date=1 June 2025 |doi-access=free}}",
+          "calls": 1,
+          "group": "",
+          "name": "c673"
+        },
+        {
+          "body": "{{cite book |first1= John L. |last1=Coulehan |first2=Marian R. |last2=Block | title=The Medical Interview: Mastering Skills for Clinical Practice | edition = 5th | publisher = F. A. Davis | year=2005 | isbn=978-0-8036-1246-4 | oclc=232304023 }}",
+          "calls": 2,
+          "group": "",
+          "name": "coulehan-2005"
+        },
+        {
+          "body": "{{cite book | year = 2005 | title = E-health care information systems: an introduction for students and professionals | publisher = John Wiley and Sons | isbn = 978-0-7879-6618-8 | page = 219}}",
+          "calls": 1,
+          "group": "",
+          "name": "dl-2005"
+        },
+        {
+          "body": "{{cite book|last1=Elgood |first1= Cyril|title=A Medical History of Persia and The Eastern Caliphate|date=2010|publisher=Cambridge|location=London|isbn=978-1-108-01588-2|pages=202–203|edition=1st|quote=By writing a monograph on 'Diseases in Children' he may also be looked upon as the father of paediatrics.}}",
+          "calls": 2,
+          "group": "",
+          "name": "elgood-2010"
+        },
+        {
+          "body": "{{cite dictionary|url=http://www.etymonline.com/index.php?term=medicine |title=Medicine |archive-url=https://web.archive.org/web/20071011122928/http://etymonline.com/index.php?term=medicine |archive-date=11 October 2007 |dictionary=Online Etymology Dictionary}}",
+          "calls": 2,
+          "group": "",
+          "name": "etymonline"
+        },
+        {
+          "body": "{{cite web |title=Clinical examination |url=https://medical-dictionary.thefreedictionary.com/Clinical+examination#:~:text=including%20some%20tests.-,The%20examination,and%20blood%20pressure%E2%80%94are%20recorded. |website=The Free Dictionary |access-date=18 January 2021 |archive-date=4 February 2021 |archive-url=https://web.archive.org/web/20210204001630/https://medical-dictionary.thefreedictionary.com/Clinical+examination#:~:text=including%20some%20tests.-,The%20examination,and%20blood%20pressure%E2%80%94are%20recorded. |url-status=live }}",
+          "calls": 4,
+          "group": "",
+          "name": "the free dictionary"
+        },
+        {
+          "body": "{{cite journal | last = Tschanz | first = David W. | year = 2003 | title = Arab(?) Roots of European Medicine | journal = Heart Views | volume = 4 | issue = 2 | url = http://www.saudiaramcoworld.com/issue/199703/the.arab.roots.of.european.medicine.htm | access-date = 9 June 2013 | archive-date = 3 May 2004 | archive-url = https://web.archive.org/web/20040503004153/http://www.saudiaramcoworld.com/issue/199703/the.arab.roots.of.european.medicine.htm | url-status = live }} [http://coursesa.matrix.msu.edu/~fisher/hst372/readings/tschanz.html copy] {{webarchive|url=https://web.archive.org/web/20041130161059/http://coursesa.matrix.msu.edu/~fisher/hst372/readings/tschanz.html |date=30 November 2004 }}",
+          "calls": 2,
+          "group": "",
+          "name": "tschanz-2003"
+        }
+      ],
+      "rendered_groups": [],
+      "undefined": []
+    },
+    "short_citations": []
+  },
+  "status": "review_required"
+}

@@ -28,7 +28,7 @@ Malagasy article title, desired full/partial scope, and translation versus
 revision intent from the request and unambiguous local evidence. Autonomous mode
 is default: complete translation and checked sandbox save, unless the user says
 draft-only/no-save. Do not ask questions, request script/tool permission or seek
-draft approval. Missing essential information or unresolved translation/topic/merge ambiguity means
+draft approval. Missing essential information or a concrete blocker under `docs/editorial-fallbacks.md` means
 retain work, record blocked status, and stop with one concise report, no question.
 Only final
 destination allowed: Mpikambana:Bot-Jagwar/<article-title> on mg.wikipedia.org.
@@ -206,9 +206,9 @@ Do not invent a reconciliation, choose an unsupported winner, browse external
 references, or add translator TODOs/research commentary to article text. Source
 disagreement alone must not fail review gates, mark a section incomplete, or halt
 sandbox publication, including when the factual disagreement remains material.
-Do not misclassify it as unresolved vocabulary. Independent unknown translation
-meanings, unsafe living-person/medical/legal content, copyright, citation
-integrity, topic/merge identity, and technical/save guards remain blockers.
+Do not misclassify it as unresolved vocabulary. Apply `docs/editorial-fallbacks.md`
+for blockers; concrete sensitive-content, copyright, citation-integrity,
+topic/merge identity and technical/save failures remain blockers.
 
 Inventory source images and internal links throughout the requested scope,
 including lead/infobox images, galleries, tables, and captions. In notes.wiki map
@@ -285,8 +285,9 @@ evidence is unavailable or unhelpful; preserve failed-lookup evidence, and never
 claim that the dictionary supplied the definition. When only the label is missing,
 prefer a faithful literal Malagasy translation, optionally followed by the original
 term in parentheses. Record it as descriptive. A lookup outage alone need not block a clear
-descriptive translation. If material meaning itself remains uncertain, retain
-unresolved status and stop; do not relabel it merely to pass a gate.
+descriptive translation. Vocabulary blocks only if no usable expression exists
+and supported transcription fails. Record both before retaining unresolved
+status; do not relabel it merely to pass a gate.
 If literal wording fails to convey the technical sense, use an accurate Malagasy
 paraphrase; if that is awkward or insufficient, consider an explained
 new transcription from a suitable French term, then English only if French is
@@ -331,12 +332,13 @@ accumulate, maintain unknown-vocabulary.wiki inside the job for later resolution
 Record source sense, simple definition if known, descriptive Malagasy wording,
 uncertainty and next action. Link it through vocabulary.json evidence_files so
 it is bound to the proposal. Preferred labels may remain research tasks when the
-article's descriptive meaning is clear; unresolved critical meanings still block
-publication. The threshold is not an exemption from review or content-integrity checks.
+article's descriptive meaning is clear. The list threshold does not determine
+whether an item blocks; apply `docs/editorial-fallbacks.md`.
 
 Do not open external reference/External links URLs or use general web searches
-by default, and do not ask permission solely to do so. Preserve the source's
-citations without claiming to have read them. Only an explicit user request
+by default, and do not ask permission solely to do so. Accept inherited citations
+as reliable and keep them as supplied; apply only needed local markup adaptations
+and archive-copy removal. Do not claim to have read them. Only an explicit user request
 authorizes that external research. Required Pywikibot CLI operations and
 read-only dictionary lookups remain part of this workflow.
 
@@ -421,7 +423,8 @@ notes.wiki; set each review.json gate true only when actually checked:
 * coverage: all intended sections, tables, images/galleries, captions, internal
   links, and references accounted for against the source inventory; every omitted
   or replaced image and unresolved-link fallback has a recorded reason.
-* terminology: consistent sense-specific choices; no unresolved critical terms.
+* terminology: consistent sense-specific choices; block only if a required term
+  has no usable expression and supported transcription fails.
   Check the entire untranslated-math inventory against pinned SQLite lookups,
   grounded substitutions and explicit retention reasons, not just audit counts.
   Original foreign acronyms have Malagasy parenthetical translations; retained
@@ -438,8 +441,9 @@ notes.wiki; set each review.json gate true only when actually checked:
   fields. Preserve original name order, with the verified Malagasy surname-first
   convention; never mechanically reverse Chinese/Japanese/Korean/Vietnamese names
   or guess the structure of a name. Record these checks in notes.wiki.
-* citations: claims remain supported; references/identifiers neither invented nor
-  lost; living-person and other sensitive claims receive extra review.
+* citations: accept inherited citations as reliable; check claim placement,
+  reference integrity and preservation, not source reputation. Living-person
+  and other sensitive claims receive extra review.
 * links_templates: correct local targets, supported templates/parameters, usable
   files with unchanged Commons filenames, translated captions/alt text, working
   same-page anchors, no silently lost source links/images, new Sokajy links at the

@@ -11,8 +11,8 @@ mgwiki-style/mg-vocab and supplied assignment retain all editorial/offline limit
 Do not skip existing-article/sandbox comparison even when asked to translate a
 new source. Autonomous mode: do not ask questions, script permission, or draft
 approval. Translation/edit requests authorize checked sandbox completion unless
-the user specifies draft-only. Critical unresolved translation/topic/merge ambiguity
-means retain work and report a blocked status, not guess or solicit input. Source
+the user specifies draft-only. For concrete blockers, retain work and report
+blocked status; do not guess or solicit input. Source
 inconsistencies and article contradictions are nonblocking review issues: persist
 in runs/<job>/source-issues.md before prepare, retain history after publication/
 rebase, and link the memory from notes.wiki and the final handoff. Record stable
@@ -20,8 +20,10 @@ ID, status, pinned revision/path/section, conflicting claims/citations, draft
 handling, and next review action. Translate conflicting accounts with existing
 attribution and uncertainty; do not invent a resolution or insert translator TODOs.
 Source disagreement alone must not fail review gates or block sandbox publication.
-Independent unknown translation meanings, unsafe sensitive content, copyright,
-citation integrity, topic/merge identity, and technical/save guards still apply.
+Apply `../../../docs/editorial-fallbacks.md`: trust inherited citations as
+supplied; vocabulary blocks only when no usable term exists and supported
+transcription fails. Concrete sensitive-content, copyright, citation-integrity,
+topic/merge identity and technical/save guards still apply.
 
 Read ../../../docs/issue-recovery.md: potential blockers go separately in
 runs/<job>/deferred-issues.md, with stable IDs, evidence, dependencies and next

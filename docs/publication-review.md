@@ -91,8 +91,8 @@ disposition rather than blindly suppressing it.
 | meaning | Faithful source sense; no invented facts; uncertainty/attribution retained; sensitive medical/legal/living-person claims safe |
 | fluency | Natural encyclopedic Malagasy; grammar, apostrophe spacing, names/transcriptions and local style reviewed throughout |
 | coverage | All scoped sections/local contributions, tables, media and appendices reconciled; omissions justified |
-| terminology | Vocabulary senses/definitions/evidence reviewed; unknown material meanings resolved; domain acronyms, French-first medical terms, Kajy/country evidence where applicable |
-| citations | References intact; named/grouped refs resolve; attribution/license/copyright requirements met; no external-access claims; no archive.org/archive.today/archive.* links in article output |
+| terminology | Vocabulary senses/definitions/evidence reviewed; block only if no usable term exists and supported transcription fails; domain acronyms, French-first medical terms, Kajy/country evidence where applicable |
+| citations | Inherited citations accepted as reliable and preserved; named/grouped refs resolve; attribution/license/copyright requirements met; no external-access claims or archive-copy links in article output |
 | links_templates | Same-topic existing targets or faithful translated red links per docs/editorial-fallbacks.md; labels/anchors; Jereo koa links; local hatnotes/templates/infobox fallback; file availability/license and captions checked |
 | neutrality | Encyclopedic tone, due weight and source-attributed claims; no invented contradiction resolution |
 | existing_preserved | Current Malagasy article and sandbox contributions deliberately reconciled; no blind overwrite or merge-identity ambiguity |

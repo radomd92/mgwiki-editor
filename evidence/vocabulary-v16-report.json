@@ -1,0 +1,1315 @@
+{
+  "artifacts": {
+    "assembly-v16/worker-vocabulary.json": "f7eb7fdae5952012e656f3e87ffd5cde9f3afdebcdc49c4a76f7a0fb712c3629",
+    "evidence/dictionary-en-v1/037-en-8e9d7470ee6341bc.json": "937ae2ff264ee6fe467754c6a21860d613261323f31c45a46951d76ff7cff6c2",
+    "evidence/tenymalagasy-iatrogenesis-en.json": "f03c73f1dd806799a31b5e928c27e6c11d9c6d58b7a2f32a42e02c6eb1050efb",
+    "evidence/tenymalagasy-neuroplasticity-en.json": "f3e8e2c72f4fd10a49d12dd154241d401752bc0f9e43717e33fa489c2031aa3a",
+    "evidence/tenymalagasy-telehealth-en.json": "da75db79f83aa12808618464ecebccb926c5609b254ba0848823dd738c477e22",
+    "evidence/tenymalagasy-telemedicine-en.json": "14251f7d6cc160325214d9d5eb0398a79398d070ea16daa5b5f8725a0735422c",
+    "evidence/tenymalagasy-teleneurotherapy-en.json": "44f40b6f6b5002063c8bb603e501d23971a4db5f7b121cf522e59b88e68585ca",
+    "evidence/tenymalagasy-telepharmacy-en.json": "d1b10db3c0277d633e31346e37820ee95f04614af38e9cd0a70d7d6c5a640413",
+    "evidence/tenymalagasy-telepsychiatry-en.json": "69c51368eadcec20af394363a4275b7fdff8e45467302534642a1347a0ea1a2a",
+    "evidence/tenymalagasy-telepsychology-en.json": "10f524ba1666ad577ff2caab3259a6282608128a7d8c7ae4e2d1a30a1563e155",
+    "evidence/tenymalagasy-telerehabilitation-en.json": "41e821cc1a0539a9f241d5c8a120083a3d284d43d8fb2cb3fc67afc6062ed315",
+    "evidence/tenymalagasy-uremia-en.json": "5e52685f171493f1890ebc88da3b78e3f3db120b02908bf8d9ad2e328b8e6e07",
+    "job.json": "5c875375a220f61af3404ce724fae587d3729d8cdeb1c47c2c754830feb7f307",
+    "sections/00-lead/notes.wiki": "de80eab8eaaa06544651e9312cedde725d7f80bb6460c1aff4a1175d7d0c4cf1",
+    "sections/00-lead/section.wiki": "8882fdd17c9a51410576c06212601d56a9ff1b2ca62a8c0aa7ccd9db79f976c8",
+    "sections/00-lead/source.wiki": "ddd4eb45442b3396c1aa5b397e165a19e1052e58f7891f493d19ee9fd8e2f053",
+    "sections/01-etymology/notes.wiki": "0c71546e69ab4a399a4b4dc4544a00a790240d8ff2a1b42740c1e0f2699e3c5f",
+    "sections/01-etymology/section.wiki": "9caf75bf62951663febc925a7e8b35d54754607d88bdbedb67b35f77cc4c6d77",
+    "sections/01-etymology/source.wiki": "fabdc10fd23552ebe6de34f840b37826f8fbdb99ddbe49620ddafeab551ef56e",
+    "sections/03-institutions/notes.wiki": "68e17b4d8320937fb564d332098080f75a61159d175a3e70b3fc0820adef1d17",
+    "sections/03-institutions/section.wiki": "28d5681325d5e972093b7a938c046f3e5c5a53bb4244ace4718df81d6b58fdd4",
+    "sections/03-institutions/source.wiki": "d03de5b70a1507d9628d411f009cec21e3e44611bb59f28642690095fd7e2704",
+    "sections/04-branches/notes.wiki": "9b0c2ffb3d5db16e11f7fd84bc2c104d25e82c24a3a0ddf01c33de74a3c33d58",
+    "sections/04-branches/section.wiki": "ca934b4fe92694793582688903fbbcf2c61ee2ec633e1fb5e05e36ebee2b0caa",
+    "sections/04-branches/source.wiki": "6cfcbdc87cff7d969a4fd99912badab6a15a667e3f4989cd17e6796195a4e2b2",
+    "sections/04-branches/worker-reader.jsonl": "dddd442d9b5b4ea9ddc55edc0b04a070e1a7ec1ca99623bfc7418cc24b7a0931",
+    "sections/07-history/notes.wiki": "4ae9cbbbdee45f0d2cde78553b1eed981a8f550d5b47212e31a9396ba743d0bb",
+    "sections/07-history/section.wiki": "b16d583b5d0435adbdf7f659563a1bf2f224ae1e2c8c7946f244eff2bb74a429",
+    "sections/07-history/source.wiki": "381080332e4aa3a8278dbcc2adc8c576ab9db98fccf93738d2b10ad826dc00a3",
+    "sections/08-quality-efficiency-and-access/notes.wiki": "c9d70cf55a7b0dfec9d7e5694f7bd05cc5c7ace4999c9c91b42df508a6e1c7ce",
+    "sections/08-quality-efficiency-and-access/section.wiki": "1809ba3f8fd578ef48f0cd9208be3acf1b5c519fec78a9f4bcf9a572fac2769c",
+    "sections/08-quality-efficiency-and-access/source.wiki": "da79c2b2a5abdf7f9c768bbcc169cf192fc74b7b47485f6c2a94e7bddab89004",
+    "term-style-decisions.md": "08a7c4377485986c41498885c89673a89bf263da830a4ee759b85d8ac8f245e2"
+  },
+  "dictionary": {
+    "artifacts": {},
+    "limits": "Exact lookup identities only; case, accents, plurals and senses not merged. Found, missing, malformed and failed replies do not verify a translation.",
+    "lookups": [],
+    "schema": 1,
+    "status": "indexed_only"
+  },
+  "distinct_uncertain_english_terms": 36,
+  "limits": "Records/statuses unchanged. Dictionary index is not sense verification. Unclassified language/term/sense records excluded from grouping. Count excludes only explicitly verified English terms; names/idioms and source disagreements need coordinator classification. No memo created, approval granted, source issue erased, or publication attempted.",
+  "missing_fields": [],
+  "records": [
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "fitsaboana",
+      "definition_origin": "editorial_simple_english",
+      "domain": "medicine",
+      "english_definition": "The field and practice concerned with caring for patients, preventing and treating illness, and promoting health.",
+      "evidence_files": [
+        "job.json",
+        "sections/00-lead/notes.wiki",
+        "sections/00-lead/section.wiki",
+        "sections/00-lead/source.wiki",
+        "term-style-decisions.md"
+      ],
+      "malagasy_definition": "Siansa sy fanao momba ny fikarakarana ny marary, ny fisorohana sy fitsaboana aretina, ary ny fampiroboroboana ny fahasalamana.",
+      "reason": "Pinned topic choice; context separates broad medicine from an individual intervention. Existing Malagasy article uses Fitsaboana. This is editorial wording, not dictionary evidence.",
+      "section_id": "00-lead",
+      "source_language": "en",
+      "source_sense": "the science and practice of preventing, diagnosing, and treating disease and injury and promoting health",
+      "source_term": "medicine",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "fanamaivanana ny fijaliana",
+      "definition_origin": "editorial_simple_english",
+      "domain": "medicine",
+      "english_definition": "Relieving suffering without necessarily curing the underlying condition.",
+      "evidence_files": [
+        "sections/00-lead/notes.wiki",
+        "sections/00-lead/section.wiki",
+        "sections/00-lead/source.wiki"
+      ],
+      "malagasy_definition": "Fanamaivanana ny fijaliana vokatry ny ratra na aretina.",
+      "reason": "Clear contextual description; no claim that this is a standardized medical term.",
+      "section_id": "00-lead",
+      "source_language": "en",
+      "source_sense": "relief of suffering caused by injury or disease",
+      "source_term": "palliation",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "fisolokiana ara-pitsaboana",
+      "definition_origin": "editorial_simple_english",
+      "domain": "medicine",
+      "english_definition": "Medical treatment or claims presented deceptively or without adequate basis.",
+      "evidence_files": [
+        "sections/00-lead/notes.wiki",
+        "sections/00-lead/section.wiki",
+        "sections/00-lead/source.wiki"
+      ],
+      "malagasy_definition": "Fisolokiana amin’ny sehatry ny fitsaboana.",
+      "reason": "Source characterizes specified alternative treatments; descriptive translation avoids presenting a technical equivalent as established.",
+      "section_id": "00-lead",
+      "source_language": "en",
+      "source_sense": "deceptive or unsubstantiated medical treatment practice",
+      "source_term": "quackery",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "siansa ivelan’ny sehatra ekena",
+      "definition_origin": "editorial_simple_english",
+      "domain": "science/medicine",
+      "english_definition": "Ideas or practices presented as science but outside the accepted scientific mainstream.",
+      "evidence_files": [
+        "sections/00-lead/notes.wiki",
+        "sections/00-lead/section.wiki",
+        "sections/00-lead/source.wiki"
+      ],
+      "malagasy_definition": "Siansa ivelan’ny sehatra ekena.",
+      "reason": "Concise contextual explanation; does not assert an established Malagasy label.",
+      "section_id": "00-lead",
+      "source_language": "en",
+      "source_sense": "science outside accepted mainstream scientific practice",
+      "source_term": "fringe science",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [
+        "jaundice"
+      ],
+      "chosen_expression": "fahamavoan' ny hoditra sy ny fotsimaso",
+      "definition_origin": "editorial_simple_english",
+      "domain": "medicine",
+      "english_definition": "Yellowing of the skin and whites of the eyes.",
+      "evidence_files": [
+        "sections/01-etymology/notes.wiki",
+        "sections/01-etymology/section.wiki",
+        "sections/01-etymology/source.wiki"
+      ],
+      "malagasy_definition": "Fahamavoan' ny hoditra sy ny fotsimaso.",
+      "reason": "Fanazavana Malagasy mazava araka ny toe-javatra; tsy nomena lookup evidence. Miseho ao amin' ny lisitry ny famantarana ara-pahasalamana (andalana 29).",
+      "section_id": "01-etymology",
+      "source_language": "en",
+      "source_sense": "yellow discoloration of skin and whites of eyes",
+      "source_term": "jaundice",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [
+        "faritry ny rectum"
+      ],
+      "chosen_expression": "ampahany farany amin' ny tsinay lehibe",
+      "definition_origin": "editorial_simple_english",
+      "domain": "anatomy",
+      "english_definition": "The final section of the large intestine.",
+      "evidence_files": [
+        "sections/01-etymology/notes.wiki",
+        "sections/01-etymology/section.wiki",
+        "sections/01-etymology/source.wiki"
+      ],
+      "malagasy_definition": "Ampahany farany amin' ny tsinay lehibe.",
+      "reason": "Label nohazavaina amin' ny Malagasy fa voatazona tsy niova ny target exact [[rectum]].",
+      "section_id": "01-etymology",
+      "source_language": "en",
+      "source_sense": "terminal portion of the large intestine",
+      "source_term": "rectum",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [
+        "nerves cranien",
+        "hozatra ao amin' ny karandoha"
+      ],
+      "chosen_expression": "lalan-kozatra miainga ao amin' ny karandoha",
+      "definition_origin": "editorial_simple_english",
+      "domain": "anatomy",
+      "english_definition": "Nerves that originate in the brain and pass through the skull.",
+      "evidence_files": [
+        "sections/01-etymology/notes.wiki",
+        "sections/01-etymology/section.wiki",
+        "sections/01-etymology/source.wiki"
+      ],
+      "malagasy_definition": "Lalan-kozatra miainga ao amin' ny karandoha.",
+      "reason": "Fanitsiana label: nerve dia lalan-kozatra, fa tsy hozatra. Voatazona ny target [[nerve crânien]].",
+      "section_id": "01-etymology",
+      "source_language": "en",
+      "source_sense": "nerves originating in the brain and passing through openings in the skull",
+      "source_term": "cranial nerves",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [
+        "nerve periferika",
+        "hozatra ivelany"
+      ],
+      "chosen_expression": "lalan-kozatra manerana ny vatana",
+      "definition_origin": "editorial_simple_english",
+      "domain": "anatomy",
+      "english_definition": "Nerves outside the brain and spinal cord.",
+      "evidence_files": [
+        "sections/01-etymology/notes.wiki",
+        "sections/01-etymology/section.wiki",
+        "sections/01-etymology/source.wiki"
+      ],
+      "malagasy_definition": "Lalan-kozatra manerana ny vatana, ivelan' ny atidoha sy ny tsokan-damosina.",
+      "reason": "Fanitsiana label: nerve dia lalan-kozatra fa tsy muscle; target [[rafi-pitatitra periferika]] mijanona.",
+      "section_id": "01-etymology",
+      "source_language": "en",
+      "source_sense": "nerves outside the brain and spinal cord",
+      "source_term": "peripheral nerves",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [
+        "uremia"
+      ],
+      "chosen_expression": "fiangonan' ny vokatra maloto tokony hivoaka amin' ny fisotrony ao amin' ny ra (na ''uremia'')",
+      "definition_origin": "dictionary",
+      "domain": "medicine",
+      "english_definition": "Accumulation in the blood of waste products that are normally excreted in urine.",
+      "evidence_files": [
+        "evidence/dictionary-en-v1/037-en-8e9d7470ee6341bc.json",
+        "evidence/tenymalagasy-uremia-en.json",
+        "sections/01-etymology/notes.wiki",
+        "sections/01-etymology/section.wiki",
+        "sections/01-etymology/source.wiki"
+      ],
+      "malagasy_definition": "Fiangonan' ny vokatra maloto tokony hivoaka amin' ny fisotrony ao amin' ny ra.",
+      "reason": "Rakibolana anglisy manome retention of waste products usually excreted as urine; tenymalagasy local index tsy nahita match. Tsy namorona transcription; Malagasy fanazavana + original foreign term araka ny fitsipika first mention ara-pitsaboana.",
+      "section_id": "01-etymology",
+      "source_language": "en",
+      "source_sense": "retention of waste products normally excreted in urine, in the blood",
+      "source_term": "uremia",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "fitsaboana miorina amin' ny porofo",
+      "definition_origin": "editorial_simple_english",
+      "domain": "medicine",
+      "english_definition": "Medical practice that uses available evidence to guide decisions.",
+      "evidence_files": [
+        "sections/01-etymology/notes.wiki",
+        "sections/01-etymology/section.wiki",
+        "sections/01-etymology/source.wiki"
+      ],
+      "malagasy_definition": "Fomba fitsaboana izay iorenan' ny fanapahan-kevitra amin' ny porofo azo.",
+      "reason": "Fanazavana mivantana araka ny contexte; tsy nisy lookup evidence nomena. EBM voatahiry ho acronym amin' ny fampiasana voalohany.",
+      "section_id": "01-etymology",
+      "source_language": "en",
+      "source_sense": "clinical approach that bases decisions on evidence",
+      "source_term": "evidence-based medicine",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "fitsipika momba ny tsy fanaovana ratsy",
+      "definition_origin": "editorial_simple_english",
+      "domain": "medical ethics",
+      "english_definition": "The ethical principle that one should not cause harm.",
+      "evidence_files": [
+        "sections/01-etymology/notes.wiki",
+        "sections/01-etymology/section.wiki",
+        "sections/01-etymology/source.wiki"
+      ],
+      "malagasy_definition": "Fitsipika ara-etika milaza fa tsy tokony hanisy ratsy.",
+      "reason": "Fanazavana araka ny claim sy context; tsy milaza fa voambolana Malagasy efa raikitra. Lookup evidence ilaina amin' ny coordinator.",
+      "section_id": "01-etymology",
+      "source_language": "en",
+      "source_sense": "ethical principle of avoiding harm",
+      "source_term": "non-maleficence",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "fitiliana ampitahaina",
+      "definition_origin": "editorial_simple_english",
+      "domain": "medicine",
+      "english_definition": "A process of comparing possible causes or diagnoses and ruling some out.",
+      "evidence_files": [
+        "sections/01-etymology/notes.wiki",
+        "sections/01-etymology/section.wiki",
+        "sections/01-etymology/source.wiki"
+      ],
+      "malagasy_definition": "Fampitahana ireo aretina mety ho antony mba hanilihana izay tsy mifanaraka amin' ny vaovao azo.",
+      "reason": "Fanazavana araka ny hevitra voalaza; tsy nisy lookup na sense decision nomena. Mila fanamarinana coordinator.",
+      "section_id": "01-etymology",
+      "source_language": "en",
+      "source_sense": "comparison of possible diagnoses to exclude conditions",
+      "source_term": "differential diagnosis",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "fandinihana sy fankatoavana ny fampiasana tolotra",
+      "definition_origin": "editorial_simple_english",
+      "domain": "health-care administration",
+      "english_definition": "A process for reviewing and sometimes approving the use of health-care services.",
+      "evidence_files": [
+        "sections/01-etymology/notes.wiki",
+        "sections/01-etymology/section.wiki",
+        "sections/01-etymology/source.wiki"
+      ],
+      "malagasy_definition": "Fomba fandinihana sy fankatoavana ny fampiasana tolotra ara-pahasalamana.",
+      "reason": "Fanazavana mifanaraka amin' ny ohatra momba ny fahazoan-dalana mialoha; lookup evidence/decision tsy nomena.",
+      "section_id": "01-etymology",
+      "source_language": "en",
+      "source_sense": "review or authorization process governing use of health services",
+      "source_term": "utilization review",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "rafitra fikarakarana ara-pahasalamana",
+      "definition_origin": "editorial_simple_english",
+      "domain": "medicine / health services",
+      "english_definition": "An organized arrangement of institutions and services that provides medical care.",
+      "evidence_files": [
+        "sections/03-institutions/notes.wiki",
+        "sections/03-institutions/section.wiki",
+        "sections/03-institutions/source.wiki"
+      ],
+      "malagasy_definition": "Firafitry ny andrim-panjakana sy tolotra mikarakara ny fahasalamana.",
+      "reason": "Fanazavana mivantana sy mazava; tsy misy pinned lookup evidence nomena ho an' ity section ity, ka tsy lazaina ho voamarina.",
+      "section_id": "03-institutions",
+      "source_language": "en",
+      "source_sense": "organized framework for providing medical care",
+      "source_term": "health care system",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "rafitra fikarakarana ara-pahasalamana ho an' ny rehetra",
+      "definition_origin": "editorial_simple_english",
+      "domain": "medicine / health services",
+      "english_definition": "A system intended to ensure that everyone can obtain medical care according to need rather than ability to pay.",
+      "evidence_files": [
+        "sections/03-institutions/notes.wiki",
+        "sections/03-institutions/section.wiki",
+        "sections/03-institutions/source.wiki"
+      ],
+      "malagasy_definition": "Rafitra mikendry ny hahazoan' ny olona rehetra fitsaboana araka ny filàny, fa tsy araka ny fahafahany mandoa.",
+      "reason": "Famaritana mifanaraka amin' ny hevitra ao amin' ny loharano; tsy nomena lookup evidence.",
+      "section_id": "03-institutions",
+      "source_language": "en",
+      "source_sense": "system intended to ensure all people can access care based on need",
+      "source_term": "universal health care",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "rafitra mpandoa vola tokana",
+      "definition_origin": "editorial_simple_english",
+      "domain": "medicine / health services",
+      "english_definition": "A model in which one payer finances health-care services.",
+      "evidence_files": [
+        "sections/03-institutions/notes.wiki",
+        "sections/03-institutions/section.wiki",
+        "sections/03-institutions/source.wiki"
+      ],
+      "malagasy_definition": "Rafitra iray mpandoa vola amin' ny famatsiam-bola ny tolotra ara-pahasalamana.",
+      "reason": "Fandikana ara-bakiteny voafetra amin' ny famatsiam-bola; voarakitra misaraka ho source issue ny tsy fahazavan' ny safidy ao amin' ny loharano. Tsy misy lookup evidence nomena.",
+      "section_id": "03-institutions",
+      "source_language": "en",
+      "source_sense": "health-care financing model with one payer",
+      "source_term": "single-payer health care",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [
+        "mpivarotra fanafody",
+        "mpanome fanafody"
+      ],
+      "chosen_expression": "manam-pahaizana momba ny fanafody nahazo alalana hanome izany ho an' ny marary",
+      "definition_origin": "editorial_simple_english",
+      "domain": "medicine / pharmacy; licensed professional",
+      "english_definition": "A licensed health professional qualified to provide medicines prescribed for a patient; not simply a medicine seller, and not necessarily the person who prescribes them.",
+      "evidence_files": [
+        "sections/03-institutions/notes.wiki",
+        "sections/03-institutions/section.wiki",
+        "sections/03-institutions/source.wiki"
+      ],
+      "malagasy_definition": "Manam-pahaizana nahazo alalana momba ny fanafody, izay manome ny fanafody voatendry ho an' ny marary; tsy mpivarotra fanafody fotsiny, ary tsy voatery ho ilay manoratra ny taratasim-panafody.",
+      "reason": "Descriptive wording specifies licensed professional status and medicine dispensing while distinguishing the prescriber. No pinned lookup evidence supplied; do not treat as established terminology. Occurs twice in section 03-institutions, in the same prescribing/dispensing distinction.",
+      "section_id": "03-institutions",
+      "source_language": "en",
+      "source_sense": "a trained and licensed professional who dispenses prescribed medicines, distinct here from the physician who prescribes them",
+      "source_term": "pharmacist",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "mpitsabo miandraikitra ny fandrindrana ny fikarakarana ny marary",
+      "definition_origin": "editorial_simple_english",
+      "domain": "medicine",
+      "english_definition": "A physician who coordinates or oversees the care of a hospitalized patient.",
+      "evidence_files": [
+        "sections/04-branches/notes.wiki",
+        "sections/04-branches/section.wiki",
+        "sections/04-branches/source.wiki",
+        "sections/04-branches/worker-reader.jsonl"
+      ],
+      "malagasy_definition": "Mpitsabo miandraikitra ny fandrindrana ny fikarakarana ny marary ampidirina hopitaly.",
+      "reason": "Source describes a role, not a proper title. Descriptive Malagasy preserves the coordinating responsibility; italic English gloss retained for precision. No dictionary evidence supplied.",
+      "section_id": "04-branches",
+      "source_language": "en",
+      "source_sense": "Physician responsible for coordinating a hospitalized patient's care; used interchangeably with Most Responsible Physician for this role in the source.",
+      "source_term": "attending physician",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "mari-pahaizana ''Fellowship of the Royal College of Anesthetists'' (FRCA), izany hoe mari-pahaizana maha-mpikambana ambony ao amin' ny Kolejy Mpanjakan' ny Mpitsabo Fanatoranana",
+      "definition_origin": "editorial_simple_english",
+      "domain": "medicine/qualification",
+      "english_definition": "An examination-based fellowship qualification of the Royal College of Anaesthetists.",
+      "evidence_files": [
+        "sections/04-branches/notes.wiki",
+        "sections/04-branches/section.wiki",
+        "sections/04-branches/source.wiki",
+        "sections/04-branches/worker-reader.jsonl"
+      ],
+      "malagasy_definition": "Mari-pahaizana ambony amin' ny alalan' ny fanadinana omen' ny Kolejy Mpanjakan' ny Mpitsabo Fanatoranana.",
+      "reason": "Foreign qualification title preserved and italicized; FRCA retained as source abbreviation, with Malagasy explanation clarifying its relation to college membership. No lookup evidence supplied.",
+      "section_id": "04-branches",
+      "source_language": "en",
+      "source_sense": "The examination qualification for membership of the Royal College of Anaesthetists; abbreviated FRCA in the source.",
+      "source_term": "Fellowship of the Royal College of Anesthetists",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "sehatra mampifandray sampana maro",
+      "definition_origin": "editorial_simple_english",
+      "domain": "medicine",
+      "english_definition": "A field of work or study combining knowledge from different disciplines.",
+      "evidence_files": [
+        "sections/04-branches/notes.wiki",
+        "sections/04-branches/section.wiki",
+        "sections/04-branches/source.wiki",
+        "sections/04-branches/worker-reader.jsonl",
+        "term-style-decisions.md"
+      ],
+      "malagasy_definition": "Sehatra mampifandray fahalalana avy amin' ny sampana na taranja samihafa.",
+      "reason": "Literal descriptive wording conveys the combined-discipline sense; no pinned dictionary or database evidence supplied.",
+      "section_id": "04-branches",
+      "source_language": "en",
+      "source_sense": "A medical field combining multiple specialties or disciplines.",
+      "source_term": "interdisciplinary field",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "fitsaboana anatiny",
+      "definition_origin": "editorial_simple_english",
+      "domain": "medicine",
+      "english_definition": "A medical specialty concerned with preventing, diagnosing, and treating adult diseases, rather than performing surgery.",
+      "evidence_files": [
+        "sections/04-branches/notes.wiki",
+        "sections/04-branches/section.wiki",
+        "sections/04-branches/source.wiki",
+        "sections/04-branches/worker-reader.jsonl",
+        "term-style-decisions.md"
+      ],
+      "malagasy_definition": "Sehatra ara-pitsaboana misahana ny fisorohana, fitiliana ary fitsaboana aretin' ny olon-dehibe, fa tsy fandidiana.",
+      "reason": "Project-approved wording used with explicit specialty definition to avoid a misleading literal interpretation; no term lookup evidence supplied.",
+      "section_id": "04-branches",
+      "source_language": "en",
+      "source_sense": "Medical specialty focused on prevention, diagnosis, and treatment of adult diseases, generally without surgery.",
+      "source_term": "internal medicine",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "fitsaboana amin' ny alalan' ny fomba sy fanafody samihafa",
+      "definition_origin": "editorial_simple_english",
+      "domain": "medicine",
+      "english_definition": "The study or field of methods and remedies used to treat diseases and improve health.",
+      "evidence_files": [
+        "sections/04-branches/notes.wiki",
+        "sections/04-branches/section.wiki",
+        "sections/04-branches/source.wiki",
+        "sections/04-branches/worker-reader.jsonl"
+      ],
+      "malagasy_definition": "Sehatra mandinika fomba sy fanafody hitsaboana aretina sy hampiroboroboana fahasalamana.",
+      "reason": "Descriptive Malagasy used because no verified specialty label or pinned lookup evidence was supplied.",
+      "section_id": "04-branches",
+      "source_language": "en",
+      "source_sense": "Field concerning methods and remedies used to treat disease and promote health.",
+      "source_term": "therapeutics",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "fandinihana ny fisotrony (uroscopy)",
+      "definition_origin": "editorial_simple_english",
+      "domain": "medical history / diagnostic practice",
+      "english_definition": "Historical practice of examining urine to infer a disease or its location.",
+      "evidence_files": [
+        "sections/07-history/notes.wiki",
+        "sections/07-history/section.wiki",
+        "sections/07-history/source.wiki"
+      ],
+      "malagasy_definition": "fomba fandinihana ny fisotrony mba hamantarana aretina",
+      "reason": "Context means examination of urine, not stool or diarrhea. Corrected to urine-specific descriptive Malagasy and retained the foreign gloss for precision; this is descriptive, not an established terminology claim. No pinned dictionary or terminology lookup evidence was supplied.",
+      "section_id": "07-history",
+      "source_language": "en",
+      "source_sense": "examination of urine as a means of diagnosing disease",
+      "source_term": "uroscopy",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "humorisma (teoria momba ny ranon' ny vatana)",
+      "definition_origin": "editorial_simple_english",
+      "domain": "history of medicine",
+      "english_definition": "Historical medical theory that health depends on balance among bodily fluids called humors.",
+      "evidence_files": [
+        "sections/07-history/notes.wiki",
+        "sections/07-history/section.wiki",
+        "sections/07-history/source.wiki"
+      ],
+      "malagasy_definition": "teoria ara-pitsaboana fahiny milaza fa miankina amin' ny fifandanjan' ny ranon' ny vatana ny fahasalamana",
+      "reason": "Historical sense clear from source context; descriptive rendering avoids presenting an unverified Malagasy coinage as established. Coordinator lookup evidence needed.",
+      "section_id": "07-history",
+      "source_language": "en",
+      "source_sense": "historical theory explaining health and disease through bodily humors",
+      "source_term": "humorism",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "fomba taloha nampidirana akora avy amin' ny nendra (variolasiôna)",
+      "definition_origin": "editorial_simple_english",
+      "domain": "history of medicine / immunization",
+      "english_definition": "An older method of exposing a person to smallpox material to induce protection.",
+      "evidence_files": [
+        "sections/07-history/notes.wiki",
+        "sections/07-history/section.wiki",
+        "sections/07-history/source.wiki"
+      ],
+      "malagasy_definition": "fomba taloha nampidirana akora avy amin' ny nendra mba hahazoana fiarovana amin' ilay aretina",
+      "reason": "Clear historical sense; descriptive rendering used without claiming a standard transcription. Coordinator should review transcription and pin any terminology evidence.",
+      "section_id": "07-history",
+      "source_language": "en",
+      "source_sense": "historical method of inducing protection against smallpox before vaccination",
+      "source_term": "variolation",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "farmakôlôjia (fandalinana ny fanafody sy ny fiasany)",
+      "definition_origin": "editorial_simple_english",
+      "domain": "medical science",
+      "english_definition": "The scientific study of medicines and how they act in living organisms.",
+      "evidence_files": [
+        "sections/07-history/notes.wiki",
+        "sections/07-history/section.wiki",
+        "sections/07-history/source.wiki"
+      ],
+      "malagasy_definition": "fandalinana ara-tsiansa ny fanafody sy ny fiasany ao amin' ny zavamananaina",
+      "reason": "Medical context clear; Malagasy explanatory gloss accompanies the transcription. No dictionary evidence supplied.",
+      "section_id": "07-history",
+      "source_language": "en",
+      "source_sense": "study of medicines and their effects",
+      "source_term": "pharmacology",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "jenômika",
+      "definition_origin": "editorial_simple_english",
+      "domain": "genetics / medical science",
+      "english_definition": "Study of the complete genetic material of organisms and its organization or function.",
+      "evidence_files": [
+        "sections/07-history/notes.wiki",
+        "sections/07-history/section.wiki",
+        "sections/07-history/source.wiki"
+      ],
+      "malagasy_definition": "fandalinana ny fitambaran' ny fototarazon' ny zavamananaina sy ny firafiny na asany",
+      "reason": "Source sense is clear; transcription is provisional and needs offline transcription audit and coordinator evidence review.",
+      "section_id": "07-history",
+      "source_language": "en",
+      "source_sense": "study of genomes and their functions",
+      "source_term": "genomics",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "famakafakana mitambatra (meta-famakafakana)",
+      "definition_origin": "editorial_simple_english",
+      "domain": "evidence-based medicine / research methods",
+      "english_definition": "A method that combines results from multiple studies to estimate an overall result.",
+      "evidence_files": [
+        "sections/07-history/notes.wiki",
+        "sections/07-history/section.wiki",
+        "sections/07-history/source.wiki"
+      ],
+      "malagasy_definition": "fomba anambatra sy anadihadiana miaraka ny vokatra avy amin' ny fikarohana maromaro",
+      "reason": "Accurate descriptive expression used; no terminology lookup evidence was provided.",
+      "section_id": "07-history",
+      "source_language": "en",
+      "source_sense": "statistical synthesis of results from multiple studies",
+      "source_term": "meta-analysis",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "fahavoazana hafa ateraky ny fitsaboana (''iatrogenesis'')",
+      "definition_origin": "editorial_simple_english",
+      "domain": "medicine; treatment-related harm",
+      "english_definition": "harm or complication caused by medical care or treatment",
+      "evidence_files": [
+        "evidence/tenymalagasy-iatrogenesis-en.json",
+        "sections/08-quality-efficiency-and-access/notes.wiki",
+        "sections/08-quality-efficiency-and-access/section.wiki",
+        "sections/08-quality-efficiency-and-access/source.wiki"
+      ],
+      "malagasy_definition": "fahavoazana ateraky ny fitsaboana",
+      "reason": "Pinned index search returned no candidate. Faithful descriptive gloss used; original retained for precision. Location: section 08, heading Quality, efficiency, and access, first paragraph.",
+      "section_id": "08-quality-efficiency-and-access",
+      "source_language": "en",
+      "source_sense": "harm caused by medical treatment or intervention",
+      "source_term": "iatrogenesis",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "fahafahan' ny rafi-pitatitra miova sy mampifanaraka ny asany (''neuroplasticity'')",
+      "definition_origin": "editorial_simple_english",
+      "domain": "neuroscience",
+      "english_definition": "the nervous system's ability to change and adapt",
+      "evidence_files": [
+        "evidence/tenymalagasy-neuroplasticity-en.json",
+        "sections/08-quality-efficiency-and-access/notes.wiki",
+        "sections/08-quality-efficiency-and-access/section.wiki",
+        "sections/08-quality-efficiency-and-access/source.wiki"
+      ],
+      "malagasy_definition": "fahafahan' ny rafi-pitatitra miova sy mampifanaraka ny asany",
+      "reason": "Pinned index search returned no candidate; wording states the defined sense directly, without malformed neuron-based meaning. Location: section 08, Telemedicine, teleneurotherapy paragraph.",
+      "section_id": "08-quality-efficiency-and-access",
+      "source_language": "en",
+      "source_sense": "nervous system's ability to change or adapt",
+      "source_term": "neuroplasticity",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "fitsaboana lavitra (na fitsaboana omena amin' ny alalan' ny fifandraisan-davitra)",
+      "definition_origin": "editorial_simple_english",
+      "domain": "medicine; remote care",
+      "english_definition": "health-care services delivered at a distance using telecommunications",
+      "evidence_files": [
+        "evidence/tenymalagasy-telehealth-en.json",
+        "evidence/tenymalagasy-telemedicine-en.json",
+        "sections/08-quality-efficiency-and-access/notes.wiki",
+        "sections/08-quality-efficiency-and-access/section.wiki",
+        "sections/08-quality-efficiency-and-access/source.wiki"
+      ],
+      "malagasy_definition": "fitsaboana omena amin' ny alalan' ny fifandraisan-davitra",
+      "reason": "Pinned index searches returned no candidates. Descriptive wording preserves source scope; exact citation markers remain with claims. Location: section 08, Telemedicine heading/introduction and list.",
+      "section_id": "08-quality-efficiency-and-access",
+      "source_language": "en",
+      "source_sense": "preventive, promotive and curative care and related clinical services delivered remotely",
+      "source_term": "telemedicine / telehealth",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "fitsaboana ny rafi-pitatitra lavitra",
+      "definition_origin": "editorial_simple_english",
+      "domain": "neuroscience; remote therapy",
+      "english_definition": "neurotherapy provided remotely through computers and communication technology",
+      "evidence_files": [
+        "evidence/tenymalagasy-teleneurotherapy-en.json",
+        "sections/08-quality-efficiency-and-access/notes.wiki",
+        "sections/08-quality-efficiency-and-access/section.wiki",
+        "sections/08-quality-efficiency-and-access/source.wiki"
+      ],
+      "malagasy_definition": "fitsaboana ny rafi-pitatitra omena lavitra",
+      "reason": "Pinned index search returned no candidate; accurate Malagasy description avoids unsupported transcription. Location: section 08, Telemedicine list.",
+      "section_id": "08-quality-efficiency-and-access",
+      "source_language": "en",
+      "source_sense": "neurotherapy delivered remotely using computers and communications technology",
+      "source_term": "teleneurotherapy",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "fikarakarana fanafody lavitra",
+      "definition_origin": "editorial_simple_english",
+      "domain": "medicine; pharmacy",
+      "english_definition": "pharmacy-related care provided remotely through telecommunications",
+      "evidence_files": [
+        "evidence/tenymalagasy-telepharmacy-en.json",
+        "sections/08-quality-efficiency-and-access/notes.wiki",
+        "sections/08-quality-efficiency-and-access/section.wiki",
+        "sections/08-quality-efficiency-and-access/source.wiki"
+      ],
+      "malagasy_definition": "fikarakarana momba ny fanafody omena amin' ny alalan' ny fifandraisan-davitra",
+      "reason": "Pinned index search returned no candidate; replaced ambiguous foreign farmasiana with descriptive mpivarotra fanafody. Location: section 08, Telemedicine list.",
+      "section_id": "08-quality-efficiency-and-access",
+      "source_language": "en",
+      "source_sense": "pharmaceutical care delivered by telecommunications where direct pharmacist contact is difficult or unavailable",
+      "source_term": "telepharmacy",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "fitsaboana aretin-tsaina lavitra",
+      "definition_origin": "editorial_simple_english",
+      "domain": "medicine; psychiatry",
+      "english_definition": "psychiatric care provided remotely using telecommunications",
+      "evidence_files": [
+        "evidence/tenymalagasy-telepsychiatry-en.json",
+        "sections/08-quality-efficiency-and-access/notes.wiki",
+        "sections/08-quality-efficiency-and-access/section.wiki",
+        "sections/08-quality-efficiency-and-access/source.wiki"
+      ],
+      "malagasy_definition": "fitsaboana aretin-tsaina omena amin' ny alalan' ny fifandraisan-davitra",
+      "reason": "Pinned index search returned no candidate. Kept distinct from psychological testing/therapy. Location: section 08, Telemedicine list.",
+      "section_id": "08-quality-efficiency-and-access",
+      "source_language": "en",
+      "source_sense": "psychiatric care delivered remotely to people with mental-health conditions",
+      "source_term": "telepsychiatry",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "psikolojia lavitra; fitiliana ara-psikolojika sy fitsaboana ara-psikolojika lavitra",
+      "definition_origin": "editorial_simple_english",
+      "domain": "medicine; psychology",
+      "english_definition": "psychological assessment and psychotherapy delivered remotely using communication technology",
+      "evidence_files": [
+        "evidence/tenymalagasy-telepsychology-en.json",
+        "sections/08-quality-efficiency-and-access/notes.wiki",
+        "sections/08-quality-efficiency-and-access/section.wiki",
+        "sections/08-quality-efficiency-and-access/source.wiki"
+      ],
+      "malagasy_definition": "fitiliana ara-psikolojika sy fitsaboana ara-psikolojika lavitra",
+      "reason": "Pinned index search returned no candidate. Psychology remains distinct from psychiatry; clinical assessment/testing and therapy remain separate activities. Location: section 08, Telemedicine list.",
+      "section_id": "08-quality-efficiency-and-access",
+      "source_language": "en",
+      "source_sense": "remote administration of psychological tests and psychotherapy using communication technology",
+      "source_term": "telepsychology",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "fanarenana lavitra (na fanarenana amin' ny alalan' ny fifandraisan-davitra)",
+      "definition_origin": "editorial_simple_english",
+      "domain": "medicine; rehabilitation",
+      "english_definition": "rehabilitation services provided remotely through telecommunications networks and the Internet",
+      "evidence_files": [
+        "evidence/tenymalagasy-telerehabilitation-en.json",
+        "sections/08-quality-efficiency-and-access/notes.wiki",
+        "sections/08-quality-efficiency-and-access/section.wiki",
+        "sections/08-quality-efficiency-and-access/source.wiki"
+      ],
+      "malagasy_definition": "fanomezana tolotra fanarenana amin' ny alalan' ny tambajotram-pifandraisan-davitra sy ny Aterineto",
+      "reason": "Pinned index search returned no candidate. Distinguishes functional clinical assessment from clinical therapy in source order. Location: section 08, Telemedicine list.",
+      "section_id": "08-quality-efficiency-and-access",
+      "source_language": "en",
+      "source_sense": "rehabilitation services delivered through telecommunications networks and the Internet",
+      "source_term": "telerehabilitation",
+      "status": "descriptive"
+    }
+  ],
+  "schema": 1,
+  "sense_groups": [
+    {
+      "chosen_expressions": [
+        "mari-pahaizana ''Fellowship of the Royal College of Anesthetists'' (FRCA), izany hoe mari-pahaizana maha-mpikambana ambony ao amin' ny Kolejy Mpanjakan' ny Mpitsabo Fanatoranana"
+      ],
+      "identity": {
+        "domain": "medicine/qualification",
+        "source_language": "en",
+        "source_sense": "The examination qualification for membership of the Royal College of Anaesthetists; abbreviated FRCA in the source.",
+        "source_term": "Fellowship of the Royal College of Anesthetists"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        18
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "mpitsabo miandraikitra ny fandrindrana ny fikarakarana ny marary"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "Physician responsible for coordinating a hospitalized patient's care; used interchangeably with Most Responsible Physician for this role in the source.",
+        "source_term": "attending physician"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        17
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "lalan-kozatra miainga ao amin' ny karandoha"
+      ],
+      "identity": {
+        "domain": "anatomy",
+        "source_language": "en",
+        "source_sense": "nerves originating in the brain and passing through openings in the skull",
+        "source_term": "cranial nerves"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        6
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "fitiliana ampitahaina"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "comparison of possible diagnoses to exclude conditions",
+        "source_term": "differential diagnosis"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        11
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "fitsaboana miorina amin' ny porofo"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "clinical approach that bases decisions on evidence",
+        "source_term": "evidence-based medicine"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        9
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "siansa ivelan’ny sehatra ekena"
+      ],
+      "identity": {
+        "domain": "science/medicine",
+        "source_language": "en",
+        "source_sense": "science outside accepted mainstream scientific practice",
+        "source_term": "fringe science"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        3
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "jenômika"
+      ],
+      "identity": {
+        "domain": "genetics / medical science",
+        "source_language": "en",
+        "source_sense": "study of genomes and their functions",
+        "source_term": "genomics"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        26
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "rafitra fikarakarana ara-pahasalamana"
+      ],
+      "identity": {
+        "domain": "medicine / health services",
+        "source_language": "en",
+        "source_sense": "organized framework for providing medical care",
+        "source_term": "health care system"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        13
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "humorisma (teoria momba ny ranon' ny vatana)"
+      ],
+      "identity": {
+        "domain": "history of medicine",
+        "source_language": "en",
+        "source_sense": "historical theory explaining health and disease through bodily humors",
+        "source_term": "humorism"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        23
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "fahavoazana hafa ateraky ny fitsaboana (''iatrogenesis'')"
+      ],
+      "identity": {
+        "domain": "medicine; treatment-related harm",
+        "source_language": "en",
+        "source_sense": "harm caused by medical treatment or intervention",
+        "source_term": "iatrogenesis"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        28
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "sehatra mampifandray sampana maro"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "A medical field combining multiple specialties or disciplines.",
+        "source_term": "interdisciplinary field"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        19
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "fitsaboana anatiny"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "Medical specialty focused on prevention, diagnosis, and treatment of adult diseases, generally without surgery.",
+        "source_term": "internal medicine"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        20
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "fahamavoan' ny hoditra sy ny fotsimaso"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "yellow discoloration of skin and whites of eyes",
+        "source_term": "jaundice"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        4
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "fitsaboana"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "the science and practice of preventing, diagnosing, and treating disease and injury and promoting health",
+        "source_term": "medicine"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        0
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "famakafakana mitambatra (meta-famakafakana)"
+      ],
+      "identity": {
+        "domain": "evidence-based medicine / research methods",
+        "source_language": "en",
+        "source_sense": "statistical synthesis of results from multiple studies",
+        "source_term": "meta-analysis"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        27
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "fahafahan' ny rafi-pitatitra miova sy mampifanaraka ny asany (''neuroplasticity'')"
+      ],
+      "identity": {
+        "domain": "neuroscience",
+        "source_language": "en",
+        "source_sense": "nervous system's ability to change or adapt",
+        "source_term": "neuroplasticity"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        29
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "fitsipika momba ny tsy fanaovana ratsy"
+      ],
+      "identity": {
+        "domain": "medical ethics",
+        "source_language": "en",
+        "source_sense": "ethical principle of avoiding harm",
+        "source_term": "non-maleficence"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        10
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "fanamaivanana ny fijaliana"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "relief of suffering caused by injury or disease",
+        "source_term": "palliation"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        1
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "lalan-kozatra manerana ny vatana"
+      ],
+      "identity": {
+        "domain": "anatomy",
+        "source_language": "en",
+        "source_sense": "nerves outside the brain and spinal cord",
+        "source_term": "peripheral nerves"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        7
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "manam-pahaizana momba ny fanafody nahazo alalana hanome izany ho an' ny marary"
+      ],
+      "identity": {
+        "domain": "medicine / pharmacy; licensed professional",
+        "source_language": "en",
+        "source_sense": "a trained and licensed professional who dispenses prescribed medicines, distinct here from the physician who prescribes them",
+        "source_term": "pharmacist"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        16
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "farmakôlôjia (fandalinana ny fanafody sy ny fiasany)"
+      ],
+      "identity": {
+        "domain": "medical science",
+        "source_language": "en",
+        "source_sense": "study of medicines and their effects",
+        "source_term": "pharmacology"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        25
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "fisolokiana ara-pitsaboana"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "deceptive or unsubstantiated medical treatment practice",
+        "source_term": "quackery"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        2
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "ampahany farany amin' ny tsinay lehibe"
+      ],
+      "identity": {
+        "domain": "anatomy",
+        "source_language": "en",
+        "source_sense": "terminal portion of the large intestine",
+        "source_term": "rectum"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        5
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "rafitra mpandoa vola tokana"
+      ],
+      "identity": {
+        "domain": "medicine / health services",
+        "source_language": "en",
+        "source_sense": "health-care financing model with one payer",
+        "source_term": "single-payer health care"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        15
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "fitsaboana lavitra (na fitsaboana omena amin' ny alalan' ny fifandraisan-davitra)"
+      ],
+      "identity": {
+        "domain": "medicine; remote care",
+        "source_language": "en",
+        "source_sense": "preventive, promotive and curative care and related clinical services delivered remotely",
+        "source_term": "telemedicine / telehealth"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        30
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "fitsaboana ny rafi-pitatitra lavitra"
+      ],
+      "identity": {
+        "domain": "neuroscience; remote therapy",
+        "source_language": "en",
+        "source_sense": "neurotherapy delivered remotely using computers and communications technology",
+        "source_term": "teleneurotherapy"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        31
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "fikarakarana fanafody lavitra"
+      ],
+      "identity": {
+        "domain": "medicine; pharmacy",
+        "source_language": "en",
+        "source_sense": "pharmaceutical care delivered by telecommunications where direct pharmacist contact is difficult or unavailable",
+        "source_term": "telepharmacy"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        32
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "fitsaboana aretin-tsaina lavitra"
+      ],
+      "identity": {
+        "domain": "medicine; psychiatry",
+        "source_language": "en",
+        "source_sense": "psychiatric care delivered remotely to people with mental-health conditions",
+        "source_term": "telepsychiatry"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        33
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "psikolojia lavitra; fitiliana ara-psikolojika sy fitsaboana ara-psikolojika lavitra"
+      ],
+      "identity": {
+        "domain": "medicine; psychology",
+        "source_language": "en",
+        "source_sense": "remote administration of psychological tests and psychotherapy using communication technology",
+        "source_term": "telepsychology"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        34
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "fanarenana lavitra (na fanarenana amin' ny alalan' ny fifandraisan-davitra)"
+      ],
+      "identity": {
+        "domain": "medicine; rehabilitation",
+        "source_language": "en",
+        "source_sense": "rehabilitation services delivered through telecommunications networks and the Internet",
+        "source_term": "telerehabilitation"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        35
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "fitsaboana amin' ny alalan' ny fomba sy fanafody samihafa"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "Field concerning methods and remedies used to treat disease and promote health.",
+        "source_term": "therapeutics"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        21
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "rafitra fikarakarana ara-pahasalamana ho an' ny rehetra"
+      ],
+      "identity": {
+        "domain": "medicine / health services",
+        "source_language": "en",
+        "source_sense": "system intended to ensure all people can access care based on need",
+        "source_term": "universal health care"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        14
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "fiangonan' ny vokatra maloto tokony hivoaka amin' ny fisotrony ao amin' ny ra (na ''uremia'')"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "retention of waste products normally excreted in urine, in the blood",
+        "source_term": "uremia"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        8
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "fandinihana ny fisotrony (uroscopy)"
+      ],
+      "identity": {
+        "domain": "medical history / diagnostic practice",
+        "source_language": "en",
+        "source_sense": "examination of urine as a means of diagnosing disease",
+        "source_term": "uroscopy"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        22
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "fandinihana sy fankatoavana ny fampiasana tolotra"
+      ],
+      "identity": {
+        "domain": "health-care administration",
+        "source_language": "en",
+        "source_sense": "review or authorization process governing use of health services",
+        "source_term": "utilization review"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        12
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "fomba taloha nampidirana akora avy amin' ny nendra (variolasiôna)"
+      ],
+      "identity": {
+        "domain": "history of medicine / immunization",
+        "source_language": "en",
+        "source_sense": "historical method of inducing protection against smallpox before vaccination",
+        "source_term": "variolation"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        24
+      ]
+    }
+  ],
+  "status": "review_required",
+  "unclassified_record_indices": [],
+  "unknown_vocabulary_memo_required": false,
+  "unresolved_record_indices": []
+}

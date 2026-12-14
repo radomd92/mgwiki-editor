@@ -74,6 +74,7 @@ def parser() -> argparse.ArgumentParser:
     )
     existing.add_argument("--lang", required=True)
     existing.add_argument("--title", required=True)
+    existing.add_argument("--backlog-qid")
     existing.add_argument("--output", type=Path)
     candidates = commands.add_parser(
         "publication-candidates",
@@ -501,6 +502,8 @@ def main(argv: list[str] | None = None) -> int:
             print(json.dumps(result, ensure_ascii=True, indent=2))
             return 0 if result.get("ok") else 1
         if broker_socket or capfile:
+            if getattr(args, "backlog_qid", None) or os.getenv("MGWIKI_BACKLOG_JOB"):
+                raise ValueError("Backlog preflight unsupported by configured broker; no fallback.")
             if not broker_socket or not capfile:
                 raise ValueError("Both broker socket and capability file required; no fallback.")
             if args.command in {
@@ -560,6 +563,19 @@ def main(argv: list[str] | None = None) -> int:
             "publication-candidates",
         }
         wiki = Wiki() if args.command in remote_commands else None
+        cron_job = os.getenv("MGWIKI_BACKLOG_JOB")
+        scoped = (
+            cron_job
+            and getattr(args, "job", None)
+            and args.job.absolute() == Path(cron_job).absolute()
+        )
+        if scoped and args.command == "init" and not args.job.exists():
+            from .backlog import destination_status, signal
+
+            check = destination_status(wiki, args.article_title)
+            if check.get("finished"):
+                signal(check)
+                raise ValueError("Backlog destination already handled; stop without editing.")
         if args.command == "init":
             result = initialize(
                 wiki,
@@ -695,6 +711,11 @@ def main(argv: list[str] | None = None) -> int:
         elif args.command == "lookup-batch":
             result = lookup_batch(args.edition, args.word, args.job, args.output_dir)
         elif args.command == "offline-audit":
+            if scoped and args.draft == "draft.wiki" and not args.reuse:
+                from .backlog import clean_before_audit
+
+                if clean_before_audit(args.job):
+                    print("Finalized terminal newline before backlog audit.", file=sys.stderr)
             result = offline_audit(
                 args.job,
                 args.draft,
@@ -714,12 +735,19 @@ def main(argv: list[str] | None = None) -> int:
         elif args.command == "read":
             result = wiki.snapshot(args.lang, args.title, sandbox=args.sandbox)
         elif args.command == "existing-article":
-            result = wiki.existing_article(args.lang, args.title)
+            if args.backlog_qid:
+                from .backlog import preflight
+
+                result = preflight(wiki, args.lang, args.title, args.backlog_qid)
+            else:
+                result = wiki.existing_article(args.lang, args.title)
         elif args.command == "validate":
             errors = lint_wikitext(args.draft.read_bytes().decode("utf-8"))
             print(json.dumps({"valid": not errors, "errors": errors}, ensure_ascii=True))
             return int(bool(errors))
         elif args.command == "prepare":
+            if scoped and (args.job / "draft.wiki").read_bytes().endswith((b"\n", b"\r")):
+                raise ValueError("Trailing newline: finalize draft before review and rerun audits.")
             result = prepare(wiki, args.job)
         else:
             result = publish(wiki, args.job, args.approve)
@@ -757,6 +785,10 @@ def main(argv: list[str] | None = None) -> int:
         return int(strict_audit)
     except Exception as exc:
         # A failed save may already have reached Wikimedia: retain the unconfirmed receipt.
+        if os.getenv("MGWIKI_BACKLOG_JOB") and args.command != "publish":
+            from .backlog import record_transient
+
+            record_transient(exc)
         print(
             json.dumps({"error": type(exc).__name__, "message": str(exc)}, ensure_ascii=True),
             file=sys.stderr,

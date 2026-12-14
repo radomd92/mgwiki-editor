@@ -23,7 +23,7 @@ The only flags are:
 | --- | --- |
 | `-model` | `openai/gpt-6-sol#medium` |
 | `-fallback-model` | `deepseek/deepseek-flash` |
-| `-timeout` | `3h` |
+| `-timeout` | `4h` |
 
 ## GPT-6 Luna low: bounded continuation
 
@@ -64,8 +64,8 @@ the attempt JSON records `continued_stages` and `last_log`.
 - **Pre-init failures:** inspect the linked deferred memo. Distinguish an existing
   publication/move from a new article by revision history, never by redirect alone.
   Respect service cooldowns. Do not blindly retry either case.
-- **Trailing newline:** the audit turn requests a draft without a redundant final
-  LF before review. No post-review normalization: a differing readback still
+- **Trailing newline:** the cron-scoped root `offline-audit` removes terminal CR/LF
+  before review. `prepare` rejects a reintroduced newline. A differing readback still
   leaves the original receipt unconfirmed. Never replay a save.
 
 For rollout, compare manual interventions per article, time spent in each stage,
@@ -128,10 +128,29 @@ than 10,000 characters, the row is marked `skipped` and the runner immediately
 tries the next pending row. Skipping creates no control directory, reader,
 proposal, sandbox page or article job.
 
-The check uses `python3 -m mgwiki_editor existing-article`, which resolves the
-`mg` interlanguage target and reads its current text through Pywikibot. A failed
-or timed-out check logs a warning and continues with the article instead of
-blocking the queue; the editor still merges an existing article before writing.
+`existing-article --backlog-qid Q…` resolves the source on the assigned wiki,
+requiring a matching Wikidata item, mainspace and no disambiguation or fragment.
+It checks the linked Malagasy page and exact sandbox. The cron-scoped `init`
+also checks the selected destination, including when there was no langlink.
+Exact sandbox redirects count as finished without following or overwriting them.
+Check up to 50 Bot-Jagwar revisions per existing title for a translation summary
+with source permalink, including moved page history. These dispositions record
+the reason and historical revision, never a new receipt. Non-transient preflight
+errors require review. The ordinary CLI and other translation jobs keep their
+usual snapshot and redirect guards.
+
+## Recovery on later cron ticks
+
+The runner persists retry tickets in `runs/backlog-control/recovery/<QID>.json`.
+The next free tick after a timeout or temporary service deferral prioritizes
+eligible work, checking the shared server cooldown first. A preflight failure
+retries the read; an interrupted agent resumes the recorded job/session/model
+with a new log and attempt record. Each recovery has a fresh four-hour budget.
+Temporary failures back off at least 1, 2, then 4 minutes; later server deadlines
+win. A busy tick exits without waiting. Three recoveries maximum per interrupted
+job, then human review. Only new interruptions with tickets are eligible.
+Missing ownership, conflicting source, prepared proposals and any receipt stop
+automatic article recovery. Never replay a save. Original artifacts remain.
 
 ## Run state
 
@@ -145,10 +164,9 @@ Statuses:
 - `pending`: eligible and not started.
 - `running`: claimed by one invocation; a free lock plus an old timestamp is
   treated as a stale crash and moved to `needs-review`.
-- `done`: `receipt.json` has `status=confirmed` and a revision ID.
+- `done`: confirmed receipt, or prior translation/sandbox redirect disposition.
 - `unsupported`: no preferred source language in the largest-articles cell.
-- `failed` / `timeout`: terminal for automation; inspect the job before manually
-  resetting to `pending`. No automatic retry.
+- `failed`: terminal. `timeout` / `deferred`: recover only with a matching ticket.
 - `needs-review`: uncertain save, agent-reported block, or stale run. Never
   retried automatically.
 - `skipped`: the linked Malagasy article already exists with more than 10,000
@@ -180,11 +198,11 @@ model, because an uncertain save must never be replayed.
 
 ## Cron
 
-The installed block runs four times a day:
+The installed block runs five times a day:
 
 ```cron
 # >>> mgwiki-backlog (managed) >>>
-0 */6 * * * cd /home/rado/jagwar && mkdir -p runs && PYWIKIBOT_DIR=/home/rado/.pywikibot PATH=/home/rado/.opencode/bin:/usr/local/bin:/usr/bin:/bin ./bin/mgwiki-backlog -model 'openai/gpt-6-sol#medium' -fallback-model 'deepseek/deepseek-flash' -timeout 3h >> runs/backlog-cron.log 2>&1
+32 5,8,11,14,17 * * * cd /home/rado/jagwar && mkdir -p runs && PYTHONUTF8=1 PYWIKIBOT_DIR=/home/rado/.pywikibot PATH=/home/rado/.opencode/bin:/usr/local/bin:/usr/bin:/bin ./bin/mgwiki-backlog -model 'openai/gpt-6-luna#low' -fallback-model 'deepseek/deepseek-flash' -timeout 4h >> runs/backlog-cron.log 2>&1
 # <<< mgwiki-backlog (managed) <<<
 ```
 

@@ -56,6 +56,7 @@ const (
 	StatusDone        = "done"
 	StatusFailed      = "failed"
 	StatusTimeout     = "timeout"
+	StatusDeferred    = "deferred"
 	StatusNeedsReview = "needs-review"
 	StatusRetired     = "retired"
 	StatusSkipped     = "skipped"
@@ -225,6 +226,12 @@ func parseChars(value string) int {
 		return 0
 	}
 	return number
+}
+
+func ResolveSource(entry *Entry, title string) {
+	entry.SourceTitle = title
+	entry.SourceURL = sourceURL(entry.PreferredLang, title)
+	entry.SourceChars = 0
 }
 
 func sourceURL(lang, title string) string {

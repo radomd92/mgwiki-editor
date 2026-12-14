@@ -40,6 +40,24 @@ in the resulting article is a separate content-integrity issue.
 
 ## 1a. Isolated uncertain sentences
 
+For cron work, resolve ambiguity in one bounded pass before escalating:
+
+1. Isolate the exact clause, its antecedents and attached citations. Compare
+   pinned source, local text, earlier accepted terminology and surrounding text.
+   Distinguish an unclear old translation from an unclear scientific concept.
+2. Give the same section worker a targeted correction; if the referent remains
+   uncertain, send the evidence and candidate readings to one offline issue
+   solver. Reuse an existing decision for the same sense and evidence. Do not
+   restart the lookup cycle without new evidence.
+3. Keep supported meaning with a literal description and original term. Apply
+   the omission rule below if necessary, including to a nonessential corrupt
+   local clause; preserve the exact old wording, attribution and rationale in
+   the job, and keep independently supported local contributions in the article.
+4. Reconcile dependent references, review the changed passage in context and
+   rerun affected checks. Only escalate a still-essential distinction, with the
+   original sentence, competing interpretations and the smallest missing fact.
+   Do not send routine review or formatting work back to the operator.
+
 Do not let one uncertain sentence stop unrelated section work, audits, merge
 review, or other independent article checks. First try a source-faithful
 descriptive translation. If the sentence remains unclear, assess its role in the

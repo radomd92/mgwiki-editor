@@ -94,6 +94,9 @@ type attemptOutcome struct {
 }
 
 type existingStatus struct {
+	QID            string `json:"qid"`
+	Finished       string `json:"finished"`
+	Evidence       int64  `json:"evidence"`
 	SourceLanguage string `json:"source_language"`
 	SourceTitle    string `json:"source_title"`
 	TargetTitle    string `json:"target_title"`
@@ -138,7 +141,7 @@ func execute() error {
 		"primary OpenCode model as provider/model#variant")
 	fallbackModel := flags.String("fallback-model", "deepseek/deepseek-flash",
 		"fallback OpenCode model, used when the primary model is unavailable before work starts")
-	timeout := flags.Duration("timeout", 3*time.Hour,
+	timeout := flags.Duration("timeout", 4*time.Hour,
 		"maximum duration of one OpenCode agent run")
 	if err := flags.Parse(args); err != nil {
 		if errors.Is(err, flag.ErrHelp) {
@@ -229,6 +232,7 @@ func printStatus(p paths) error {
 func printSummary(p paths, entries []backlog.Entry) {
 	counts := backlog.Counts(entries)
 	status := func(name string) int { return counts[name] }
+	fmt.Printf("deferred=%d\n", status(backlog.StatusDeferred))
 	fmt.Printf("dataset: %s\n", p.dataset)
 	fmt.Printf("articles: %d (usable: %d, unsupported: %d, retired: %d)\n",
 		len(entries), backlog.Usable(entries), status(backlog.StatusUnsupported), status(backlog.StatusRetired))
@@ -262,11 +266,40 @@ func selectEntry(p paths, entries []backlog.Entry, check existingChecker) (*back
 		}
 		status, err := check(p, *next)
 		if err != nil {
+			var probe *probeError
+			if errors.As(err, &probe) {
+				next.LastError = truncate(err.Error(), 500)
+				next.Status = backlog.StatusNeedsReview
+				if probe.temporary {
+					if err := deferProbe(p, next); err != nil {
+						return nil, err
+					}
+				}
+				fmt.Printf("preflight %s %s: %s\n", next.QID, next.Status, next.LastError)
+				return nil, backlog.SaveCSV(p.dataset, entries)
+			}
 			// A failed read-only probe must not block the queue; the editor still
 			// checks the existing article before writing.
 			fmt.Printf("warning: existing-article check failed for %s %s: %v; continuing\n",
 				next.QID, next.Article, err)
 			return next, nil
+		}
+		if status.SourceTitle != "" && status.SourceTitle != next.SourceTitle {
+			if status.QID != next.QID || status.SourceLanguage != next.PreferredLang {
+				return nil, errors.New("unverified source redirect")
+			}
+			fmt.Printf("source resolved %s %q -> %q\n", next.QID, next.SourceTitle, status.SourceTitle)
+			backlog.ResolveSource(next, status.SourceTitle)
+		}
+		if reason := status.disposition(); reason != "" {
+			next.Status = backlog.StatusDone
+			next.FinishedAt = time.Now().Format(time.RFC3339)
+			next.LastError = reason
+			if err := backlog.SaveCSV(p.dataset, entries); err != nil {
+				return nil, err
+			}
+			fmt.Printf("finished %s: %s\n", next.QID, reason)
+			continue
 		}
 		if !status.Exists || status.Chars <= minExistingChars {
 			return next, nil
@@ -295,6 +328,7 @@ func checkExistingArticle(p paths, entry backlog.Entry) (existingStatus, error) 
 	command := exec.CommandContext(ctx, "python3", "-m", "mgwiki_editor", "existing-article",
 		"--lang", entry.PreferredLang,
 		"--title", entry.SourceTitle,
+		"--backlog-qid", entry.QID,
 		"--output", output,
 	)
 	command.Dir = p.project
@@ -307,11 +341,13 @@ func checkExistingArticle(p paths, entry backlog.Entry) (existingStatus, error) 
 		if detail == "" {
 			detail = strings.TrimSpace(stdout.String())
 		}
-		return existingStatus{}, fmt.Errorf("existing-article check: %v: %s", err, truncate(detail, 400))
+		lines := strings.Split(detail, "\n")
+		last := lines[len(lines)-1]
+		return existingStatus{}, &probeError{fmt.Errorf("existing-article check: %v: %s", err, truncate(last, 400)), ctx.Err() != nil || temporaryProbe.MatchString(last)}
 	}
 	var status existingStatus
 	if err := readJSON(output, &status); err != nil {
-		return existingStatus{}, fmt.Errorf("existing-article check output: %w", err)
+		return existingStatus{}, &probeError{fmt.Errorf("existing-article check output: %w", err), false}
 	}
 	return status, nil
 }
@@ -365,12 +401,16 @@ func runOneWithChecker(p paths, model, fallbackModel string, timeout time.Durati
 			return err
 		}
 	}
+	if handled, err := resumeDue(p, entries, timeout); handled || err != nil {
+		return err
+	}
+	deadline := time.Now().Add(timeout)
 	entry, err := selectEntry(p, entries, check)
 	if err != nil {
 		return err
 	}
 	if entry == nil {
-		fmt.Println("no pending supported articles")
+		fmt.Println("no article dispatched this run")
 		printSummary(p, entries)
 		return nil
 	}
@@ -385,6 +425,9 @@ func runOneWithChecker(p paths, model, fallbackModel string, timeout time.Durati
 		return errors.New("internal error: next article is not in the dataset")
 	}
 	entry = &entries[index]
+	if time.Until(deadline) <= 0 {
+		return fmt.Errorf("preflight exhausted the run budget; queue retained")
+	}
 	started := time.Now()
 	entry.Status = backlog.StatusRunning
 	entry.Attempts++
@@ -400,9 +443,9 @@ func runOneWithChecker(p paths, model, fallbackModel string, timeout time.Durati
 
 	fmt.Printf("starting %s %s [%s] job=%s model=%s\n",
 		entry.QID, entry.Article, entry.PreferredLang, jobID, model)
-	outcome := performAttempt(p, entry, jobID, model, started, timeout)
+	outcome := performAttempt(p, entry, jobID, model, started, time.Until(deadline))
 
-	if outcome.Status != backlog.StatusDone && fallbackModel != "" &&
+	if outcome.Status == backlog.StatusFailed && fallbackModel != "" && time.Until(deadline) > 0 &&
 		fallbackEligible(outcome, timeout) {
 		reason := providerFailureReason(outcome.Run.LogPath)
 		fmt.Printf("primary model=%s failed before work started: reason=%q exit_code=%d duration=%s log=%s; trying fallback model=%s\n",
@@ -417,13 +460,17 @@ func runOneWithChecker(p paths, model, fallbackModel string, timeout time.Durati
 		if err := backlog.SaveCSV(p.dataset, entries); err != nil {
 			return err
 		}
-		outcome = performAttempt(p, entry, fallbackID, fallbackModel, fallbackStarted, timeout)
+		outcome = performAttempt(p, entry, fallbackID, fallbackModel, fallbackStarted, time.Until(deadline))
 	}
 
+	return finishEntry(p, entries, entry, outcome)
+}
+
+func finishEntry(p paths, entries []backlog.Entry, entry *backlog.Entry, outcome attemptOutcome) error {
 	entry.Status = outcome.Status
 	entry.FinishedAt = time.Now().Format(time.RFC3339)
 	entry.LastError = ""
-	if outcome.Status != backlog.StatusDone {
+	if outcome.Status != backlog.StatusDone || outcome.Message != "" {
 		entry.LastError = truncate(outcomeMessage(outcome), 1500)
 	}
 	if outcome.JobDir != "" {
@@ -499,6 +546,11 @@ func performAttempt(p paths, entry *backlog.Entry, jobID, model string, started 
 	if model == lunaLow && os.IsNotExist(prior) {
 		run, stages = continueArticle(p, entry, run, timeout)
 	}
+	return recordAttempt(p, entry, run, started, logPath, stages, 0)
+}
+
+func recordAttempt(p paths, entry *backlog.Entry, run runResult, started time.Time, logPath string, stages []string, retries int) attemptOutcome {
+	jobID, model, controlDir := run.JobID, run.Model, filepath.Dir(logPath)
 	jobDir := findJobDir(p, entry, jobID, started)
 	status, receiptPath, revisionID, message := evaluate(jobDir, run)
 	if jobDir == "" && !run.TimedOut && run.Error == "" {
@@ -507,6 +559,7 @@ func performAttempt(p paths, entry *backlog.Entry, jobID, model string, started 
 			message = "initialization incomplete (no job.json); see " + relativePath(p.project, memo)
 		}
 	}
+	status, message = recoveryDisposition(p, entry, run, jobDir, status, message, retries)
 	record := map[string]any{
 		"job_id":                  jobID,
 		"model":                   model,
@@ -556,7 +609,7 @@ func executeAgent(p paths, jobID, model, prompt, logPath string, timeout time.Du
 	args = append(args, prompt)
 	command := exec.Command(binary, args...)
 	command.Dir = p.project
-	command.Env = os.Environ()
+	command.Env = append(os.Environ(), "MGWIKI_BACKLOG_JOB=runs/"+jobID, "MGWIKI_BACKLOG_SIGNAL="+filepath.Base(logPath)+".json")
 	command.SysProcAttr = &syscall.SysProcAttr{Setpgid: true}
 	logFile, err := os.Create(logPath)
 	if err != nil {

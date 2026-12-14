@@ -41,6 +41,14 @@ SOURCE AND TITLE
 - Preserve the source's facts, names, numbers, dates, units, citations, images,
   links, tables, quotations, uncertainty and attributions. Translate the complete
   article, not a summary.
+- If preflight reports an existing Bot-Jagwar translation or exact sandbox
+  redirect, stop immediately. Cron records completion without a new edit.
+- Ambiguous wording: compare the pinned sentence, adjacent text, source and
+  local wording. Try an accurate description plus original, then one bounded
+  offline solver review. Apply docs/editorial-fallbacks.md §1a: document a
+  safe nonessential omission with dependent references; preserve essential
+  qualifiers. Continue every independent task. For indispensable unresolved
+  meaning report just the exact clause, alternatives and evidence needed.
 
 JOB DIRECTORY
 - Use exactly `{{.JobDir}}` (relative to the project root). This directory must
@@ -64,14 +72,21 @@ REQUIRED WORKFLOW
 5. Reconcile cross-section terminology, anchors, links, images, infoboxes,
    categories, hatnotes, references and protected metadata. Follow every
    mandatory audit and whole-article review gate.
-6. Prepare the exact proposal, run offline preview review, publish through the
+6. Before setting any review gate, run offline-audit on root draft.wiki with
+   current evidence. Cron removes terminal line endings before this audit.
+   Review the resulting exact bytes. Never edit a frozen proposal or receipt.
+   Prepare the exact proposal, run offline preview review, publish through the
    guarded publish command, and confirm the read-back receipt.
 7. Only after the receipt is confirmed, write `{{.JobDir}}/backlog-result.json` as
    plain JSON (not wikitext), for example:
    {"status":"done","article":"{{.Article}}","sandbox_title":"...","revision_id":123,"receipt":"{{.JobDir}}/receipt.json","notes":"..."}
    This file is harness metadata, never article content. If blocked, write
    {"status":"blocked","article":"{{.Article}}","notes":"..."} and the required
-   deferred-issues.md instead.
+   deferred-issues.md instead. For temporary service interruptions only, use
+   status "deferred" with the actual error, cooldown and next safe action.
+   Record progress in next-actions.md after each batch. No automatic replay
+   inside this turn; cron handles later recovery. Never defer an uncertain save
+   as a service failure.
 
 AUTONOMY AND SAFETY
 - Autonomous mode: no questions, no draft-signoff requests, no permission

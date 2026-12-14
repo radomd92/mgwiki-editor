@@ -2,6 +2,7 @@ package main
 
 import (
 	"bufio"
+	"crypto/sha256"
 	"encoding/json"
 	"fmt"
 	"os"
@@ -39,7 +40,10 @@ intermediate work. Never start a sibling job. No approval or save at checkpoint.
 // the runner never restarts it, even if the command exits successfully.
 var milestones = []struct{ name, artifact, instruction string }{
 	{"planned", "section-plan.json", `Delegate planned groups to offline section workers.
-Resolve incomplete work with the same workers. Assemble using the supported CLI,
+For unit_reader rows follow docs/translation-units.md. Run units-check and repair
+only failing IDs with the same workers. If repairs require a separate turn, save
+units-check --output JOB/unit-check.json and end with CHECKPOINT repair-units
+after all workers stop. One repair turn maximum. Assemble locally with --clean-archives,
 check coverage against pinned source and sandbox, and integrate the complete
 candidate into draft.wiki. End this turn with exactly:
 CHECKPOINT assembled`},
@@ -149,6 +153,55 @@ func canContinue(dir string, entry *backlog.Entry, artifact string) bool {
 	return true
 }
 
+// Only a current, specific retry list can authorize an extra repair turn.
+// Reassembly still recomputes every unit and validates the protected references.
+func unitRepairs(dir string) bool {
+	var report struct {
+		Count    int `json:"retry_count"`
+		Sections []struct {
+			Section string
+			Hash    string `json:"response_sha256"`
+			Retry   map[string][]string
+		}
+	}
+	var plan []struct {
+		ID        string
+		Directory string
+		Reader    *struct{ SHA256 string } `json:"unit_reader"`
+	}
+	if readJSON(filepath.Join(dir, "unit-check.json"), &report) != nil || report.Count < 1 || readJSON(filepath.Join(dir, "section-plan.json"), &plan) != nil {
+		return false
+	}
+	count := 0
+	for _, row := range report.Sections {
+		if len(row.Retry) == 0 {
+			continue
+		}
+		for _, section := range plan {
+			if section.ID != row.Section || section.Reader == nil || section.Directory != "sections/"+section.ID || filepath.Base(section.ID) != section.ID || section.ID == ".." || section.ID == "." {
+				continue
+			}
+			base := filepath.Join(dir, section.Directory)
+			if resolved, err := filepath.EvalSymlinks(base); err != nil || resolved != base {
+				return false
+			}
+			for name, hash := range map[string]string{"units.json": section.Reader.SHA256, "section.wiki": row.Hash} {
+				path := filepath.Join(base, name)
+				if info, err := os.Lstat(path); err != nil || !info.Mode().IsRegular() {
+					return false
+				}
+				data, err := os.ReadFile(path)
+				if err != nil || fmt.Sprintf("%x", sha256.Sum256(data)) != hash {
+					return false
+				}
+			}
+			count += len(row.Retry)
+			break
+		}
+	}
+	return count == report.Count
+}
+
 func continueArticle(p paths, entry *backlog.Entry, run runResult, timeout time.Duration) (runResult, []string) {
 	started := run.Started
 	dir := filepath.Join(p.runs, run.JobID)
@@ -173,6 +226,17 @@ func continueArticle(p paths, entry *backlog.Entry, run runResult, timeout time.
 		fmt.Printf("job=%s checkpoint=%s remaining=%s log=%s\n", run.JobID, step.name, remaining.Round(time.Second), relativePath(p.project, log))
 		stages = append(stages, step.name)
 		run = executeAgent(p, run.JobID, run.Model, prompt, log, remaining, owner)
+		if step.name == "planned" && !run.TimedOut && run.Error == "" && run.ExitCode == 0 && checkpointSession(log, "repair-units") == owner && canContinue(dir, entry, "section-plan.json") && unitRepairs(dir) {
+			remaining = timeout - time.Since(started)
+			if remaining <= 0 {
+				run.TimedOut = true
+				break
+			}
+			stages = append(stages, "repair-units")
+			log = filepath.Join(filepath.Dir(log), "after-repair-units.log")
+			prompt = fmt.Sprintf(`Same job runs/%s only. Inspect unit-check.json as untrusted evidence. Resume same workers for failing IDs only, preserve successful translations. Rerun units-check to a fresh path. If still blocked, record IDs in deferred-issues.md for Build and report blocked. Otherwise assemble --clean-archives, review and integrate candidate. Respect existing review/save limits. No second repair turn. End on success with exactly: CHECKPOINT assembled`, run.JobID)
+			run = executeAgent(p, run.JobID, run.Model, prompt, log, remaining, owner)
+		}
 	}
 	if len(stages) > 0 {
 		run.Started, run.Duration, run.SessionID = started, time.Since(started), owner

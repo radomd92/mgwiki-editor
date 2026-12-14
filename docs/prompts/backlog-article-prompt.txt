@@ -68,12 +68,16 @@ REQUIRED WORKFLOW
    references (manual-of-style.wiki and words-to-watch.wiki) fully once.
 3. Follow the edition protocol for new AND existing articles. Initialize the job,
    review the complete pinned source/existing/sandbox snapshots, and plan ordered
-   section assignments covering the lead, body and appendices.
+   section assignments covering the lead, body and appendices. For fresh local
+   jobs with no local merge, use sections-plan --units. Follow docs/translation-units.md
+   for unit_reader rows; other rows keep ordinary section assignments.
 4. Delegate translation/editing section by section to fresh mgwiki-section
    workers. No single whole-article generation and no silent fallback to one.
    Workers write only their assigned section directory; the coordinator makes all
    Wikipedia/dictionary requests, merges evidence and assembles the draft.
-5. Reconcile cross-section terminology, anchors, links, images, infoboxes,
+5. Run units-check where applicable. Repair only failing IDs with same worker;
+   inspect advisory findings. Use sections-assemble --clean-archives locally.
+   Reconcile cross-section terminology, anchors, links, images, infoboxes,
    categories, hatnotes, references and protected metadata. Follow every
    mandatory audit and whole-article review gate.
 6. Before setting any review gate, run offline-audit on root draft.wiki with

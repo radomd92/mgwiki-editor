@@ -25,12 +25,14 @@ The only flags are:
 | `-fallback-model` | `deepseek/deepseek-flash` |
 | `-timeout` | `4h` |
 
-## GPT-6 Luna low: bounded continuation
+## GPT-6 Luna medium: bounded continuation
 
 Build with `make backlog`. For the managed cron entry, selecting
-`-model 'openai/gpt-6-luna#low'` activates four turns per new article at most.
+`-model 'openai/gpt-6-luna#medium'` activates four ordinary turns per new article
+plus at most one same-session repair turn within the original timeout.
+The legacy low variant also supports checkpoints.
 Keep `-fallback-model 'deepseek/deepseek-flash'` for provider startup failures.
-`./bin/mgwiki-backlog status -model 'openai/gpt-6-luna#low'` inspects the
+`./bin/mgwiki-backlog status -model 'openai/gpt-6-luna#medium'` inspects the
 queue only. `run` starts real authorized article work. Do not run `init` to
 resume an article or to change the model.
 
@@ -42,10 +44,12 @@ and matching job/source metadata. The CLI must retain its session storage.
 | Final text of turn | Minimum evidence for continuation | Next task |
 | --- | --- | --- |
 | `CHECKPOINT planned` | Nonempty section plan | Translate and assemble |
+| `CHECKPOINT repair-units` | During assembly only; current unit input and response hashes in `unit-check.json` | Repair failing IDs only, then assemble |
 | `CHECKPOINT assembled` | Section fragments and draft | Resolve issues and audit |
 | `CHECKPOINT audited` | Root draft audit reporting no failed checks | Independent review, prepare, preview and single guarded publication |
 
-The checkpoints are progress signals only. The runner never sets editorial gates.
+See [translation units](translation-units.md) for the local worker contract and
+archive cleanup. The checkpoints are progress signals only. The runner never sets editorial gates.
 Each signal must come from the expected session's final text event immediately
 before a clean stop. A blocked result, existing proposal or receipt, malformed
 log, wrong session, missing artifact, unexpected phase or timeout ends the loop.
@@ -143,6 +147,30 @@ the reason and historical revision, never a new receipt. Non-transient preflight
 errors require review. The ordinary CLI and other translation jobs keep their
 usual snapshot and redirect guards.
 
+## Paired blocked-article recovery
+
+`./bin/mgwiki-backlog blocked-status` lists eligible jobs and recovery round counts
+without launching agents. Two overnight passes use the same nonblocking dataset
+lock as regular translations. Busy or cooling down: defer to next tick.
+
+1. `unblock` chooses one completed failed/needs-review attempt with a matching
+   request, session log, job and deferred memo. Build uses `openai/gpt-6.3-astra#medium`
+   and receives bounded excerpts of the memo, next actions and result. It proposes
+   a concrete fix as JSON. No automatic tool approval for Build. Only provider
+   startup failure permits DeepSeek fallback. Clean final responses go to
+   `runs/backlog-control/<job>/repair-N/handoff.json`. A hold stays parked until
+   inputs change. Three rounds maximum; untouched jobs first.
+2. `resume-unblocked` requires a ready handoff matching the current row, session
+   and job-file hashes. `mgwiki-editor` resumes the original session with
+   `openai/gpt-6-luna#medium`, verifies and applies the proposed fix, then finishes
+   review and normal guarded sandbox publication. See `luna-repair-N.log` in the
+   job control directory. No eligible handoff means no launch.
+
+Neither command takes over a running row, a prepared proposal, an unconfirmed
+save, or a job without attributable history. Existing timeout/deferred tickets
+remain under the ordinary runner. `-model` controls normal translation; paired
+commands pin their respective models.
+
 ## Recovery on later cron ticks
 
 The runner persists retry tickets in `runs/backlog-control/recovery/<QID>.json`.
@@ -206,7 +234,9 @@ The installed block runs five times a day:
 
 ```cron
 # >>> mgwiki-backlog (managed) >>>
-32 5,8,11,14,17 * * * cd /home/rado/jagwar && mkdir -p runs && PYTHONUTF8=1 PYWIKIBOT_DIR=/home/rado/.pywikibot PATH=/home/rado/.opencode/bin:/usr/local/bin:/usr/bin:/bin ./bin/mgwiki-backlog -model 'openai/gpt-6-luna#low' -fallback-model 'deepseek/deepseek-flash' -timeout 4h >> runs/backlog-cron.log 2>&1
+32 5,8,11,14,17 * * * cd /home/rado/jagwar && mkdir -p runs && PYTHONUTF8=1 PYWIKIBOT_DIR=/home/rado/.pywikibot PATH=/home/rado/.opencode/bin:/usr/local/bin:/usr/bin:/bin ./bin/mgwiki-backlog -model 'openai/gpt-6-luna#medium' -fallback-model 'deepseek/deepseek-flash' -timeout 4h >> runs/backlog-cron.log 2>&1
+40 1,21 * * * cd /home/rado/jagwar && mkdir -p runs && PYTHONUTF8=1 PYWIKIBOT_DIR=/home/rado/.pywikibot PATH=/home/rado/.opencode/bin:/usr/local/bin:/usr/bin:/bin ./bin/mgwiki-backlog unblock -fallback-model 'deepseek/deepseek-flash' -timeout 15m >> runs/backlog-unblock.log 2>&1
+0 2,22 * * * cd /home/rado/jagwar && mkdir -p runs && PYTHONUTF8=1 PYWIKIBOT_DIR=/home/rado/.pywikibot PATH=/home/rado/.opencode/bin:/usr/local/bin:/usr/bin:/bin ./bin/mgwiki-backlog resume-unblocked -timeout 3h20m >> runs/backlog-resume.log 2>&1
 # <<< mgwiki-backlog (managed) <<<
 ```
 

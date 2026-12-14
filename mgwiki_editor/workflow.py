@@ -2,6 +2,7 @@
 
 from __future__ import annotations
 
+import json
 import re
 from collections import Counter
 from pathlib import Path
@@ -9,12 +10,14 @@ from typing import Any
 
 import mwparserfromhell as mw
 
+from .archives import clean_citation_archives
 from .artifacts import evidence_path, read_text, write_new
 from .core import GuardError, digest, json_bytes, read_json
 from .links import adapt_links, load_link_map
 from .memos import vocabulary_records
 from .packets import MARKER_PREFIX, protect_citations, restore_markers
 from .readers import lossless_reader
+from .units import reconstruct, unit_plan
 from .wikitext import (
     convert_citations,
     convert_related_hatnotes,
@@ -135,10 +138,13 @@ def plan_sections(
     level: int = 2,
     group_max_bytes: int | None = 0,
     mask_citations: bool = False,
+    units: bool = False,
 ) -> dict[str, Any]:
     """Create exclusive worker inputs and portable plan; leave all existing artifacts alone."""
     job = job.resolve()
     _editable_job(job)
+    if units and not mask_citations:
+        raise GuardError("Translation units require automatic citation protection.")
     source = read_text(job / "source.wiki")
     if not source.strip():
         raise GuardError("Cannot plan an empty source.")
@@ -176,6 +182,15 @@ def plan_sections(
                     "count": len(protected),
                 }
                 protected_count += len(protected)
+                if units and (slots := unit_plan(worker, row["id"])):
+                    name = directory + "/units.json"
+                    data = json_bytes(slots)
+                    outputs[job / name] = data
+                    row["unit_reader"] = {
+                        "path": name,
+                        "sha256": digest(data),
+                        "count": len(slots["units"]),
+                    }
         plan.append(
             {
                 **row,
@@ -193,6 +208,8 @@ def plan_sections(
     inputs = {"schema": 1, "artifacts": pinned}
     if mask_citations:
         inputs["mask_citations"] = True
+    if units:
+        inputs["units"] = True
     outputs[job / "section-inputs.json"] = json_bytes(inputs)
     outputs[job / "source-inventory.json"] = json_bytes(inventory(source))
     write_new(outputs)
@@ -201,6 +218,7 @@ def plan_sections(
         "sections": len(plan),
         "source_sections": headings,
         "protected_citations": protected_count,
+        **({"unit_sections": [r["id"] for r in plan if "unit_reader" in r]} if units else {}),
         "group_max_bytes": group_max_bytes,
         "status": "planned",
         "editorial_review": "pending",
@@ -216,6 +234,8 @@ def _load_plan(
         not isinstance(inputs, dict)
         or inputs.get("schema") != 1
         or type(inputs.get("mask_citations", False)) is not bool
+        or type(inputs.get("units", False)) is not bool
+        or (inputs.get("units") and not inputs.get("mask_citations"))
         or not isinstance(inputs.get("artifacts"), dict)
         or "source.wiki" not in inputs["artifacts"]
     ):
@@ -269,9 +289,62 @@ def _load_plan(
                     packets[row["id"]] = (worker, protected)
             elif "citation_reader" in row:
                 raise GuardError("Unexpected citation reader.")
+        if inputs.get("units") and "citation_reader" in row:
+            slots = unit_plan(worker, row["id"])
+            if slots:
+                name = row["directory"] + "/units.json"
+                data = json_bytes(slots)
+                if (
+                    row.get("unit_reader")
+                    != {"path": name, "sha256": digest(data), "count": len(slots["units"])}
+                    or evidence_path(job, name).read_bytes() != data
+                ):
+                    raise GuardError(f"Translation unit plan changed: {row['id']}")
+            elif "unit_reader" in row:
+                raise GuardError("Unexpected translation unit plan.")
+        elif "unit_reader" in row:
+            raise GuardError("Unexpected translation unit plan.")
         if row.get("status") in {"blocked", "failed"}:
             raise GuardError(f"Section incomplete: {row['id']}")
     return plan
+
+
+def _unit_result(job, row, response, terms=()):
+    raw = evidence_path(job, row["unit_reader"]["path"]).read_bytes()
+    if digest(raw) != row["unit_reader"]["sha256"]:
+        raise GuardError("Translation unit plan changed during assembly.")
+    state = read_json(job / "job.json") if (job / "job.json").exists() else {}
+    language = state.get("source", {}).get("language", "")
+    return reconstruct(json.loads(raw), response, language=language, terms=terms)
+
+
+def check_units(job: Path, section: str | None = None, memory: str | None = None) -> dict:
+    """Recompute progress from durable worker responses, including incomplete sections."""
+    job = job.resolve()
+    _editable_job(job)
+    terms = ()
+    if memory:
+        index = read_json(evidence_path(job, memory))
+        language = read_json(job / "job.json")["source"]["language"]
+        if index.get("status") != "advisory_only" or index.get("source_language") != language:
+            raise GuardError("Expected a matching advisory knowledge-index report.")
+        terms = index["matches"]
+    sections = []
+    for row in _load_plan(job):
+        if "unit_reader" not in row or (section is not None and row["id"] != section):
+            continue
+        name = row["directory"] + "/section.wiki"
+        response = read_text(evidence_path(job, name)) if (job / name).exists() else ""
+        _, report = _unit_result(job, row, response, terms)
+        sections.append(report)
+    if section and not sections:
+        raise GuardError("No such unit section in the pinned plan.")
+    return {
+        "sections": sections,
+        "retry_count": sum(len(s["retry"]) for s in sections),
+        "review_count": sum(len(s["review"]) for s in sections),
+        "status": "editorial_review_required",
+    }
 
 
 def _worker_vocabulary(job: Path, directory: Path, ident: str) -> list[dict[str, Any]]:
@@ -302,6 +375,7 @@ def assemble_sections(
     output: Path | None = None,
     native_citations: bool = False,
     link_map: str | None = None,
+    clean_archives: bool = False,
 ) -> dict[str, Any]:
     """Assemble a NEW candidate directory, never replace draft/vocabulary/review/proposal."""
     job = job.resolve()
@@ -317,6 +391,7 @@ def assemble_sections(
     pieces, notes, vocabulary, conversions, hatnotes = [], [], [], [], []
     category_conversions = []
     restorations = []
+    unit_reports, archive_changes = [], []
     artifacts = {
         "section-plan.json": digest((job / "section-plan.json").read_bytes()),
         "section-inputs.json": digest((job / "section-inputs.json").read_bytes()),
@@ -334,6 +409,15 @@ def assemble_sections(
         handoff = read_text(directory / "notes.wiki")
         if not fragment.strip() or not handoff.strip():
             raise GuardError(f"Empty section or handoff: {row['id']}")
+        if "unit_reader" in row:
+            reader = row["unit_reader"]
+            artifacts[reader["path"]] = reader["sha256"]
+            fragment, report = _unit_result(job, row, fragment)
+            if fragment is None:
+                raise GuardError(
+                    f"Run units-check for {row['id']}; repair {list(report['retry'])[:8]}"
+                )
+            unit_reports.append(report)
         if "citation_reader" in row:
             reader = row["citation_reader"]
             artifacts[reader["path"]] = reader["sha256"]
@@ -358,6 +442,9 @@ def assemble_sections(
         category_conversions.extend(
             {"section_id": row["id"], **item} for item in converted_categories
         )
+        if clean_archives:
+            fragment, changes = clean_citation_archives(fragment)
+            archive_changes.extend({"section_id": row["id"], **item} for item in changes)
         if native_citations:
             fragment, converted = convert_citations(fragment)
             conversions.extend({"section_id": row["id"], **item} for item in converted)
@@ -407,6 +494,10 @@ def assemble_sections(
             }
         ),
     }
+    if unit_reports:
+        outputs[output / "unit-review.json"] = json_bytes(unit_reports)
+    if clean_archives:
+        outputs[output / "archive-changes.json"] = json_bytes(archive_changes)
     write_new(outputs)
     return {
         "output": str(output),

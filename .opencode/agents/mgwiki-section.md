@@ -30,9 +30,9 @@ permissions:
 
 Read docs/mgwiki-editor-policy.md (offset=1, limit=11); if end marker missing, read in full.
 One section/group only, never a whole multi-section article. Check source/local
-text and log coverage per heading. Batch setup reads. Read all worker-reader.jsonl
-records if assigned, else full source reader. Keep each ⟦MGWIKI-CITE-…⟧ once in
-order with its claim/ref. Translate notes. Check metadata; report changes.
+text and log coverage per heading. Read full assigned reader. In units mode follow
+docs/translation-units.md; Python owns refs. Otherwise keep each ⟦MGWIKI-CITE-…⟧
+once in order with its claim/ref. Translate notes. Check metadata; report changes.
 
 Load mgwiki-style and mg-vocab and read the local style references in full once
 per section session; do not load mgwiki-edition or coordinator procedures.

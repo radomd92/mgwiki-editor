@@ -159,6 +159,8 @@ func execute() error {
 	}
 	p := newPaths(project)
 	switch command {
+	case "unblock", "resume-unblocked", "blocked-status":
+		return recoverBlocked(p, command, *fallbackModel, *timeout)
 	case "run":
 		return runOne(p, *model, *fallbackModel, *timeout)
 	case "init":
@@ -166,7 +168,7 @@ func execute() error {
 	case "status":
 		return printStatus(p)
 	default:
-		return fmt.Errorf("unknown command %q (use run, init, or status)", command)
+		return fmt.Errorf("unknown command %q (use run, init, status, unblock, resume-unblocked or blocked-status)", command)
 	}
 }
 
@@ -514,7 +516,7 @@ func performAttempt(p paths, entry *backlog.Entry, jobID, model string, started 
 			Message: err.Error(),
 		}
 	}
-	if model == lunaLow {
+	if model == lunaLow || model == lunaMedium {
 		prompt += checkpointInstructions
 	}
 	controlDir := filepath.Join(p.runs, "backlog-control", jobID)
@@ -543,7 +545,7 @@ func performAttempt(p paths, entry *backlog.Entry, jobID, model string, started 
 	_, prior := os.Lstat(filepath.Join(p.runs, jobID))
 	run := executeAgent(p, jobID, model, prompt, logPath, timeout, "")
 	var stages []string
-	if model == lunaLow && os.IsNotExist(prior) {
+	if (model == lunaLow || model == lunaMedium) && os.IsNotExist(prior) {
 		run, stages = continueArticle(p, entry, run, timeout)
 	}
 	return recordAttempt(p, entry, run, started, logPath, stages, 0)
@@ -590,16 +592,22 @@ func recordAttempt(p paths, entry *backlog.Entry, run runResult, started time.Ti
 }
 
 func executeAgent(p paths, jobID, model, prompt, logPath string, timeout time.Duration, session string) runResult {
+	return launchAgent(p, jobID, model, prompt, logPath, timeout, session, "mgwiki-editor")
+}
+
+func launchAgent(p paths, jobID, model, prompt, logPath string, timeout time.Duration, session, agent string) runResult {
 	binary := os.Getenv("OPENCODE_BIN")
 	if binary == "" {
 		binary = "opencode"
 	}
 	args := []string{
 		"--standalone", "run",
-		"--agent", "mgwiki-editor",
+		"--agent", agent,
 		"--model", model,
 		"--format", "json",
-		"--auto",
+	}
+	if agent == "mgwiki-editor" {
+		args = append(args, "--auto")
 	}
 	if session == "" {
 		args = append(args, "--archived", "--title", "backlog "+jobID)

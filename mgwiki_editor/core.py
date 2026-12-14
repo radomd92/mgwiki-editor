@@ -48,7 +48,7 @@ GATES = (
 
 ARCHIVE_URL = re.compile(
     r"(?i)(?:https?:)?//(?:[a-z0-9-]+\.)*"
-    r"(?:archive\.(?:org|today|is|fo|ph|li|md|vn)|ghostarchive\.org)"
+    r"(?:archive\.(?:org|today|is|fo|ph|li|md|vn|rubicon-foundation\.org)|ghostarchive\.org)"
     r"(?::\d+)?(?=[/?#\s\"'<>\[\]{}|]|$)"
 )
 ARCHIVE_FIELD = re.compile(r"(?i)\barchive(?:[ -]?url|[ -]?date)\s*=")
@@ -317,6 +317,8 @@ def lint_wikitext(text: str) -> list[str]:
         errors.append("Article exceeds the 1 MB harness limit.")
     if "⟦MGWIKI-CITE-" in text:
         errors.append("Unrestored citation packet marker; restore and review the candidate first.")
+    if "<!--MGUNIT:" in text:
+        errors.append("Unassembled translation unit; run sections-assemble first.")
     code = mwparserfromhell.parse(text)
     prose = text
     # Operators inside native math/chem tags are not Markdown emphasis.

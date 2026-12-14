@@ -10,7 +10,7 @@ import (
 )
 
 func TestLunaMilestones(t *testing.T) {
-	for _, stop := range []string{"", "receipt", "proposal", "blocked", "missing-section", "failed-audit", "wrong-source", "wrong-session", "no-progress", "tool-output"} {
+	for _, stop := range []string{"", "repair", "stale-repair", "receipt", "proposal", "blocked", "missing-section", "failed-audit", "wrong-source", "wrong-session", "no-progress", "tool-output"} {
 		t.Run(stop, func(t *testing.T) {
 			p := newPaths(prepareRunProject(t))
 			fake := filepath.Join(p.project, "fake")
@@ -45,7 +45,16 @@ if [ -z "$session" ]; then
 else
   test "$session" = ses_owner
   job=$(cat jobpath)
-  if [ ! -e "$job/draft.wiki" ]; then
+  if [ "${STOP#*repair}" = '' ] && [ -n "$STOP" ] && [ ! -e "$job/unit-check.json" ]; then
+    step=repair-units
+    echo '{"units":[{"id":"123456789abc-1","text":"Hello"}]}' > "$job/sections/00/units.json"
+    echo partial > "$job/sections/00/section.wiki"
+    units=$(sha256sum "$job/sections/00/units.json" | cut -d' ' -f1)
+    response=$(sha256sum "$job/sections/00/section.wiki" | cut -d' ' -f1)
+    echo '[{"id":"00","directory":"sections/00","unit_reader":{"sha256":"'$units'"}}]' > "$job/section-plan.json"
+    echo '{"retry_count":1,"sections":[{"section":"00","retry":{"123456789abc-1":["missing"]},"response_sha256":"'$response'"}]}' > "$job/unit-check.json"
+    if [ "$STOP" = stale-repair ]; then echo stale >> "$job/sections/00/section.wiki"; fi
+  elif [ ! -e "$job/draft.wiki" ]; then
     echo assembled > "$job/draft.wiki"
     if [ "$STOP" != missing-section ]; then cp "$job/draft.wiki" "$job/sections/00/section.wiki"; fi
     step=assembled
@@ -73,14 +82,16 @@ echo "{\"type\":\"step_finish\",\"sessionID\":\"$id\",\"part\":{\"reason\":\"sto
 				t.Fatal(err)
 			}
 			entries, err := backlog.LoadCSV(p.dataset)
-			if err != nil || len(entries) != 1 || entries[0].Attempts != 1 || (entries[0].Status == backlog.StatusDone) != (stop == "") {
+			if err != nil || len(entries) != 1 || entries[0].Attempts != 1 || (entries[0].Status == backlog.StatusDone) != (stop == "" || stop == "repair") {
 				t.Fatalf("unexpected result %v: %v", entries, err)
 			}
 			want := 1
 			switch stop {
 			case "":
 				want = 4
-			case "missing-section", "wrong-session", "no-progress":
+			case "repair":
+				want = 5
+			case "missing-section", "wrong-session", "no-progress", "stale-repair":
 				want = 2
 			case "failed-audit":
 				want = 3

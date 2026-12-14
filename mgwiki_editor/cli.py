@@ -47,7 +47,7 @@ from .terminology_audit import audit_terminology
 from .transcription import audit_transcription
 from .usage import session_usage
 from .vocabulary import vocabulary
-from .workflow import assemble_sections, coverage_report, plan_sections
+from .workflow import assemble_sections, check_units, coverage_report, plan_sections
 
 
 def parser() -> argparse.ArgumentParser:
@@ -205,6 +205,12 @@ def parser() -> argparse.ArgumentParser:
         help="Offline, non-overwriting section inputs from any pinned source",
     )
     section_plan.add_argument("--job", type=Path, required=True)
+    section_plan.add_argument("--units", action="store_true", help="Plan protected prose units")
+    units = commands.add_parser("units-check", help="Report per-unit repairs and review flags")
+    units.add_argument("--job", type=Path, required=True)
+    units.add_argument("--section")
+    units.add_argument("--memory", help="Job-relative knowledge-index report")
+    units.add_argument("--output", type=Path)
     section_plan.add_argument(
         "--ranges",
         type=Path,
@@ -259,6 +265,7 @@ def parser() -> argparse.ArgumentParser:
         help="Offline candidate only; root draft and review gates unchanged",
     )
     assemble.add_argument("--job", type=Path, required=True)
+    assemble.add_argument("--clean-archives", action="store_true")
     assemble.add_argument(
         "--output",
         type=Path,
@@ -528,6 +535,7 @@ def main(argv: list[str] | None = None) -> int:
                 "sources-plan",
                 "section-pack",
                 "section-restore",
+                "units-check",
             }:
                 raise ValueError(f"{args.command} unsupported by configured broker; no fallback.")
             if args.command in {
@@ -635,7 +643,14 @@ def main(argv: list[str] | None = None) -> int:
                 level=args.level,
                 group_max_bytes=args.group_max_bytes,
                 mask_citations=not args.no_mask_citations,
+                units=args.units,
             )
+        elif args.command == "units-check":
+            result = check_units(args.job, args.section, args.memory)
+            if args.output:
+                write_new({args.output: json_bytes(result)})
+            print(json.dumps(result, ensure_ascii=True))
+            return int(bool(result["retry_count"]))
         elif args.command == "sources-plan":
             result = plan_sources(
                 args.job,
@@ -654,6 +669,7 @@ def main(argv: list[str] | None = None) -> int:
                 args.job,
                 output=args.output,
                 native_citations=args.native_citations,
+                clean_archives=args.clean_archives,
                 link_map=args.link_map,
             )
         elif args.command == "coverage":
@@ -827,13 +843,15 @@ def _broker_dispatch(args, socket: Path, capfile: Path) -> int:
     elif args.command == "countries":
         parameters = {"refresh": args.refresh}
     elif args.command == "sections-plan":
+        if args.units:
+            raise ValueError("Broker unit plans unsupported; no fallback.")
         if args.ranges is not None:
             raise ValueError("Broker plans full pinned source; custom ranges unsupported.")
         if args.group_max_bytes:
             raise ValueError("Broker plans ungrouped sections; group in a local plan.")
         parameters = {"level": args.level}
     elif args.command == "sections-assemble":
-        if args.native_citations or args.link_map or args.output:
+        if args.native_citations or args.link_map or args.output or args.clean_archives:
             raise ValueError("Broker assembles accepted native fragments; correct workers first.")
     elif args.command == "vocab":
         parameters = {"word": args.word, "language": args.language, "exact": args.exact}

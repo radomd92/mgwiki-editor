@@ -230,11 +230,12 @@ model, because an uncertain save must never be replayed.
 
 ## Cron
 
-The installed block runs five times a day:
+The main article job runs five times a day, with DeepSeek Flash primary and
+OpenAI Luna as the startup-only fallback. Recovery jobs keep their own settings.
 
 ```cron
 # >>> mgwiki-backlog (managed) >>>
-32 5,8,11,14,17 * * * cd /home/rado/jagwar && mkdir -p runs && PYTHONUTF8=1 PYWIKIBOT_DIR=/home/rado/.pywikibot PATH=/home/rado/.opencode/bin:/usr/local/bin:/usr/bin:/bin ./bin/mgwiki-backlog -model 'openai/gpt-6-luna#medium' -fallback-model 'deepseek/deepseek-flash' -timeout 4h >> runs/backlog-cron.log 2>&1
+32 5,8,11,14,17 * * * cd /home/rado/jagwar && mkdir -p runs && PYTHONUTF8=1 PYWIKIBOT_DIR=/home/rado/.pywikibot PATH=/home/rado/.opencode/bin:/usr/local/bin:/usr/bin:/bin ./bin/mgwiki-backlog -model 'deepseek/deepseek-flash' -fallback-model 'openai/gpt-6-luna#medium' -timeout 4h >> runs/backlog-cron.log 2>&1
 40 1,21 * * * cd /home/rado/jagwar && mkdir -p runs && PYTHONUTF8=1 PYWIKIBOT_DIR=/home/rado/.pywikibot PATH=/home/rado/.opencode/bin:/usr/local/bin:/usr/bin:/bin ./bin/mgwiki-backlog unblock -fallback-model 'deepseek/deepseek-flash' -timeout 15m >> runs/backlog-unblock.log 2>&1
 0 2,22 * * * cd /home/rado/jagwar && mkdir -p runs && PYTHONUTF8=1 PYWIKIBOT_DIR=/home/rado/.pywikibot PATH=/home/rado/.opencode/bin:/usr/local/bin:/usr/bin:/bin ./bin/mgwiki-backlog resume-unblocked -timeout 3h20m >> runs/backlog-resume.log 2>&1
 # <<< mgwiki-backlog (managed) <<<

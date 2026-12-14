@@ -52,78 +52,78 @@ def complete_workers(job: Path) -> None:
 def masked_job(job: Path) -> tuple[Path, Path, str]:
     raw = (
         'Fact.<ref name="a">Note. {{cite web|title=Édition\r\n|url=https://example.org/a}}'
-        '</ref> Second.<ref>{{cite book|title=A sufficiently long title|year=2000}}</ref>\n'
+        "</ref> Second.<ref>{{cite book|title=A sufficiently long title|year=2000}}</ref>\n"
         '== More ==\n<ref name="a" />\n'
     )
-    (job / 'source.wiki').write_bytes(raw.encode())
-    assert cli.main(['sections-plan', '--job', str(job)]) == 0
-    lead, body = read_json(job / 'section-plan.json')
-    assert 'citation_reader' not in body
-    view = (job / lead['citation_reader']['path']).read_bytes()
-    worker = ''.join(json.loads(line)['text'] for line in view.splitlines())
-    assert 'example.org' not in worker and 'Note.' in worker
+    (job / "source.wiki").write_bytes(raw.encode())
+    assert cli.main(["sections-plan", "--job", str(job)]) == 0
+    lead, body = read_json(job / "section-plan.json")
+    assert "citation_reader" not in body
+    view = (job / lead["citation_reader"]["path"]).read_bytes()
+    worker = "".join(json.loads(line)["text"] for line in view.splitlines())
+    assert "example.org" not in worker and "Note." in worker
     assert len(MARKER_RE.findall(worker)) == 2
     complete_workers(job)
-    return job, job / lead['directory'] / 'section.wiki', worker
+    return job, job / lead["directory"] / "section.wiki", worker
 
 
 def test_automatic_citation_assembly(masked_job):
     job, section, worker = masked_job
-    translated = worker.replace('Note.', 'Fanazavana.')
+    translated = worker.replace("Note.", "Fanazavana.")
     section.write_bytes(translated.encode())
     result = assemble_sections(job)
-    assert result['restored_citations'] == 2
-    draft = (job / 'assembly/draft.wiki').read_bytes()
-    assert draft.startswith((section.parent / 'source.wiki').read_bytes().replace(
-        b'Note.', b'Fanazavana.'
-    ))
+    assert result["restored_citations"] == 2
+    draft = (job / "assembly/draft.wiki").read_bytes()
+    assert draft.startswith(
+        (section.parent / "source.wiki").read_bytes().replace(b"Note.", b"Fanazavana.")
+    )
     assert section.read_bytes() == translated.encode()
-    report = read_json(job / 'assembly/assembly.json')
-    assert len(report['citation_restorations'][0]['citations']) == 2
-    assert report['editorial_review'] == 'pending'
-    assemble_sections(job, output=job / 'native', native_citations=True)
-    native = (job / 'native/draft.wiki').read_text(encoding='utf-8')
-    assert 'https://example.org/a' in native and '{{cite' not in native
+    report = read_json(job / "assembly/assembly.json")
+    assert len(report["citation_restorations"][0]["citations"]) == 2
+    assert report["editorial_review"] == "pending"
+    assemble_sections(job, output=job / "native", native_citations=True)
+    native = (job / "native/draft.wiki").read_text(encoding="utf-8")
+    assert "https://example.org/a" in native and "{{cite" not in native
 
 
-@pytest.mark.parametrize('error', ['lost', 'duplicate', 'swap', 'scope', 'hidden', 'tamper'])
+@pytest.mark.parametrize("error", ["lost", "duplicate", "swap", "scope", "hidden", "tamper"])
 def test_citation_assembly_fails_before_output(masked_job, error):
     job, section, worker = masked_job
     a, b = MARKER_RE.findall(worker)
-    if error == 'tamper':
-        plan = read_json(job / 'section-plan.json')
-        reader = plan[0]['citation_reader']
-        (job / reader['path']).write_bytes(b'changed')
-        reader['sha256'] = digest(b'changed')
-        write_json(job / 'section-plan.json', plan)
+    if error == "tamper":
+        plan = read_json(job / "section-plan.json")
+        reader = plan[0]["citation_reader"]
+        (job / reader["path"]).write_bytes(b"changed")
+        reader["sha256"] = digest(b"changed")
+        write_json(job / "section-plan.json", plan)
     else:
         worker = {
-            'lost': worker.replace(a, ''),
-            'duplicate': worker + a,
-            'swap': worker.replace(a, 'TEMP').replace(b, a).replace('TEMP', b),
-            'scope': worker.replace('name="a"', 'name="b"'),
-            'hidden': worker.replace(a, f'<!--{a}-->'),
+            "lost": worker.replace(a, ""),
+            "duplicate": worker + a,
+            "swap": worker.replace(a, "TEMP").replace(b, a).replace("TEMP", b),
+            "scope": worker.replace('name="a"', 'name="b"'),
+            "hidden": worker.replace(a, f"<!--{a}-->"),
         }[error]
-    section.write_text(worker, encoding='utf-8')
-    with pytest.raises(GuardError, match='marker|reader'):
+    section.write_text(worker, encoding="utf-8")
+    with pytest.raises(GuardError, match="marker|reader"):
         assemble_sections(job)
-    assert not (job / 'assembly').exists()
+    assert not (job / "assembly").exists()
 
 
-@pytest.mark.parametrize('flag', [[], ['--no-mask-citations']])
+@pytest.mark.parametrize("flag", [[], ["--no-mask-citations"]])
 def test_citation_visibility_and_opt_out(job, flag):
-    raw = '{{cite book|title=An example with a long title|publisher=Example Press}}'
-    visible = raw[:-2] + '|quote1=Visible text}}'
-    (job / 'source.wiki').write_text(raw + '\n' + visible)
-    assert cli.main(['sections-plan', '--job', str(job), *flag]) == 0
-    row, = read_json(job / 'section-plan.json')
+    raw = "{{cite book|title=An example with a long title|publisher=Example Press}}"
+    visible = raw[:-2] + "|quote1=Visible text}}"
+    (job / "source.wiki").write_text(raw + "\n" + visible)
+    assert cli.main(["sections-plan", "--job", str(job), *flag]) == 0
+    (row,) = read_json(job / "section-plan.json")
     if flag:
-        assert 'citation_reader' not in row
+        assert "citation_reader" not in row
         complete_workers(job)
-        assert assemble_sections(job)['restored_citations'] == 0
+        assert assemble_sections(job)["restored_citations"] == 0
     else:
-        data = (job / row['citation_reader']['path']).read_bytes()
-        masked = ''.join(json.loads(line)['text'] for line in data.splitlines())
+        data = (job / row["citation_reader"]["path"]).read_bytes()
+        masked = "".join(json.loads(line)["text"] for line in data.splitlines())
         assert masked.endswith(visible) and not masked.startswith(raw)
 
 
@@ -179,25 +179,25 @@ def test_plan_generates_hash_bound_lossless_readers(job: Path) -> None:
 
 
 def test_packed_reader_offsets_and_legacy_replay(job: Path) -> None:
-    text = 'Ω\r\n\n"quoted"\n' + 'x' * 90 + '\nTail\nEnd'
+    text = 'Ω\r\n\n"quoted"\n' + "x" * 90 + "\nTail\nEnd"
     packed = lossless_reader(text, 80, pack_lines=True)
     rows = [json.loads(line) for line in packed.splitlines()]
-    assert [r['line'] for r in rows] == [1, 4, 4, 5]
-    assert ''.join(r['text'] for r in rows) == text
+    assert [r["line"] for r in rows] == [1, 4, 4, 5]
+    assert "".join(r["text"] for r in rows) == text
     for row in rows:
-        assert text.startswith(row['text'], row['offset'])
+        assert text.startswith(row["text"], row["offset"])
     plan_sections(job)
-    plan = read_json(job / 'section-plan.json')
+    plan = read_json(job / "section-plan.json")
     for row in plan:
-        reader = row['reader']
-        assert reader.pop('pack_lines') is True
-        original = (job / row['directory'] / 'source.wiki').read_bytes().decode()
+        reader = row["reader"]
+        assert reader.pop("pack_lines") is True
+        original = (job / row["directory"] / "source.wiki").read_bytes().decode()
         legacy = lossless_reader(original)
-        (job / reader['path']).write_bytes(legacy)
-        reader['sha256'] = digest(legacy)
-    write_json(job / 'section-plan.json', plan)
+        (job / reader["path"]).write_bytes(legacy)
+        reader["sha256"] = digest(legacy)
+    write_json(job / "section-plan.json", plan)
     complete_workers(job)
-    assert assemble_sections(job)['status'] == 'candidate_only'
+    assert assemble_sections(job)["status"] == "candidate_only"
 
 
 def test_assembly_rejects_reader_corruption_even_with_updated_hash(job: Path) -> None:

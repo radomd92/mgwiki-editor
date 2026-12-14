@@ -121,24 +121,53 @@ def test_cli_promote_and_index(job: Path, tmp_path: Path, capsys: pytest.Capture
 
 def test_reviewed_term_reuse_preserves_senses_and_conflicts(job, tmp_path, capsys):
     base = {
-        "source_language": "en", "domain": "medicine", "source_term": "cold",
-        "status": "descriptive", "evidence_files": ["notes.wiki"],
+        "source_language": "en",
+        "domain": "medicine",
+        "source_term": "cold",
+        "status": "descriptive",
+        "evidence_files": ["notes.wiki"],
     }
     vocab = job / "vocabulary.json"
-    vocab.write_text(json.dumps([
-        dict(base, source_sense="illness", chosen_expression="sery"),
-        dict(base, source_sense="temperature", chosen_expression="mangatsiaka"),
-        dict(base, source_sense="illness", chosen_expression="other candidate"),
-        dict(base, source_sense="unreviewed", chosen_expression="private"),
-    ]))
-    memory = write_memory(job, [dict(entry(), vocabulary_indices=[0, 1, 2],
-                                     reviewed_vocabulary_sha256=digest(vocab.read_bytes()))])
+    vocab.write_text(
+        json.dumps(
+            [
+                dict(base, source_sense="illness", chosen_expression="sery"),
+                dict(base, source_sense="temperature", chosen_expression="mangatsiaka"),
+                dict(base, source_sense="illness", chosen_expression="other candidate"),
+                dict(base, source_sense="unreviewed", chosen_expression="private"),
+            ]
+        )
+    )
+    memory = write_memory(
+        job,
+        [
+            dict(
+                entry(),
+                vocabulary_indices=[0, 1, 2],
+                reviewed_vocabulary_sha256=digest(vocab.read_bytes()),
+            )
+        ],
+    )
     root = tmp_path / "shared"
     promote_memory(job, memory, root)
     terms = tmp_path / "terms.json"
     terms.write_text(json.dumps(["cold", "Cold", "cold"]))
-    assert cli.main(["knowledge-index", "--root", str(root), "--terms", str(terms),
-                     "--domain", "medicine", "--language", "en"]) == 0
+    assert (
+        cli.main(
+            [
+                "knowledge-index",
+                "--root",
+                str(root),
+                "--terms",
+                str(terms),
+                "--domain",
+                "medicine",
+                "--language",
+                "en",
+            ]
+        )
+        == 0
+    )
     result = json.loads(capsys.readouterr().out)
     assert result["missing"] == ["Cold"]
     illness, temperature = result["matches"]
@@ -155,7 +184,15 @@ def test_reviewed_term_reuse_preserves_senses_and_conflicts(job, tmp_path, capsy
 def test_unresolved_sense_cannot_be_promoted(job, tmp_path):
     vocab = job / "vocabulary.json"
     vocab.write_text('[{"status":"unresolved","source_language":"en","domain":"medicine"}]')
-    memory = write_memory(job, [dict(entry(), vocabulary_indices=[0],
-                                     reviewed_vocabulary_sha256=digest(vocab.read_bytes()))])
+    memory = write_memory(
+        job,
+        [
+            dict(
+                entry(),
+                vocabulary_indices=[0],
+                reviewed_vocabulary_sha256=digest(vocab.read_bytes()),
+            )
+        ],
+    )
     with pytest.raises(GuardError, match="Ineligible"):
         promote_memory(job, memory, tmp_path / "shared")

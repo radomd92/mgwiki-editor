@@ -211,7 +211,8 @@ def parser() -> argparse.ArgumentParser:
     )
     section_plan.add_argument("--level", type=int, choices=range(1, 7), default=2)
     section_plan.add_argument(
-        "--no-mask-citations", action="store_true",
+        "--no-mask-citations",
+        action="store_true",
         help="Use raw section readers for manual citation editing (local plans only)",
     )
     section_plan.add_argument(
@@ -613,7 +614,9 @@ def main(argv: list[str] | None = None) -> int:
             result = merge_vocabulary(args.job, args.output)
         elif args.command == "sections-plan":
             result = plan_sections(
-                args.job, ranges=args.ranges, level=args.level,
+                args.job,
+                ranges=args.ranges,
+                level=args.level,
                 group_max_bytes=args.group_max_bytes,
                 mask_citations=not args.no_mask_citations,
             )
@@ -732,7 +735,9 @@ def main(argv: list[str] | None = None) -> int:
             write_new({args.output: json_bytes(result)})
             if args.command == "offline-audit" and not args.summary:
                 result = {
-                    **result, "manifest": str(args.output), "sha256": digest(json_bytes(result)),
+                    **result,
+                    "manifest": str(args.output),
+                    "sha256": digest(json_bytes(result)),
                 }
                 if args.reuse:
                     result["reused"] = [r["check"] for r in result["checks"] if r["reused"]]

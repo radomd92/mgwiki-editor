@@ -88,7 +88,7 @@ def lookup_batch(
 
 def _audit_engine() -> str:
     """Invalidate old reports after tool, parser or Python changes."""
-    modules = {p.name: digest(p.read_bytes()) for p in Path(__file__).parent.glob('*.py')}
+    modules = {p.name: digest(p.read_bytes()) for p in Path(__file__).parent.glob("*.py")}
     return digest(json_bytes([modules, sys.version, mwparserfromhell.__version__]))
 
 
@@ -107,11 +107,13 @@ def _previous_checks(job: Path, reuse: tuple[str, str] | None) -> dict:
     previous = read_evidence(job, name)
     data = previous.data
     if (
-        previous.sha256 != expected or data.get('status') != 'reports_only'
-        or data.get('schema') != 1 or data.get('failed_checks') != []
+        previous.sha256 != expected
+        or data.get("status") != "reports_only"
+        or data.get("schema") != 1
+        or data.get("failed_checks") != []
     ):
-        raise GuardError('Invalid or changed prior audit manifest.')
-    return {row['check']: row for row in data['checks'] if row['status'] == 'ok'}
+        raise GuardError("Invalid or changed prior audit manifest.")
+    return {row["check"]: row for row in data["checks"] if row["status"] == "ok"}
 
 
 def offline_audit(
@@ -134,8 +136,10 @@ def offline_audit(
     previous = _previous_checks(job, reuse)
     engine = _audit_engine()
     extras = {
-        'coverage': ['source.wiki'], 'citation-audit': ['source.wiki'],
-        'metadata-audit': evidence or [], 'terminology-audit': ['vocabulary.json'],
+        "coverage": ["source.wiki"],
+        "citation-audit": ["source.wiki"],
+        "metadata-audit": evidence or [],
+        "terminology-audit": ["vocabulary.json"],
     }
 
     def validate():
@@ -162,15 +166,15 @@ def offline_audit(
             names = [draft, *extras.get(name, [])]
             key = _check_key(job, name, names, engine)
             prior = previous.get(name)
-            reused = bool(name != 'vocab-audit' and prior and prior.get('input_key') == key)
+            reused = bool(name != "vocab-audit" and prior and prior.get("input_key") == key)
             if reused:
-                raw = evidence_path(job, prior['output']).read_bytes()
-                if digest(raw) != prior['sha256']:
-                    raise GuardError(f'Prior audit report changed: {name}')
+                raw = evidence_path(job, prior["output"]).read_bytes()
+                if digest(raw) != prior["sha256"]:
+                    raise GuardError(f"Prior audit report changed: {name}")
             else:
                 raw = json_bytes(run())
             if key != _check_key(job, name, names, engine):
-                raise GuardError(f'Audit input changed during check: {name}')
+                raise GuardError(f"Audit input changed during check: {name}")
             outputs[path] = raw
             checks.append(
                 {

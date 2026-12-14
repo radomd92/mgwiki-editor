@@ -82,8 +82,13 @@ def classify(size: int) -> str:
     if size < 0:
         raise GuardError("Negative adjusted character count; manual review required.")
     return (
-        "absent" if size == 0 else "stubs" if size < 10000
-        else "articles" if size < 30000 else "longarticles"
+        "absent"
+        if size == 0
+        else "stubs"
+        if size < 10000
+        else "articles"
+        if size < 30000
+        else "longarticles"
     )
 
 
@@ -129,9 +134,8 @@ class Collector:
         path = self.output / name
         if path.exists():
             record = json.loads(path.read_text(encoding="utf-8"))
-            if (
-                record.get("request") != request
-                or record.get("sha256") != digest(json_bytes(record.get("response")))
+            if record.get("request") != request or record.get("sha256") != digest(
+                json_bytes(record.get("response"))
             ):
                 raise GuardError(f"Corrupt cached response: {path}")
         else:
@@ -146,7 +150,8 @@ class Collector:
             if "error" in response or "continue" in response or "warnings" in response:
                 raise GuardError("Incomplete API response; refusing partial score.")
             record = {
-                "request": request, "response": response,
+                "request": request,
+                "response": response,
                 "retrieved_at": datetime.now(UTC).isoformat(),
                 "sha256": digest(json_bytes(response)),
             }
@@ -188,8 +193,12 @@ def calculate(sample: dict, collector: Collector) -> tuple[dict, list[dict]]:
         for start in range(0, len(items), 50):
             batch = items[start : start + 50]
             query = collector.query(
-                language, titles="|".join(item["title"] for item in batch),
-                prop="pageprops|langlinks", ppprop="wikibase_item", lllang="mg", lllimit="max",
+                language,
+                titles="|".join(item["title"] for item in batch),
+                prop="pageprops|langlinks",
+                ppprop="wikibase_item",
+                lllang="mg",
+                lllimit="max",
             )
             pages, aliases = page_map(query)
             for item in batch:
@@ -200,14 +209,19 @@ def calculate(sample: dict, collector: Collector) -> tuple[dict, list[dict]]:
                     )
                 links = page.get("langlinks", [])
                 targets[item["item"]] = next(
-                    (link["title"] for link in links if link["lang"] == "mg"), None,
+                    (link["title"] for link in links if link["lang"] == "mg"),
+                    None,
                 )
     titles = sorted({title for title in targets.values() if title})
     pages, aliases = {}, {}
     for start in range(0, len(titles), 50):
         query = collector.query(
-            "mg", titles="|".join(titles[start : start + 50]), redirects=1,
-            prop="revisions", rvprop="ids|timestamp|content", rvslots="main",
+            "mg",
+            titles="|".join(titles[start : start + 50]),
+            redirects=1,
+            prop="revisions",
+            rvprop="ids|timestamp|content",
+            rvslots="main",
         )
         batch_pages, batch_aliases = page_map(query)
         pages.update(batch_pages)
@@ -221,19 +235,28 @@ def calculate(sample: dict, collector: Collector) -> tuple[dict, list[dict]]:
             raise GuardError(f"Invalid or non-mainspace target: {title}")
         revision = next(iter(page.get("revisions", [])), {})
         text = revision.get("slots", {}).get("main", {}).get("content")
-        if title and not page.get("missing") and (
-            not isinstance(text, str) or not revision.get("revid")
+        if (
+            title
+            and not page.get("missing")
+            and (not isinstance(text, str) or not revision.get("revid"))
         ):
             raise GuardError(f"Missing/hidden revision content: {title}")
         text = text or ""
         size = article_size(text, set(sample["interwiki_languages"]))
-        rows.append({
-            "item": item["item"], "label": item["label"], "title": title,
-            "resolved_title": resolved, "revision_id": revision.get("revid"),
-            "timestamp": revision.get("timestamp"), "raw_chars": len(text),
-            "weighted_chars": size, "category": classify(size),
-            "english_excluded": is_english(text),
-        })
+        rows.append(
+            {
+                "item": item["item"],
+                "label": item["label"],
+                "title": title,
+                "resolved_title": resolved,
+                "revision_id": revision.get("revid"),
+                "timestamp": revision.get("timestamp"),
+                "raw_chars": len(text),
+                "weighted_chars": size,
+                "category": classify(size),
+                "english_excluded": is_english(text),
+            }
+        )
     counts = dict.fromkeys(("absent", "stubs", "articles", "longarticles"), 0)
     for row in rows:
         if not row["english_excluded"]:
@@ -244,11 +267,18 @@ def calculate(sample: dict, collector: Collector) -> tuple[dict, list[dict]]:
         raise GuardError("No scorable sample entries.")
     score = 100 * raw / (included * 9)
     report = {
-        "sample_sha256": digest(json_bytes(sample)), "sample_source": sample["source"],
-        "method_source": sample["method_source"], "sample_count": len(rows), "weight": 1.0,
-        "retrieval_started_at": min(collector.times), "retrieval_finished_at": max(collector.times),
-        "counts": counts, "english_excluded": len(rows) - included,
-        "raw_score": raw, "score": score, "score_fixed_1000": raw / 90,
+        "sample_sha256": digest(json_bytes(sample)),
+        "sample_source": sample["source"],
+        "method_source": sample["method_source"],
+        "sample_count": len(rows),
+        "weight": 1.0,
+        "retrieval_started_at": min(collector.times),
+        "retrieval_finished_at": max(collector.times),
+        "counts": counts,
+        "english_excluded": len(rows) - included,
+        "raw_score": raw,
+        "score": score,
+        "score_fixed_1000": raw / 90,
         "rank_against_reference": 1 + sum(s > score for s in sample["reference"]["other_scores"]),
         "reference_date": sample["reference"]["date"],
         "change_from_reference": score - sample["reference"]["mg_score"],

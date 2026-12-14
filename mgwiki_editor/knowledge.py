@@ -123,7 +123,9 @@ def promote_memory(
         if "vocabulary_indices" in entry:
             indices = entry["vocabulary_indices"]
             if (
-                entry["target_language"] != "mg" or not isinstance(indices, list) or not indices
+                entry["target_language"] != "mg"
+                or not isinstance(indices, list)
+                or not indices
                 or any(type(i) is not int or i < 0 for i in indices)
                 or len(set(indices)) != len(indices)
             ):
@@ -143,16 +145,21 @@ def promote_memory(
                     row.get("source_language") != entry["source_language"]
                     or row.get("domain") != entry["domain"]
                     or row.get("status") not in {"verified", "descriptive"}
-                    or not isinstance(files, list) or not files
+                    or not isinstance(files, list)
+                    or not files
                 ):
                     raise GuardError(f"Ineligible vocabulary record: {index}")
                 for name in files:
                     evidence_path(job, name)
-                candidates.append({
-                    "index": index, "status": row["status"],
-                    "term": _text(row, "source_term"), "sense": _text(row, "source_sense"),
-                    "expression": _text(row, "chosen_expression"),
-                })
+                candidates.append(
+                    {
+                        "index": index,
+                        "status": row["status"],
+                        "term": _text(row, "source_term"),
+                        "sense": _text(row, "source_sense"),
+                        "expression": _text(row, "chosen_expression"),
+                    }
+                )
             entry["term_candidates"] = candidates
             entry["vocabulary_sha256"] = vocabulary.sha256
         path = output_dir / f"{entry['id']}.json"
@@ -195,9 +202,12 @@ def term_index(root: Path, terms: Path, domain: str | None, language: str | None
         raw = path.read_bytes()
         entry = validate_entry(json.loads(raw))
         if (
-            entry["scope"] != "general" or entry["status"] != "reviewed"
-            or entry["source_language"] != language or entry["target_language"] != "mg"
-            or entry["domain"] != domain or not entry.get("term_candidates")
+            entry["scope"] != "general"
+            or entry["status"] != "reviewed"
+            or entry["source_language"] != language
+            or entry["target_language"] != "mg"
+            or entry["domain"] != domain
+            or not entry.get("term_candidates")
         ):
             continue
         if (
@@ -219,7 +229,9 @@ def term_index(root: Path, terms: Path, domain: str | None, language: str | None
                 [path.stem, row["index"], row["status"]]
             )
     return {
-        "status": "advisory_only", "domain": domain, "source_language": language,
+        "status": "advisory_only",
+        "domain": domain,
+        "source_language": language,
         "entry_sha256": origins,
         "matches": [
             {"term": term, "sense": sense, "options": options, "conflict": len(options) > 1}

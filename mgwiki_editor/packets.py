@@ -96,12 +96,21 @@ def protect_citations(text: str, *, automatic: bool = False) -> tuple[str, list[
                     or (name == "citation" and str(param.name).strip().isdecimal())
                     for param in node.params
                 )
-                if automatic and name in CITATIONS and (
-                    has_prose or any(
-                        not param.showkey or str(param.name).strip().isdecimal()
-                        or re.search(r"quote|quotation|passage|note|extrait|comment|annotation",
-                                     str(param.name), re.I)
-                        for param in node.params
+                if (
+                    automatic
+                    and name in CITATIONS
+                    and (
+                        has_prose
+                        or any(
+                            not param.showkey
+                            or str(param.name).strip().isdecimal()
+                            or re.search(
+                                r"quote|quotation|passage|note|extrait|comment|annotation",
+                                str(param.name),
+                                re.I,
+                            )
+                            for param in node.params
+                        )
                     )
                 ):
                     continue

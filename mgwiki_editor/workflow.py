@@ -171,7 +171,9 @@ def plan_sections(
                 view = lossless_reader(worker, pack_lines=True)
                 outputs[job / worker_path] = view
                 row["citation_reader"] = {
-                    "path": worker_path, "sha256": digest(view), "count": len(protected),
+                    "path": worker_path,
+                    "sha256": digest(view),
+                    "count": len(protected),
                 }
                 protected_count += len(protected)
         plan.append(
@@ -253,9 +255,15 @@ def _load_plan(
             if protected:
                 path = row["directory"] + "/worker-reader.jsonl"
                 view = lossless_reader(worker, pack_lines=True)
-                if row.get("citation_reader") != {
-                    "path": path, "sha256": digest(view), "count": len(protected),
-                } or evidence_path(job, path).read_bytes() != view:
+                if (
+                    row.get("citation_reader")
+                    != {
+                        "path": path,
+                        "sha256": digest(view),
+                        "count": len(protected),
+                    }
+                    or evidence_path(job, path).read_bytes() != view
+                ):
                     raise GuardError(f"Citation reader changed: {row['id']}")
                 if packets is not None:
                     packets[row["id"]] = (worker, protected)
@@ -331,10 +339,13 @@ def assemble_sections(
             artifacts[reader["path"]] = reader["sha256"]
             worker, records = packets[row["id"]]
             fragment = restore_markers(fragment, records, worker=worker)
-            restorations.append({
-                "section_id": row["id"], "restored_sha256": digest(fragment.encode()),
-                "citations": [{"marker": r["marker"], "sha256": r["sha256"]} for r in records],
-            })
+            restorations.append(
+                {
+                    "section_id": row["id"],
+                    "restored_sha256": digest(fragment.encode()),
+                    "citations": [{"marker": r["marker"], "sha256": r["sha256"]} for r in records],
+                }
+            )
         elif MARKER_PREFIX in fragment:
             raise GuardError(f"Unexpected citation marker: {row['id']}")
         # Map before citation conversion: original citation metadata stays protected.

@@ -45,10 +45,19 @@ class FakeWiki:
         pages = []
         for title in params["titles"].split("|"):
             if self.language == "mg":
-                page = {"title": title, "ns": 0, "revisions": [{
-                    "revid": 123, "timestamp": "2026-12-12T00:00:00Z",
-                    "slots": {"main": {"content": "é" * (9999 if title == "Target1" else 30000)}},
-                }]}
+                page = {
+                    "title": title,
+                    "ns": 0,
+                    "revisions": [
+                        {
+                            "revid": 123,
+                            "timestamp": "2026-12-12T00:00:00Z",
+                            "slots": {
+                                "main": {"content": "é" * (9999 if title == "Target1" else 30000)}
+                            },
+                        }
+                    ],
+                }
             else:
                 number = int(title.removeprefix("Item"))
                 page = {"title": title, "ns": 0, "pageprops": {"wikibase_item": f"Q{number}"}}
@@ -74,10 +83,17 @@ def test_pinned_sample():
     assert len(pinned["reference"]["other_scores"]) == 347
 
 
-@pytest.mark.parametrize("size,category", [
-    (0, "absent"), (1, "stubs"), (9999, "stubs"),
-    (10000, "articles"), (29999, "articles"), (30000, "longarticles"),
-])
+@pytest.mark.parametrize(
+    "size,category",
+    [
+        (0, "absent"),
+        (1, "stubs"),
+        (9999, "stubs"),
+        (10000, "articles"),
+        (29999, "articles"),
+        (30000, "longarticles"),
+    ],
+)
 def test_thresholds(size, category):
     assert classify(size) == category
 
@@ -155,11 +171,14 @@ def test_corrupt_cache_fails_closed(tmp_path, sample):
         collector.query("en", titles="Item1")
 
 
-@pytest.mark.parametrize("response", [
-    {"continue": {}, "query": {"pages": []}},
-    {"warnings": {}, "query": {"pages": []}},
-    {"error": {"code": "maxlag"}},
-])
+@pytest.mark.parametrize(
+    "response",
+    [
+        {"continue": {}, "query": {"pages": []}},
+        {"warnings": {}, "query": {"pages": []}},
+        {"error": {"code": "maxlag"}},
+    ],
+)
 def test_partial_response_never_becomes_absent(tmp_path, sample, response):
     wiki = FakeWiki()
     wiki.override = response
@@ -201,10 +220,16 @@ def test_cli_offline_artifacts(tmp_path, sample, monkeypatch, capsys):
         Collector(output, sample, offline=True).write_once("report.json", b"different")
 
 
-@pytest.mark.parametrize("change,expected", [
-    ("english", None), ("redirect", None), ("missing", None),
-    ("namespace", "non-mainspace"), ("hidden", "hidden revision"),
-])
+@pytest.mark.parametrize(
+    "change,expected",
+    [
+        ("english", None),
+        ("redirect", None),
+        ("missing", None),
+        ("namespace", "non-mainspace"),
+        ("hidden", "hidden revision"),
+    ],
+)
 def test_target_edge_cases(tmp_path, sample, change, expected):
     class AlteredWiki(FakeWiki):
         def simple_request(self, **params):
@@ -244,8 +269,11 @@ def test_target_edge_cases(tmp_path, sample, change, expected):
 def test_standalone_help_from_uninstalled_checkout(tmp_path):
     script = Path(__file__).resolve().parent.parent / "scripts/recalculate_mg_sample.py"
     result = subprocess.run(
-        [sys.executable, str(script), "--help"], cwd=tmp_path,
-        capture_output=True, text=True, check=False,
+        [sys.executable, str(script), "--help"],
+        cwd=tmp_path,
+        capture_output=True,
+        text=True,
+        check=False,
     )
     assert result.returncode == 0, result.stderr
     assert "--offline" in result.stdout

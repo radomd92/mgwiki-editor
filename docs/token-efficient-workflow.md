@@ -70,6 +70,34 @@ frequency. Shared candidates are advisory. Verify current meaning and preserve
 all required technical, Kajy and dictionary checks. Reuse an already pinned lookup
 within a job only when its edition, term and evidence still apply.
 
+For `lookup-batch`, supply `--reuse-index evidence/dictionary.json` pointing to
+job-relative `dictionary-index` output. The batch verifies the index against
+current files and reuses a single dated `found` response with entries, citing
+the original path. Conflicts, misses and pending replies stay on the normal
+lookup path. An all-hit batch creates no new reply directory. Omit the option
+for fresh lookups.
+
+For `knowledge-index --terms TERMS --language en --domain medicine`, optional
+`--database PATH.sqlite` builds or reads an immutable SQLite snapshot of reviewed
+general tips and examples. Use a fresh path after shared entries change. Optional
+`example` on a reviewed entry has keys `source` and `translation` (one short,
+reusable bilingual example, never an article draft). Separate `suggestions` show
+exact or nearby problem/example matches; `matches` remains exact terminology.
+Read relevant suggestions only; confirm context and evidence independently.
+
+See [translation units](translation-units.md) for single-reader assignments,
+delta checks and repair. Keep full guides once per worker session. On resume,
+send IDs and evidence paths instead of replaying guides, source and reports.
+Assembly adds ranges and structural counts to section handoffs automatically;
+workers still record coverage by heading, decisions, exceptions and open issues.
+
+`session-usage --input sessions.json --translated-words N --published-articles M`
+normalizes selected counters using supplied scope totals. Optional string labels
+`article`, `agent`, `model`, `phase` survive per session. Reported costs require
+numeric `cost` on every selected session in the same currency. Retry cost counts
+only separately labeled `phase: retry` sessions when all phases are supplied;
+mixed-session repairs need separate measurements. Compare like scopes only.
+
 After reviewing reusable senses, use `vocabulary-view` record indices and full
 file SHA-256. Add `vocabulary_indices` (distinct zero-based integers) and
 `reviewed_vocabulary_sha256` to a reviewed general `translation-memory.json`

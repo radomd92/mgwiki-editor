@@ -8,16 +8,21 @@ Existing local merges and broker assignments keep their original protocol.
 
 ## Worker contract for `unit_reader` rows
 
-Read assigned `units.json` and full `worker-reader.jsonl` for context. Rejoin
-JSONL text before interpreting tokens. Only translate `units[].text`. Each
-response starts on its own line in the assigned `section.wiki`, for example:
+With `compact_sha256`, read only `units.tsv` as source, in full. Copy its first
+line exactly into `section.wiki`, then translate positive IDs once each. Use real
+tabs. Omit zero rows (ref, paragraph or list context). Tab alone before text
+continues after a newline; `+` and tab join directly, without space or newline.
+Rejoin before interpreting markup. Example:
 
 ```text
-<!--MGUNIT:0123456789ab-1-->== Biby mampinono ==
-<!--MGUNIT:0123456789ab-2-->Mivelatra ny havokavoka rehefa mifoka rivotra.
+<!--MGUNIT:0123456789ab-->
+1	== Biby mampinono ==
+2	Mivelatra ny havokavoka rehefa mifoka rivotra.
 ```
 
-Copy exact IDs, once each. Body may span lines. Omit `layout`, citation markers,
+Legacy plan without `compact_sha256`: read `units.json` in full (layout gives
+context), translate each unit as `<!--MGUNIT:0123456789ab-1-->text` using its
+exact ID, once each. Body may span lines. Omit `layout`, citation markers,
 reference definitions and calls: Python inserts them at original boundaries.
 Preserve meaning across clause boundaries. Translate wikitext links and captions,
 keep media filenames, URLs and literal formulas. Retain normal notes and vocabulary
@@ -27,7 +32,9 @@ outputs. For follow-up edit only affected IDs. No worker CLI or new permissions.
 
 `python3 -m mgwiki_editor units-check --job runs/JOB --section ID` recomputes
 progress from pinned inputs and current `section.wiki`. Omit `--section` for all.
-Use `--output runs/JOB/unit-check-N.json` for a new checkpoint. Optional
+Stdout gives counts and exceptions by numeric ID. Use `--output runs/JOB/unit-check-N.json`
+for full evidence. `--previous unit-check-N.json` adds changed and adjacent IDs
+for focused rereading. Check wider terminology and reference dependencies too. Optional
 `--memory evidence/terms.json` reads job-relative `knowledge-index --terms`
 output for the relevant domain. Review sense options, never auto-substitute.
 

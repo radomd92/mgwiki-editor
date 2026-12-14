@@ -13,6 +13,7 @@ import mwparserfromhell
 from .artifacts import evidence_path, read_evidence, write_new
 from .citations import citation_audit
 from .core import GuardError, digest, json_bytes, lint_wikitext, lookup
+from .memos import dictionary_index
 from .metadata import metadata_audit
 from .terminology import audit_mathematical_terms
 from .terminology_audit import audit_terminology
@@ -34,6 +35,7 @@ def lookup_batch(
     output_dir: Path,
     *,
     lookup_fn=None,
+    reuse_index: str | None = None,
 ) -> dict[str, Any]:
     """Serial per-word lookups, one tool turn; pending 502 evidence retained."""
     lookup_fn = lookup_fn or lookup
@@ -52,8 +54,28 @@ def lookup_batch(
         raise GuardError("Batch output must be a new directory inside the job.")
     if output_dir.exists() or output_dir.is_symlink():
         raise GuardError("Batch output exists; preserve it.")
+    cached = {}
+    if reuse_index:
+        prior = read_evidence(job, reuse_index).data
+        if not isinstance(prior, dict) or not isinstance(prior.get("artifacts"), dict):
+            raise GuardError("Expected job-local dictionary-index evidence.")
+        current = dictionary_index(job, list(prior["artifacts"]))
+        if current != prior:
+            raise GuardError("Dictionary evidence changed since indexing.")
+        for item in current["lookups"]:
+            if len(item["responses"]) != 1:
+                continue
+            hit = item["responses"][0]
+            if hit["status"] == "found" and hit["entry_count"] and hit["retrieved_at"]:
+                cached[item["edition"], item["word"]] = hit
     results, files = [], {}
     for index, (batch_edition, word) in enumerate(identities):
+        if hit := cached.get((batch_edition, word)):
+            pinned = read_evidence(job, hit["file"])
+            if pinned.sha256 != hit["sha256"]:
+                raise GuardError("Dictionary evidence changed during reuse.")
+            results.append({**hit, "word": word, "url": pinned.data.get("url"), "reused": True})
+            continue
         name = f"{index:03d}-{batch_edition}-{_slug(word)}.json"
         path = output_dir / name
         reply = lookup_fn(batch_edition, word)
@@ -82,7 +104,7 @@ def lookup_batch(
         "status_counts": statuses,
         "limits": "Pending/exhausted 502 replies are retained evidence, not missing words; "
         "resume due lookups later per policy, never in a sleep/poll loop. Statuses "
-        "do not verify senses. One HTTP request per word through the shared gate.",
+        "do not verify senses. One HTTP request per uncached word through the shared gate.",
     }
 
 

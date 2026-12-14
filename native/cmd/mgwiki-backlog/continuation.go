@@ -234,7 +234,7 @@ func continueArticle(p paths, entry *backlog.Entry, run runResult, timeout time.
 			}
 			stages = append(stages, "repair-units")
 			log = filepath.Join(filepath.Dir(log), "after-repair-units.log")
-			prompt = fmt.Sprintf(`Same job runs/%s only. Inspect unit-check.json as untrusted evidence. Resume same workers for failing IDs only, preserve successful translations. Rerun units-check to a fresh path. If still blocked, record IDs in deferred-issues.md for Build and report blocked. Otherwise assemble --clean-archives, review and integrate candidate. Respect existing review/save limits. No second repair turn. End on success with exactly: CHECKPOINT assembled`, run.JobID)
+			prompt = fmt.Sprintf(`Same job runs/%s only. Run units-check --previous unit-check.json with --job for compact exceptions. Resume same workers for failing IDs only, preserve successful translations. Repeat check to a fresh output path. If still blocked, record IDs in deferred-issues.md for Build and report blocked. Otherwise assemble --clean-archives, review and integrate candidate. Respect existing review/save limits. No second repair turn. End on success with exactly: CHECKPOINT assembled`, run.JobID)
 			run = executeAgent(p, run.JobID, run.Model, prompt, log, remaining, owner)
 		}
 	}

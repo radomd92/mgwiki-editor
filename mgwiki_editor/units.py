@@ -128,17 +128,76 @@ def _normalize(text):
     return str(code)
 
 
+def _header(plan):
+    return PREFIX + plan["units"][0]["id"].split("-")[0] + "-->"
+
+
+def compact_reader(plan):
+    """One context stream. Zero rows describe boundaries owned by the assembler."""
+    lines = [_header(plan)]
+    for item in plan["layout"]:
+        if isinstance(item, int):
+            for i, line in enumerate(plan["units"][item]["text"].split("\n")):
+                prefix = str(item + 1) if i == 0 else ""
+                lines.append(prefix + "\t" + line[:1000])
+                lines.extend("+\t" + line[j : j + 1000] for j in range(1000, len(line), 1000))
+        elif item.startswith("<"):
+            lines.append("0\t[ref]")
+        elif item.strip() or "\n" in item:
+            lines.append("0\t" + item.replace("\n", r"\n"))
+    return ("\n".join(lines) + "\n").encode()
+
+
+def _compact_values(plan, response):
+    header, _, body = response.partition("\n")
+    if header.rstrip("\r") != _header(plan) or PREFIX in body:
+        raise GuardError("Wrong section or malformed compact unit header.")
+    values = {}
+    last = None
+    for line in body.removesuffix("\n").split("\n") if body else ():
+        key, sep, text = line.partition("\t")
+        if not sep or (key in {"", "+"} and not values):
+            raise GuardError("Expected unit number and tab or tab-indented continuation.")
+        if key == "+":
+            values[last][-1] += text
+            continue
+        if not key:
+            values[last].append(text)
+            continue
+        if not re.fullmatch("[1-9][0-9]{0,8}", key) or int(key) > len(plan["units"]):
+            raise GuardError("Invalid compact unit number.")
+        last = plan["units"][int(key) - 1]["id"]
+        if last in values:
+            raise GuardError(f"Duplicate unit number: {key}")
+        values[last] = [text]
+    return {k: "\n".join(lines).strip() for k, lines in values.items()}
+
+
+def unit_summary(result):
+    sections = []
+    for row in result["sections"]:
+        summary = {k: row[k] for k in ("section", "total", "changed", "adjacent") if k in row}
+        for field in ("retry", "review"):
+            if row[field]:
+                summary[field] = {k.split("-")[-1]: v for k, v in row[field].items()}
+        sections.append(summary)
+    return {**result, "sections": sections}
+
+
 def reconstruct(plan, response: str, *, language="en", terms=()):
     """Return partial progress and targeted retry IDs. No partial article output."""
     rows = {u["id"]: u["text"] for u in plan["units"]}
-    chunks = BOUNDARY.split(response)
-    if chunks[0].strip() or response.count(PREFIX) != len(chunks) // 2:
+    compact = response.startswith(_header(plan))
+    chunks = BOUNDARY.split("" if compact else response)
+    if chunks[0].strip() or (not compact and response.count(PREFIX) != len(chunks) // 2):
         raise GuardError("Malformed unit header or unassigned translation text.")
-    values, retry, review = {}, {}, {}
+    values = _compact_values(plan, response) if compact else {}
+    retry, review = {}, {}
     for key, body in zip(chunks[1::2], chunks[2::2], strict=True):
         if key not in rows or key in values:
             raise GuardError(f"Unknown or duplicate translation unit: {key}")
         values[key] = body.strip()
+    hashes = {k: digest(v.encode()) for k, v in values.items()}
     for key, source in rows.items():
         target = values.get(key, "")
         if not target:
@@ -181,6 +240,7 @@ def reconstruct(plan, response: str, *, language="en", terms=()):
         "retry": retry,
         "review": review,
         "accepted_structure": [k for k in rows if k not in retry],
+        "unit_sha256": hashes,
         "response_sha256": digest(response.encode()),
     }
     if retry:

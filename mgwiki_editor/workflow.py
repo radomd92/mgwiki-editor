@@ -17,7 +17,7 @@ from .links import adapt_links, load_link_map
 from .memos import vocabulary_records
 from .packets import MARKER_PREFIX, protect_citations, restore_markers
 from .readers import lossless_reader
-from .units import reconstruct, unit_plan
+from .units import compact_reader, reconstruct, unit_plan
 from .wikitext import (
     convert_citations,
     convert_related_hatnotes,
@@ -186,6 +186,9 @@ def plan_sections(
                     name = directory + "/units.json"
                     data = json_bytes(slots)
                     outputs[job / name] = data
+                    view = compact_reader(slots)
+                    outputs[job / directory / "units.tsv"] = view
+                    row["compact_sha256"] = digest(view)
                     row["unit_reader"] = {
                         "path": name,
                         "sha256": digest(data),
@@ -210,6 +213,7 @@ def plan_sections(
         inputs["mask_citations"] = True
     if units:
         inputs["units"] = True
+        inputs["compact"] = True
     outputs[job / "section-inputs.json"] = json_bytes(inputs)
     outputs[job / "source-inventory.json"] = json_bytes(inventory(source))
     write_new(outputs)
@@ -289,6 +293,12 @@ def _load_plan(
                     packets[row["id"]] = (worker, protected)
             elif "citation_reader" in row:
                 raise GuardError("Unexpected citation reader.")
+        if inputs.get("compact") and "unit_reader" in row:
+            view = evidence_path(job, row["directory"] + "/units.tsv").read_bytes()
+            if digest(view) != row.get("compact_sha256"):
+                raise GuardError("Compact reader changed.")
+        elif "compact_sha256" in row:
+            raise GuardError("Unexpected compact reader.")
         if inputs.get("units") and "citation_reader" in row:
             slots = unit_plan(worker, row["id"])
             if slots:
@@ -298,6 +308,7 @@ def _load_plan(
                     row.get("unit_reader")
                     != {"path": name, "sha256": digest(data), "count": len(slots["units"])}
                     or evidence_path(job, name).read_bytes() != data
+                    or (inputs.get("compact") and view != compact_reader(slots))
                 ):
                     raise GuardError(f"Translation unit plan changed: {row['id']}")
             elif "unit_reader" in row:
@@ -318,7 +329,9 @@ def _unit_result(job, row, response, terms=()):
     return reconstruct(json.loads(raw), response, language=language, terms=terms)
 
 
-def check_units(job: Path, section: str | None = None, memory: str | None = None) -> dict:
+def check_units(
+    job: Path, section: str | None = None, memory: str | None = None, previous: str | None = None
+) -> dict:
     """Recompute progress from durable worker responses, including incomplete sections."""
     job = job.resolve()
     _editable_job(job)
@@ -329,6 +342,15 @@ def check_units(job: Path, section: str | None = None, memory: str | None = None
         if index.get("status") != "advisory_only" or index.get("source_language") != language:
             raise GuardError("Expected a matching advisory knowledge-index report.")
         terms = index["matches"]
+    prior = {}
+    if previous:
+        snapshot = read_json(evidence_path(job, previous))
+        if not isinstance(snapshot, dict) or not isinstance(snapshot.get("sections"), list):
+            raise GuardError("Expected previous units-check report.")
+        for item in snapshot["sections"]:
+            if not isinstance(item, dict) or not isinstance(item.get("section"), str):
+                raise GuardError("Invalid previous unit section.")
+            prior[item["section"]] = item
     sections = []
     for row in _load_plan(job):
         if "unit_reader" not in row or (section is not None and row["id"] != section):
@@ -336,6 +358,25 @@ def check_units(job: Path, section: str | None = None, memory: str | None = None
         name = row["directory"] + "/section.wiki"
         response = read_text(evidence_path(job, name)) if (job / name).exists() else ""
         _, report = _unit_result(job, row, response, terms)
+        report["plan_sha256"] = row["unit_reader"]["sha256"]
+        old = prior.get(row["id"])
+        if previous:
+            if (
+                not old
+                or old.get("plan_sha256") != report["plan_sha256"]
+                or not isinstance(old.get("unit_sha256"), dict)
+            ):
+                raise GuardError("Previous report missing or from a different unit plan.")
+            hashes = report["unit_sha256"]
+            before = old["unit_sha256"]
+            changed = {
+                int(k.split("-")[-1])
+                for k in hashes.keys() | report["retry"].keys()
+                if hashes.get(k) != before.get(k)
+            }
+            neighbors = {n for i in changed for n in (i - 1, i + 1) if 1 <= n <= report["total"]}
+            report["changed"] = sorted(changed)
+            report["adjacent"] = sorted(neighbors - changed)
         sections.append(report)
     if section and not sections:
         raise GuardError("No such unit section in the pinned plan.")
@@ -412,6 +453,8 @@ def assemble_sections(
         if "unit_reader" in row:
             reader = row["unit_reader"]
             artifacts[reader["path"]] = reader["sha256"]
+            if "compact_sha256" in row:
+                artifacts[row["directory"] + "/units.tsv"] = row["compact_sha256"]
             fragment, report = _unit_result(job, row, fragment)
             if fragment is None:
                 raise GuardError(
@@ -450,7 +493,14 @@ def assemble_sections(
             conversions.extend({"section_id": row["id"], **item} for item in converted)
         pieces.append(fragment)
         # Preserve worker notes verbatim; only generated headings use Markdown.
-        notes.append(f"## {row['id']}\n\n{handoff}")
+        heading = f"## {row['id']}"
+        if "unit_reader" in row:
+            heading += (
+                f"\n\nSource lines {row['start']}–{row['end']}; "
+                f"{report['total']} structurally accepted; "
+                f"{len(report['review'])} flagged. See unit-review.json. Review pending."
+            )
+        notes.append(f"{heading}\n\n{handoff}")
         vocabulary.extend(_worker_vocabulary(job, directory, row["id"]))
         row["status"] = "assembled_pending_coordinator_review"
     draft = pieces[0]

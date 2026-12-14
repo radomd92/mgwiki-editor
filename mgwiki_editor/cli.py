@@ -45,6 +45,7 @@ from .slicing import json_slice
 from .terminology import audit_mathematical_terms
 from .terminology_audit import audit_terminology
 from .transcription import audit_transcription
+from .units import unit_summary
 from .usage import session_usage
 from .vocabulary import vocabulary
 from .workflow import assemble_sections, check_units, coverage_report, plan_sections
@@ -158,6 +159,9 @@ def parser() -> argparse.ArgumentParser:
     )
     knowledge.add_argument("--domain")
     knowledge.add_argument("--language")
+    knowledge.add_argument(
+        "--database", type=Path, help="SQLite snapshot for reviewed tips/examples with --terms"
+    )
     search = knowledge.add_mutually_exclusive_group()
     search.add_argument("--query")
     search.add_argument("--terms", type=Path, help="JSON term list; requires --language, --domain")
@@ -209,6 +213,7 @@ def parser() -> argparse.ArgumentParser:
     units = commands.add_parser("units-check", help="Report per-unit repairs and review flags")
     units.add_argument("--job", type=Path, required=True)
     units.add_argument("--section")
+    units.add_argument("--previous", help="Job-relative units-check checkpoint for review deltas")
     units.add_argument("--memory", help="Job-relative knowledge-index report")
     units.add_argument("--output", type=Path)
     section_plan.add_argument(
@@ -403,6 +408,8 @@ def parser() -> argparse.ArgumentParser:
         "--session", action="append", default=[], help="Exact ID; default roots only"
     )
     usage.add_argument("--output", type=Path)
+    usage.add_argument("--translated-words", type=int)
+    usage.add_argument("--published-articles", type=int)
     batch = commands.add_parser(
         "lookup-batch",
         help="Serial per-word dictionary lookups in one turn",
@@ -417,6 +424,7 @@ def parser() -> argparse.ArgumentParser:
         help="New directory inside job; one evidence file per word",
     )
     batch.add_argument("--output", type=Path, help="Batch manifest")
+    batch.add_argument("--reuse-index", help="Applicable job-relative dictionary-index report")
     audit_bundle = commands.add_parser(
         "offline-audit",
         help="Deterministic local checks in one turn; separate reports",
@@ -618,8 +626,12 @@ def main(argv: list[str] | None = None) -> int:
         elif args.command == "knowledge-promote":
             result = promote_memory(args.job, args.memory, args.output_dir)
         elif args.command == "knowledge-index" and args.terms:
-            result = term_index(args.root, args.terms, args.domain, args.language)
+            result = term_index(
+                args.root, args.terms, args.domain, args.language, database=args.database
+            )
         elif args.command == "knowledge-index":
+            if args.database:
+                raise ValueError("--database requires --terms")
             result = knowledge_index(
                 args.root,
                 domain=args.domain,
@@ -646,10 +658,10 @@ def main(argv: list[str] | None = None) -> int:
                 units=args.units,
             )
         elif args.command == "units-check":
-            result = check_units(args.job, args.section, args.memory)
+            result = check_units(args.job, args.section, args.memory, args.previous)
             if args.output:
                 write_new({args.output: json_bytes(result)})
-            print(json.dumps(result, ensure_ascii=True))
+            print(json.dumps(unit_summary(result), separators=(",", ":")))
             return int(bool(result["retry_count"]))
         elif args.command == "sources-plan":
             result = plan_sources(
@@ -722,10 +734,17 @@ def main(argv: list[str] | None = None) -> int:
             )
         elif args.command == "session-usage":
             raw = args.input.read_bytes()
-            result = session_usage(json.loads(raw), sessions=args.session)
+            result = session_usage(
+                json.loads(raw),
+                sessions=args.session,
+                words=args.translated_words,
+                published=args.published_articles,
+            )
             result["source"] = {"path": str(args.input), "sha256": digest(raw)}
         elif args.command == "lookup-batch":
-            result = lookup_batch(args.edition, args.word, args.job, args.output_dir)
+            result = lookup_batch(
+                args.edition, args.word, args.job, args.output_dir, reuse_index=args.reuse_index
+            )
         elif args.command == "offline-audit":
             if scoped and args.draft == "draft.wiki" and not args.reuse:
                 from .backlog import clean_before_audit

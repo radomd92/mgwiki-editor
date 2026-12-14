@@ -6,7 +6,7 @@ from mgwiki_editor.archives import clean_citation_archives
 from mgwiki_editor.cli import main
 from mgwiki_editor.core import GuardError, lint_wikitext
 from mgwiki_editor.packets import protect_citations
-from mgwiki_editor.units import reconstruct, unit_plan
+from mgwiki_editor.units import compact_reader, reconstruct, unit_plan
 from mgwiki_editor.workflow import assemble_sections, check_units, plan_sections
 
 CITE = "{{cite book|title=Anatomy|pages=[https://archive.org/b/1 1–9]|isbn=123}}"
@@ -81,6 +81,44 @@ def test_structural_loss_and_memory_review():
     assert reconstruct(plan, answers(plan, [REUSE, "test"]))[0] is None
     exact = answers(plan, [u["text"] for u in plan["units"]])
     assert reconstruct(plan, exact)[0] == worker
+
+
+def test_compact_roundtrip_and_wrong_source():
+    text = "[[Page|" + "x" * 2500 + "]]\r\nNext." + REF + " Done."
+    worker, _ = protect_citations(text, automatic=True)
+    plan = unit_plan(worker, "test")
+    reader = compact_reader(plan).decode()
+    assert max(map(len, reader.splitlines())) < 1020
+    response = "\n".join(x for x in reader.split("\n") if not x.startswith("0\t"))
+    assert reconstruct(plan, response)[0] == worker
+    with pytest.raises(GuardError):
+        reconstruct(unit_plan(worker, "other"), response)
+    for bad in (reader, response + "1\texcess", response + "3\texcess", response + "free text"):
+        with pytest.raises(GuardError):
+            reconstruct(plan, bad)
+
+
+def test_compact_checkpoint_and_tamper(tmp_path, capsys):
+    (tmp_path / "source.wiki").write_text(
+        "First." + REF + " Second." + REUSE + " Third.", encoding="utf8"
+    )
+    plan_sections(tmp_path, mask_citations=True, units=True)
+    folder = tmp_path / "sections/00-lead"
+    view = folder / "units.tsv"
+    header = view.read_bytes().splitlines()[0]
+    response = folder / "section.wiki"
+    response.write_bytes(header + b"\n1\tIray.\n3\tTelo.")
+    baseline = tmp_path / "before.json"
+    assert main(["units-check", "--job", str(tmp_path), "--output", str(baseline)]) == 1
+    summary = json.loads(capsys.readouterr().out)["sections"][0]
+    assert summary == {"section": "00-lead", "total": 3, "retry": {"2": ["missing"]}}
+    response.write_bytes(response.read_bytes() + b"\n2\tRoa.")
+    change = check_units(tmp_path, previous="before.json")["sections"][0]
+    assert change["changed"] == [2] and change["adjacent"] == [1, 3]
+    assert len(change["accepted_structure"]) == 3
+    view.write_bytes(header)
+    with pytest.raises(GuardError, match="Compact reader"):
+        check_units(tmp_path)
 
 
 def test_prose_footnotes_and_nested_refs_use_existing_flow():

@@ -4,6 +4,9 @@ from __future__ import annotations
 
 import json
 import re
+import sqlite3
+from contextlib import closing
+from difflib import get_close_matches
 from pathlib import Path
 from typing import Any
 
@@ -29,6 +32,12 @@ def validate_entry(entry: Any) -> dict[str, Any]:
     if not isinstance(entry, dict):
         raise GuardError("Translation-memory entry must be an object.")
     values = {key: _text(entry, key) for key in REQUIRED_TEXT}
+    if "example" in entry:
+        pair = entry["example"]
+        if not isinstance(pair, dict) or set(pair) != {"source", "translation"}:
+            raise GuardError("Expected one bilingual memory example.")
+        for field in pair:
+            _text(pair, field)
     if not ID_PATTERN.fullmatch(values["id"]):
         raise GuardError("Translation-memory ID must be filename-safe.")
     if entry.get("status") not in STATUSES:
@@ -184,7 +193,110 @@ def promote_memory(
     }
 
 
-def term_index(root: Path, terms: Path, domain: str | None, language: str | None) -> dict:
+def _memory_matches(root, database, domain, language, wanted):
+    """Immutable SQLite snapshot of explicitly reviewed general guidance and examples."""
+    if database.is_symlink():
+        raise GuardError("Unsafe memory database path.")
+    sources = {}
+    for path in sorted(root.glob("*.json")):
+        if path.is_symlink():
+            raise GuardError("Unsafe memory entry path.")
+        sources[path] = path.read_bytes()
+    signature = digest(json_bytes({p.name: digest(raw) for p, raw in sources.items()}))
+    with closing(sqlite3.connect(":memory:")) as db:
+        if database.exists():
+            db.deserialize(database.read_bytes())
+            db.execute("PRAGMA trusted_schema=OFF")
+            db.execute("PRAGMA query_only=ON")
+            if db.execute("SELECT checksum FROM snapshot").fetchall() != [(signature,)]:
+                raise GuardError("Shared memory changed; choose a fresh database path.")
+        else:
+            db.execute("CREATE TABLE snapshot(checksum TEXT)")
+            db.execute("INSERT INTO snapshot VALUES (?)", (signature,))
+            db.execute(
+                "CREATE TABLE memory(domain TEXT, lang TEXT, source TEXT, id TEXT, kind TEXT)"
+            )
+            db.execute("CREATE INDEX by_source ON memory(domain, lang, source)")
+            for path, raw in sources.items():
+                entry = validate_entry(json.loads(raw))
+                if (entry["scope"], entry["status"], entry["target_language"]) != (
+                    "general",
+                    "reviewed",
+                    "mg",
+                ):
+                    continue
+                if entry["id"] != path.stem:
+                    raise GuardError("Invalid memory ID.")
+                for kind, source in [
+                    ("tip", entry["problem"]),
+                    ("example", entry.get("example", {}).get("source")),
+                ]:
+                    if source:
+                        db.execute(
+                            "INSERT INTO memory VALUES (?,?,?,?,?)",
+                            (entry["domain"], entry["source_language"], source, path.stem, kind),
+                        )
+            db.commit()
+            write_new({database: db.serialize()})
+        choices = [
+            r[0]
+            for r in db.execute(
+                "SELECT DISTINCT source FROM memory WHERE domain=? AND lang=? ORDER BY source",
+                (domain, language),
+            )
+        ]
+        matches = []
+        for query in sorted(wanted):
+            if len(query) > 4000:
+                raise GuardError("Split long memory queries.")
+            near = (
+                [query] if query in choices else get_close_matches(query, choices, n=2, cutoff=0.85)
+            )
+            for source in near:
+                for ident, kind in db.execute(
+                    "SELECT id,kind FROM memory WHERE domain=? AND lang=? AND source=? ORDER BY id",
+                    (domain, language, source),
+                ):
+                    # The cache can suggest IDs, never author new guidance.
+                    raw = sources[root / f"{ident}.json"]
+                    entry = validate_entry(json.loads(raw))
+                    original, target = (
+                        (entry["problem"], entry["guidance"])
+                        if kind == "tip"
+                        else (entry["example"]["source"], entry["example"]["translation"])
+                    )
+                    if (
+                        entry["scope"],
+                        entry["status"],
+                        entry["domain"],
+                        entry["source_language"],
+                        entry["target_language"],
+                        entry["id"],
+                        original,
+                    ) != ("general", "reviewed", domain, language, "mg", ident, source):
+                        raise GuardError("Invalid memory index hit.")
+                    matches.append(
+                        dict(
+                            query=query,
+                            source=source,
+                            candidate=target,
+                            exact=query == source,
+                            kind=kind,
+                            id=ident,
+                            sha256=digest(raw),
+                        )
+                    )
+    return matches
+
+
+def term_index(
+    root: Path,
+    terms: Path,
+    domain: str | None,
+    language: str | None,
+    *,
+    database: Path | None = None,
+) -> dict:
     """Return exact, sense-separated suggestions, never an automatic substitution."""
     requested = json.loads(terms.read_bytes())
     if not domain or not language or not isinstance(requested, list) or not requested:
@@ -229,6 +341,11 @@ def term_index(root: Path, terms: Path, domain: str | None, language: str | None
                 [path.stem, row["index"], row["status"]]
             )
     return {
+        **(
+            {"suggestions": _memory_matches(root, database, domain, language, wanted)}
+            if database
+            else {}
+        ),
         "status": "advisory_only",
         "domain": domain,
         "source_language": language,

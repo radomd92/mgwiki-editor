@@ -131,6 +131,13 @@ uncertain English vocabulary items, keep a job-local unknown-vocabulary.wiki
 linked via vocabulary.json evidence_files. Missing label: prefer faithful literal
 Malagasy, else paraphrase. Try supported transcription if no usable expression
 exists. Vocabulary blocks if and only if both routes fail for a required term.
+An isolated uncertain sentence does not stop independent article work. Apply
+`docs/editorial-fallbacks.md`: omit only a nonessential sentence when safe, with a
+documented omission; otherwise continue all independent checks and block only final
+publication on the unresolved material meaning. Never guess or silently omit a
+material claim. Citation markers may be removed only with their associated
+nonessential claim when alignment cannot be established; never leave an unsupported
+claim uncited or weaken marker-integrity checks.
 Technical terms: coordinator queries `tenymalagasy.sqlite` first.
 Do not browse external reference links or use web searches, or ask permission
 merely to do so, unless the user explicitly requests external research. Required

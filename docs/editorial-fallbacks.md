@@ -38,6 +38,20 @@ in notes, not as `unresolved` entries for wording already handled. Never invent
 a sense or mark an actually unusable choice complete. A concrete material error
 in the resulting article is a separate content-integrity issue.
 
+## 1a. Isolated uncertain sentences
+
+Do not let one uncertain sentence stop unrelated section work, audits, merge
+review, or other independent article checks. First try a source-faithful
+descriptive translation. If the sentence remains unclear, assess its role in the
+article: a nonessential sentence may be omitted when omission does not distort
+adjacent claims or remove a necessary qualification. Record source location,
+reason, omitted meaning, and affected citation in `notes.wiki`/`deferred-issues.md`;
+never add a translator TODO to article text or mark full coverage without the
+documented omission. If the sentence carries material/essential meaning, keep
+only final publication blocked on that specific unresolved issue, after completing
+independent review work. Do not guess, silently omit a material claim, or equate
+an unresolved sentence with a whole-job work stoppage.
+
 ## 2. Existing page versus translated title
 
 Verify topic identity before linking to an existing Malagasy page. A missing
@@ -89,6 +103,13 @@ medical assertions or source-sensitive misinformation still require safe
 correction. Record source disagreements nonblockingly; do not invent a resolution
 or claim external verification. Targeted justified omissions remain possible
 when authorized and content integrity is preserved; no blanket citation removal.
+
+For a protected citation marker that cannot be aligned after checking the pinned
+source, reader and reference map, continue independent work and record the exact
+mismatch. Do not silently drop a marker while retaining its claim, invent a new
+mapping, or weaken marker-integrity checks. If its associated claim is nonessential,
+the claim and marker may both be omitted with a documented rationale; otherwise
+publication remains blocked on that citation only, not on independent review.
 
 ## 4. Images: sufficient evidence once
 

@@ -29,8 +29,12 @@ request and unambiguous evidence. Select the Malagasy article title using the
 existing-page checks and descriptive fallback in `docs/editorial-fallbacks.md`.
 Autonomous mode is default: complete translation and checked sandbox save, unless the user says
 draft-only/no-save. Do not ask questions, request script/tool permission or seek
-draft approval. Missing essential information or a concrete blocker under `docs/editorial-fallbacks.md` means
-retain work, record blocked status, and stop with one concise report, no question.
+draft approval. Missing essential information or a concrete blocker under
+`docs/editorial-fallbacks.md` means retain work and record the affected scope.
+Continue all independent review and section work; stop only dependent actions. A
+genuinely material unresolved meaning may block publication, but one sentence must
+not halt unrelated work. Apply the sentence-level fallback in
+`docs/editorial-fallbacks.md`; do not guess or silently omit material claims.
 Only final
 destination allowed: Mpikambana:Bot-Jagwar/<article-title> on mg.wikipedia.org.
 An instruction to design/test the harness never authorizes an on-wiki save.
@@ -290,7 +294,10 @@ prefer a faithful literal Malagasy translation, optionally followed by the origi
 term in parentheses. Record it as descriptive. A lookup outage alone need not block a clear
 descriptive translation. Vocabulary blocks only if no usable expression exists
 and supported transcription fails. Record both before retaining unresolved
-status; do not relabel it merely to pass a gate.
+status; block publication only where that meaning is required, and continue
+independent work and review. Apply the sentence-level omission fallback in
+`docs/editorial-fallbacks.md` when the sentence is nonessential. Do not relabel an
+unknown meaning merely to pass a gate.
 If literal wording fails to convey the technical sense, use an accurate Malagasy
 paraphrase; if that is awkward or insufficient, consider an explained
 new transcription from a suitable French term, then English only if French is

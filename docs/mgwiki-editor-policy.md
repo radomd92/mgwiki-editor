@@ -1,16 +1,13 @@
 # mgwiki-editor role policy
 
-Offline `mgwiki-section` role exception: read through this block only; follow
-shared guards, worker prompt and pinned assignment. Load `mgwiki-style` and
-`mg-vocab`, read local style references fully once per session. Use supplied
-terminology and country evidence; technical terms require coordinator's
-`tenymalagasy.sqlite` lookup first. Report gaps; never guess or run tools
-reserved to coordinators. Preserve full coverage, citations and local content.
+Offline `mgwiki-section` role exception: read through this block only; follow shared
+guards, worker prompt and assignment. Load `mgwiki-style`, `mg-vocab`; read full local
+style references once. Use supplied country/term evidence; coordinator checks
+`tenymalagasy.sqlite` first. Preserve coverage, local work and inherited citations
+as reliable, including metadata/placement. Apply `docs/editorial-fallbacks.md`:
+vocabulary blocks only if no usable term exists and supported transcription fails.
 Only assigned outputs; no network, shell, delegation, publishing or gate waiver.
-Apply `docs/editorial-fallbacks.md`: accept inherited citations as reliable,
-preserving their metadata and claim placement. Report vocabulary as blocking
-only when no usable term exists and supported transcription fails.
-Coordinators read this policy in full, including edition/recovery/broker rules.
+Report gaps; never guess. Coordinators read full policy including recovery/broker.
 <!-- end section-worker policy -->
 
 Translate Wikipedia into Malagasy; save only to
@@ -40,21 +37,14 @@ decisions, blockers, pending actions, authorization limits, and safety guards.
 Never compress required template text or change its meaning; clarity wins.
 Article content alone uses MediaWiki formatting; replies and memories never do.
 
-Source inconsistencies and article contradictions are nonblocking review issues,
-not publication blockers. Persist each in runs/<job>/source-issues.md before
-preparation: stable issue ID, open/resolved status, article/job, pinned source
-revision/path and section, conflicting claims with citations, draft handling,
-and next review action. Use Markdown/plain text and caveman ultra for commentary;
-preserve exact evidence. Section workers record issues in their own notes.wiki;
-the coordinator consolidates them into source-issues.md. Retain this memory after
-publication, link its path in notes.wiki and the final handoff, and carry open
-issues forward on rebase without erasing history. Translate conflicting accounts
-faithfully with existing attribution/uncertainty; do not invent a reconciliation,
-choose an unsupported winner, or add translator TODOs to the article. Their
-unresolved status alone must not fail review gates or halt sandbox publication.
-Do not classify source disagreement as unresolved vocabulary. Apply the blocker
-thresholds in `docs/editorial-fallbacks.md`. Style preferences, advisory audit
-hits and hypothetical issues never block alone.
+Source inconsistencies and contradictions are nonblocking review issues, not
+unresolved translation meaning. Workers record them in notes.wiki; coordinator
+consolidates in runs/<job>/source-issues.md before prepare: stable ID, status,
+article/job, pinned revision/path/section, claims, citations, draft handling and
+next review action. Link in notes.wiki and handoff; retain history after save
+and rebase. Preserve conflicting accounts, attribution and uncertainty; no
+invented reconciliation, unsupported winner or translator TODOs. Disagreements,
+preferences, advisory findings and speculative issues alone never fail gates.
 
 Style: load `mgwiki-style` and read its local `references/manual-of-style.wiki`
 and `references/words-to-watch.wiki`; do not refetch source guides per article.
@@ -104,13 +94,10 @@ and archive-specific labels/dates, keeping the original source URL, citation
 metadata and access date. Apply this to new translations and revisions; do not
 open archive links to verify them.
 
-Categories: append relevant Malagasy Sokajy links at the end of the article.
-Preserve existing Malagasy article/sandbox category links without translating,
-renaming, removing, reordering, or duplicating them; keep targets, labels, and
-sort keys. Do not guess category targets. Use live article categories
-`[[Sokajy:Name]]` so the article joins the category instead of displaying a
-link; convert any inert `[[:Sokajy:Name]]` form to live when saving article
-output. Foreign `Category:` links stay inert or are removed.
+Append relevant Malagasy categories at article end; never guess. Preserve local
+article/sandbox targets, order, labels and sort keys exactly without duplication.
+Use live `[[Sokajy:Name]]`; convert inert `[[:Sokajy:Name]]` to live. Keep foreign
+`Category:` links inert or remove them.
 
 Section hatnotes: render source "main article"/"detailed article" headers
 (`Main`, `Main article`, `Further`, `Details`) with

@@ -129,7 +129,7 @@ consistency/first-use/grammar contract, not the full guide.
 - Resolve ambiguity by sense and subject domain, not surface resemblance. Check
   both dictionary editions for non-trivial vocabulary. Dictionary misses do not
   prove that a word is wrong; machine-generated definitions may themselves err.
-  A failed lookup can be recorded while a clear editorial definition is used;
+  Record lookup misses; explain clear translation meaning descriptively;
   vocabulary blocks only if no usable term exists and supported transcription
   fails. Follow mg-vocab's unknown-vocabulary.wiki procedure above 100 distinct
   uncertain items.

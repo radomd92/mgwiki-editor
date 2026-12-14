@@ -89,6 +89,7 @@ work. Do not overwrite or retarget prepared or uncertain-save jobs.
 
 ## 3. Citation fidelity, not repeated source investigation
 
+Lack of independent paper access alone is not a blocker.
 Treat inherited citations in pinned source and local article snapshots as
 reliable for translation. Carry them over as supplied, with original metadata,
 qualifications, attribution and claim placement. Do not rate, replace or reject

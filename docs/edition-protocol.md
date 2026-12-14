@@ -292,7 +292,8 @@ evidence is unavailable or unhelpful; preserve failed-lookup evidence, and never
 claim that the dictionary supplied the definition. When only the label is missing,
 prefer a faithful literal Malagasy translation, optionally followed by the original
 term in parentheses. Record it as descriptive. A lookup outage alone need not block a clear
-descriptive translation. Vocabulary blocks only if no usable expression exists
+descriptive translation. Distinguish translation meaning from wording preferences.
+Vocabulary blocks only if no usable expression exists
 and supported transcription fails. Record both before retaining unresolved
 status; block publication only where that meaning is required, and continue
 independent work and review. Apply the sentence-level omission fallback in

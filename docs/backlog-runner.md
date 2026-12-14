@@ -25,6 +25,54 @@ The only flags are:
 | `-fallback-model` | `deepseek/deepseek-flash` |
 | `-timeout` | `3h` |
 
+## GPT-6 Luna low: bounded continuation
+
+Build with `make backlog`. For the managed cron entry, selecting
+`-model 'openai/gpt-6-luna#low'` activates four turns per new article at most.
+Keep `-fallback-model 'deepseek/deepseek-flash'` for provider startup failures.
+`./bin/mgwiki-backlog status -model 'openai/gpt-6-luna#low'` inspects the
+queue only. `run` starts real authorized article work. Do not run `init` to
+resume an article or to change the model.
+
+Each turn gets one concrete objective. The initial prompt requests an explicit
+checkpoint; the runner supplies the next task using the same session ID, job,
+queue lock and remaining timeout. Each checkpoint also requires `next-actions.md`
+and matching job/source metadata. The CLI must retain its session storage.
+
+| Final text of turn | Minimum evidence for continuation | Next task |
+| --- | --- | --- |
+| `CHECKPOINT planned` | Nonempty section plan | Translate and assemble |
+| `CHECKPOINT assembled` | Section fragments and draft | Resolve issues and audit |
+| `CHECKPOINT audited` | Root draft audit reporting no failed checks | Independent review, prepare, preview and single guarded publication |
+
+The checkpoints are progress signals only. The runner never sets editorial gates.
+Each signal must come from the expected session's final text event immediately
+before a clean stop. A blocked result, existing proposal or receipt, malformed
+log, wrong session, missing artifact, unexpected phase or timeout ends the loop.
+There is no automatic replay of the last turn or recovery from a process crash.
+The original log and `after-<stage>.log` files remain in the control directory;
+the attempt JSON records `continued_stages` and `last_log`.
+
+### Handling recurring failures
+
+- **Long articles:** keep numbered review ranges and hashes on disk. Resume the
+  next stage without treating notes as proof of completed editorial checks.
+- **Legacy wording:** isolate the unclear clause with its citation and source
+  comparison. Reuse local evidence and one bounded solver pass. Translate a clear
+  sense descriptively. Escalate an unknown substantive claim with its exact
+  context rather than inventing an organ or silently deleting local work.
+- **Pre-init failures:** inspect the linked deferred memo. Distinguish an existing
+  publication/move from a new article by revision history, never by redirect alone.
+  Respect service cooldowns. Do not blindly retry either case.
+- **Trailing newline:** the audit turn requests a draft without a redundant final
+  LF before review. No post-review normalization: a differing readback still
+  leaves the original receipt unconfirmed. Never replay a save.
+
+For rollout, compare manual interventions per article, time spent in each stage,
+exact receipt rate and remaining failed phases. Validate same-session retention
+and actual checkpoint behavior in an isolated offline evaluation before relying
+on unattended scheduling. Model availability does not establish editorial quality.
+
 ## Source-language choice
 
 Each row uses the `Largest Articles` cell. Only these source languages are

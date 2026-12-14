@@ -55,8 +55,8 @@ pinned revision/path/section, conflicting claims/citations, draft handling, and
 next review action. Retain history after publication/rebase; link the memory in
 notes.wiki and the final handoff. Translate conflicting accounts faithfully with
 existing attribution/uncertainty, not invented reconciliation or translator TODOs.
-Source disagreement alone must not block publication or fail review gates.
-Apply `docs/editorial-fallbacks.md`: trust inherited citations as supplied;
+Source disagreement alone never blocks translation meaning or publication.
+`docs/editorial-fallbacks.md`: trust inherited citations;
 vocabulary blocks only when no usable term exists and supported transcription
 fails. Independent content, identity, copyright and save guards still apply.
 

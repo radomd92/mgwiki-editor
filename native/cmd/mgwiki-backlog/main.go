@@ -467,6 +467,9 @@ func performAttempt(p paths, entry *backlog.Entry, jobID, model string, started 
 			Message: err.Error(),
 		}
 	}
+	if model == lunaLow {
+		prompt += checkpointInstructions
+	}
 	controlDir := filepath.Join(p.runs, "backlog-control", jobID)
 	if err := os.MkdirAll(controlDir, 0o755); err != nil {
 		return attemptOutcome{
@@ -490,9 +493,20 @@ func performAttempt(p paths, entry *backlog.Entry, jobID, model string, started 
 		return attemptOutcome{Status: backlog.StatusFailed, Run: runResult{Model: model, JobID: jobID, Started: started, Error: err.Error(), err: err}, Message: err.Error()}
 	}
 	logPath := filepath.Join(controlDir, "opencode.log")
-	run := executeAgent(p, jobID, model, prompt, logPath, timeout)
+	_, prior := os.Lstat(filepath.Join(p.runs, jobID))
+	run := executeAgent(p, jobID, model, prompt, logPath, timeout, "")
+	var stages []string
+	if model == lunaLow && os.IsNotExist(prior) {
+		run, stages = continueArticle(p, entry, run, timeout)
+	}
 	jobDir := findJobDir(p, entry, jobID, started)
 	status, receiptPath, revisionID, message := evaluate(jobDir, run)
+	if jobDir == "" && !run.TimedOut && run.Error == "" {
+		memo := filepath.Join(p.runs, jobID, "deferred-issues.md")
+		if fileExists(memo) {
+			message = "initialization incomplete (no job.json); see " + relativePath(p.project, memo)
+		}
+	}
 	record := map[string]any{
 		"job_id":                  jobID,
 		"model":                   model,
@@ -502,6 +516,8 @@ func performAttempt(p paths, entry *backlog.Entry, jobID, model string, started 
 		"timed_out":               run.TimedOut,
 		"session_id":              run.SessionID,
 		"log":                     relativePath(p.project, logPath),
+		"continued_stages":        stages,
+		"last_log":                relativePath(p.project, run.LogPath),
 		"job_dir":                 relativePath(p.project, jobDir),
 		"status":                  status,
 		"receipt":                 relativePath(p.project, receiptPath),
@@ -520,21 +536,24 @@ func performAttempt(p paths, entry *backlog.Entry, jobID, model string, started 
 	}
 }
 
-func executeAgent(p paths, jobID, model, prompt, logPath string, timeout time.Duration) runResult {
+func executeAgent(p paths, jobID, model, prompt, logPath string, timeout time.Duration, session string) runResult {
 	binary := os.Getenv("OPENCODE_BIN")
 	if binary == "" {
 		binary = "opencode"
 	}
 	args := []string{
 		"--standalone", "run",
-		"--archived",
 		"--agent", "mgwiki-editor",
 		"--model", model,
-		"--title", "backlog " + jobID,
 		"--format", "json",
 		"--auto",
-		prompt,
 	}
+	if session == "" {
+		args = append(args, "--archived", "--title", "backlog "+jobID)
+	} else {
+		args = append(args, "--session", session)
+	}
+	args = append(args, prompt)
 	command := exec.Command(binary, args...)
 	command.Dir = p.project
 	command.Env = os.Environ()

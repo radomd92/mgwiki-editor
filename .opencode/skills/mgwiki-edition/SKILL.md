@@ -19,9 +19,9 @@ rebase, and link the memory from notes.wiki and the final handoff. Record stable
 ID, status, pinned revision/path/section, conflicting claims/citations, draft
 handling, and next review action. Translate conflicting accounts with existing
 attribution and uncertainty; do not invent a resolution or insert translator TODOs.
-Source disagreement alone must not fail review gates or block sandbox publication.
-Apply `../../../docs/editorial-fallbacks.md`: trust inherited citations as
-supplied; vocabulary blocks only when no usable term exists and supported
+Disagreement alone never blocks translation meaning or publication.
+`../../../docs/editorial-fallbacks.md`: trust inherited citations;
+vocabulary blocks only when no usable term exists and supported
 transcription fails. Concrete sensitive-content, copyright, citation-integrity,
 topic/merge identity and technical/save guards still apply.
 

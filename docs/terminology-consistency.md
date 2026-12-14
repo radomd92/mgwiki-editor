@@ -56,6 +56,9 @@ this site per article, change prepared evidence, or retroactively rewrite jobs.
 
 ## When vocabulary blocks progress
 
+Unknown material meaning still blocks publication if indispensable and unresolved
+after the fallbacks below. Continue independent work.
+
 If the source sense is clear but required checks yield no suitable established
 equivalent, use a **literal Malagasy translation** first and continue. Translate
 the meaningful components of the term, adjusting order, inflection and linking

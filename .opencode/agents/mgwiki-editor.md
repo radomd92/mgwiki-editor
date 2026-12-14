@@ -215,7 +215,7 @@ uncertain English vocabulary items go in the job's unknown-vocabulary.wiki for
 later terminology review, linked through vocabulary.json evidence_files. Never
 represent an unverified coinage as established terminology. Block on vocabulary
 only if no usable term exists and supported transcription fails; record both.
-Record minor preferences and speculative concerns as nonblocking notes.
+Distinguish translation meaning from nonblocking preferences and speculation.
 
 Every untranslated mathematical term requires read-only SQLite lookup:
 python3 -m mgwiki_editor vocab --language fr --word TERM (--exact for complete label).

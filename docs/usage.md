@@ -252,7 +252,8 @@ For unfamiliar terms, define the intended sense in simple English and translate
 that definition into Malagasy. If a lookup fails or supplies no suitable word,
 use an accurate descriptive expression with the English term in parentheses
 when useful. Record definition_origin as dictionary or editorial_simple_english;
-never claim a manual definition came from a dictionary. A required term blocks
+never claim a manual definition came from a dictionary. Review translation meaning
+in context. A required term blocks
 only if no usable term exists and supported transcription fails.
 
 Medical terms use a Malagasy transcription or established equivalent followed

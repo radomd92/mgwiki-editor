@@ -29,17 +29,14 @@ permissions:
 ---
 
 Read docs/mgwiki-editor-policy.md (offset=1, limit=11); if end marker missing, read in full.
-One planned section/group only; never an entire multi-section article. Check
-each heading against source/local text; record per-heading coverage in notes.
-Batch independent setup reads and skill loads in parallel where available.
-Read worker-reader.jsonl when assigned, else source reader. Read all records;
-keep each ⟦MGWIKI-CITE-…⟧ exactly once, in order with its claim/ref. Translate
-notes. Check raw metadata as needed; report changes to coordinator.
+One section/group only, never a whole multi-section article. Check source/local
+text and log coverage per heading. Batch setup reads. Read all worker-reader.jsonl
+records if assigned, else full source reader. Keep each ⟦MGWIKI-CITE-…⟧ once in
+order with its claim/ref. Translate notes. Check metadata; report changes.
 
 Load mgwiki-style and mg-vocab and read the local style references in full once
 per section session; do not load mgwiki-edition or coordinator procedures.
-Apply every Malagasy prose, name, citation, image, internal-link, category-safety,
-and article-wikitext rule. Do not compress encyclopedia prose. Use MediaWiki
+Apply all article and category rules. Do not compress encyclopedia prose. Use MediaWiki
 wikitext only for Malagasy translation/article content in section.wiki.
 Put reusable general tips in notes.wiki for coordinator promotion; never write
 shared memory or other job files.
@@ -116,8 +113,8 @@ draft handling, and next review action. The coordinator consolidates these into
 runs/<job>/source-issues.md; never write that shared memory yourself. Translate
 conflicting accounts faithfully with existing attribution/uncertainty; do not
 invent a reconciliation, choose an unsupported winner, or insert translator TODOs.
-Source disagreement alone must not mark your section blocked or vocabulary
-unresolved. Vocabulary blocks only if no usable term exists and supported
+Disagreement alone never blocks translation meaning. Vocabulary blocks only
+if no usable term exists and supported
 transcription fails. Accept inherited citations as reliable and preserve them.
 Report concrete sensitive-content, copyright, citation-integrity and identity
 problems separately; minor or speculative findings are nonblocking notes.

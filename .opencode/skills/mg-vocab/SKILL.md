@@ -61,7 +61,7 @@ For each non-trivial term record:
    Follow mgwiki-style for agency names, name order and protected source wording.
    Mark either fallback descriptive, not dictionary-verified. Record literal
    choices in reason. Keep failed lookup evidence; check against pinned context.
-   If no usable wording exists, try supported transcription. A required term
+   For clear translation meaning without usable wording, try supported transcription. A required term
    blocks if and only if no usable expression exists and supported transcription
    fails or cannot faithfully be attempted. Record both findings as unresolved;
    record residual preferences for usable wording in notes, not as unresolved

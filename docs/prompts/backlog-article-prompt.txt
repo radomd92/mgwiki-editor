@@ -8,6 +8,10 @@ Source size: {{if .SourceChars}}{{.SourceChars}} characters{{else}}unknown; use 
 Job directory: {{.JobDir}}
 Date: {{.Date}}
 
+The source title above is authoritative. After a source redirect, translate the
+entire resolved article and use its topic for the Malagasy title and attribution,
+even if the original queue label and QID describe a different topic.
+
 This is one item from a pre-authorized backlog. The repo owner has authorized
 checked sandbox publication for this single article. Do not ask for sign-off and
 do not wait for the user. Draft-only, review-only and mainspace publication are

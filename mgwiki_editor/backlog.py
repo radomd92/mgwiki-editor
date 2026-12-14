@@ -93,7 +93,7 @@ def destination_status(wiki: Wiki, target: str) -> dict:
 
 
 def preflight(wiki: Wiki, language: str, source: str, qid: str) -> dict:
-    """Resolve only same-item mainspace sources; content snapshots still reject redirects."""
+    """Follow source-wiki article redirects; keep the original QID for queue tracking."""
     data = (
         wiki.site(language)
         .simple_request(
@@ -110,22 +110,35 @@ def preflight(wiki: Wiki, language: str, source: str, qid: str) -> dict:
     pages = _pages(data)
     page = pages[0]
     props = page.get("pageprops", {})
-    redirects = data["query"].get("redirects", [])
+    query = data["query"]
+    redirects = query.get("redirects", [])
+    expected = title(source)
+    for edge in query.get("normalized", []) + redirects:
+        if edge.get("from") != expected or not edge.get("to") or edge.get("tointerwiki"):
+            raise GuardError("Incomplete or non-local source redirect chain.")
+        expected = edge["to"]
+    source_qid = props.get("wikibase_item")
     if (
         len(pages) != 1
         or page.get("ns") != 0
         or page.get("missing")
         or page.get("redirect")
         or "disambiguation" in props
-        or props.get("wikibase_item") != qid
+        or page.get("title") != expected
+        or (not redirects and source_qid != qid)
         or not re.fullmatch(r"Q[1-9][0-9]*", qid)
-        or any(r.get("tofragment") or r.get("tointerwiki") for r in redirects)
     ):
         raise GuardError("Source missing, ambiguous or different from requested Wikidata item.")
     resolved = title(page["title"])
     target = next((r["title"] for r in page.get("langlinks", []) if r["lang"] == "mg"), None)
     result = destination_status(wiki, target) if target else {"exists": False, "chars": 0}
-    return {**result, "source_language": language, "source_title": resolved, "qid": qid}
+    return {
+        **result,
+        "source_language": language,
+        "source_title": resolved,
+        "source_qid": source_qid,
+        "qid": qid,
+    }
 
 
 def clean_before_audit(job: Path) -> bool:

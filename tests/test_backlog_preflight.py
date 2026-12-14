@@ -17,6 +17,7 @@ class Fake:
             "pageprops": {"wikibase_item": "Q1"},
             "langlinks": [{"lang": "mg", "title": "Rano"}],
         }
+        self.redirects = [{"from": "A", "to": "Resolved"}]
         self.sandbox = {"ns": 2, "title": "Mpikambana:Bot-Jagwar/Rano", "missing": True}
         self.history = []
 
@@ -24,7 +25,7 @@ class Fake:
         def request(**args):
             if lang == "en":
                 assert args["lllang"] == "mg" and args["redirects"] == 1
-                query = {"pages": [self.source], "redirects": [{"from": "A", "to": "Resolved"}]}
+                query = {"pages": [self.source], "redirects": self.redirects}
             elif args["prop"] == "info":
                 assert lang == "mg" and "redirects" not in args
                 query = {"pages": [{"ns": 0, "title": "Rano"}, self.sandbox]}
@@ -39,11 +40,31 @@ class Fake:
         return {"text": "abc"}
 
 
-def test_redirect_requires_same_item():
+def test_redirect_tracks_queue_and_final_article_separately():
     wiki = Fake()
-    assert preflight(wiki, "en", "A", "Q1")["source_title"] == "Resolved"
+    wiki.source.update(title="Visual impairment", pageprops={"wikibase_item": "Q737460"})
+    wiki.redirects = [{"from": "Blindness", "to": "Visual impairment"}]
+    result = preflight(wiki, "en", "Blindness", "Q10874")
+    assert result["qid"] == "Q10874"
+    assert result["source_qid"] == "Q737460"
+    assert result["source_title"] == "Visual impairment"
+    wiki.redirects = []
+    with pytest.raises(GuardError):
+        preflight(wiki, "en", "Visual impairment", "Q10874")
+
+
+def test_only_connected_local_redirects_to_articles():
+    wiki = Fake()
+    wiki.redirects.insert(0, {"from": "Alias", "to": "A"})
+    wiki.redirects[-1]["tofragment"] = "Section"
+    assert preflight(wiki, "en", "Alias", "Q2")["source_title"] == "Resolved"
     with pytest.raises(GuardError):
         preflight(wiki, "en", "A", "Q2")
+    wiki.redirects.pop(0)
+    wiki.redirects[0]["tointerwiki"] = "fr"
+    with pytest.raises(GuardError):
+        preflight(wiki, "en", "A", "Q2")
+    del wiki.redirects[0]["tointerwiki"]
     wiki.source["pageprops"]["disambiguation"] = ""
     with pytest.raises(GuardError):
         preflight(wiki, "en", "A", "Q1")

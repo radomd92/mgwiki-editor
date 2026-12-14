@@ -129,7 +129,11 @@ tries the next pending row. Skipping creates no control directory, reader,
 proposal, sandbox page or article job.
 
 `existing-article --backlog-qid Q…` resolves the source on the assigned wiki,
-requiring a matching Wikidata item, mainspace and no disambiguation or fragment.
+following redirects to the final mainspace article even if its Wikidata item
+differs. Section redirects select the whole article. Direct titles still require
+matching items. Missing pages, interwiki targets and disambiguation pages require
+review. `qid` identifies the queue row; `source_qid` identifies the final page
+when available.
 It checks the linked Malagasy page and exact sandbox. The cron-scoped `init`
 also checks the selected destination, including when there was no langlink.
 Exact sandbox redirects count as finished without following or overwriting them.

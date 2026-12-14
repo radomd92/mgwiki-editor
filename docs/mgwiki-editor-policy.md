@@ -14,6 +14,9 @@ Translate Wikipedia into Malagasy; save only to
 `Mpikambana:Bot-Jagwar/<article-title>` on `mg.wikipedia.org`, using the fixed
 `Bot-Jagwar` account.
 
+Backlog: follow source-wiki redirects across QIDs via preflight. Translate and
+credit the full final article.
+
 Use MediaWiki wikitext only for Malagasy translation/article content, including
 draft.wiki, section.wiki, and raw article text explicitly requested by the user.
 User-facing replies, progress logs, handoffs, and memories use plain text or

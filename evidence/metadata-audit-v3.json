@@ -1,0 +1,231 @@
+{
+  "artifacts": {},
+  "draft": "draft.wiki",
+  "draft_sha256": "52253d8df7429e0729004a99d5ccf72d3fe088dce539e49477743d46f46af611",
+  "expansions": [],
+  "files": [
+    {
+      "filename": "Anisakids.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Anthelmintic effect of papain on Heligmosomoides bakeri.ogv",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Ascaris female 200x section.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "C elegans male.svg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Celegans wt nhr80rnai.png",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "CelegansGoldsteinLabUNC.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Eophasma jurasicum.JPG",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Eucoleus aerophilus male spicule.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Gravid adult female Nippostrongylus brasiliensis - image.pntd.v07.i08.g001.png",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Hookworms.JPG",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Intestinal nematode infections world map - DALY - WHO2002.svg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Microfilaria.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Parasite140080-fig3 Gastrointestinal parasites in seven primates of the Taï National Park - Helminths.png",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Soybean cyst nematode and egg SEM.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Threadworm.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Tropical Diseases - Fig 149.png",
+      "license_approved": false,
+      "metadata": []
+    }
+  ],
+  "limits": "Caller-supplied pinned evidence, not fresh availability or authenticated origin by itself. Conflicting versions retained, never silently selected. Missing local description pages do not disprove shared-file availability. Review license restrictions, exact call/file mapping, template contracts and final guarded render separately. No resource fetch or gate clearance.",
+  "schema": 1,
+  "status": "review_required",
+  "templates": [
+    {
+      "call": "{{small |(Cobb, 1932)}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{open access}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{citation needed |date=December 2024}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{citation needed |date=December 2024}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{citation needed |date=December 2024}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{!}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{div col |colwidth=6em}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{legend |#ffff65 |latsaky ny 25}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{legend |#fff200 |25–50}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{legend |#ffdc00 |50–75}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{legend |#ffc600 |75–100}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{legend |#ffb000 |100–120}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{legend |#ff9a00 |120–140}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{legend |#ff8400 |140–160}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{legend |#ff6e00 |160–180}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{legend |#ff5800 |180–200}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{legend |#ff4200 |200–220}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{legend |#ff2c00 |220–240}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{legend |#cb0000 |mihoatra ny 240}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{legend |#b3b3b3 |tsy misy angona}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{div col end}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{lahatsoratra antsipirihany|Fandalinana ny fifandraisan' ny zavamananaina sy ny tontolo iainany ao anaty tany}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{lahatsoratra antsipirihany|Lisitry ny zavamananaina ela velona indrindra}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    }
+  ]
+}

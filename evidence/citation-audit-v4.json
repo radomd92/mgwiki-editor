@@ -1,0 +1,605 @@
+{
+  "draft": {
+    "empty": false,
+    "references": {
+      "anonymous_count": 46,
+      "conflicts": [],
+      "errors": [],
+      "groups": [
+        ""
+      ],
+      "missing_renderers": [],
+      "named": [
+        {
+          "body": "Mpanoratra: van den Hoogen, Johan, Geisen, Stefan, Routh, Devin, Ferris, Howard, Traunspurger, Walter, Wardle, David A., de Goede, Ron G.M., Adams, Byron J., Ahmad, Wasim; Daty: 2019-07-24; Lohateny: ''Soil nematode abundance and functional group composition at a global scale''; Gazety: ''Nature''; Boky: 572; Laharana: 7768; Pejy: 194–198; DOI: 10.1038/s41586-019-1418-6; S2CID: 198492891; PMID: 31341281; Bibcode: 2019Natur.572..194V; HDL: 20.500.11755/c8c7bc6a-585c-4a13-9e36-4851939c1b10; Fidirana HDL: malalaka; Rohy: [https://gitlab.ethz.ch/devinrouth/crowther_lab_nematodes https://gitlab.ethz.ch/devinrouth/crowther_lab_nematodes]; Daty nidirana: 2019-12-10.",
+          "calls": 2,
+          "group": "",
+          "name": ":0"
+        },
+        {
+          "body": "Mpanoratra: Khadka, Bijendra, Chatterjee, Tonuka, Gupta, Bhagwati P., Gupta, Radhey S.; Daty: 2019-09-24; Lohateny: Genomic Analyses Identify Novel Molecular Signatures Specific for the ''Caenorhabditis'' and other Nematode Taxa Providing Novel Means for Genetic and Biochemical Studies; Gazety: ''Genes''; Boky: 10; Laharana: 10; Pejy: 739; DOI: 10.3390/genes10100739; PMID: 31554175; PMC: 6826867; Fidirana DOI: malalaka.",
+          "calls": 2,
+          "group": "",
+          "name": ":1"
+        },
+        {
+          "body": "Mpanoratra: Smythe, Ashleigh B., Holovachov, Oleksandr, Kocot, Kevin M.; Daty: 2019-06-13; Lohateny: ''Improved phylogenomic sampling of free-living nematodes enhances resolution of higher-level nematode phylogeny''; Gazety: ''BMC Evolutionary Biology''; Fiteny: en; Boky: 19; Laharana: 1; Pejy: 121; DOI: 10.1186/s12862-019-1444-x; Fidirana DOI: malalaka; ISSN: 1471-2148; PMC: 6567515; PMID: 31195978; Bibcode: 2019BMCEE..19..121S.",
+          "calls": 2,
+          "group": "",
+          "name": ":2"
+        },
+        {
+          "body": "Mpanoratra: Ahrén, D., Ursing, B.M., Tunlid, A.; Taona: 1998; Lohateny: ''Phylogeny of nematode-trapping fungi based on 18S rDNA sequences''; Gazety: ''FEMS Microbiology Letters''; Boky: 158; Laharana: 2; Pejy: 179–184; PMID: 9465391; DOI: 10.1111/j.1574-6968.1998.tb12817.x.",
+          "calls": 1,
+          "group": "",
+          "name": "Ahrén 1998"
+        },
+        {
+          "body": "Mpanoratra: Barnes, R.G.; Lohateny: ''Invertebrate zoology''; Mpamoaka: Sanders College; Toerana: Philadelphia; Taona: 1980; ISBN: 978-0-03-056747-6.",
+          "calls": 12,
+          "group": "",
+          "name": "Barnes_1980"
+        },
+        {
+          "body": "Mpanoratra: Bell, G.; Lohateny: ''The masterpiece of nature: the evolution and genetics of sexuality''; Mpamoaka: University of California Press; Toerana: Berkeley; Taona: 1982; ISBN: 978-0-520-04583-5.",
+          "calls": 1,
+          "group": "",
+          "name": "Bell_1982"
+        },
+        {
+          "body": "Mpanoratra: Blaxter, Mark; Taona: 2016; Lohateny: ''Imagining Sisyphus happy: DNA barcoding and the unnamed majority''; Gazety: ''Philosophical Transactions of the Royal Society of London B''; Boky: 371; Laharana: 1702; Laharan’ ny lahatsoratra: 20150329; DOI: 10.1098/rstb.2015.0329; PMID: 27481781; PMC: 4971181.",
+          "calls": 1,
+          "group": "",
+          "name": "Blaxter2016"
+        },
+        {
+          "body": "Mpanoratra: Blaxter, Mark L., De Ley, Paul, Garey, James R., Liu, Leo X., Scheldeman, Patsy, Vierstraete, Andy, Vanfleteren, Jacques R., Mackey, Laura Y., Dorris, Mark, Frisse, Linda M., Vida, J. T., Thomas, W. Kelley; Lohateny: ''A molecular evolutionary framework for the phylum Nematoda''; Gazety: ''Nature''; Boky: 392; Laharana: 6671; Pejy: 71–75; Daty: March 1998; PMID: 9510248; DOI: 10.1038/32160; Bibcode: 1998Natur.392...71B; S2CID: 4301939.",
+          "calls": 1,
+          "group": "",
+          "name": "Blaxter_1998"
+        },
+        {
+          "body": "Mpanoratra: Bleidorn, Christoph, Schmidt-Rhaesa, Andreas, Garey, James R.; Lohateny: ''Systematic relationships of Nematomorpha based on molecular and morphological data''; Gazety: ''Invertebrate Biology''; Boky: 121; Laharana: 4; Daty: 2002; DOI: 10.1111/j.1744-7410.2002.tb00136.x; Fidirana DOI: malalaka; Pejy: 357–364; Bibcode: 2002InvBi.121..357B.",
+          "calls": 1,
+          "group": "",
+          "name": "Bleidorn 2002"
+        },
+        {
+          "body": "Mpanoratra: Bond, Alan Thomas, Huffman, David George; Lohateny: ''Nematode eggshells: A new anatomical and terminological framework, with a critical review of relevant literature and suggested guidelines for the interpretation and reporting of eggshell imagery''; Gazety: ''Parasite''; Boky: 30; Taona: 2023; DOI: 10.1051/parasite/2023007; Pejy: 6; Fidirana DOI: malalaka; PMID: 36920277; PMC: 10016204. {{open access}}",
+          "calls": 1,
+          "group": "",
+          "name": "Bond&Huffman2023"
+        },
+        {
+          "body": "Mpanoratra: Borgonie, G., García-Moyano, A., Litthauer, D., Bert, W., Bester, A., van Heerden, E., Möller, C., Erasmus, M., Onstott, T. C.; Daty: June 2011; Lohateny: ''Nematoda from the terrestrial deep subsurface of South Africa''; Gazety: ''Nature''; Boky: 474; Laharana: 7349; Pejy: 79–82; DOI: 10.1038/nature09974; PMID: 21637257; Bibcode: 2011Natur.474...79B; S2CID: 4399763; HDL: 1854/LU-1269676; Fidirana HDL: malalaka; Rohy: [https://biblio.ugent.be/publication/1269676 https://biblio.ugent.be/publication/1269676].",
+          "calls": 2,
+          "group": "",
+          "name": "Borgonie 2011"
+        },
+        {
+          "body": "Mpanoratra: Loothfar, R., Tony, S.; Daty: 2005-03-22; Lohateny: Suppression of root knot nematode (''Meloidogyne javanica'') after incorporation of Indian mustard cv. Nemfix as green manure and seed meal in vineyards; Gazety: ''[[Australasian Plant Pathology]]''; Boky: 34; Laharana: 1; Pejy: 77–83; DOI: 10.1071/AP04081; Bibcode: 2005AuPP...34...77R; S2CID: 24299033; Rohy: [http://www.publish.csiro.au/paper/AP04081 http://www.publish.csiro.au/paper/AP04081]; Daty nidirana: 2010-06-14; Fomba fidirana amin’ ny rohy: mila famandrihana.",
+          "calls": 1,
+          "group": "",
+          "name": "CSIRO"
+        },
+        {
+          "body": "Mpanoratra: Chitwood, B.G.; Lohateny: ''The English word \"Nema\" revised''; Gazety: ''Systematic Biology''; Boky: 4; Laharana: 45; Pejy: 1619; Taona: 1957; DOI: 10.2307/sysbio/6.4.184.",
+          "calls": 5,
+          "group": "",
+          "name": "Chitwood 1957"
+        },
+        {
+          "body": "Mpanoratra: Chitwood, B.G., Chitwood, M.B.; Lohateny: ''The characters of a protonematode''; Gazety: ''Journal of Parasitology''; Boky: 20; Pejy: 130; Taona: 1933.",
+          "calls": 1,
+          "group": "",
+          "name": "Chitwood1933"
+        },
+        {
+          "body": "Mpanoratra: Chitwood, B.G.; Toko: A revised classification of the ''Nematoda''; Lohateny: ''Papers on Helminthology published in commemoration of the 30&nbsp;year Jubileum of ... K.J. Skrjabin&nbsp;...''; Pejy: 67–79; Taona: 1937; Toerana: Moscow; Mpamoaka: All-Union Lenin Academy of Agricultural Sciences.",
+          "calls": 1,
+          "group": "",
+          "name": "Chitwood1937"
+        },
+        {
+          "body": "Mpanoratra: Chitwood, B.G.; Lohateny: ''The designation of official names for higher taxa of invertebrates''; Gazety: ''Bull Zool Nomencl''; Boky: 15; Pejy: 860–895; Taona: 1958; DOI: 10.5962/bhl.part.19410; Fidirana DOI: malalaka.",
+          "calls": 1,
+          "group": "",
+          "name": "Chitwood1958"
+        },
+        {
+          "body": "Mpanoratra: Cox, F. E. G.; Lohateny: ''History of Human Parasitology''; Gazety: ''Clinical Microbiology Reviews''; Boky: 15; Laharana: 4; Daty: 2002; PMID: 12364371; PMC: 126866; DOI: 10.1128/CMR.15.4.595-612.2002; Fidirana DOI: malalaka; Pejy: 595–612; Bibcode: 2002CliMR..15..595C.",
+          "calls": 2,
+          "group": "",
+          "name": "Cox 2002"
+        },
+        {
+          "body": "Mpanoratra: Derycke, S., Sheibani Tezerji, R., Rigaux, A., Moens, T.; Taona: 2012; Lohateny: ''Investigating the ecology and evolution of cryptic marine nematode species through quantitative real-time PCR of the ribosomal ITS region''; Gazety: ''Molecular Ecology Resources''; Boky: 12; Laharana: 4; Pejy: 607–619; DOI: 10.1111/j.1755-0998.2012.03128.x; S2CID: 4818657; PMID: 22385909; Bibcode: 2012MolER..12..607D; HDL: 1854/LU-3127487; Fidirana HDL: malalaka; Rohy: [https://biblio.ugent.be/publication/3127487 https://biblio.ugent.be/publication/3127487].",
+          "calls": 1,
+          "group": "",
+          "name": "Derycke_et_al"
+        },
+        {
+          "body": "Mpanoratra: Floyd, Robin, Abebe, Eyualem, Papert, Artemis, Blaxter, Mark; Taona: 2002; Lohateny: ''Molecular barcodes for soil nematode identification''; Gazety: ''Molecular Ecology''; Boky: 11; Laharana: 4; Pejy: 839–850; DOI: 10.1046/j.1365-294X.2002.01485.x; PMID: 11972769; Bibcode: 2002MolEc..11..839F; S2CID: 12955921; Rohy: [https://onlinelibrary.wiley.com/doi/abs/10.1046/j.1365-294X.2002.01485.x?sid=nlm%3Apubmed https://onlinelibrary.wiley.com/doi/abs/10.1046/j.1365-294X.2002.01485.x?sid=nlm%3Apubmed]; Fomba fidirana amin’ ny rohy: mila famandrihana.",
+          "calls": 1,
+          "group": "",
+          "name": "Floyd2002"
+        },
+        {
+          "body": "Mpanoratra: Haag, Eric S., Helder, Johannes, Mooijman, Paul J. W., Yin, Da, Hu, Shuang; Mpanonta: Leonard, J.L.; Taona: 2018; Toko: ''The evolution of uniparental reproduction in Rhabditina nematodes: Phylogenetic patterns, developmental causes, and surprising consequences''; Lohateny: ''Transitions Between Sexual Systems''; Mpamoaka: Springer; Pejy: 99–122; DOI: 10.1007/978-3-319-94139-4_4; ISBN: 978-3-319-94137-0; Rohy amin’ ny toko: [https://research.wur.nl/en/publications/the-evolution-of-uniparental-reproduction-in-rhabditina-nematodes https://research.wur.nl/en/publications/the-evolution-of-uniparental-reproduction-in-rhabditina-nematodes].",
+          "calls": 1,
+          "group": "",
+          "name": "Haag_et_al_2018"
+        },
+        {
+          "body": "Mpanoratra: Hauser, J.T.; Daty: December 1985; Lohateny: ''Nematode-trapping fungi''; Rohy: [http://www.carnivorousplants.org/cpn/articles/CPNv14n1p8_11.pdf http://www.carnivorousplants.org/cpn/articles/CPNv14n1p8_11.pdf]; Gazety: ''Carnivorous Plant Newsletter''; Boky: 14; Laharana: 1; Pejy: 8–11; DOI: 10.55360/cpn141.jh945.",
+          "calls": 1,
+          "group": "",
+          "name": "Hauser_1985"
+        },
+        {
+          "body": "Mpanoratra: Holterman, Martijn, van der Wurff, Andre, van den Elsen, Sven, van Megen, Hanny, Bongers, Tom, Holovachov, Oleksandr, Bakker, Jaap, Helder, Johannes; Taona: 2006; Lohateny: ''Phylum-wide analysis of SSU rDNA reveals deep phylogenetic relationships among nematodes and accelerated evolution toward crown Clades''; Gazety: ''Mol Biol Evol''; Boky: 23; Laharana: 9; Pejy: 1792–1800; DOI: 10.1093/molbev/msl044; Fidirana DOI: malalaka; PMID: 16790472.",
+          "calls": 1,
+          "group": "",
+          "name": "Holterman2006"
+        },
+        {
+          "body": "Mpanoratra: Hyun, Moonjung, Lee, Jihyun, Lee, Kyungjin, May, Alfred, Bohr, Vilhelm A., Ahn, Byungchan; Lohateny: Longevity and resistance to stress correlate with DNA repair capacity in ''Caenorhabditis elegans''; Gazety: ''Nucleic Acids Res''; Boky: 36; Laharana: 4; Pejy: 1380–9; Daty: March 2008; PMID: 18203746; PMC: 2275101; DOI: 10.1093/nar/gkm1161.",
+          "calls": 2,
+          "group": "",
+          "name": "Hyun2008"
+        },
+        {
+          "body": "Mpanoratra: Johnigk, Stefan-Andreas, Ehlers, Ralf-Udo; Taona: 1999; Lohateny: ''Endotokia matricida'' in hermaphrodites of ''Heterorhabditis'' spp. and the effect of the food supply; Gazety: ''Nematology''; ISSN: 1388-5545; Boky: 1; Laharana: 7–8; Pejy: 717–726; DOI: 10.1163/156854199508748; Bibcode: 1999Nemat...1..717J; S2CID: 85279418.",
+          "calls": 2,
+          "group": "",
+          "name": "Johnigk_Ehlers_1999"
+        },
+        {
+          "body": "Mpanoratra: Lambshead, P. John D.; Daty: January 1993; Lohateny: ''Recent developments in marine benthic biodiversity research''; Gazety: ''[[Oceanis]]''; Boky: 19; Laharana: 6; Pejy: 5–24; Rohy: [https://www.researchgate.net/publication/279896164 https://www.researchgate.net/publication/279896164]; Daty nidirana: November 5, 2018.",
+          "calls": 1,
+          "group": "",
+          "name": "Lambshead-1993"
+        },
+        {
+          "body": "Mpanoratra: Lambshead, P.J., Boucher, G.; Lohateny: ''Marine nematode deep-sea biodiversity—hyperdiverse or hype?''; Gazety: ''Journal of Biogeography''; Taona: 2003; Boky: 30; Laharana: 4; Pejy: 475–485; DOI: 10.1046/j.1365-2699.2003.00843.x; Bibcode: 2003JBiog..30..475L; S2CID: 86504164; Rohy: [https://onlinelibrary.wiley.com/doi/abs/10.1046/j.1365-2699.2003.00843.x https://onlinelibrary.wiley.com/doi/abs/10.1046/j.1365-2699.2003.00843.x]; Fomba fidirana amin’ ny rohy: mila famandrihana.",
+          "calls": 1,
+          "group": "",
+          "name": "Lambshead_Boucher"
+        },
+        {
+          "body": "Mpanoratra: Lee, CH, Lee, YY, Chang, YC, Pon, WL, Lee, SP, Wali, N, Nakazawa, T, Honda, Y, Shie, JJ, Hsueh, YP; Lohateny: ''A carnivorous mushroom paralyzes and kills nematodes via a volatile ketone.''; Gazety: ''Science Advances''; Daty: 18 January 2023; Boky: 9; Laharana: 3; Laharan’ ny lahatsoratra: eade4809; DOI: 10.1126/sciadv.ade4809; Fidirana DOI: malalaka; PMID: 36652525; PMC: 9848476; Bibcode: 2023SciA....9E4809L.",
+          "calls": 1,
+          "group": "",
+          "name": "Lee2023"
+        },
+        {
+          "body": "Mpanoratra: Liu, Guo-Hua, Shao, Renfu, Li, Jia-Yuan, Zhou, Dong-Hui, Li, Hu, Zhu, Xing-Quan; Lohateny: ''The complete mitochondrial genomes of three parasitic nematodes of birds: a unique gene order and insights into nematode phylogeny''; Gazety: ''BMC Genomics''; Boky: 14; Laharana: 1; Daty: 2013; Pejy: 414; PMID: 23800363; PMC: 3693896; DOI: 10.1186/1471-2164-14-414; Fidirana DOI: malalaka.",
+          "calls": 1,
+          "group": "",
+          "name": "Liu2013"
+        },
+        {
+          "body": "Mpanoratra: Marcus, Ernesto; Lohateny: ''On the Evolution of the Animal Phyla''; Gazety: ''The Quarterly Review of Biology''; Boky: 33; Laharana: 1; Daty: 1958; DOI: 10.1086/402207; Pejy: 24–58.",
+          "calls": 1,
+          "group": "",
+          "name": "Marcus 1958"
+        },
+        {
+          "body": "Lohateny: ''Phylum Name''; Rohy: [http://nemaplex.ucdavis.edu/General/Phylumname.htm http://nemaplex.ucdavis.edu/General/Phylumname.htm]; Tranonkala: nemaplex.ucdavis.edu; Daty nidirana: 23 December 2024.",
+          "calls": 1,
+          "group": "",
+          "name": "Name"
+        },
+        {
+          "body": "Mpanoratra: Patiño, JA, Olivera, MJ; Lohateny: ''Gastro-allergic anisakiasis: The first case reported in Colombia and a literature review.''; Gazety: ''Biomedica: Revista del Instituto Nacional de Salud''; Daty: 15 June 2019; Boky: 39; Laharana: 2; Pejy: 241–246; DOI: 10.7705/biomedica.v39i2.3936; PMID: 31529811; Fidirana DOI: malalaka.",
+          "calls": 1,
+          "group": "",
+          "name": "Patiño"
+        },
+        {
+          "body": "Mpanoratra: Pramer, C.; Taona: 1964; Lohateny: ''Nematode-trapping fungi''; Gazety: ''Science''; Boky: 144; Laharana: 3617; Pejy: 382–388; DOI: 10.1126/science.144.3617.382; PMID: 14169325; Bibcode: 1964Sci...144..382P.",
+          "calls": 1,
+          "group": "",
+          "name": "Pramer 1964"
+        },
+        {
+          "body": "Mpanoratra: Qing, X., Bert, W.; Taona: 2019; Lohateny: ''Family Tylenchidae (Nematoda): an overview and perspectives''; Gazety: ''Organisms Diversity & Evolution''; Boky: 19; Laharana: 3; Pejy: 391–408; DOI: 10.1007/s13127-019-00404-4; Bibcode: 2019ODivE..19..391Q; S2CID: 190873905; Rohy: [https://link.springer.com/article/10.1007/s13127-019-00404-4 https://link.springer.com/article/10.1007/s13127-019-00404-4]; Fomba fidirana amin’ ny rohy: mila famandrihana.",
+          "calls": 1,
+          "group": "",
+          "name": "Qing_Bert"
+        },
+        {
+          "body": "Mpanoratra: Anderson, Roy C.; Lohateny: ''Nematode Parasites of Vertebrates: Their Development and Transmission''; Rohy: [https://books.google.com/books?id=lEERbfsvP1EC&pg=PA1 https://books.google.com/books?id=lEERbfsvP1EC&pg=PA1]; Daty: 2000; Mpamoaka: CABI; ISBN: 978-0-85199-421-5; OCLC: 559243334; DOI: 10.1079/9780851994215.0000; Pejy: 1–2; Teny nalaina: Estimates of 500,000 to a million species have no basis in fact..",
+          "calls": 1,
+          "group": "",
+          "name": "RAnderson"
+        },
+        {
+          "body": "Mpanoratra: Ruppert, Edward E., Barnes, Robert D., Fox, Richard S.; Lohateny: ''Invertebrate zoology: a functional evolutionary approach''; Daty: 2019; Mpamoaka: Cengage Learning; Toerana: Delhi, India; ISBN: 978-81-315-0104-7; Pejy: 757–770; Fanontana: Seventh, Seventh Indian Reprint.",
+          "calls": 2,
+          "group": "",
+          "name": "Ruppert7th"
+        },
+        {
+          "body": "Mpanoratra: Smiley, Richard W., Dababat, Abdelfattah A., Iqbal, Sadia, Jones, Michael G. K., Maafi, Zahra Tanha, Peng, Deliang, Subbotin, Sergei A., Waeyenberge, Lieven; Lohateny: Cereal Cyst Nematodes: A Complex and Destructive Group of ''Heterodera'' Species; Gazety: ''[[Plant Disease (journal)|Plant Disease]]''; Mpamoaka: [[American Phytopathological Society]]; Boky: 101; Laharana: 10; Taona: 2017; ISSN: 0191-2917; DOI: 10.1094/pdis-03-17-0355-fe; Pejy: 1692–1720; PMID: 30676930; Fidirana DOI: malalaka; Bibcode: 2017PlDis.101.1692S.",
+          "calls": 1,
+          "group": "",
+          "name": "Smiley-et-al-2017"
+        },
+        {
+          "body": "Lohateny: ''Nematoda''; Daty: 2002; Rohy: [http://tolweb.org/Nematoda/2472/2002.01.01 http://tolweb.org/Nematoda/2472/2002.01.01]; Asa: ''Tree of Life Web Project''; Daty nidirana: 2008-11-02.",
+          "calls": 1,
+          "group": "",
+          "name": "ToL:2002_Nematoda"
+        },
+        {
+          "body": "Lohateny: ''Bilateria''; Taona: 2002; Tranonkala: Tree of Life (tolweb.org); Mpamoaka: [[Tree of Life Web Project]]; Rohy: [http://tolweb.org/Bilateria/2459/2002.01.01 http://tolweb.org/Bilateria/2459/2002.01.01]; Daty nidirana: 2008-11-02.",
+          "calls": 1,
+          "group": "",
+          "name": "ToL_2002_Bilateria"
+        },
+        {
+          "body": "Country: US; Isa: 2008072494; Status: application; Lohateny: ''Micronutrient elicitor for treating nematodes in field crops''; Pubdate: 2008-03-27; Fdate: 2006-09-07; Inventor: Stoner, R.J.; Linden, J.C..",
+          "calls": 1,
+          "group": "",
+          "name": "US-2008/072494"
+        },
+        {
+          "body": "Mpanoratra: Weischer, B., Brown, D.J.; Taona: 2000; Lohateny: ''An Introduction to Nematodes: General Nematology''; Mpamoaka: Pensoft; Toerana: Sofia, Bulgaria; ISBN: 978-954-642-087-9; Pejy: 75–76.",
+          "calls": 1,
+          "group": "",
+          "name": "Weischer 2000"
+        },
+        {
+          "body": "Mpanoratra: Brady, Nyle C., Weil, Ray R.; Taona: 2009; Lohateny: ''Elements of the Nature and Properties of Soils''; Fanontana: 3rd; Mpamoaka: Prentice Hall; ISBN: 978-0-13-501433-2; OCLC: 1015309711.",
+          "calls": 1,
+          "group": "",
+          "name": "brady"
+        },
+        {
+          "body": "Mpanoratra: Siddiqi, M.R.; Toko: ''Introduction, Historical Review and Techniques''; Pejy: 23–29; Lohateny: ''Tylenchida: Parasites of plants and insects''; Mpamoaka: CABI; Taona: 2000; ISBN: 978-0-85199-202-0.",
+          "calls": 1,
+          "group": "",
+          "name": "isbn0-85199-202-1"
+        },
+        {
+          "body": "Mpanoratra: Platt, H.M.; Mpanonta: Lorenzen, S., Lorenzen, S.A.; Toko: ''foreword''; Lohateny: ''The phylogenetic systematics of freeliving nematodes''; Mpamoaka: Ray Society; Andiany: ''Ray Society (Series)''; Boky: 162; Toerana: London, UK; Taona: 1994; ISBN: 978-0-903874-22-9; OCLC: 1440106662.",
+          "calls": 1,
+          "group": "",
+          "name": "isbn0-903874-22-9"
+        },
+        {
+          "body": "Mpanoratra: Anderson, Roy C.; Daty: 8 February 2000; Lohateny: ''Nematode Parasites of Vertebrates: Their development and transmission''; Mpamoaka: CABI; ISBN: 978-0-85199-786-5; Pejy: 1; Rohy: [https://books.google.com/books?id=lEERbfsvP1EC https://books.google.com/books?id=lEERbfsvP1EC].",
+          "calls": 2,
+          "group": "",
+          "name": "n"
+        },
+        {
+          "body": "Mpanoratra: Danovaro, Roberto, Gambi, Cristina, Dell'Anno, Antonio, Corinaldesi, Cinzia, Fraschetti, Simonetta, Vanreusel, Ann, Vincx, Magda, Gooday, Andrew J.; Lohateny: ''Exponential Decline of Deep-Sea Ecosystem Functioning Linked to Benthic Biodiversity Loss''; Gazety: ''Current Biology''; Boky: 18; Laharana: 1; Daty: 2008; DOI: 10.1016/j.cub.2007.11.056; Fidirana DOI: malalaka; Pejy: 1–8; PMID: 18164201; Bibcode: 2008CBio...18....1D; Rohy: [http://www.cell.com/article/S0960982207023421/pdf http://www.cell.com/article/S0960982207023421/pdf]; Daty nidirana: 2024-12-21.",
+          "calls": 1,
+          "group": "",
+          "name": "pmid18164201"
+        },
+        {
+          "body": "Mpanoratra: Yanoviak, S. P., Kaspari, M., Dudley, R., Poinar, G.; Lohateny: ''Parasite-induced fruit mimicry in a tropical canopy ant''; Gazety: ''Am. Nat.''; Boky: 171; Laharana: 4; Pejy: 536–44; Daty: April 2008; PMID: 18279076; DOI: 10.1086/528968; Bibcode: 2008ANat..171..536Y; S2CID: 23857167.",
+          "calls": 1,
+          "group": "",
+          "name": "pmid18279076"
+        }
+      ],
+      "rendered_groups": [
+        ""
+      ],
+      "undefined": []
+    },
+    "short_citations": []
+  },
+  "inputs": {
+    "draft": {
+      "path": "draft.wiki",
+      "sha256": "52253d8df7429e0729004a99d5ccf72d3fe088dce539e49477743d46f46af611"
+    },
+    "source": {
+      "path": "source.wiki",
+      "sha256": "718cf27f2bafc459d662bdfa10807567a0cfea13a675b5a87a2c87c5bfd7e3bf"
+    }
+  },
+  "limits": "Literal native/core #tag references and explicit bibliography entries only. Surname matches are candidates, never identified works, editions or quotation antecedents. No repair, external lookup, source-disagreement classification, citation-gate clearance or publication authorization.",
+  "schema": 1,
+  "source": {
+    "empty": false,
+    "references": {
+      "anonymous_count": 48,
+      "conflicts": [],
+      "errors": [],
+      "groups": [
+        ""
+      ],
+      "missing_renderers": [
+        ""
+      ],
+      "named": [
+        {
+          "body": "{{cite journal |last1=van den Hoogen |first1=Johan |last2=Geisen |first2=Stefan |last3=Routh |first3=Devin |last4=Ferris |first4=Howard |last5=Traunspurger |first5=Walter |last6=Wardle |first6=David A. |last7=de Goede |first7=Ron G.M. |last8=Adams |first8=Byron J. |last9=Ahmad |first9=Wasim |display-authors=5 |date=2019-07-24 |title=Soil nematode abundance and functional group composition at a global scale |journal=Nature |volume=572 |issue=7768 |pages=194–198 |doi=10.1038/s41586-019-1418-6 |s2cid=198492891 |pmid=31341281 |bibcode=2019Natur.572..194V |hdl=20.500.11755/c8c7bc6a-585c-4a13-9e36-4851939c1b10 |hdl-access=free |url=https://gitlab.ethz.ch/devinrouth/crowther_lab_nematodes |access-date=2019-12-10 |archive-url=https://web.archive.org/web/20200302112231/https://gitlab.ethz.ch/devinrouth/crowther_lab_nematodes |archive-date=2020-03-02 }}",
+          "calls": 2,
+          "group": "",
+          "name": ":0"
+        },
+        {
+          "body": "{{Cite journal |last1=Khadka |first1=Bijendra |last2=Chatterjee |first2=Tonuka |last3=Gupta |first3=Bhagwati P. |last4=Gupta |first4=Radhey S. |date=2019-09-24 |title=Genomic Analyses Identify Novel Molecular Signatures Specific for the ''Caenorhabditis'' and other Nematode Taxa Providing Novel Means for Genetic and Biochemical Studies |journal=Genes |volume=10 |issue=10 |page=739 |doi=10.3390/genes10100739 |pmid=31554175 |pmc=6826867 |doi-access=free}}",
+          "calls": 2,
+          "group": "",
+          "name": ":1"
+        },
+        {
+          "body": "{{Cite journal |last1=Smythe |first1=Ashleigh B. |last2=Holovachov |first2=Oleksandr |last3=Kocot |first3=Kevin M. |date=2019-06-13 |title=Improved phylogenomic sampling of free-living nematodes enhances resolution of higher-level nematode phylogeny |journal=BMC Evolutionary Biology |language=en |volume=19 |issue=1 |page=121 |doi=10.1186/s12862-019-1444-x  |doi-access=free|issn=1471-2148 |pmc=6567515 |pmid=31195978 |bibcode=2019BMCEE..19..121S }}",
+          "calls": 2,
+          "group": "",
+          "name": ":2"
+        },
+        {
+          "body": "{{cite journal |last1=Ahrén |first1=D. |last2=Ursing |first2=B.M. |last3=Tunlid |first3=A. |year=1998 |title=Phylogeny of nematode-trapping fungi based on 18S rDNA sequences |journal=FEMS Microbiology Letters |volume=158 |issue=2 |pages=179–184 |pmid=9465391 |doi=10.1111/j.1574-6968.1998.tb12817.x}}",
+          "calls": 1,
+          "group": "",
+          "name": "Ahrén 1998"
+        },
+        {
+          "body": "{{cite book |last= Barnes |first=R.G. |title=Invertebrate zoology |publisher=Sanders College |location=Philadelphia |year=1980 |isbn=978-0-03-056747-6}}",
+          "calls": 12,
+          "group": "",
+          "name": "Barnes_1980"
+        },
+        {
+          "body": "{{cite book |last=Bell |first=G. |title=The masterpiece of nature: the evolution and genetics of sexuality |publisher=University of California Press |location=Berkeley |year=1982 |isbn=978-0-520-04583-5}}",
+          "calls": 1,
+          "group": "",
+          "name": "Bell_1982"
+        },
+        {
+          "body": "{{cite journal |last=Blaxter |first=Mark |year=2016 |title=Imagining Sisyphus happy: DNA barcoding and the unnamed majority |journal=Philosophical Transactions of the Royal Society of London B |volume=371 |issue=1702 |article-number=20150329 |doi=10.1098/rstb.2015.0329 |pmid=27481781 |pmc=4971181}}",
+          "calls": 1,
+          "group": "",
+          "name": "Blaxter2016"
+        },
+        {
+          "body": "{{cite journal  |last1=Blaxter |first1=Mark L. |last2=De Ley |first2=Paul |last3=Garey |first3=James R. |last4=Liu |first4=Leo X. |last5=Scheldeman |first5=Patsy |last6=Vierstraete |first6=Andy |last7=Vanfleteren |first7=Jacques R. |last8=Mackey |first8=Laura Y. |last9=Dorris |first9=Mark |last10=Frisse |first10=Linda M. |last11=Vida |first11=J. T. |last12=Thomas |first12=W. Kelley |display-authors=5 |title=A molecular evolutionary framework for the phylum Nematoda |journal=Nature |volume=392 |issue=6671 |pages=71–75 |date=March 1998 |pmid=9510248 |doi=10.1038/32160 |bibcode=1998Natur.392...71B |s2cid=4301939 }}",
+          "calls": 1,
+          "group": "",
+          "name": "Blaxter_1998"
+        },
+        {
+          "body": "{{cite journal |last1=Bleidorn |first1=Christoph |last2=Schmidt-Rhaesa |first2=Andreas |last3=Garey |first3=James R. |title=Systematic relationships of Nematomorpha based on molecular and morphological data |journal=Invertebrate Biology |volume=121 |issue=4 |date=2002 |doi=10.1111/j.1744-7410.2002.tb00136.x |doi-access=free |pages=357–364 |bibcode=2002InvBi.121..357B }}",
+          "calls": 1,
+          "group": "",
+          "name": "Bleidorn 2002"
+        },
+        {
+          "body": "{{cite journal |last1=Bond |first1=Alan Thomas |last2=Huffman |first2=David George |title=Nematode eggshells: A new anatomical and terminological framework, with a critical review of relevant literature and suggested guidelines for the interpretation and reporting of eggshell imagery |journal=Parasite |volume=30 |year=2023 |doi=10.1051/parasite/2023007 |page=6 |doi-access=free |pmid=36920277 |pmc=10016204 }} {{open access}}",
+          "calls": 1,
+          "group": "",
+          "name": "Bond&Huffman2023"
+        },
+        {
+          "body": "\n{{cite journal  |last1=Borgonie |first1=G. |last2=García-Moyano |first2=A. |last3=Litthauer |first3=D. |last4=Bert |first4=W. |last5=Bester |first5=A. |last6=van Heerden |first6=E. |last7=Möller |first7=C. |last8=Erasmus |first8=M. |last9=Onstott |first9=T. C. |date=June 2011 |title=Nematoda from the terrestrial deep subsurface of South Africa |journal=Nature |volume=474 |issue=7349 |pages=79–82 |doi=10.1038/nature09974 |pmid=21637257 |bibcode=2011Natur.474...79B |s2cid=4399763 |hdl=1854/LU-1269676 |hdl-access=free |url=https://biblio.ugent.be/publication/1269676}}",
+          "calls": 2,
+          "group": "",
+          "name": "Borgonie 2011"
+        },
+        {
+          "body": "{{cite journal |last1=Loothfar |first1=R. |last2=Tony |first2=S. |date=2005-03-22 |title=Suppression of root knot nematode (''Meloidogyne javanica'') after incorporation of Indian mustard cv. Nemfix as green manure and seed meal in vineyards |journal=[[Australasian Plant Pathology]] |volume=34 |issue=1 |pages=77–83 |doi=10.1071/AP04081 |bibcode=2005AuPP...34...77R |s2cid=24299033 |url=http://www.publish.csiro.au/paper/AP04081 |access-date=2010-06-14 |url-access=subscription }}",
+          "calls": 1,
+          "group": "",
+          "name": "CSIRO"
+        },
+        {
+          "body": "{{cite journal |last=Chitwood |first=B.G. |title=The English word \"Nema\" revised |journal=Systematic Biology |volume=4 |issue=45 |page=1619 |year=1957 |doi=10.2307/sysbio/6.4.184}}",
+          "calls": 5,
+          "group": "",
+          "name": "Chitwood 1957"
+        },
+        {
+          "body": "{{cite journal |last1=Chitwood |first1=B.G. |last2=Chitwood |first2=M.B. |title=The characters of a protonematode |journal=Journal of Parasitology |volume=20 |page=130 |year=1933}}",
+          "calls": 1,
+          "group": "",
+          "name": "Chitwood1933"
+        },
+        {
+          "body": "{{cite book |last=Chitwood |first=B.G. |chapter=A revised classification of the ''Nematoda'' |title=Papers on Helminthology published in commemoration of the 30&nbsp;year Jubileum of ... K.J. Skrjabin&nbsp;... |pages=67–79 |year=1937 |location=Moscow |publisher=All-Union Lenin Academy of Agricultural Sciences}}",
+          "calls": 1,
+          "group": "",
+          "name": "Chitwood1937"
+        },
+        {
+          "body": "{{cite journal |last=Chitwood |first=B.G. |title=The designation of official names for higher taxa of invertebrates |journal=Bull Zool Nomencl |volume=15 |pages=860–895 |year=1958 |doi=10.5962/bhl.part.19410 |doi-access=free}}",
+          "calls": 1,
+          "group": "",
+          "name": "Chitwood1958"
+        },
+        {
+          "body": "{{cite journal |last=Cox |first=F. E. G. |title=History of Human Parasitology |journal=Clinical Microbiology Reviews |volume=15 |issue=4 |date=2002 |pmid=12364371 |pmc=126866 |doi=10.1128/CMR.15.4.595-612.2002 |doi-access=free |pages=595–612 |bibcode=2002CliMR..15..595C }}",
+          "calls": 2,
+          "group": "",
+          "name": "Cox 2002"
+        },
+        {
+          "body": "{{cite journal |last1=Derycke |first1=S. |last2=Sheibani Tezerji |first2=R. |last3=Rigaux |first3=A. |last4=Moens |first4=T. |year=2012 |title=Investigating the ecology and evolution of cryptic marine nematode species through quantitative real-time PCR of the ribosomal ITS region |journal=Molecular Ecology Resources |volume=12 |issue=4 |pages=607–619 |doi=10.1111/j.1755-0998.2012.03128.x |s2cid=4818657 |pmid=22385909 |bibcode=2012MolER..12..607D |hdl=1854/LU-3127487 |hdl-access=free |url=https://biblio.ugent.be/publication/3127487}}",
+          "calls": 1,
+          "group": "",
+          "name": "Derycke_et_al"
+        },
+        {
+          "body": "{{cite journal |last1=Floyd |first1=Robin |last2=Abebe |first2=Eyualem |last3=Papert |first3=Artemis |last4=Blaxter |first4=Mark |year=2002 |title=Molecular barcodes for soil nematode identification |journal=Molecular Ecology |volume=11 |issue=4 |pages=839–850 |doi=10.1046/j.1365-294X.2002.01485.x |pmid=11972769 |bibcode=2002MolEc..11..839F |s2cid=12955921 |url=https://onlinelibrary.wiley.com/doi/abs/10.1046/j.1365-294X.2002.01485.x?sid=nlm%3Apubmed|url-access=subscription }}",
+          "calls": 1,
+          "group": "",
+          "name": "Floyd2002"
+        },
+        {
+          "body": "{{cite book |last1=Haag |first1=Eric S. |last2=Helder |first2=Johannes |last3=Mooijman |first3=Paul J. W. |last4=Yin |first4=Da |last5=Hu |first5=Shuang |year=2018 |chapter=The evolution of uniparental reproduction in Rhabditina nematodes: Phylogenetic patterns, developmental causes, and surprising consequences |title=Transitions Between Sexual Systems |editor=Leonard, J.L. |publisher=Springer |pages=99–122 |doi=10.1007/978-3-319-94139-4_4 |isbn=978-3-319-94137-0 |chapter-url=https://research.wur.nl/en/publications/the-evolution-of-uniparental-reproduction-in-rhabditina-nematodes}}",
+          "calls": 1,
+          "group": "",
+          "name": "Haag_et_al_2018"
+        },
+        {
+          "body": "{{cite journal |date=December 1985 |title=Nematode-trapping fungi |url=http://www.carnivorousplants.org/cpn/articles/CPNv14n1p8_11.pdf |journal=Carnivorous Plant Newsletter |volume=14 |issue=1 |pages=8–11 |last=Hauser |first=J.T. |doi=10.55360/cpn141.jh945 }}",
+          "calls": 1,
+          "group": "",
+          "name": "Hauser_1985"
+        },
+        {
+          "body": "{{cite journal |last1=Holterman |first1=Martijn |last2=van der Wurff |first2=Andre |last3=van den Elsen |first3=Sven |last4=van Megen |first4=Hanny |last5=Bongers |first5=Tom |last6=Holovachov |first6=Oleksandr |last7=Bakker |first7=Jaap |last8=Helder |first8=Johannes |display-authors=5 |year=2006 |title=Phylum-wide analysis of SSU rDNA reveals deep phylogenetic relationships among nematodes and accelerated evolution toward crown Clades |journal=Mol Biol Evol |volume=23 |issue=9 |pages=1792–1800 |doi=10.1093/molbev/msl044 |doi-access=free |pmid=16790472}}",
+          "calls": 1,
+          "group": "",
+          "name": "Holterman2006"
+        },
+        {
+          "body": "{{cite journal |last1=Hyun |first1=Moonjung |last2=Lee |first2=Jihyun |last3=Lee |first3=Kyungjin |last4=May |first4=Alfred |last5=Bohr |first5=Vilhelm A. |last6=Ahn |first6=Byungchan |title=Longevity and resistance to stress correlate with DNA repair capacity in ''Caenorhabditis elegans'' |journal=Nucleic Acids Res |volume=36 |issue=4 |pages=1380–9 |date=March 2008 |pmid=18203746 |pmc=2275101 |doi=10.1093/nar/gkm1161 }}",
+          "calls": 2,
+          "group": "",
+          "name": "Hyun2008"
+        },
+        {
+          "body": "{{cite journal |last1=Johnigk |first1=Stefan-Andreas |last2=Ehlers |first2=Ralf-Udo |year=1999 |title=''Endotokia matricida'' in hermaphrodites of ''Heterorhabditis'' spp. and the effect of the food supply |journal=Nematology |issn=1388-5545 |volume=1 |issue=7–8 |pages=717–726 |doi=10.1163/156854199508748 |bibcode=1999Nemat...1..717J |s2cid=85279418 }}",
+          "calls": 2,
+          "group": "",
+          "name": "Johnigk_Ehlers_1999"
+        },
+        {
+          "body": "{{cite journal |last=Lambshead |first=P. John D. |date=January 1993 |title=Recent developments in marine benthic biodiversity research |journal=[[Oceanis]] |volume=19 |issue=6 |pages=5–24 |url=https://www.researchgate.net/publication/279896164 |access-date=November 5, 2018 }}",
+          "calls": 1,
+          "group": "",
+          "name": "Lambshead-1993"
+        },
+        {
+          "body": "{{cite journal |last1=Lambshead |first1=P.J. |last2=Boucher |first2=G. |title=Marine nematode deep-sea biodiversity—hyperdiverse or hype? |journal=Journal of Biogeography |year=2003 |volume=30 |issue=4 |pages=475–485 |doi=10.1046/j.1365-2699.2003.00843.x |bibcode=2003JBiog..30..475L |s2cid=86504164 |url=https://onlinelibrary.wiley.com/doi/abs/10.1046/j.1365-2699.2003.00843.x |url-access=subscription }}",
+          "calls": 1,
+          "group": "",
+          "name": "Lambshead_Boucher"
+        },
+        {
+          "body": "{{cite journal |last1=Lee |first1=CH |last2=Lee |first2=YY |last3=Chang |first3=YC |last4=Pon |first4=WL |last5=Lee |first5=SP |last6=Wali |first6=N |last7=Nakazawa |first7=T |last8=Honda |first8=Y |last9=Shie |first9=JJ |last10=Hsueh |first10=YP |title=A carnivorous mushroom paralyzes and kills nematodes via a volatile ketone. |journal=Science Advances |date=18 January 2023 |volume=9 |issue=3 |article-number=eade4809 |doi=10.1126/sciadv.ade4809  |doi-access=free|pmid=36652525|pmc=9848476 |bibcode=2023SciA....9E4809L }}",
+          "calls": 1,
+          "group": "",
+          "name": "Lee2023"
+        },
+        {
+          "body": "{{cite journal |last1=Liu |first1=Guo-Hua |last2=Shao |first2=Renfu |last3=Li |first3=Jia-Yuan |last4=Zhou |first4=Dong-Hui |last5=Li |first5=Hu |last6=Zhu |first6=Xing-Quan |title=The complete mitochondrial genomes of three parasitic nematodes of birds: a unique gene order and insights into nematode phylogeny |journal=BMC Genomics |volume=14 |issue=1 |date=2013 |page=414 |pmid=23800363 |pmc=3693896 |doi=10.1186/1471-2164-14-414 |doi-access=free}}",
+          "calls": 1,
+          "group": "",
+          "name": "Liu2013"
+        },
+        {
+          "body": "{{cite journal |last=Marcus |first=Ernesto |title=On the Evolution of the Animal Phyla |journal=The Quarterly Review of Biology |volume=33 |issue=1 |date=1958 |doi=10.1086/402207 |pages=24–58}}",
+          "calls": 1,
+          "group": "",
+          "name": "Marcus 1958"
+        },
+        {
+          "body": "{{cite web |title=Phylum Name |url=http://nemaplex.ucdavis.edu/General/Phylumname.htm |website=nemaplex.ucdavis.edu |access-date=23 December 2024}}",
+          "calls": 1,
+          "group": "",
+          "name": "Name"
+        },
+        {
+          "body": "{{cite journal |last1=Patiño |first1=JA |last2=Olivera |first2=MJ |title=Gastro-allergic anisakiasis: The first case reported in Colombia and a literature review. |journal=Biomedica: Revista del Instituto Nacional de Salud |date=15 June 2019 |volume=39 |issue=2 |pages=241–246 |doi=10.7705/biomedica.v39i2.3936 |pmid=31529811|doi-access=free }}",
+          "calls": 1,
+          "group": "",
+          "name": "Patiño"
+        },
+        {
+          "body": "{{cite journal |last=Pramer |first=C. |year=1964 |title=Nematode-trapping fungi |journal=Science |volume=144 |issue=3617 |pages=382–388 |doi=10.1126/science.144.3617.382 |pmid=14169325 |bibcode=1964Sci...144..382P}}",
+          "calls": 1,
+          "group": "",
+          "name": "Pramer 1964"
+        },
+        {
+          "body": "{{cite journal |last1=Qing |first1=X. |last2=Bert |first2=W. |year=2019 |title=Family Tylenchidae (Nematoda): an overview and perspectives |journal=Organisms Diversity & Evolution |volume=19 |issue=3 |pages=391–408 |doi=10.1007/s13127-019-00404-4 |bibcode=2019ODivE..19..391Q |s2cid=190873905 |url=https://link.springer.com/article/10.1007/s13127-019-00404-4|url-access=subscription }}",
+          "calls": 1,
+          "group": "",
+          "name": "Qing_Bert"
+        },
+        {
+          "body": "{{cite book |last=Anderson |first=Roy C. |title=Nematode Parasites of Vertebrates: Their Development and Transmission |url=https://books.google.com/books?id=lEERbfsvP1EC&pg=PA1 |date=2000 |publisher=CABI |isbn=978-0-85199-421-5 |oclc=559243334 |doi=10.1079/9780851994215.0000 |pages=1–2 |quote=Estimates of 500,000 to a million species have no basis in fact.}}",
+          "calls": 1,
+          "group": "",
+          "name": "RAnderson"
+        },
+        {
+          "body": "{{cite book |last1=Ruppert |first1=Edward E. |last2=Barnes |first2=Robert D. |last3=Fox |first3=Richard S. |title=Invertebrate zoology: a functional evolutionary approach |date=2019 |publisher=Cengage Learning |location=Delhi, India |isbn=978-81-315-0104-7 |pages=757–770 |edition=Seventh, Seventh Indian Reprint}}",
+          "calls": 2,
+          "group": "",
+          "name": "Ruppert7th"
+        },
+        {
+          "body": "{{cite journal |last1=Smiley |first1=Richard W. |last2=Dababat |first2=Abdelfattah A. |last3=Iqbal |first3=Sadia |last4=Jones |first4=Michael G. K. |last5=Maafi |first5=Zahra Tanha |last6=Peng |first6=Deliang |last7=Subbotin |first7=Sergei A. |last8=Waeyenberge |first8=Lieven |title=Cereal Cyst Nematodes: A Complex and Destructive Group of ''Heterodera'' Species |journal=[[Plant Disease (journal)|Plant Disease]] |publisher=[[American Phytopathological Society]] |volume=101 |issue=10 |year=2017 |issn=0191-2917 |doi=10.1094/pdis-03-17-0355-fe |pages=1692–1720 |pmid=30676930 |doi-access=free |bibcode=2017PlDis.101.1692S }}",
+          "calls": 1,
+          "group": "",
+          "name": "Smiley-et-al-2017"
+        },
+        {
+          "body": "{{cite web |title=Nematoda |date=2002 |url=http://tolweb.org/Nematoda/2472/2002.01.01 |work=Tree of Life Web Project |access-date=2008-11-02 }}",
+          "calls": 1,
+          "group": "",
+          "name": "ToL:2002_Nematoda"
+        },
+        {
+          "body": "{{cite web |title=Bilateria |year=2002 |website=Tree of Life (tolweb.org) |publisher=[[Tree of Life Web Project]] |url=http://tolweb.org/Bilateria/2459/2002.01.01 |access-date=2008-11-02 }}",
+          "calls": 1,
+          "group": "",
+          "name": "ToL_2002_Bilateria"
+        },
+        {
+          "body": "{{ cite patent |country=US |number=2008072494 |status=application |title=Micronutrient elicitor for treating nematodes in field crops |pubdate=2008-03-27 |fdate=2006-09-07 |inventor=Stoner, R.J.; Linden, J.C. }}",
+          "calls": 1,
+          "group": "",
+          "name": "US-2008/072494"
+        },
+        {
+          "body": "{{cite book |last1=Weischer |first1=B. |last2=Brown |first2=D.J. |year=2000 |title=An Introduction to Nematodes: General Nematology |publisher=Pensoft |location=Sofia, Bulgaria |isbn=978-954-642-087-9 |pages=75–76}}",
+          "calls": 1,
+          "group": "",
+          "name": "Weischer 2000"
+        },
+        {
+          "body": "{{cite book |last1=Brady |first1=Nyle C. |last2=Weil |first2=Ray R. |year=2009 |title=Elements of the Nature and Properties of Soils |edition=3rd |publisher=Prentice Hall |isbn=978-0-13-501433-2 |oclc=1015309711}}",
+          "calls": 1,
+          "group": "",
+          "name": "brady"
+        },
+        {
+          "body": "{{cite book |last=Siddiqi |first=M.R. |chapter=Introduction, Historical Review and Techniques |pages=23–29 |title=Tylenchida: Parasites of plants and insects |publisher=CABI |year=2000 |isbn=978-0-85199-202-0}}",
+          "calls": 1,
+          "group": "",
+          "name": "isbn0-85199-202-1"
+        },
+        {
+          "body": "{{cite book |last=Platt |first=H.M. |chapter=foreword |editor1=Lorenzen, S. |editor2=Lorenzen, S.A. |title=The phylogenetic systematics of freeliving nematodes |publisher=Ray Society |series=Ray Society (Series) |volume=162 |location=London, UK |year=1994 |isbn=978-0-903874-22-9 |oclc=1440106662}}",
+          "calls": 1,
+          "group": "",
+          "name": "isbn0-903874-22-9"
+        },
+        {
+          "body": "{{cite book |last=Anderson |first=Roy C. |date=8 February 2000 |title=Nematode Parasites of Vertebrates: Their development and transmission |publisher=CABI |isbn=978-0-85199-786-5 |page=1 |url=https://books.google.com/books?id=lEERbfsvP1EC}}",
+          "calls": 2,
+          "group": "",
+          "name": "n"
+        },
+        {
+          "body": "{{cite journal |last1=Danovaro |first1=Roberto |last2=Gambi |first2=Cristina |last3=Dell'Anno |first3=Antonio |last4=Corinaldesi |first4=Cinzia |last5=Fraschetti |first5=Simonetta |last6=Vanreusel |first6=Ann |last7=Vincx |first7=Magda |last8=Gooday |first8=Andrew J. |title=Exponential Decline of Deep-Sea Ecosystem Functioning Linked to Benthic Biodiversity Loss |journal=Current Biology |volume=18 |issue=1 |date=2008 |doi=10.1016/j.cub.2007.11.056 |doi-access=free |pages=1–8 |pmid=18164201 |bibcode=2008CBio...18....1D |url=http://www.cell.com/article/S0960982207023421/pdf |access-date=2024-12-21}}",
+          "calls": 1,
+          "group": "",
+          "name": "pmid18164201"
+        },
+        {
+          "body": "{{cite journal |last1=Yanoviak |first1=S. P. |last2=Kaspari |first2=M. |last3=Dudley |first3=R. |last4=Poinar |first4=G. |title=Parasite-induced fruit mimicry in a tropical canopy ant |journal=Am. Nat. |volume=171 |issue=4 |pages=536–44 |date=April 2008 |pmid=18279076 |doi=10.1086/528968 |bibcode=2008ANat..171..536Y |s2cid=23857167 }}",
+          "calls": 1,
+          "group": "",
+          "name": "pmid18279076"
+        }
+      ],
+      "rendered_groups": [],
+      "undefined": []
+    },
+    "short_citations": []
+  },
+  "status": "review_required"
+}

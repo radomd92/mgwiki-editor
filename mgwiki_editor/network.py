@@ -268,6 +268,31 @@ class RequestGate:
             state["failures"] = 0
 
 
+PROGRESS_META_PAGE = "List of Wikipedias by sample of articles/Neglected"
+PROGRESS_META_API = "https://meta.wikimedia.org/w/api.php"
+PROGRESS_META_PARAMS = {
+    "action": "parse", "page": PROGRESS_META_PAGE, "section": "1",
+    "prop": "wikitext|revid", "format": "json", "formatversion": "2", "maxlag": "5",
+}
+_progress_meta_read: ContextVar[bool] = ContextVar("progress_meta_read", default=False)
+
+
+def progress_meta_section() -> dict:
+    """Fetch only the fixed comparison section through the guarded Pywikibot transport."""
+    from pywikibot.comms import http
+
+    install_wikimedia_transport()
+    token = _progress_meta_read.set(True)
+    try:
+        response = http.fetch(PROGRESS_META_API, params=PROGRESS_META_PARAMS, headers={
+            "User-Agent": "Bot-Jagwar/1.0 (https://mg.wikipedia.org/wiki/Mpikambana:Bot-Jagwar)",
+        })
+        response.raise_for_status()
+        return response.json()
+    finally:
+        _progress_meta_read.reset(token)
+
+
 def api_url_allowed(url: str) -> bool:
     """Permit required HTTPS Wikipedia APIs and central-auth APIs, not linked web pages."""
     try:
@@ -283,7 +308,10 @@ def api_url_allowed(url: str) -> bool:
         and not parsed.fragment
         and port in {None, 443}
         and parsed.path == "/w/api.php"
-        and (host.endswith(".wikipedia.org") or host == "login.wikimedia.org")
+        and (
+            host.endswith(".wikipedia.org") or host == "login.wikimedia.org"
+            or (host == "meta.wikimedia.org" and _progress_meta_read.get())
+        )
     )
 
 
@@ -306,6 +334,14 @@ def guarded_send(
         allowed_hosts = {"mg.wikipedia.org", "login.wikimedia.org"}
         if source is not None:
             allowed_hosts.add(f"{source}.wikipedia.org")
+        if host == "meta.wikimedia.org" and _progress_meta_read.get():
+            if (
+                prepared.method != "GET" or prepared.body
+                or parse_qs(urlsplit(prepared.url).query, keep_blank_values=True)
+                != {k: [v] for k, v in PROGRESS_META_PARAMS.items()}
+            ):
+                raise NetworkPolicyError("Only the fixed Meta comparison section read is allowed.")
+            allowed_hosts.add(host)
         if host not in allowed_hosts:
             raise NetworkPolicyError(
                 "Only the selected source Wikipedia and mgwiki may be queried; "

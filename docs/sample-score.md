@@ -84,3 +84,25 @@ are flagged. Scores measure length/coverage, not editorial quality.
 
 Reference rank is against **5 December 2026** scores; other Wikipedias are **not**
 refreshed. It is not a new official global ranking. This script never updates Meta.
+
+## Daily progress report
+
+`python -m mgwiki_editor.progress_report` creates a preview without a wiki write.
+Add `--cached-score runs/SAMPLE-RUN` to render from a completed score snapshot.
+Use the dedicated Python environment at
+`~/.local/share/jagwar/progress-report-venv` with Pywikibot, `mwparserfromhell`,
+and `requests-oauthlib` for the configured OAuth login.
+Set `PYWIKIBOT_DIR="$HOME/.pywikibot"`; Pywikibot handles its own login configuration.
+
+The host cron calls the module with `--scheduled --publish`. The Europe/Paris
+schedule has two local candidate hours (22 and 23); the UTC check admits only the
+21:00 UTC run. The job updates only
+`Mpikambana:Bot-Jagwar/Fandrosoana amin'ny fanoratana ireo lahatsoratra fototra`.
+It uses no LLM. A lock prevents overlap. Score evidence, previews and receipts
+are retained under `runs/sample-progress/`. The Meta Popular Articles comparison
+is fetched through Pywikibot at bootstrap and refreshed on or after the 6th UTC
+day of each month. If refresh fails, the last valid cache remains dated in the report.
+
+First publication requires an absent destination. Later writes require the
+exact last confirmed revision and content. Manual edits, redirects or uncertain
+saves stop publication; inspect local and live evidence instead of replaying writes.

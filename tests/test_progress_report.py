@@ -40,8 +40,15 @@ def test_meta_fixture_and_all_size_classes(popular_text):
         "revision_id": 31373087, "retrieved_at": "2026-12-06T21:00:00Z",
     }, popular)
     assert text.count('{| class="wikitable sortable"') == 4
-    assert "| 2,000\n| [https://az.wikipedia.org/wiki/" in text
-    assert "623,084" in text and not lint_wikitext(text)
+    assert (
+        '| data-sort-value="2000" | {{formatnum:2000}}\n| [https://az.wikipedia.org/wiki/' in text
+    )
+    assert 'az: {{formatnum:623084}}]' in text
+    assert 'data-sort-value="0.16" | {{formatnum:0.16}}' in text
+    assert 'data-sort-value="20000.0" | {{formatnum:20000.0}}' in text
+    assert 'data-sort-value="8000" | {{formatnum:8000}}' in text
+    assert 'data-sort-type="number" | Habe amin' in text
+    assert not lint_wikitext(text)
 
 
 def test_refresh_validates_and_reuses_monthly_cache(popular_text, tmp_path, monkeypatch):

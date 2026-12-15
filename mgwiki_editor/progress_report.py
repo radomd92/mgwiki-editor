@@ -7,6 +7,7 @@ import fcntl
 import json
 import os
 import re
+import tempfile
 import unicodedata
 from datetime import UTC, datetime
 from pathlib import Path
@@ -118,6 +119,16 @@ def cell_text(text: str) -> str:
     return "".join(c if c.isalnum() or c in " -–.,()ôé" else f"&#{ord(c)};" for c in text)
 
 
+def formatnum(value: int | str) -> str:
+    """Let MediaWiki localize an ungrouped number."""
+    return f"{{{{formatnum:{value}}}}}"
+
+
+def numeric_cell(value: int | str) -> str:
+    """Sort by the raw number, independent of the displayed separators."""
+    return f'data-sort-value="{value}" | {formatnum(value)}'
+
+
 def table(headers: tuple[str, ...], rows: list[tuple]) -> str:
     lines = ['{| class="wikitable sortable"', "! " + " !! ".join(headers)]
     for row in rows:
@@ -138,13 +149,13 @@ def render_report(report: dict, articles: list, cache: dict, popular: dict) -> s
     mean, median = report["mean_article_size"], report["median_article_size"]
     summary = [
         ("Isa (amin'ny 100)", f'{report["score"]:.2f}'),
-        ("Lahatsoratra tsy misy", counts["absent"]),
-        ("Lahatsoratra vangovango (1–9 999)", counts["stubs"]),
-        ("Lahatsoratra (10 000–29 999)", counts["articles"]),
-        ("Lahatsoratra lava (30 000 no ho miakatra)", counts["longarticles"]),
-        ("Tsy tafiditra noho ny sivana teny anglisy", report["english_excluded"]),
-        ("Habe salanisa (tarehintsoratra)", "—" if mean is None else f"{mean:,.0f}"),
-        ("Habe mediana (tarehintsoratra)", "—" if median is None else f"{median:,.1f}"),
+        ("Lahatsoratra tsy misy", int(counts["absent"])),
+        ("Lahatsoratra vangovango (1–9 999)", int(counts["stubs"])),
+        ("Lahatsoratra (10 000–29 999)", int(counts["articles"])),
+        ("Lahatsoratra lava (30 000 no ho miakatra)", int(counts["longarticles"])),
+        ("Tsy tafiditra noho ny sivana teny anglisy", int(report["english_excluded"])),
+        ("Habe salanisa (tarehintsoratra)", None if mean is None else f"{mean:.0f}"),
+        ("Habe mediana (tarehintsoratra)", None if median is None else f"{median:.1f}"),
         ("Laharana tombanana", int(report["rank_against_reference"])),
     ]
     reference = datetime.fromisoformat(report["reference_date"]).date()
@@ -153,7 +164,9 @@ def render_report(report: dict, articles: list, cache: dict, popular: dict) -> s
         "== Ambangovangony ==",
         "Vokatry ny fandrefesana ny lahatsoratra fototra 1 000 "
         f"tamin'ny {stamp:%Y-%m-%d %H:%M} UTC.",
-        table(("Mari-pandrefesana", "Vokatra"), summary),
+        table(("Mari-pandrefesana", 'data-sort-type="number" | Vokatra'), [
+            (label, numeric_cell(value) if value is not None else "—") for label, value in summary
+        ]),
         "Refesina amin'ny isan'ny tarehintsoratra ny habe, fa tsy ny kalitaon'ny lahatsoratra.",
         f"Ny laharana tombanana dia mifototra amin'ny isa tamin'ny {reference:%Y-%m-%d} "
         "ho an'ireo Wikipedias hafa.",
@@ -165,19 +178,23 @@ def render_report(report: dict, articles: list, cache: dict, popular: dict) -> s
         selected = (r for r in articles if r["category"] == category and not r["english_excluded"])
         rows = []
         for r in sorted(selected, key=lambda x: (popular.get(x["item"], (1001,))[0], x["item"])):
-            rank, peers = popular.get(r["item"], ("—", []))
+            rank, peers = popular.get(r["item"], (None, []))
             title = r["resolved_title"] or r["title"]
-            size = r["weighted_chars"]
+            size = int(r["weighted_chars"])
             row = (
-                f"[{wiki_url('mg', title)} {cell_text(title)}]", rank, f"{size:,}",
-                " · ".join(f"[{wiki_url(lang, name)} {lang}: {n:,}]" for lang, name, n in peers)
-                or "—",
+                f"[{wiki_url('mg', title)} {cell_text(title)}]",
+                numeric_cell(rank) if rank is not None else "—", numeric_cell(size),
+                " · ".join(
+                    f"[{wiki_url(lang, name)} {lang}: {formatnum(n)}]" for lang, name, n in peers
+                ) or "—",
             )
-            rows.append((*row, f"{threshold - size:,}") if threshold else row)
-        heads = ("Lahatsoratra", "Laharana ao amin'ny Meta", "Habe amin'ny teny malagasy",
+            rows.append((*row, numeric_cell(threshold - size)) if threshold else row)
+        heads = ("Lahatsoratra", 'data-sort-type="number" | Laharana ao amin\'ny Meta',
+                 'data-sort-type="number" | Habe amin\'ny teny malagasy',
                  "Haben'ny lahatsoratra efatra lehibe indrindra araka ny Meta")
         if threshold:
-            heads += (f"Tarehintsoratra tsy ampy hahatratra {threshold:,}",)
+            heads += (f'data-sort-type="number" | Tarehintsoratra tsy ampy hahatratra '
+                      f'{formatnum(threshold)}',)
         parts += [f"== {heading} ==", table(heads, rows)]
     return unicodedata.normalize("NFC", "\n\n".join(parts))
 
@@ -227,6 +244,9 @@ def publish_report(wiki: Wiki, text: str, day: Path, state_path: Path) -> dict:
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--publish", action="store_true", help="Update the fixed bot subpage")
+    parser.add_argument(
+        "--republish", action="store_true", help="Publish a correction from today's completed run"
+    )
     parser.add_argument("--scheduled", action="store_true", help="Run only during 21:00 UTC hour")
     parser.add_argument("--cached-score", type=Path, help="Use an existing score directory locally")
     args = parser.parse_args(argv)
@@ -235,6 +255,8 @@ def main(argv: list[str] | None = None) -> int:
         return 0
     if args.publish and args.cached_score:
         parser.error("--cached-score is only for local preview.")
+    if args.republish and (not args.publish or args.scheduled):
+        parser.error("--republish requires --publish and is for manual runs only.")
     if os.getenv("MGWIKI_BROKER_SOCKET") or os.getenv("MGWIKI_CAPABILITY_FILE"):
         parser.error("Report workflow is unsupported by configured broker; no fallback.")
     os.environ.setdefault("PYWIKIBOT_DIR", str(Path.home() / ".pywikibot"))
@@ -248,6 +270,13 @@ def main(argv: list[str] | None = None) -> int:
             if args.publish and state.exists() and read_json(state)["status"] != "confirmed":
                 raise GuardError("Prior report save unconfirmed; reconcile before running again.")
             score = args.cached_score or day / "score"
+            if args.republish and (
+                not (score / "articles.csv").is_file()
+                or not (day / "publication.json").is_file()
+                or read_json(day / "publication.json")["status"] != "confirmed"
+                or not state.is_file()
+            ):
+                raise GuardError("Republish requires today's completed score and confirmed report.")
             if not args.cached_score and not (score / "articles.csv").is_file():
                 flags = ["--resume"] if score.exists() else []
                 score_main(["--sample", str(DEFAULT_SAMPLE), "--output", str(score), *flags])
@@ -257,7 +286,10 @@ def main(argv: list[str] | None = None) -> int:
             cache_path = DIRECTORY / "popular.json"
             cache, popular = popular_cache(cache_path, today)
             text = render_report(report, articles, cache, popular)
-            candidate = day / ("report.wiki" if args.publish else "preview-report.wiki")
+            attempt = day
+            if args.republish:
+                attempt = Path(tempfile.mkdtemp(prefix="correction-", dir=day))
+            candidate = attempt / ("report.wiki" if args.publish else "preview-report.wiki")
             if candidate.exists() and args.publish:
                 if candidate.read_bytes() != text.encode():
                     raise GuardError("Today's publication candidate changed; inspect it first.")
@@ -266,7 +298,7 @@ def main(argv: list[str] | None = None) -> int:
             if args.publish:
                 if datetime.fromisoformat(report["retrieval_finished_at"]).date() != today.date():
                     raise GuardError("Score snapshot is not from today; refusing publication.")
-                print(json.dumps(publish_report(Wiki(), text, day, state), ensure_ascii=True))
+                print(json.dumps(publish_report(Wiki(), text, attempt, state), ensure_ascii=True))
             else:
                 print(candidate)
     except Exception as exc:

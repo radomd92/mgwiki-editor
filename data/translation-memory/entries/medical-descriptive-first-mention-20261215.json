@@ -1,0 +1,24 @@
+{
+  "domain": "medicine",
+  "evidence": [
+    "term-style-decisions.md",
+    "vocabulary.json",
+    "evidence/dictionary-mg-01-manifest.json"
+  ],
+  "guidance": "After sense review of local dictionary/Tenymalagasy evidence, use a faithful descriptive Malagasy phrase plus the italic original term at first mention; record status descriptive, never claim unverified coinage as established. Ordinary wording uncertainty does not block when meaning is clear.",
+  "id": "medical-descriptive-first-mention-20261215",
+  "problem": "Specialist medical concepts often lack a single established Malagasy word in local dictionary/index evidence.",
+  "promoted_at": "2026-12-15T22:47:55.850314+00:00",
+  "scope": "general",
+  "source_job": "raboka",
+  "source_language": "en",
+  "source_memory_sha256": "52705237ef3d7c1b6add810573464b9f2426b2070e35cf355b6a5f157d195200",
+  "source_sections": [
+    "01-signs-and-symptoms",
+    "03-pathogenesis",
+    "04-diagnosis",
+    "11-research-directions"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

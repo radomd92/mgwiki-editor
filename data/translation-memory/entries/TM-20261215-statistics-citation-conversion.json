@@ -1,0 +1,24 @@
+{
+  "domain": "mathematics",
+  "evidence": [
+    "notes.wiki",
+    "postprocess-draft.py",
+    "evidence/audit-bundle-v2-coverage.json"
+  ],
+  "guidance": "Convert protected citation templates to readable Malagasy bibliography preserving metadata, identifiers and claim placement, remove archive-copy URLs/labels/dates, wrap ISBNs in nowiki and render multiref items in order; map hatnotes to the local {{lahatsoratra antsipirihany}} template and keep See also entries as live translated links.",
+  "id": "TM-20261215-statistics-citation-conversion",
+  "problem": "Mathematics/statistics sources contain Cite OED, Cite dictionary/encyclopedia, wsPSM, multiref, rp/isbn helper templates and absent maintenance/navbox wrappers.",
+  "promoted_at": "2026-12-15T22:47:45.695778+00:00",
+  "scope": "general",
+  "source_job": "statistika",
+  "source_language": "en",
+  "source_memory_sha256": "5bc46765af4019baa0928ea39a01eb2d9ebe4f2a6179ea28dde28439d36a40ce",
+  "source_sections": [
+    "00-lead",
+    "03-methods",
+    "04-history",
+    "07-misuse"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

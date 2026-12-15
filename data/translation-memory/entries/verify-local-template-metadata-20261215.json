@@ -1,0 +1,25 @@
+{
+  "domain": "wikitext/templates",
+  "evidence": [
+    "evidence/template-metadata.json",
+    "notes.wiki"
+  ],
+  "guidance": "Pin local template revision bodies before use. Use verified local infobox/citation/hatnote templates; convert unsupported OWID boxes to standard image thumbnails, Efn/Notelist/Portal/maintenance/navboxes to native fallback or omit per policy; keep protected citation markers intact and clean archive-copy URLs/dates. Never leave raw unsupported template names or programming field keys.",
+  "id": "verify-local-template-metadata-20261215",
+  "problem": "Foreign infobox/OWID/citation/maintenance templates may be missing or behave differently on mgwiki.",
+  "promoted_at": "2026-12-15T22:47:55.851403+00:00",
+  "scope": "general",
+  "source_job": "raboka",
+  "source_language": "en",
+  "source_memory_sha256": "52705237ef3d7c1b6add810573464b9f2426b2070e35cf355b6a5f157d195200",
+  "source_sections": [
+    "00-lead",
+    "04-diagnosis",
+    "05-prevention",
+    "08-epidemiology",
+    "11-research-directions",
+    "15-references"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

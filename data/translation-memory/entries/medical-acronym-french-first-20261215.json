@@ -1,0 +1,24 @@
+{
+  "domain": "medicine",
+  "evidence": [
+    "term-style-decisions.md",
+    "evidence/dictionary-mg-01-manifest.json"
+  ],
+  "guidance": "Use French medical acronym forms with one article-wide Malagasy gloss at first actual mention (OMS, VIH, TAAN, TB-MR/TB-UR/TB-RR); keep bare acronyms later. Preserve exact source metadata/quotation originals. Keep source acronym in parentheses only once if helpful.",
+  "id": "medical-acronym-french-first-20261215",
+  "problem": "English medical acronyms (WHO, HIV, NAAT, MDR-TB) may not match French-first Malagasy medical convention or local usage.",
+  "promoted_at": "2026-12-15T22:47:55.849606+00:00",
+  "scope": "general",
+  "source_job": "raboka",
+  "source_language": "en",
+  "source_memory_sha256": "52705237ef3d7c1b6add810573464b9f2426b2070e35cf355b6a5f157d195200",
+  "source_sections": [
+    "00-lead",
+    "02-causes",
+    "04-diagnosis",
+    "06-treatment",
+    "08-epidemiology"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

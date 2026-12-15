@@ -1,0 +1,28 @@
+{
+  "domain": "biology / scientific biography citations",
+  "evidence": [
+    "notes.wiki",
+    "postprocess-draft.py",
+    "evidence/final2-coverage.json",
+    "evidence/final2-citation-audit.json",
+    "evidence/final-offline-audit.json"
+  ],
+  "guidance": "Restore protected markers via sections-assemble, then render citation templates as readable Malagasy bibliography preserving authors, original titles, dates, identifiers, URLs, access dates and claim placement; strip archive-copy URLs/labels/dates and archive-specific fields, unwrap archive links to original source URLs where present, keep ISBNs in nowiki, localize month names/edition ordinals/plain language codes, convert table/unit/helper templates to inline text, and verify balanced named/anonymous refs and undefined/conflict checks before prepare.",
+  "id": "TM-20261216-bio-citation-archive-bibliography",
+  "problem": "Long scientific articles contain many citation templates, archive-copy URLs/labels/dates, URL-status/access fields, helper templates (Audio, IPAc-en, convert/cvt/val/sub/mono, Webarchive), and named refs defined in appendices while used earlier.",
+  "promoted_at": "2026-12-15T23:45:16.699645+00:00",
+  "scope": "general",
+  "source_job": "asidra-dna",
+  "source_language": "en",
+  "source_memory_sha256": "69be3e649cd81170ad94d36dbd38d3d84347b6e79b2c09ddcaa601912b92381a",
+  "source_sections": [
+    "00-lead",
+    "01-properties-structure",
+    "03-amount-sense-supercoiling",
+    "06-chemical-modifications-packaging",
+    "14-history-double-helix",
+    "15-appendices"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

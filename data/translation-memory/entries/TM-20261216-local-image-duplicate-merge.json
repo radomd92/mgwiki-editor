@@ -1,0 +1,24 @@
+{
+  "domain": "existing-article merge",
+  "evidence": [
+    "notes.wiki",
+    "existing.wiki",
+    "draft.wiki",
+    "evidence/final2-coverage.json"
+  ],
+  "guidance": "Deliberately merge: keep the same Commons filename once at the source-body occurrence with translated caption/options, preserve the sourced local lead sentence in the merged lead using new-prose elision spacing, keep local See also live links, preserve local category links in exact order, and document omission of obsolete stub template instead of duplicating images or overwriting local work.",
+  "id": "TM-20261216-local-image-duplicate-merge",
+  "problem": "Existing short Malagasy article has a lead image and sourced lead sentence; source article repeats the same Commons image inside a body section and has a much longer lead.",
+  "promoted_at": "2026-12-15T23:45:16.700332+00:00",
+  "scope": "general",
+  "source_job": "asidra-dna",
+  "source_language": "en",
+  "source_memory_sha256": "69be3e649cd81170ad94d36dbd38d3d84347b6e79b2c09ddcaa601912b92381a",
+  "source_sections": [
+    "00-lead",
+    "01-properties-structure",
+    "15-appendices"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

@@ -1,0 +1,206 @@
+{
+  "edition": "mg",
+  "limits": "Pending/exhausted 502 replies are retained evidence, not missing words; resume due lookups later per policy, never in a sleep/poll loop. Statuses do not verify senses. One HTTP request per uncached word through the shared gate.",
+  "output_dir": "evidence/dict-mg",
+  "results": [
+    {
+      "file": "evidence/dict-mg/000-mg-e2fdba3bbd9dab06.json",
+      "retrieved_at": "2026-12-15T07:36:44.428345+00:00",
+      "sha256": "3bb3d3a67d0fbd1d82621942b0d9f5d87b0e046f3c4e1f9b67bff04b0dfd9f05",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/mg/aretina",
+      "word": "aretina"
+    },
+    {
+      "file": "evidence/dict-mg/001-mg-0e60fd501d2462cf.json",
+      "retrieved_at": "2026-12-15T07:36:49.439334+00:00",
+      "sha256": "7e496b53770c5c51027deb502b9919931c732d5ce8c68d63b0a1cfbbc33c87ba",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/mg/fivontosana",
+      "word": "fivontosana"
+    },
+    {
+      "file": "evidence/dict-mg/002-mg-7dee8cc437032681.json",
+      "retrieved_at": "2026-12-15T07:36:54.495397+00:00",
+      "sha256": "f6e824fc66c393bb334d0329178dc8778ecf8c4289883dd84e292d6aaa79a199",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/mg/vavony",
+      "word": "vavony"
+    },
+    {
+      "file": "evidence/dict-mg/003-mg-27425cb8eb3d5bc7.json",
+      "retrieved_at": "2026-12-15T07:36:59.491452+00:00",
+      "sha256": "4c15da17960fd2a7965e5610e4337de9b3a2439106b50718234c28593b926fe9",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/mg/tsinay",
+      "word": "tsinay"
+    },
+    {
+      "file": "evidence/dict-mg/004-mg-d1875da4b98a6282.json",
+      "retrieved_at": "2026-12-15T07:37:04.480710+00:00",
+      "sha256": "3268176c1836713cb8e65fa3315a9bd4097737663a4de904f50fbc511b1ca2ae",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/mg/fivalanana",
+      "word": "fivalanana"
+    },
+    {
+      "file": "evidence/dict-mg/005-mg-bdb42d61c50d57f4.json",
+      "retrieved_at": "2026-12-15T07:37:09.496018+00:00",
+      "sha256": "35bf38600a807f4fd4e904bd1c32bbb85a975155d6bd4f1d32fd6c82fddc7047",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/mg/tazo",
+      "word": "tazo"
+    },
+    {
+      "file": "evidence/dict-mg/006-mg-0b09e064659cfc2e.json",
+      "retrieved_at": "2026-12-15T07:37:14.465148+00:00",
+      "sha256": "58d2cf06be22cbe801a8e20315514849bc41f24e68f75e0e521ac871760a9209",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/mg/viriosy",
+      "word": "viriosy"
+    },
+    {
+      "file": "evidence/dict-mg/007-mg-e6e93001ad4793ed.json",
+      "retrieved_at": "2026-12-15T07:37:19.471719+00:00",
+      "sha256": "77bbb8c1fafb767714ddf5d740b10873e8b2d0d71f3603a528f5847312fc9010",
+      "status": "no_matching_language",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/mg/bakteria",
+      "word": "bakteria"
+    },
+    {
+      "file": "evidence/dict-mg/008-mg-6ae6a44e81d0de7d.json",
+      "retrieved_at": "2026-12-15T07:37:24.486021+00:00",
+      "sha256": "7d27e88ffafdeabe992bf3f8c445cbebf03b76b2ff9914a890890dbe737b73e4",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/mg/vaksiny",
+      "word": "vaksiny"
+    },
+    {
+      "file": "evidence/dict-mg/009-mg-a9da1394c19edee1.json",
+      "retrieved_at": "2026-12-15T07:37:29.485665+00:00",
+      "sha256": "41899b46f6528576ffdfe4ab31c01dface1c370b7cdc710775841dbbb148a017",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/mg/katsentsitra",
+      "word": "katsentsitra"
+    },
+    {
+      "file": "evidence/dict-mg/010-mg-dba4350d8ed3e370.json",
+      "retrieved_at": "2026-12-15T07:37:34.525107+00:00",
+      "sha256": "d99109eb174b381bddd41095d9c5b434539bead98282f9539ab19b82da34ba41",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/mg/holatra",
+      "word": "holatra"
+    },
+    {
+      "file": "evidence/dict-mg/011-mg-254b25700d3d0e0a.json",
+      "retrieved_at": "2026-12-15T07:37:39.534864+00:00",
+      "sha256": "399eca693e1ebbd1b7531ccd2b79f8ca79504c9e6590bf76bb8d34045e6370c5",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/mg/fanafody",
+      "word": "fanafody"
+    },
+    {
+      "file": "evidence/dict-mg/012-mg-da39e68618d45732.json",
+      "retrieved_at": "2026-12-15T07:37:44.589716+00:00",
+      "sha256": "4374c182b9f2fc1f490e23bc96908fb187cbe8a677804ded4a9143f7bbfbc0c6",
+      "status": "no_matching_language",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/mg/antibiotika",
+      "word": "antibiotika"
+    },
+    {
+      "file": "evidence/dict-mg/013-mg-44609264d24022b1.json",
+      "retrieved_at": "2026-12-15T07:37:49.548928+00:00",
+      "sha256": "1457e10b3c1ceac54a12af6b89cb6626698d05fb2e0af46dc9e4ab27539f25dc",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/mg/fanaintainana",
+      "word": "fanaintainana"
+    },
+    {
+      "file": "evidence/dict-mg/014-mg-9d5ccb3dfe54b8b1.json",
+      "retrieved_at": "2026-12-15T07:37:54.524937+00:00",
+      "sha256": "3094f6840213568837a86488bb63b8e0a8d1162d2e9dec125d7504155a06ef0e",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/mg/kibo",
+      "word": "kibo"
+    },
+    {
+      "file": "evidence/dict-mg/015-mg-8faac9a708e71c90.json",
+      "retrieved_at": "2026-12-15T07:37:59.575901+00:00",
+      "sha256": "d9ec4f0797c3f85dece6db7e45e0340b625d2f45130d6f3b9b44f3ea31da84cf",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/mg/rano",
+      "word": "rano"
+    },
+    {
+      "file": "evidence/dict-mg/016-mg-a704d36ddd3da79e.json",
+      "retrieved_at": "2026-12-15T07:38:04.577843+00:00",
+      "sha256": "b2781667695d5b1701ff9bcda5501ed3d1fcfb944113470ea0ec4050d36d415a",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/mg/sakafo",
+      "word": "sakafo"
+    },
+    {
+      "file": "evidence/dict-mg/017-mg-982794d1ed00c8f4.json",
+      "retrieved_at": "2026-12-15T07:38:09.550206+00:00",
+      "sha256": "8a318f8aa5367e866d9c3aa218ca7f3509a6adee3b5a5c55c58e6b6187f80f8d",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/mg/ronono",
+      "word": "ronono"
+    },
+    {
+      "file": "evidence/dict-mg/018-mg-9a8b64bb1668aae4.json",
+      "retrieved_at": "2026-12-15T07:38:14.615988+00:00",
+      "sha256": "546c310ec5f98a18a194dfaf8d87c66c51dc7ecddc08a9346277774f79ec3064",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/mg/zaza",
+      "word": "zaza"
+    },
+    {
+      "file": "evidence/dict-mg/019-mg-c75399ee39926f2a.json",
+      "retrieved_at": "2026-12-15T07:38:19.559030+00:00",
+      "sha256": "8bd4ee75de71db54d0d5427c0842213448402a5743aadc2167a327c54dced090",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/mg/fitsaboana",
+      "word": "fitsaboana"
+    },
+    {
+      "file": "evidence/dict-mg/020-mg-0d7f05827411d01e.json",
+      "retrieved_at": "2026-12-15T07:38:24.566053+00:00",
+      "sha256": "af7570c2612192b1db6122835e5be26d489827a0dbd9ff3fc9368a862f15fe3d",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/mg/fisorohana",
+      "word": "fisorohana"
+    },
+    {
+      "file": "evidence/dict-mg/021-mg-31efe7b089db1307.json",
+      "retrieved_at": "2026-12-15T07:38:37.844241+00:00",
+      "sha256": "c2fcecd1b836d388f273f9910269720bd1d00cf80b364f6c4a491419acca14a8",
+      "status": "missing",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/mg/tsiranoka",
+      "word": "tsiranoka"
+    },
+    {
+      "file": "evidence/dict-mg/022-mg-20f2f53b909c11e8.json",
+      "retrieved_at": "2026-12-15T07:38:37.894149+00:00",
+      "sha256": "f20abd2f8705f840e8f164fd11a9e066abc74e3ed9c7e155976e555199d31ee6",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/mg/fiarovana",
+      "word": "fiarovana"
+    },
+    {
+      "file": "evidence/dict-mg/023-mg-07f9413170707f98.json",
+      "retrieved_at": "2026-12-15T07:38:52.783053+00:00",
+      "sha256": "c0952e54f7cecb51f65476f819c14228ca405fafe4bfc0c922ab3ebcb492e82a",
+      "status": "missing",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/mg/mikraoba",
+      "word": "mikraoba"
+    }
+  ],
+  "schema": 1,
+  "status": "evidence_only",
+  "status_counts": {
+    "found": 20,
+    "missing": 2,
+    "no_matching_language": 2
+  }
+}

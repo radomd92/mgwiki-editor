@@ -1,0 +1,2610 @@
+{
+  "artifacts": {
+    "evidence/langlinks-v2/batch-01.json": "562bd523934c45403bb1696e25b1964c14c0154718699ee965f31e6facd25e0d",
+    "evidence/langlinks-v2/batch-02.json": "a7997848726d9bd9974277c05a3f66ba3a19e95cd1abe952aabad7a82f90b8a5",
+    "evidence/langlinks-v2/batch-03.json": "482b62fa188bc3b0024271a63af065bdd71369793a2c293da4190311a93bad31",
+    "evidence/langlinks-v2/batch-04.json": "922ae01618f5331ce7862eaefe709e59cc836b50b0cd2d3f5364c36a4323cc69",
+    "evidence/langlinks-v2/batch-05.json": "3208cbda872a71712263c2e1566a679c5391ce4ee94d5e2498ad998dc55b0318"
+  },
+  "limits": "Cached langlinks only; not current revisions or independent topic review. No target, anchor, country spelling, or Commons/license guesses.",
+  "mappings": {
+    "Adenophorea": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Ageing": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Algae": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": "Ahidrano",
+      "missing": false
+    },
+    "American eel": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Amphid": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Ancient Greek": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": "Fiteny grika taloha",
+      "missing": false
+    },
+    "Androdioecious": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Animalia": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Anisakiasis": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Anisakis": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Anthelmintic": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Aphasmidia": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Aphelenchoides": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Arabis mosaic virus": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Arthropod": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": "Arthropoda",
+      "missing": false
+    },
+    "Ascariasis": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Ascarid": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Ascaris": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Aschelminth": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Bacteria": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": "Bakteria",
+      "missing": false
+    },
+    "Basal (evolution)": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Bathyodontia": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": true
+    },
+    "Baylisascaris": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Biological pest control": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json",
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Brassica juncea": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Bristle": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Burmese amber": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Bursaphelenchus xylophilus": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "CSIRO": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Caenorhabditis elegans": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Carl Linnaeus": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": "Carl von Linné",
+      "missing": false
+    },
+    "Carnivorous fungus": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Cephalotes atratus": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Chemoreceptor": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Chinese mustard": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Chitosan": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Chromadorea": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Chromadoria": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Clade": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Cloaca": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Cloning": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Conserved signature indels": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Coprolite": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Cuticle": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Cutworm": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Cycloneuralia": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Cyst": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "DNA barcoding": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "DNA repair": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Digestion": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": "Fandevonan-kanina",
+      "missing": false
+    },
+    "Dioecious": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Diplogasteria": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Dirofilaria immitis": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Disability-adjusted life year": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Ditylenchus": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Dorsal nerve cord": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Dorylaimea": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": true
+    },
+    "Dorylaimia": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Dorylaimida": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Dracunculus medinensis": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Ecdysozoa": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Ecosystem": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": "Rafi-tontolo iainana",
+      "missing": false
+    },
+    "Electron micrograph": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Embryonated": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Endotokia matricida": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Enoplea": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Enoplia": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Entomopathogenic nematode": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Excretion": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Family (taxonomy)": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Fecal": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Feces": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": "Tay",
+      "missing": false
+    },
+    "Ficus": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": "Ficus",
+      "missing": false
+    },
+    "Fig wasp": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Filaria": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json",
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Filariasis": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Flatworm": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Foliar nematode": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Fossil": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": "Fôsily",
+      "missing": false
+    },
+    "Frugivorous": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Fungi": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Fungus gnat": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Gaster (insect anatomy)": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Gastric": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Gastrotrich": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Genera": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Genotype": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Genus": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Gliocladium roseum": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Globodera": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Globodera rostochiensis": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Gonad": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Grapevine fanleaf virus": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Haemonchus contortus": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Helicoverpa zea": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Heligmosomoides bakeri": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Hermann Burmeister": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Hermaphrodite": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Heterodera": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Heterorhabditis": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Heterorhabditis bacteriophora": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Hookworm": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Hookworm disease": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Horticulture": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Hox gene": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Human parasite": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Karl Rudolphi": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Kinorhyncha": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Lagerstätte": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Larva": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Lasioglossum zephyrus": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Lithosphere": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Longidorus": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Loricifera": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Maize": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": "Zea mays",
+      "missing": false
+    },
+    "Marine mammal": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Meiobenthos": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Meiosis": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Meloidogyne": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Mermithida": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Mesorhabditis": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Microorganism": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": "Zavamananaina bitika",
+      "missing": false
+    },
+    "Mitosis": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Model organism": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Molecular phylogenetics": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Moltrasio Formation": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Monhysterida": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Monochamus": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Moulting": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Myrmeconema neotropicum": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Nacobbus": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Nathan Cobb": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Natural environment": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": "Tontolo iainana",
+      "missing": false
+    },
+    "Nematoida": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Nematoidea": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Nematomorpha": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Nematophagous fungus": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Neontology": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Nitrogen cycle": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Nucleic acid sequence": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Oceanic trench": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Ocular larva migrans": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Old World monkey": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Oligocene": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Oncholaimia": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": true
+    },
+    "Oncideres cingulata": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Ovary": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Oviduct": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Ovoviviparous": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Oxyuridomorpha": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Paleolake": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Panagrolaimus": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Panagrolaimus kolymaensis": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Panarthropoda": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Papain": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Paraphyletic": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Parasitic worm": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Parasitism": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": "Katsentsitra",
+      "missing": false
+    },
+    "Parthenogenesis": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Pathogen": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": "Otrikaretina",
+      "missing": false
+    },
+    "Pesticides": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Phasmarhabditis hermaphrodita": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Phasmid (nematode)": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Phylogeny": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json",
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Phylum": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Pigment": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Pinworm (parasite)": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Plant virus": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Plectia": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": true
+    },
+    "Plesiomorph": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Potato": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": "Ovimbazaha",
+      "missing": false
+    },
+    "Pratylenchus": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Priapulida": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Protostome": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Rarefaction (ecology)": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Rhabditia": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Rhabditida": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Rhabditina": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Rhynie chert": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Root-knot nematodes": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Rotifer": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "STS-107": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Scalidophora": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Secernentea": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Seminal vesicle": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Sexual reproduction": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Sister taxon": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Slug": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Snail": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": "Sifotra",
+      "missing": false
+    },
+    "Soil food web": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Soil steam sterilization": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Soil-transmitted helminthiasis": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Soybean": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": "Sôza",
+      "missing": false
+    },
+    "Soybean cyst nematode": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Space Shuttle Columbia": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Space Shuttle Columbia disaster": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Species": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": "Karazana (biolojia)",
+      "missing": false
+    },
+    "Species complex": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Spermatheca": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Spiracle (arthropods)": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Spiruria": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Spirurina": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Spiruromorpha": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Steinernema": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Steinernema carpocapsae": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Steinernema riobrave": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Sugar beet": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Superphylum": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "São Paulo (state)": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": "São Paulo (Fanjakana)",
+      "missing": false
+    },
+    "Tagetes": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Tardigrade": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json",
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Tetradonematidae": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Tomato": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": "Solanum lycopersicum",
+      "missing": false
+    },
+    "Toxocariasis": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Trichinella spiralis": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Trichinellida": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Trichinosis": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json",
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Trichocephalia": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": true
+    },
+    "Trichodorus": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Trichuriasis": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Triplonchia": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": true
+    },
+    "Tylenchia": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": true
+    },
+    "Tylenchina": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "University of Florida": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Uterus": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": "Tranonjaza",
+      "missing": false
+    },
+    "Vas deferens": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Vector (epidemiology)": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Ventral nerve cord": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Vertebrate": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": "Biby manana hazondamosina",
+      "missing": false
+    },
+    "Vine weevil": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Visceral larva migrans": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Webworm": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Weevil": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Western flower thrips": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Whipworm": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Woodboring beetle": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Xiphinema": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Xiphinema diversicaudatum": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Xiphinema index": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "Zoonotic": {
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "ageing": {
+      "canonical_source": "Ageing",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "algae": {
+      "canonical_source": "Algae",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": "Ahidrano",
+      "missing": false
+    },
+    "amphid": {
+      "canonical_source": "Amphid",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "androdioecious": {
+      "canonical_source": "Androdioecious",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "animalia": {
+      "canonical_source": "Animalia",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "anisakiasis": {
+      "canonical_source": "Anisakiasis",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "arabis mosaic virus": {
+      "canonical_source": "Arabis mosaic virus",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "arthropod": {
+      "canonical_source": "Arthropod",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": "Arthropoda",
+      "missing": false
+    },
+    "ascariasis": {
+      "canonical_source": "Ascariasis",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "ascarid": {
+      "canonical_source": "Ascarid",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "bacteria": {
+      "canonical_source": "Bacteria",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": "Bakteria",
+      "missing": false
+    },
+    "biological pest control": {
+      "canonical_source": "Biological pest control",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json",
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "bristle": {
+      "canonical_source": "Bristle",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "carnivorous fungus": {
+      "canonical_source": "Carnivorous fungus",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "chemoreceptor": {
+      "canonical_source": "Chemoreceptor",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "clade": {
+      "canonical_source": "Clade",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "cloaca": {
+      "canonical_source": "Cloaca",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "cloning": {
+      "canonical_source": "Cloning",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "coprolite": {
+      "canonical_source": "Coprolite",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "cutworm": {
+      "canonical_source": "Cutworm",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "cyst": {
+      "canonical_source": "Cyst",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "digestion": {
+      "canonical_source": "Digestion",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": "Fandevonan-kanina",
+      "missing": false
+    },
+    "dioecious": {
+      "canonical_source": "Dioecious",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "ecosystem": {
+      "canonical_source": "Ecosystem",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": "Rafi-tontolo iainana",
+      "missing": false
+    },
+    "electron micrograph": {
+      "canonical_source": "Electron micrograph",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "embryonated": {
+      "canonical_source": "Embryonated",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "endotokia matricida": {
+      "canonical_source": "Endotokia matricida",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "entomopathogenic nematode": {
+      "canonical_source": "Entomopathogenic nematode",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "excretion": {
+      "canonical_source": "Excretion",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "feces": {
+      "canonical_source": "Feces",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": "Tay",
+      "missing": false
+    },
+    "ficus": {
+      "canonical_source": "Ficus",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": "Ficus",
+      "missing": false
+    },
+    "fig wasp": {
+      "canonical_source": "Fig wasp",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "filaria": {
+      "canonical_source": "Filaria",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json",
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "filariasis": {
+      "canonical_source": "Filariasis",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "flatworm": {
+      "canonical_source": "Flatworm",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "foliar nematode": {
+      "canonical_source": "Foliar nematode",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "fossil": {
+      "canonical_source": "Fossil",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": "Fôsily",
+      "missing": false
+    },
+    "frugivorous": {
+      "canonical_source": "Frugivorous",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "fungi": {
+      "canonical_source": "Fungi",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "fungus gnat": {
+      "canonical_source": "Fungus gnat",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "gaster (insect anatomy)": {
+      "canonical_source": "Gaster (insect anatomy)",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "gastric": {
+      "canonical_source": "Gastric",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "genera": {
+      "canonical_source": "Genera",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "genotype": {
+      "canonical_source": "Genotype",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "genus": {
+      "canonical_source": "Genus",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "gonad": {
+      "canonical_source": "Gonad",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "grapevine fanleaf virus": {
+      "canonical_source": "Grapevine fanleaf virus",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "hermaphrodite": {
+      "canonical_source": "Hermaphrodite",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "hookworm": {
+      "canonical_source": "Hookworm",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "hookworm disease": {
+      "canonical_source": "Hookworm disease",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "horticulture": {
+      "canonical_source": "Horticulture",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "human parasite": {
+      "canonical_source": "Human parasite",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "lagerstätte": {
+      "canonical_source": "Lagerstätte",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "larva": {
+      "canonical_source": "Larva",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "lithosphere": {
+      "canonical_source": "Lithosphere",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "maize": {
+      "canonical_source": "Maize",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": "Zea mays",
+      "missing": false
+    },
+    "marine mammal": {
+      "canonical_source": "Marine mammal",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "meiobenthos": {
+      "canonical_source": "Meiobenthos",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "meiosis": {
+      "canonical_source": "Meiosis",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "microorganism": {
+      "canonical_source": "Microorganism",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": "Zavamananaina bitika",
+      "missing": false
+    },
+    "mitosis": {
+      "canonical_source": "Mitosis",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "model organism": {
+      "canonical_source": "Model organism",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "molecular phylogenetics": {
+      "canonical_source": "Molecular phylogenetics",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "moulting": {
+      "canonical_source": "Moulting",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "natural environment": {
+      "canonical_source": "Natural environment",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": "Tontolo iainana",
+      "missing": false
+    },
+    "nitrogen cycle": {
+      "canonical_source": "Nitrogen cycle",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "oceanic trench": {
+      "canonical_source": "Oceanic trench",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "ocular larva migrans": {
+      "canonical_source": "Ocular larva migrans",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "oviduct": {
+      "canonical_source": "Oviduct",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "ovoviviparous": {
+      "canonical_source": "Ovoviviparous",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "papain": {
+      "canonical_source": "Papain",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "paraphyletic": {
+      "canonical_source": "Paraphyletic",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "parasitism": {
+      "canonical_source": "Parasitism",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": "Katsentsitra",
+      "missing": false
+    },
+    "parthenogenesis": {
+      "canonical_source": "Parthenogenesis",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "pathogen": {
+      "canonical_source": "Pathogen",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": "Otrikaretina",
+      "missing": false
+    },
+    "pesticides": {
+      "canonical_source": "Pesticides",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "phasmid (nematode)": {
+      "canonical_source": "Phasmid (nematode)",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "phylogeny": {
+      "canonical_source": "Phylogeny",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json",
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "phylum": {
+      "canonical_source": "Phylum",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "pigment": {
+      "canonical_source": "Pigment",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "pinworm (parasite)": {
+      "canonical_source": "Pinworm (parasite)",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "plant virus": {
+      "canonical_source": "Plant virus",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "plesiomorph": {
+      "canonical_source": "Plesiomorph",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "potato": {
+      "canonical_source": "Potato",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": "Ovimbazaha",
+      "missing": false
+    },
+    "protostome": {
+      "canonical_source": "Protostome",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "root-knot nematodes": {
+      "canonical_source": "Root-knot nematodes",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "seminal vesicle": {
+      "canonical_source": "Seminal vesicle",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "sexual reproduction": {
+      "canonical_source": "Sexual reproduction",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "sister taxon": {
+      "canonical_source": "Sister taxon",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "slug": {
+      "canonical_source": "Slug",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "snail": {
+      "canonical_source": "Snail",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": "Sifotra",
+      "missing": false
+    },
+    "soil-transmitted helminthiasis": {
+      "canonical_source": "Soil-transmitted helminthiasis",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "soybean": {
+      "canonical_source": "Soybean",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": "Sôza",
+      "missing": false
+    },
+    "soybean cyst nematode": {
+      "canonical_source": "Soybean cyst nematode",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "species": {
+      "canonical_source": "Species",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": "Karazana (biolojia)",
+      "missing": false
+    },
+    "spermatheca": {
+      "canonical_source": "Spermatheca",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "sugar beet": {
+      "canonical_source": "Sugar beet",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "superphylum": {
+      "canonical_source": "Superphylum",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "tardigrade": {
+      "canonical_source": "Tardigrade",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json",
+        "evidence/langlinks-v2/batch-02.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "tomato": {
+      "canonical_source": "Tomato",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": "Solanum lycopersicum",
+      "missing": false
+    },
+    "trichinosis": {
+      "canonical_source": "Trichinosis",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json",
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "trichuriasis": {
+      "canonical_source": "Trichuriasis",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "uterus": {
+      "canonical_source": "Uterus",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": "Tranonjaza",
+      "missing": false
+    },
+    "vas deferens": {
+      "canonical_source": "Vas deferens",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "vector (epidemiology)": {
+      "canonical_source": "Vector (epidemiology)",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "ventral nerve cord": {
+      "canonical_source": "Ventral nerve cord",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "vertebrate": {
+      "canonical_source": "Vertebrate",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-01.json"
+      ],
+      "mg": "Biby manana hazondamosina",
+      "missing": false
+    },
+    "visceral larva migrans": {
+      "canonical_source": "Visceral larva migrans",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "webworm": {
+      "canonical_source": "Webworm",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "weevil": {
+      "canonical_source": "Weevil",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-04.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "western flower thrips": {
+      "canonical_source": "Western flower thrips",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "whipworm": {
+      "canonical_source": "Whipworm",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-03.json"
+      ],
+      "mg": null,
+      "missing": false
+    },
+    "zoonotic": {
+      "canonical_source": "Zoonotic",
+      "evidence_files": [
+        "evidence/langlinks-v2/batch-05.json"
+      ],
+      "mg": null,
+      "missing": false
+    }
+  },
+  "schema": 1,
+  "source_language": "en",
+  "status": "cached_candidates_only",
+  "target_language": "mg"
+}

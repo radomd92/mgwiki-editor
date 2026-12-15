@@ -1,0 +1,1743 @@
+{
+  "artifacts": {
+    "evidence/country-names.json": "c69632b2accfae3d661916d01f097dd037d8ca71aa4d7044852809b5d59494ce",
+    "evidence/dict-en/000-en-661cfe3190d2540c.json": "d6ac8d65f608b19518b5e45e70737feb23625b8883df31fb460ef1210ee582a6",
+    "evidence/dict-en/001-en-68235db671c09807.json": "1be171f27ee9bdd51f8815c13297e21958ad6d277e99cc3b231bc2b1f6f89fd8",
+    "evidence/dict-en/002-en-81ddd7b094c3b977.json": "e6938e2324100e4db5f05b956933b09a6c5d3edd92bf2d54e73bf5e36f816ad2",
+    "evidence/dict-en/003-en-d5a0d90574d530f8.json": "09d7541ebf804c808479248cdfdc211ee904f4a10da41e9fbcde92cc06bab114",
+    "evidence/dict-en/004-en-b60edd51282489d6.json": "a361a1c2591cd5d45262ffc7bf4b71a229be4d1f1d7fa32d2de926efb00bea38",
+    "evidence/dict-en/005-en-e854059ec21a3914.json": "8835cd7999b4cad3716f1c84737c672b7d9d1a9446020147768615187570f0a2",
+    "evidence/dict-en/006-en-c629da3c8da3dc80.json": "84f1857e571f9477c8cfb5b20fef6e70aa557d3ce567f674eaccea43d29db9b1",
+    "evidence/dict-en/007-en-d6035ba78420e4b7.json": "6aa07477e2b34e98b24bc758908874d7b3d7e37447024fb9456fdd6b5e31de00",
+    "evidence/dict-en/008-en-1e44a1c45388c81c.json": "595eaf25a1bb1319631fa3baaf35af957c66e31e632d393f9094ebd4d9e9edee",
+    "evidence/dict-en/009-en-9f91500a3e3c3a21.json": "8c7fa33b0a6120566e0d55ee54230b1bcfdc3f52596a49154160815af61aefc5",
+    "evidence/dict-en/010-en-2898a07b2cf23dda.json": "54259e1a6a1d09c5a75a0df92e0718d06ce2f3b2029a9518c1622f70766dbc5f",
+    "evidence/dict-en/011-en-2ca82203124aaaaf.json": "25a24cdea0c46594ab48a57063a945a0a77029dfc806697ee92c997c11c3e5c7",
+    "evidence/dict-en/012-en-00937616de1f95d6.json": "d1ca620258b60c4718626d7edd89f2db750b345d0799aed2892b2fd2886fb218",
+    "evidence/dict-en/013-en-f9f9c859e5faf2dc.json": "da2996519dc58e13879be8b60f36edd550a924cac7d731170efdf7c6da27947b",
+    "evidence/dict-en/014-en-71b483b44e0e7898.json": "7d37762b6bcd9bb7cabda146f92bd76d8a469fb3505700b979dad5b1e921241c",
+    "evidence/dict-en/015-en-6d0d69a4b6576ea9.json": "cc076b84f181d44f8036ad97977e1f71278b808f1c5ba3d6e719381281c69b46",
+    "evidence/dict-en/018-en-f78ea752822b6489.json": "c9166ddde3625810c28bbd2c1b62adfd06aa2448a43ae40a0c6e18a8a1e62e14",
+    "evidence/dict-en/019-en-856fa50792e3c845.json": "bec30318be32760c864840a4af10dbcd0b9d86ed1805e88e1f5f0affd851edf8",
+    "evidence/dict-en/020-en-43e63f4a1c6b7e73.json": "9f3d19a6aa3723ba7d1e4bc12d1af5cd8a1df2cc535f40bcc3fef7c94e5e7164",
+    "evidence/dict-en/021-en-bcc3aa029a10fa3e.json": "908456e572b9d9cf156f66dc5f97c63facd3f872ab3b8e48ca131a7d84638600",
+    "evidence/dict-en/022-en-f1947f79fdfb8046.json": "44779bf105b3d6305a320c6d48e07920cd3501bb07be07d19592a0f9eb2e42dd",
+    "evidence/dict-en/023-en-fff5ec69d335624c.json": "cf1663451308276f9cc16c17d478320f627d05f7eb9907dda4b63c2f1f4de0a0",
+    "evidence/dict-en/024-en-e31ef3dc1badb35e.json": "9b1d0cd2b53352e127fa099d2c8ac6ee6199ebc6a43f220545733e5abf263fe8",
+    "evidence/dict-en/025-en-137e232c7608f6bb.json": "553b2b8191b7cc97206bb778881494d46def78f20fa1f9fb035de258adf9b150",
+    "evidence/dict-en/027-en-6a5d28d69b8b05a6.json": "c7031aba43686a1cf61a4b904c3fd3ddaf4f3fbb38e88ceda334e0c370d9578a",
+    "evidence/dict-en/029-en-7b98a4455acd5a32.json": "cdf571766cb174de89c953e9d255f00d2bb99256c0ccfab1f8e85a5fa60601e6",
+    "evidence/dict-en/030-en-7ba9c361b98e6ac3.json": "02ef15cc7256143d4055cf3d573c87db1c2161bded6df6f14d9a0ee78c6f1953",
+    "evidence/dict-en/031-en-fbdf63871d0640df.json": "917d059c3a404ef5079782ec7ec4bfdc8595713d81ea53abf8177d0cd87efb78",
+    "evidence/dict-en/033-en-9e844c4d229a04ff.json": "090359f2297943e3e85cb434041c25bf8573cbc4e4c623352c6018704cde9f4f",
+    "evidence/dict-en/034-en-27c857019d28a1f3.json": "e943747cd42ef49a85dddde51cf0dec4521160be6a1c51ee3cc9ff2829b3b8e2",
+    "evidence/dict-en/035-en-3e0bcf7979041b6a.json": "ac99a8ed474b30e3b5d33693d095efe3345d8584d3cf88d44f814d1d2559b282",
+    "evidence/dict-en/036-en-988f2cbf29b998d3.json": "9c0d8089fea8f6fc4e35599936ef69fcf58f0a6115270da0eac9b4ff97e221f2",
+    "evidence/dict-en/037-en-8c21b9de7be8ca5c.json": "daaabfcefd0838b37a2fd82351d4e610622d5d76d8837b18b74ab9098072aa47",
+    "evidence/dict-en/038-en-ee1e5e7dd1c6d267.json": "aeef96735cc68fb2c3a885de551da1842affadce1d5ae2bbcae88d0a66c373b1",
+    "evidence/dict-en/039-en-f7d7bb24f7725509.json": "fbadee00247c1c9ce2bd90a730d8f266d2facada2f7383aebeebb2336e3c0b92",
+    "evidence/dict-en/040-en-0f1b2b562b741551.json": "daee390f0a9886e86dabf1266e79a1630c6c0d831942114bf53d47227098aa17",
+    "evidence/dict-en/041-en-c6aac96885906972.json": "30b1e3885fc04644ed9c13322802c68eb762e9d943712679918dc85f377a4446",
+    "evidence/dict-en/044-en-4a9d73b8c061ed89.json": "b0af55de7a448953b1853bc5542aaf9da36173ba2b5b7ade88b0b76ef2fb5c82",
+    "evidence/dict-en/045-en-4b879e9f69bb529b.json": "2d4d02ce5a18a3ae2cb84eeb960503d2bf89b5205512862e15ebe688f16ee5f7",
+    "evidence/dict-mg-2/000-mg-4d2cb2f904c88153.json": "ed7312d5d5a2247177ef60e8aa9a98f376796353976149704cd0695236b69346",
+    "evidence/dict-mg-2/002-mg-1820aca216fa167d.json": "dc21cd0ce443c1ea2de424ecbfc2cf8c44d83821d264a31a78193b83684c3dd4",
+    "evidence/dict-mg-2/003-mg-353c9bb9c983cbc3.json": "54dec4a8f62b5371f222a991da3df15673acfb2035b050d45db116e91e66e58f",
+    "evidence/dict-mg-2/004-mg-340e83d234b3656d.json": "c665d85a915d2890877e118dbfefaaff6207361312fd67695ebf0b9cd7f17c4f",
+    "evidence/dict-mg-2/005-mg-cdaabba39aff07c6.json": "060045cf93de1ff5efa4068c5726a79fd589842ca5b050f2b9e1463a165f9e86",
+    "evidence/dict-mg-2/006-mg-6f379af52638c053.json": "27f2d28157feb510bb1742f0011bc34a8f6231f379645d1dd31d60d6dfa46ac6",
+    "evidence/dict-mg-2/007-mg-bb815573db4911f4.json": "5827f34a86929c9e798f34311913d0ce4613d9095bf519b2d2acbee7b8a2d8c6",
+    "evidence/dict-mg-2/008-mg-bca8f01af4f51fdc.json": "4874520d197c9718714f612eaa78b2c45ca1306981c653d15160cbbafcf72aa6",
+    "evidence/dict-mg-2/009-mg-1fc383e69f933df5.json": "a8e4a387d82c232f3f7ec9ccf94d5730525a2c630b506cb615297d2bd87e6486",
+    "evidence/dict-mg-2/010-mg-74268ae8018a322c.json": "d1b7c43f2d65ad46b7a60ae52871e786ab1f7fc6b1ad303028d367458c05f3f3",
+    "evidence/dict-mg-2/011-mg-1e9936ef6f68b97c.json": "782d0948ca5fd87ed5df87762344f406371df71c9d6179d306b64117df224a8c",
+    "evidence/dict-mg-2/012-mg-ad82c2ace7cff677.json": "982678a4ccfa05f36302705302de9989b589003c4bcbc39b6f359e03d473f9da",
+    "evidence/dict-mg-2/013-mg-a915b3fae484ccf2.json": "648b1c9998688e7d03cf8fef9fc1833abc6f002e8fef7835d681abb371b9625e",
+    "evidence/dict-mg-2/014-mg-b575ca6e5f27fb37.json": "862f93b36929dfb6705432a6e6803319e18c05b1b1983822794e2826290f975a",
+    "evidence/dict-mg-2/016-mg-7540a24cb47e0997.json": "151f0ebe0178e6a6532756a8da7bd94346a90e5feee47dcdab06635bfe8e376d",
+    "evidence/dict-mg-2/018-mg-9c3acb714c2868a5.json": "427ae31ba87ba8368b032eb83e909f0aed4c1ffd7e35fd716ef9d07cb2e46a9e",
+    "evidence/dict-mg-2/019-mg-37e7702e5ce449c1.json": "e267c838ab5cca40c4f17ce674303a54c9956fcb4f66736eeafdb9ac96199a7a",
+    "evidence/dict-mg-2/020-mg-0e60fd501d2462cf.json": "85c7715f9db78abebdd20070b9cc6101cda2d01b1976c289ca54600f2f53d042",
+    "evidence/dict-mg-3/002-mg-1cfbc96c0fbf594a.json": "7493fa9ebae2507b94d1d5fb315fb4575a0e356ddaedff06d440011a98e5b9bb",
+    "evidence/dict-mg-3/003-mg-a81a01bca98f42d7.json": "556c5fb815c1f8e7648fd35b74814b83611cf0a64e8b4ae93332298510524524",
+    "evidence/dict-mg/000-mg-e2fdba3bbd9dab06.json": "3bb3d3a67d0fbd1d82621942b0d9f5d87b0e046f3c4e1f9b67bff04b0dfd9f05",
+    "evidence/dict-mg/002-mg-7dee8cc437032681.json": "f6e824fc66c393bb334d0329178dc8778ecf8c4289883dd84e292d6aaa79a199",
+    "evidence/dict-mg/003-mg-27425cb8eb3d5bc7.json": "4c15da17960fd2a7965e5610e4337de9b3a2439106b50718234c28593b926fe9",
+    "evidence/dict-mg/004-mg-d1875da4b98a6282.json": "3268176c1836713cb8e65fa3315a9bd4097737663a4de904f50fbc511b1ca2ae",
+    "evidence/dict-mg/005-mg-bdb42d61c50d57f4.json": "35bf38600a807f4fd4e904bd1c32bbb85a975155d6bd4f1d32fd6c82fddc7047",
+    "evidence/dict-mg/006-mg-0b09e064659cfc2e.json": "58d2cf06be22cbe801a8e20315514849bc41f24e68f75e0e521ac871760a9209",
+    "evidence/dict-mg/007-mg-e6e93001ad4793ed.json": "77bbb8c1fafb767714ddf5d740b10873e8b2d0d71f3603a528f5847312fc9010",
+    "evidence/dict-mg/008-mg-6ae6a44e81d0de7d.json": "7d27e88ffafdeabe992bf3f8c445cbebf03b76b2ff9914a890890dbe737b73e4",
+    "evidence/dict-mg/009-mg-a9da1394c19edee1.json": "41899b46f6528576ffdfe4ab31c01dface1c370b7cdc710775841dbbb148a017",
+    "evidence/dict-mg/010-mg-dba4350d8ed3e370.json": "d99109eb174b381bddd41095d9c5b434539bead98282f9539ab19b82da34ba41",
+    "evidence/dict-mg/011-mg-254b25700d3d0e0a.json": "399eca693e1ebbd1b7531ccd2b79f8ca79504c9e6590bf76bb8d34045e6370c5",
+    "evidence/dict-mg/012-mg-da39e68618d45732.json": "4374c182b9f2fc1f490e23bc96908fb187cbe8a677804ded4a9143f7bbfbc0c6",
+    "evidence/dict-mg/013-mg-44609264d24022b1.json": "1457e10b3c1ceac54a12af6b89cb6626698d05fb2e0af46dc9e4ab27539f25dc",
+    "evidence/dict-mg/014-mg-9d5ccb3dfe54b8b1.json": "3094f6840213568837a86488bb63b8e0a8d1162d2e9dec125d7504155a06ef0e",
+    "evidence/dict-mg/015-mg-8faac9a708e71c90.json": "d9ec4f0797c3f85dece6db7e45e0340b625d2f45130d6f3b9b44f3ea31da84cf",
+    "evidence/dict-mg/016-mg-a704d36ddd3da79e.json": "b2781667695d5b1701ff9bcda5501ed3d1fcfb944113470ea0ec4050d36d415a",
+    "evidence/dict-mg/022-mg-20f2f53b909c11e8.json": "f20abd2f8705f840e8f164fd11a9e066abc74e3ed9c7e155976e555199d31ee6",
+    "evidence/dict-mg/023-mg-07f9413170707f98.json": "c0952e54f7cecb51f65476f819c14228ca405fafe4bfc0c922ab3ebcb492e82a",
+    "evidence/tenymalagasy-gastro-en.json": "5a2dc7cececa1f4f9e9b83ba3971b353430d6f2e75f14d82038aa3c20df4771a",
+    "evidence/tenymalagasy-gastro-fr.json": "055210c019c0e56f101d86bfff8fc2af3afa6d9cf162bdfab059cdd04b85cf98",
+    "evidence/title-local-extracts.json": "a8e20f7de67b78bdf2c08ba986210639da618e646382158a111132f9494309da",
+    "evidence/title-local-pages.json": "f7a96092d096cef5610cf6f5f27c8a24cf46336e31eca23f1ef62e583019875a",
+    "term-style-decisions.md": "bdb8a20fe9b8c94c8efd9f0e28d5ad4ec412b9d2ddd6a99711f5bfc87ef4843c",
+    "vocabulary.json": "c193e3732fe6cdec687dc9fb9dd7e2fdd7b657a9b3b6659b5bb451dc444a45f8"
+  },
+  "dictionary": {
+    "artifacts": {},
+    "limits": "Exact lookup identities only; case, accents, plurals and senses not merged. Found, missing, malformed and failed replies do not verify a translation.",
+    "lookups": [],
+    "schema": 1,
+    "status": "indexed_only"
+  },
+  "distinct_uncertain_english_terms": 33,
+  "limits": "Records/statuses unchanged. Dictionary index is not sense verification. Unclassified language/term/sense records excluded from grouping. Count excludes only explicitly verified English terms; names/idioms and source disagreements need coordinator classification. No memo created, approval granted, source issue erased, or publication attempted.",
+  "missing_fields": [],
+  "records": [
+    {
+      "alternatives_rejected": [
+        "gastrenterita (unverified coinage)"
+      ],
+      "chosen_expression": "fivontosan' ny vavony sy ny tsinay",
+      "definition_origin": "dictionary",
+      "domain": "medicine",
+      "english_definition": "inflammation of the mucous membranes of the stomach and small intestine, often caused by an infection.",
+      "evidence_files": [
+        "evidence/dict-en/000-en-661cfe3190d2540c.json",
+        "evidence/dict-mg/000-mg-e2fdba3bbd9dab06.json",
+        "evidence/dict-mg-2/020-mg-0e60fd501d2462cf.json",
+        "evidence/dict-mg/002-mg-7dee8cc437032681.json",
+        "evidence/dict-mg/003-mg-27425cb8eb3d5bc7.json",
+        "term-style-decisions.md",
+        "evidence/country-names.json",
+        "evidence/title-local-pages.json",
+        "evidence/title-local-extracts.json",
+        "evidence/tenymalagasy-gastro-fr.json",
+        "evidence/tenymalagasy-gastro-en.json"
+      ],
+      "malagasy_definition": "Fivontosan' ny vavony sy ny tsinay, matetika vokatry ny fidiran' ny otrikaretina.",
+      "reason": "Faithful descriptive Malagasy title/phrase; French/English form retained in italics at first mention. No established one-word term verified; exact Tenymalagasy queries missed.",
+      "source_language": "en",
+      "source_sense": "Inflammation of the mucous membranes of the stomach and small intestine, usually caused by infection.",
+      "source_term": "gastroenteritis",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "fivontosana",
+      "definition_origin": "dictionary",
+      "domain": "medicine",
+      "english_definition": "The state of being inflamed.",
+      "evidence_files": [
+        "evidence/dict-en/001-en-68235db671c09807.json",
+        "evidence/dict-mg-2/020-mg-0e60fd501d2462cf.json",
+        "term-style-decisions.md",
+        "evidence/country-names.json",
+        "evidence/title-local-pages.json",
+        "evidence/title-local-extracts.json",
+        "evidence/tenymalagasy-gastro-fr.json",
+        "evidence/tenymalagasy-gastro-en.json"
+      ],
+      "malagasy_definition": "Fivontosan' ny taova na ny tavy vokatry ny aretina na ny enta-mavesatra.",
+      "reason": "Dictionary Malagasy sense supports swelling from disease.",
+      "source_language": "en",
+      "source_sense": "Local swelling/immune response in tissue, especially stomach and intestine lining.",
+      "source_term": "inflammation",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "lalan' ny sakafo",
+      "definition_origin": "dictionary",
+      "domain": "medicine",
+      "english_definition": "Of or pertaining to the stomach and intestines, and thus to digestion.",
+      "evidence_files": [
+        "evidence/dict-en/002-en-81ddd7b094c3b977.json",
+        "evidence/dict-en/003-en-d5a0d90574d530f8.json",
+        "evidence/dict-en/004-en-b60edd51282489d6.json",
+        "evidence/dict-mg/002-mg-7dee8cc437032681.json",
+        "evidence/dict-mg/003-mg-27425cb8eb3d5bc7.json",
+        "term-style-decisions.md",
+        "evidence/country-names.json",
+        "evidence/title-local-pages.json",
+        "evidence/title-local-extracts.json",
+        "evidence/tenymalagasy-gastro-fr.json",
+        "evidence/tenymalagasy-gastro-en.json"
+      ],
+      "malagasy_definition": "Lalana na rafitra mandevona ny sakafo, ahitana ny vavony sy ny tsinay.",
+      "reason": "Literal descriptive phrase; verified local page parts Vavony/Tsinay. Prefer anatomical system phrase rafitra fandevonan-kanina where needed.",
+      "source_language": "en",
+      "source_sense": "Passage from stomach through intestines; source includes stomach and intestine.",
+      "source_term": "gastrointestinal tract",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [
+        "tsirirìka (retained as alternative)"
+      ],
+      "chosen_expression": "fivalanana",
+      "definition_origin": "dictionary",
+      "domain": "medicine",
+      "english_definition": "A gastrointestinal disorder characterized by frequent and very soft or watery bowel movements.",
+      "evidence_files": [
+        "evidence/dict-en/005-en-e854059ec21a3914.json",
+        "evidence/dict-mg/004-mg-d1875da4b98a6282.json",
+        "evidence/dict-mg-2/003-mg-353c9bb9c983cbc3.json",
+        "term-style-decisions.md",
+        "evidence/country-names.json",
+        "evidence/title-local-pages.json",
+        "evidence/title-local-extracts.json",
+        "evidence/tenymalagasy-gastro-fr.json",
+        "evidence/tenymalagasy-gastro-en.json"
+      ],
+      "malagasy_definition": "Fivalanana matetika sy malemy na misy rano.",
+      "reason": "Mg dictionary entry gives intestinal-origin sense; common Malagasy term. Tenymalagasy also attests tsirirìka but running choice stays fivalanana.",
+      "source_language": "en",
+      "source_sense": "Frequent soft or watery bowel movements.",
+      "source_term": "diarrhea",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "fandoavana",
+      "definition_origin": "dictionary",
+      "domain": "medicine",
+      "english_definition": "of vomit",
+      "evidence_files": [
+        "evidence/dict-en/006-en-c629da3c8da3dc80.json",
+        "evidence/dict-mg-2/000-mg-4d2cb2f904c88153.json",
+        "term-style-decisions.md",
+        "evidence/country-names.json",
+        "evidence/title-local-pages.json",
+        "evidence/title-local-extracts.json",
+        "evidence/tenymalagasy-gastro-fr.json",
+        "evidence/tenymalagasy-gastro-en.json"
+      ],
+      "malagasy_definition": "Famoahana ny sakafo efa nohanina avy ao amin' ny vavony amin' ny alalan' ny vava.",
+      "reason": "Mg dictionary gives clear vomiting sense (alongside payment sense); context selects vomiting. English lookup shape is inflectable only.",
+      "source_language": "en",
+      "source_sense": "Expulsion of stomach contents through the mouth.",
+      "source_term": "vomiting",
+      "status": "verified"
+    },
+    {
+      "alternatives_rejected": [
+        "fanaviana (alternative)"
+      ],
+      "chosen_expression": "tazo",
+      "definition_origin": "dictionary",
+      "domain": "medicine",
+      "english_definition": "A higher than normal body temperature of a person (or, generally, a mammal), usually caused by disease.",
+      "evidence_files": [
+        "evidence/dict-en/008-en-1e44a1c45388c81c.json",
+        "evidence/dict-mg/005-mg-bdb42d61c50d57f4.json",
+        "evidence/dict-mg-2/002-mg-1820aca216fa167d.json",
+        "term-style-decisions.md",
+        "evidence/country-names.json",
+        "evidence/title-local-pages.json",
+        "evidence/title-local-extracts.json",
+        "evidence/tenymalagasy-gastro-fr.json",
+        "evidence/tenymalagasy-gastro-en.json"
+      ],
+      "malagasy_definition": "Fiakaran' ny hafanan' ny vatana mihoatra ny mahazatra.",
+      "reason": "English and Mg dictionaries plus verified local page Tazo support this sense.",
+      "source_language": "en",
+      "source_sense": "Higher than normal body temperature usually caused by disease.",
+      "source_term": "fever",
+      "status": "verified"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "fanaintainan' ny kibo",
+      "definition_origin": "editorial_simple_english",
+      "domain": "medicine",
+      "english_definition": "Of or pertaining to the abdomen.",
+      "evidence_files": [
+        "evidence/dict-en/007-en-d6035ba78420e4b7.json",
+        "evidence/dict-mg/014-mg-9d5ccb3dfe54b8b1.json",
+        "evidence/dict-mg/013-mg-44609264d24022b1.json",
+        "term-style-decisions.md",
+        "evidence/country-names.json",
+        "evidence/title-local-pages.json",
+        "evidence/title-local-extracts.json",
+        "evidence/tenymalagasy-gastro-fr.json",
+        "evidence/tenymalagasy-gastro-en.json"
+      ],
+      "malagasy_definition": "Fanaintainana ao amin' ny kibo.",
+      "reason": "Descriptive phrase using Mg kibo (abdomen) and fanaintainana (pain).",
+      "source_language": "en",
+      "source_sense": "Pain in the abdomen; cramps in gastroenteritis.",
+      "source_term": "abdominal pain",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "fahaverezan' ny rano ao amin' ny vatana",
+      "definition_origin": "dictionary",
+      "domain": "medicine",
+      "english_definition": "The condition in which water in the body drops below normal levels, usually caused by illness, sweating or by not drinking enough.",
+      "evidence_files": [
+        "evidence/dict-en/009-en-9f91500a3e3c3a21.json",
+        "evidence/dict-mg/015-mg-8faac9a708e71c90.json",
+        "term-style-decisions.md",
+        "evidence/country-names.json",
+        "evidence/title-local-pages.json",
+        "evidence/title-local-extracts.json",
+        "evidence/tenymalagasy-gastro-fr.json",
+        "evidence/tenymalagasy-gastro-en.json"
+      ],
+      "malagasy_definition": "Fahaverezan' ny rano ao amin' ny vatana ka mihena ny rano ara-dalàna.",
+      "reason": "Descriptive phrase from source explanation; no one-word Mg equivalent verified.",
+      "source_language": "en",
+      "source_sense": "Body water below normal level, usually from illness or fluid loss.",
+      "source_term": "dehydration",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "viriosy",
+      "definition_origin": "dictionary",
+      "domain": "medicine",
+      "english_definition": "A submicroscopic, non-cellular structure that consists of a core of DNA or RNA surrounded by a protein coat, that requires a living host cell to replicate.",
+      "evidence_files": [
+        "evidence/dict-en/010-en-2898a07b2cf23dda.json",
+        "evidence/dict-mg/006-mg-0b09e064659cfc2e.json",
+        "term-style-decisions.md",
+        "evidence/country-names.json",
+        "evidence/title-local-pages.json",
+        "evidence/title-local-extracts.json",
+        "evidence/tenymalagasy-gastro-fr.json",
+        "evidence/tenymalagasy-gastro-en.json"
+      ],
+      "malagasy_definition": "Otrikaretina kely tsy manana sela izay miteraka aretina ao amin' ny zavamananaina.",
+      "reason": "Mg dictionary entry gives disease-causing viral sense; established loan in local usage.",
+      "source_language": "en",
+      "source_sense": "Submicroscopic infectious agent requiring a host cell.",
+      "source_term": "virus",
+      "status": "verified"
+    },
+    {
+      "alternatives_rejected": [
+        "otrikaretina (too broad)"
+      ],
+      "chosen_expression": "bakteria",
+      "definition_origin": "dictionary",
+      "domain": "medicine",
+      "english_definition": "plural of bacterium",
+      "evidence_files": [
+        "evidence/dict-en/011-en-2ca82203124aaaaf.json",
+        "evidence/dict-mg/007-mg-e6e93001ad4793ed.json",
+        "term-style-decisions.md",
+        "evidence/country-names.json",
+        "evidence/title-local-pages.json",
+        "evidence/title-local-extracts.json",
+        "evidence/tenymalagasy-gastro-fr.json",
+        "evidence/tenymalagasy-gastro-en.json"
+      ],
+      "malagasy_definition": "Zavamiaina bitika sela tokana, ny sasany miteraka aretina.",
+      "reason": "Established Malagasy loan; mg dictionary page did not expose a mg-language entry, so recorded as descriptive, not dictionary-verified.",
+      "source_language": "en",
+      "source_sense": "Microscopic single-celled organisms, some causing disease.",
+      "source_term": "bacteria",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "katsentsitra",
+      "definition_origin": "dictionary",
+      "domain": "medicine",
+      "english_definition": "An organism that lives on or in another organism of a different species, deriving benefit from living on or in that other organism.",
+      "evidence_files": [
+        "evidence/dict-en/012-en-00937616de1f95d6.json",
+        "evidence/dict-mg/009-mg-a9da1394c19edee1.json",
+        "term-style-decisions.md",
+        "evidence/country-names.json",
+        "evidence/title-local-pages.json",
+        "evidence/title-local-extracts.json",
+        "evidence/tenymalagasy-gastro-fr.json",
+        "evidence/tenymalagasy-gastro-en.json"
+      ],
+      "malagasy_definition": "Zavamananaina mivelona amin' ny zavamananaina hafa ka mahazo tombony aminy.",
+      "reason": "Mg dictionary definition and verified local page Katsentsitra support this sense.",
+      "source_language": "en",
+      "source_sense": "Organism living on or in another organism and benefiting from it.",
+      "source_term": "parasite",
+      "status": "verified"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "holatra",
+      "definition_origin": "dictionary",
+      "domain": "medicine",
+      "english_definition": "A eukaryotic organism of the kingdom Fungi typically having chitin cell walls but no chlorophyll or plastids.",
+      "evidence_files": [
+        "evidence/dict-en/013-en-f9f9c859e5faf2dc.json",
+        "evidence/dict-mg/010-mg-dba4350d8ed3e370.json",
+        "term-style-decisions.md",
+        "evidence/country-names.json",
+        "evidence/title-local-pages.json",
+        "evidence/title-local-extracts.json",
+        "evidence/tenymalagasy-gastro-fr.json",
+        "evidence/tenymalagasy-gastro-en.json"
+      ],
+      "malagasy_definition": "Zavamananaina ao amin' ny sokajy holatra, mety miteraka aretina.",
+      "reason": "Mg dictionary and verified local page Holatra support the group sense.",
+      "source_language": "en",
+      "source_sense": "Organism of kingdom Fungi; source includes fungi as causes.",
+      "source_term": "fungus",
+      "status": "verified"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "fanasana tanana",
+      "definition_origin": "editorial_simple_english",
+      "domain": "medicine",
+      "english_definition": "The act of washing hands.",
+      "evidence_files": [
+        "evidence/dict-en/014-en-71b483b44e0e7898.json",
+        "evidence/dict-mg-2/013-mg-a915b3fae484ccf2.json",
+        "evidence/dict-mg-2/007-mg-bb815573db4911f4.json",
+        "term-style-decisions.md",
+        "evidence/country-names.json",
+        "evidence/title-local-pages.json",
+        "evidence/title-local-extracts.json",
+        "evidence/tenymalagasy-gastro-fr.json",
+        "evidence/tenymalagasy-gastro-en.json"
+      ],
+      "malagasy_definition": "Fanasana ny tanana amin' ny savony.",
+      "reason": "Literal phrase using dictionary words fanasana and tanana; no exact Mg dictionary phrase found.",
+      "source_language": "en",
+      "source_sense": "Washing hands with soap to remove contamination.",
+      "source_term": "hand washing",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "fidiovana ara-pahasalamana",
+      "definition_origin": "dictionary",
+      "domain": "medicine",
+      "english_definition": "The hygienic disposal or recycling of waste.",
+      "evidence_files": [
+        "evidence/dict-en/014-en-71b483b44e0e7898.json",
+        "evidence/dict-mg-2/012-mg-ad82c2ace7cff677.json",
+        "evidence/dict-mg-2/011-mg-1e9936ef6f68b97c.json",
+        "term-style-decisions.md",
+        "evidence/country-names.json",
+        "evidence/title-local-pages.json",
+        "evidence/title-local-extracts.json",
+        "evidence/tenymalagasy-gastro-fr.json",
+        "evidence/tenymalagasy-gastro-en.json"
+      ],
+      "malagasy_definition": "Fidiovana ara-pahasalamana sy fiarovana ny fahasalamana amin' ny loto.",
+      "reason": "Descriptive phrase distinguishing sanitation from hygiene; dictionary words support components.",
+      "source_language": "en",
+      "source_sense": "Hygienic disposal of waste and measures protecting health.",
+      "source_term": "sanitation",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [
+        "fitandremam-pahasalamana in health-care context"
+      ],
+      "chosen_expression": "fahadiovana",
+      "definition_origin": "editorial_simple_english",
+      "domain": "medicine",
+      "english_definition": "The practice of keeping oneself and surroundings clean to protect health.",
+      "evidence_files": [
+        "evidence/dict-en/014-en-71b483b44e0e7898.json",
+        "evidence/dict-mg-2/012-mg-ad82c2ace7cff677.json",
+        "evidence/dict-mg-2/011-mg-1e9936ef6f68b97c.json",
+        "term-style-decisions.md",
+        "evidence/country-names.json",
+        "evidence/title-local-pages.json",
+        "evidence/title-local-extracts.json",
+        "evidence/tenymalagasy-gastro-fr.json",
+        "evidence/tenymalagasy-gastro-en.json"
+      ],
+      "malagasy_definition": "Fahadiovana na fitandremam-pahasalamana mba hisorohana ny aretina.",
+      "reason": "Mg dictionary gives cleanliness sense; fitandremam-pahasalamana supports health-hygiene context.",
+      "source_language": "en",
+      "source_sense": "Practices that keep things clean and protect health.",
+      "source_term": "hygiene",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "fampinonoana",
+      "definition_origin": "dictionary",
+      "domain": "medicine",
+      "english_definition": "The act or process of feeding a baby or young child milk from a lactating breast.",
+      "evidence_files": [
+        "evidence/dict-en/015-en-6d0d69a4b6576ea9.json",
+        "evidence/dict-mg-2/014-mg-b575ca6e5f27fb37.json",
+        "term-style-decisions.md",
+        "evidence/country-names.json",
+        "evidence/title-local-pages.json",
+        "evidence/title-local-extracts.json",
+        "evidence/tenymalagasy-gastro-fr.json",
+        "evidence/tenymalagasy-gastro-en.json"
+      ],
+      "malagasy_definition": "Fampinonoana ny zaza amin' ny nonon' ny reny.",
+      "reason": "Mg dictionary gives breastfeeding sense and verified local page Fampinonoana.",
+      "source_language": "en",
+      "source_sense": "Feeding a baby milk from the breast.",
+      "source_term": "breastfeeding",
+      "status": "verified"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "vahaolana fanampin' ny rano sotroina",
+      "definition_origin": "editorial_simple_english",
+      "domain": "medicine",
+      "english_definition": "Oral fluid replacement using water, salts and sugar.",
+      "evidence_files": [
+        "evidence/dict-en/031-en-fbdf63871d0640df.json",
+        "evidence/dict-mg/015-mg-8faac9a708e71c90.json",
+        "evidence/dict-mg-2/008-mg-bca8f01af4f51fdc.json",
+        "evidence/dict-mg-2/009-mg-1fc383e69f933df5.json",
+        "term-style-decisions.md",
+        "evidence/country-names.json",
+        "evidence/title-local-pages.json",
+        "evidence/title-local-extracts.json",
+        "evidence/tenymalagasy-gastro-fr.json",
+        "evidence/tenymalagasy-gastro-en.json"
+      ],
+      "malagasy_definition": "Vahaolana sotroina misy rano, sira ary siramamy mba hamerenana ny rano ao amin' ny vatana.",
+      "reason": "Source explicitly gives water/salts/sugar combination; descriptive phrase avoids unverified coinage.",
+      "source_language": "en",
+      "source_sense": "Drink made of water, salts and sugar to replace lost fluid.",
+      "source_term": "oral rehydration solution",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "ranoka ampidirina amin' ny lalan-dra",
+      "definition_origin": "dictionary",
+      "domain": "medicine",
+      "english_definition": "Inside the veins.",
+      "evidence_files": [
+        "evidence/dict-mg-2/019-mg-37e7702e5ce449c1.json",
+        "term-style-decisions.md",
+        "evidence/country-names.json",
+        "evidence/title-local-pages.json",
+        "evidence/title-local-extracts.json",
+        "evidence/tenymalagasy-gastro-fr.json",
+        "evidence/tenymalagasy-gastro-en.json"
+      ],
+      "malagasy_definition": "Ranoka ampidirina amin' ny lalan-dra.",
+      "reason": "Descriptive phrase using dictionary intravenous and ra/blood vessel context.",
+      "source_language": "en",
+      "source_sense": "Fluids given directly into a vein.",
+      "source_term": "intravenous fluids",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "fanitso",
+      "definition_origin": "dictionary",
+      "domain": "medicine",
+      "english_definition": "A chemical element (symbol Zn) with an atomic number of 30.",
+      "evidence_files": [
+        "evidence/dict-en/018-en-f78ea752822b6489.json",
+        "evidence/dict-mg-2/004-mg-340e83d234b3656d.json",
+        "term-style-decisions.md",
+        "evidence/country-names.json",
+        "evidence/title-local-pages.json",
+        "evidence/title-local-extracts.json",
+        "evidence/tenymalagasy-gastro-fr.json",
+        "evidence/tenymalagasy-gastro-en.json"
+      ],
+      "malagasy_definition": "Singa simika fanitso (Zn), ampiasaina ho fanampin-tsakafo amin' ny zaza.",
+      "reason": "Tenymalagasy row supports fanitso=zinc; mg dictionary page ambiguous plant/vessel senses, so descriptive.",
+      "source_language": "en",
+      "source_sense": "Chemical element Zn; used as supplement in children.",
+      "source_term": "zinc",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "antibiotika",
+      "definition_origin": "dictionary",
+      "domain": "medicine",
+      "english_definition": "Any substance that can destroy or inhibit the growth of bacteria.",
+      "evidence_files": [
+        "evidence/dict-en/019-en-856fa50792e3c845.json",
+        "evidence/dict-mg/012-mg-da39e68618d45732.json",
+        "term-style-decisions.md",
+        "evidence/country-names.json",
+        "evidence/title-local-pages.json",
+        "evidence/title-local-extracts.json",
+        "evidence/tenymalagasy-gastro-fr.json",
+        "evidence/tenymalagasy-gastro-en.json"
+      ],
+      "malagasy_definition": "Fanafody mamono na manakana ny fitomboan' ny bakteria.",
+      "reason": "Verified local page Antibiôtika gives same sense; mg dictionary entry exposed alongside raw match.",
+      "source_language": "en",
+      "source_sense": "Substance that destroys or inhibits bacteria.",
+      "source_term": "antibiotic",
+      "status": "verified"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "hery fiarovana",
+      "definition_origin": "dictionary",
+      "domain": "medicine",
+      "english_definition": "protective resistance against disease.",
+      "evidence_files": [
+        "evidence/dict-en/020-en-43e63f4a1c6b7e73.json",
+        "evidence/dict-mg/022-mg-20f2f53b909c11e8.json",
+        "evidence/dict-mg/008-mg-6ae6a44e81d0de7d.json",
+        "term-style-decisions.md",
+        "evidence/country-names.json",
+        "evidence/title-local-pages.json",
+        "evidence/title-local-extracts.json",
+        "evidence/tenymalagasy-gastro-fr.json",
+        "evidence/tenymalagasy-gastro-en.json"
+      ],
+      "malagasy_definition": "Hery fiarovana ny vatana manohitra ny aretina.",
+      "reason": "Verified local page Vaksiny uses hery fiarovana for immunity; dictionary fiarovana supports defense sense.",
+      "source_language": "en",
+      "source_sense": "Protective resistance against disease.",
+      "source_term": "immunity",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "vaksiny",
+      "definition_origin": "dictionary",
+      "domain": "medicine",
+      "english_definition": "A preparation that stimulates immunity to a disease.",
+      "evidence_files": [
+        "evidence/dict-en/021-en-bcc3aa029a10fa3e.json",
+        "evidence/dict-mg/008-mg-6ae6a44e81d0de7d.json",
+        "term-style-decisions.md",
+        "evidence/country-names.json",
+        "evidence/title-local-pages.json",
+        "evidence/title-local-extracts.json",
+        "evidence/tenymalagasy-gastro-fr.json",
+        "evidence/tenymalagasy-gastro-en.json"
+      ],
+      "malagasy_definition": "Vaksiny: fiomanana biolojika manome hery fiarovana amin' ny aretina.",
+      "reason": "Mg dictionary and verified local page Vaksiny support sense.",
+      "source_language": "en",
+      "source_sense": "Biological preparation giving immunity to a disease.",
+      "source_term": "vaccine",
+      "status": "verified"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "fitsapana kolontsaina amin' ny fivalanana",
+      "definition_origin": "editorial_simple_english",
+      "domain": "medicine",
+      "english_definition": "Microbiological culture of a stool sample.",
+      "evidence_files": [
+        "evidence/dict-en/022-en-f1947f79fdfb8046.json",
+        "evidence/dict-mg-3/002-mg-1cfbc96c0fbf594a.json",
+        "evidence/dict-mg-3/003-mg-a81a01bca98f42d7.json",
+        "evidence/dict-mg/004-mg-d1875da4b98a6282.json",
+        "term-style-decisions.md",
+        "evidence/country-names.json",
+        "evidence/title-local-pages.json",
+        "evidence/title-local-extracts.json",
+        "evidence/tenymalagasy-gastro-fr.json",
+        "evidence/tenymalagasy-gastro-en.json"
+      ],
+      "malagasy_definition": "Fitsapana kolontsaina amin' ny fivalanana mba hamantarana ny otrikaretina.",
+      "reason": "Descriptive phrase from source diagnosis context; dictionary fitsapana/kolontsaina support words.",
+      "source_language": "en",
+      "source_sense": "Laboratory culture of stool to identify infectious organisms.",
+      "source_term": "stool culture",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "sira sy mineraly ao amin' ny ran' ny vatana",
+      "definition_origin": "editorial_simple_english",
+      "domain": "medicine",
+      "english_definition": "A substance that, in solution, ionizes and conducts electricity; in medicine salts/minerals in body fluid.",
+      "evidence_files": [
+        "evidence/dict-en/023-en-fff5ec69d335624c.json",
+        "evidence/dict-mg-2/009-mg-1fc383e69f933df5.json",
+        "evidence/dict-mg/015-mg-8faac9a708e71c90.json",
+        "term-style-decisions.md",
+        "evidence/country-names.json",
+        "evidence/title-local-pages.json",
+        "evidence/title-local-extracts.json",
+        "evidence/tenymalagasy-gastro-fr.json",
+        "evidence/tenymalagasy-gastro-en.json"
+      ],
+      "malagasy_definition": "Sira sy mineraly ao amin' ny ran' ny vatana.",
+      "reason": "Medical context restricted to body salts; source word only in lab check sentence.",
+      "source_language": "en",
+      "source_sense": "Salts and minerals in body fluids.",
+      "source_term": "electrolytes",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "fihenan' ny siramamy ao amin' ny ra",
+      "definition_origin": "dictionary",
+      "domain": "medicine",
+      "english_definition": "A too low level of blood glucose.",
+      "evidence_files": [
+        "evidence/dict-en/024-en-e31ef3dc1badb35e.json",
+        "evidence/dict-mg-2/008-mg-bca8f01af4f51fdc.json",
+        "evidence/dict-mg-2/019-mg-37e7702e5ce449c1.json",
+        "term-style-decisions.md",
+        "evidence/country-names.json",
+        "evidence/title-local-pages.json",
+        "evidence/title-local-extracts.json",
+        "evidence/tenymalagasy-gastro-fr.json",
+        "evidence/tenymalagasy-gastro-en.json"
+      ],
+      "malagasy_definition": "Fihenan' ny siramamy ao amin' ny ra.",
+      "reason": "Faithful literal phrase; dictionary siramamy/ra support components.",
+      "source_language": "en",
+      "source_sense": "Too low blood glucose.",
+      "source_term": "hypoglycemia",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "fivontosan' ny kambontsinay",
+      "definition_origin": "dictionary",
+      "domain": "medicine",
+      "english_definition": "An inflammation of the vermiform appendix.",
+      "evidence_files": [
+        "evidence/dict-en/025-en-137e232c7608f6bb.json",
+        "evidence/dict-mg-2/005-mg-cdaabba39aff07c6.json",
+        "evidence/dict-mg-2/020-mg-0e60fd501d2462cf.json",
+        "term-style-decisions.md",
+        "evidence/country-names.json",
+        "evidence/title-local-pages.json",
+        "evidence/title-local-extracts.json",
+        "evidence/tenymalagasy-gastro-fr.json",
+        "evidence/tenymalagasy-gastro-en.json"
+      ],
+      "malagasy_definition": "Fivontosan' ny kambontsinay.",
+      "reason": "Mg dictionary kambontsinay gives appendix/cecum-appendage sense; literal combination with fivontosana.",
+      "source_language": "en",
+      "source_sense": "Inflammation of the vermiform appendix.",
+      "source_term": "appendicitis",
+      "status": "verified"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "diabeta",
+      "definition_origin": "dictionary",
+      "domain": "medicine",
+      "english_definition": "diabetes mellitus, any of a group of metabolic diseases whereby a person has high blood sugar due to an inability to produce or metabolize sufficient insulin.",
+      "evidence_files": [
+        "evidence/dict-en/027-en-6a5d28d69b8b05a6.json",
+        "evidence/dict-mg-2/016-mg-7540a24cb47e0997.json",
+        "evidence/dict-mg-2/008-mg-bca8f01af4f51fdc.json",
+        "term-style-decisions.md",
+        "evidence/country-names.json",
+        "evidence/title-local-pages.json",
+        "evidence/title-local-extracts.json",
+        "evidence/tenymalagasy-gastro-fr.json",
+        "evidence/tenymalagasy-gastro-en.json"
+      ],
+      "malagasy_definition": "Diabeta: aretina miteraka fiakaran' ny siramamy ao amin' ny ra vokatry ny olana amin' ny insuline.",
+      "reason": "Verified local page Diabeta same-topic; descriptive extension of local definition.",
+      "source_language": "en",
+      "source_sense": "Metabolic disease with high blood sugar due to insulin/action problems.",
+      "source_term": "diabetes mellitus",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "fanafody manohitra ny fandoavana",
+      "definition_origin": "dictionary",
+      "domain": "medicine",
+      "english_definition": "That combats nausea and vomiting.",
+      "evidence_files": [
+        "evidence/dict-en/029-en-7b98a4455acd5a32.json",
+        "evidence/dict-mg/011-mg-254b25700d3d0e0a.json",
+        "evidence/dict-mg-2/000-mg-4d2cb2f904c88153.json",
+        "term-style-decisions.md",
+        "evidence/country-names.json",
+        "evidence/title-local-pages.json",
+        "evidence/title-local-extracts.json",
+        "evidence/tenymalagasy-gastro-fr.json",
+        "evidence/tenymalagasy-gastro-en.json"
+      ],
+      "malagasy_definition": "Fanafody manohitra ny fandoavana.",
+      "reason": "Literal phrase using dictionary fanafody and fandoavana.",
+      "source_language": "en",
+      "source_sense": "Medication against vomiting.",
+      "source_term": "antiemetic",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "mikraoba mahasoa",
+      "definition_origin": "dictionary",
+      "domain": "medicine",
+      "english_definition": "A food or dietary supplement containing live bacteria for therapeutic reasons.",
+      "evidence_files": [
+        "evidence/dict-en/030-en-7ba9c361b98e6ac3.json",
+        "evidence/dict-mg/023-mg-07f9413170707f98.json",
+        "evidence/dict-mg/016-mg-a704d36ddd3da79e.json",
+        "term-style-decisions.md",
+        "evidence/country-names.json",
+        "evidence/title-local-pages.json",
+        "evidence/title-local-extracts.json",
+        "evidence/tenymalagasy-gastro-fr.json",
+        "evidence/tenymalagasy-gastro-en.json"
+      ],
+      "malagasy_definition": "Mikraoba mahasoa ao amin' ny sakafo na fanampin-tsakafo.",
+      "reason": "Descriptive phrase; original probiotics retained in italics first use; mg dictionary mikraoba missing.",
+      "source_language": "en",
+      "source_sense": "Food/supplement containing live beneficial bacteria.",
+      "source_term": "probiotic",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "famerenana ny rano ao amin' ny vatana",
+      "definition_origin": "dictionary",
+      "domain": "medicine",
+      "english_definition": "The replenishment of water and electrolytes lost through dehydration.",
+      "evidence_files": [
+        "evidence/dict-en/031-en-fbdf63871d0640df.json",
+        "evidence/dict-mg/015-mg-8faac9a708e71c90.json",
+        "evidence/dict-mg-2/009-mg-1fc383e69f933df5.json",
+        "term-style-decisions.md",
+        "evidence/country-names.json",
+        "evidence/title-local-pages.json",
+        "evidence/title-local-extracts.json",
+        "evidence/tenymalagasy-gastro-fr.json",
+        "evidence/tenymalagasy-gastro-en.json"
+      ],
+      "malagasy_definition": "Famerenana ny rano sy ny sira very ao amin' ny vatana.",
+      "reason": "Descriptive phrase; matches source explanation.",
+      "source_language": "en",
+      "source_sense": "Replenishment of water and electrolytes lost through dehydration.",
+      "source_term": "rehydration",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "kôlerà",
+      "definition_origin": "dictionary",
+      "domain": "medicine",
+      "english_definition": "Any of several acute infectious diseases caused by certain strains of Vibrio cholerae through ingestion of contaminated water or food.",
+      "evidence_files": [
+        "evidence/dict-en/033-en-9e844c4d229a04ff.json",
+        "term-style-decisions.md",
+        "evidence/country-names.json",
+        "evidence/title-local-pages.json",
+        "evidence/title-local-extracts.json",
+        "evidence/tenymalagasy-gastro-fr.json",
+        "evidence/tenymalagasy-gastro-en.json"
+      ],
+      "malagasy_definition": "Kôlerà: otrikaretina mafy amin' ny tsinay vokatry ny bakteria Vibrio cholerae, matetika avy amin' ny rano na sakafo voaloto.",
+      "reason": "Verified local page Kôlerà gives same sense; mg dictionary lookup no_matching_language but local page verified.",
+      "source_language": "en",
+      "source_sense": "Acute infectious disease caused by Vibrio cholerae through contaminated water/food.",
+      "source_term": "cholera",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "fivalanana misy ra",
+      "definition_origin": "dictionary",
+      "domain": "medicine",
+      "english_definition": "A disease characterised by inflammation of the intestines, especially the colon, accompanied by pus, fever, abdominal pain and possibly blood.",
+      "evidence_files": [
+        "evidence/dict-en/034-en-27c857019d28a1f3.json",
+        "evidence/dict-mg/004-mg-d1875da4b98a6282.json",
+        "evidence/dict-mg-2/019-mg-37e7702e5ce449c1.json",
+        "evidence/dict-mg/003-mg-27425cb8eb3d5bc7.json",
+        "term-style-decisions.md",
+        "evidence/country-names.json",
+        "evidence/title-local-pages.json",
+        "evidence/title-local-extracts.json",
+        "evidence/tenymalagasy-gastro-fr.json",
+        "evidence/tenymalagasy-gastro-en.json"
+      ],
+      "malagasy_definition": "Fivontosan' ny tsinay misy fivalanana, matetika misy ra, tazo ary fanaintainan' ny kibo.",
+      "reason": "Source links label stool is bloody; descriptive phrase used for link label and running text where source context requires.",
+      "source_language": "en",
+      "source_sense": "Intestinal inflammation with diarrhea, often bloody, fever and abdominal pain.",
+      "source_term": "dysentery",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "poizina",
+      "definition_origin": "dictionary",
+      "domain": "medicine",
+      "english_definition": "A toxic substance, specifically a poison produced by the biological processes of organisms.",
+      "evidence_files": [
+        "evidence/dict-en/039-en-f7d7bb24f7725509.json",
+        "evidence/dict-mg-2/018-mg-9c3acb714c2868a5.json",
+        "term-style-decisions.md",
+        "evidence/country-names.json",
+        "evidence/title-local-pages.json",
+        "evidence/title-local-extracts.json",
+        "evidence/tenymalagasy-gastro-fr.json",
+        "evidence/tenymalagasy-gastro-en.json"
+      ],
+      "malagasy_definition": "Poizina vokarin' ny zavamananaina.",
+      "reason": "Mg dictionary poizina supports poison sense; context specifies biological toxin.",
+      "source_language": "en",
+      "source_sense": "Poisonous substance produced by living organisms.",
+      "source_term": "toxin",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "fanapoizinana botulisma",
+      "definition_origin": "dictionary",
+      "domain": "medicine",
+      "english_definition": "Poisoning caused by the toxin from Clostridium botulinum, an anaerobic bacterium that grows in improperly prepared food.",
+      "evidence_files": [
+        "evidence/dict-en/040-en-0f1b2b562b741551.json",
+        "evidence/dict-mg-2/018-mg-9c3acb714c2868a5.json",
+        "evidence/dict-mg/016-mg-a704d36ddd3da79e.json",
+        "term-style-decisions.md",
+        "evidence/country-names.json",
+        "evidence/title-local-pages.json",
+        "evidence/title-local-extracts.json",
+        "evidence/tenymalagasy-gastro-fr.json",
+        "evidence/tenymalagasy-gastro-en.json"
+      ],
+      "malagasy_definition": "Fanapoizinana vokatry ny poizinin' ny bakteriô Clostridium botulinum ao amin' ny sakafo tsy voaomana tsara.",
+      "reason": "Descriptive phrase retaining original botulism in italics; source gives food context.",
+      "source_language": "en",
+      "source_sense": "Poisoning caused by toxin of Clostridium botulinum in improperly prepared food.",
+      "source_term": "botulism",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "fanapoizinana ciguatera",
+      "definition_origin": "dictionary",
+      "domain": "medicine",
+      "english_definition": "A foodborne poisoning in humans caused by eating marine species whose flesh is contaminated with ciguatoxin.",
+      "evidence_files": [
+        "evidence/dict-en/041-en-c6aac96885906972.json",
+        "evidence/dict-mg-2/018-mg-9c3acb714c2868a5.json",
+        "evidence/dict-mg/016-mg-a704d36ddd3da79e.json",
+        "term-style-decisions.md",
+        "evidence/country-names.json",
+        "evidence/title-local-pages.json",
+        "evidence/title-local-extracts.json",
+        "evidence/tenymalagasy-gastro-fr.json",
+        "evidence/tenymalagasy-gastro-en.json"
+      ],
+      "malagasy_definition": "Fanapoizinana avy amin' ny fihinanana trondro mpihaza voaloton' ny ciguatoxine.",
+      "reason": "Retains proper toxin name ciguatera; descriptive Malagasy.",
+      "source_language": "en",
+      "source_sense": "Foodborne poisoning from contaminated predatory fish.",
+      "source_term": "ciguatera poisoning",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "fikorontanan' ny atidoha mitarika fihetsika tsy voafehy",
+      "definition_origin": "editorial_simple_english",
+      "domain": "medicine",
+      "english_definition": "A sudden episode of abnormal brain activity.",
+      "evidence_files": [
+        "evidence/dict-en/045-en-4b879e9f69bb529b.json",
+        "evidence/dict-mg-2/010-mg-74268ae8018a322c.json",
+        "term-style-decisions.md",
+        "evidence/country-names.json",
+        "evidence/title-local-pages.json",
+        "evidence/title-local-extracts.json",
+        "evidence/tenymalagasy-gastro-fr.json",
+        "evidence/tenymalagasy-gastro-en.json"
+      ],
+      "malagasy_definition": "Fikorontanan' ny atidoha tampoka mitarika fihetsika tsy voafehy.",
+      "reason": "Avoids hehitra ambiguity; descriptive phrase with original seizure.",
+      "source_language": "en",
+      "source_sense": "Sudden abnormal brain activity causing uncontrolled movement/behavior; source benign infantile seizures.",
+      "source_term": "seizure",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "fikorontanan' ny tonon-taolana aorian' ny aretina",
+      "definition_origin": "dictionary",
+      "domain": "medicine",
+      "english_definition": "Inflammation of a joint or joints following infection.",
+      "evidence_files": [
+        "evidence/dict-en/037-en-8c21b9de7be8ca5c.json",
+        "evidence/dict-mg/013-mg-44609264d24022b1.json",
+        "term-style-decisions.md",
+        "evidence/country-names.json",
+        "evidence/title-local-pages.json",
+        "evidence/title-local-extracts.json",
+        "evidence/tenymalagasy-gastro-fr.json",
+        "evidence/tenymalagasy-gastro-en.json"
+      ],
+      "malagasy_definition": "Fikorontanan' ny tonon-taolana aorian' ny aretina.",
+      "reason": "Source attributes 1% after Campylobacter; descriptive phrase with original.",
+      "source_language": "en",
+      "source_sense": "Joint inflammation following infection.",
+      "source_term": "reactive arthritis",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "aretina SHU",
+      "definition_origin": "editorial_simple_english",
+      "domain": "medicine",
+      "english_definition": "A syndrome causing low platelet counts, poor kidney function and low red blood cell count due to breakdown.",
+      "evidence_files": [
+        "evidence/dict-en/038-en-ee1e5e7dd1c6d267.json",
+        "evidence/dict-en/039-en-f7d7bb24f7725509.json",
+        "evidence/dict-mg-2/019-mg-37e7702e5ce449c1.json",
+        "evidence/dict-mg-2/006-mg-6f379af52638c053.json",
+        "term-style-decisions.md",
+        "evidence/country-names.json",
+        "evidence/title-local-pages.json",
+        "evidence/title-local-extracts.json",
+        "evidence/tenymalagasy-gastro-fr.json",
+        "evidence/tenymalagasy-gastro-en.json"
+      ],
+      "malagasy_definition": "Aretina SHU: fandravana ny ra mena, fihenan' ny takelaka ra ary tsy fetezan' ny voa.",
+      "reason": "Descriptive phrase explains triad; French-first acronym SHU with English HUS retained in gloss. Mg dictionary takelaka/ra/voa support components.",
+      "source_language": "en",
+      "source_sense": "Syndrome after Shiga toxin infection with low platelets, poor kidney function and hemolytic anemia.",
+      "source_term": "HUS (hemolytic uremic syndrome)",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "fiverenan' ny loko amin' ny lalan-dra bitika rehefa tsindriana",
+      "definition_origin": "editorial_simple_english",
+      "domain": "medicine",
+      "english_definition": "The return of blood to a capillary after pressure.",
+      "evidence_files": [
+        "evidence/dict-en/035-en-3e0bcf7979041b6a.json",
+        "evidence/dict-mg-2/019-mg-37e7702e5ce449c1.json",
+        "term-style-decisions.md",
+        "evidence/country-names.json",
+        "evidence/title-local-pages.json",
+        "evidence/title-local-extracts.json",
+        "evidence/tenymalagasy-gastro-fr.json",
+        "evidence/tenymalagasy-gastro-en.json"
+      ],
+      "malagasy_definition": "Fiverenan' ny loko amin' ny lalan-dra bitika rehefa tsindriana ny hoditra.",
+      "reason": "Source explains prolonged capillary refill; descriptive phrase retains original in notes.",
+      "source_language": "en",
+      "source_sense": "Time for color/blood to return to a compressed small vessel area; source prolonged is a dehydration sign.",
+      "source_term": "capillary refill",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "faharetan' ny hoditra hiverina amin' ny endriny rehefa tendrina",
+      "definition_origin": "editorial_simple_english",
+      "domain": "medicine",
+      "english_definition": "Turgidity of skin; poor turgor is slow return after pinching.",
+      "evidence_files": [
+        "evidence/dict-en/036-en-988f2cbf29b998d3.json",
+        "term-style-decisions.md",
+        "evidence/country-names.json",
+        "evidence/title-local-pages.json",
+        "evidence/title-local-extracts.json",
+        "evidence/tenymalagasy-gastro-fr.json",
+        "evidence/tenymalagasy-gastro-en.json"
+      ],
+      "malagasy_definition": "Faharetan' ny hoditra hiverina amin' ny endriny rehefa tendrina.",
+      "reason": "Source explains poor skin turgor; descriptive phrase with original.",
+      "source_language": "en",
+      "source_sense": "Skin firmness/elasticity; poor turgor means slow return after pinching.",
+      "source_term": "skin turgor",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "tsy fetezan' ny fandevonan-kanina sy fampidiran' ny otrikaina",
+      "definition_origin": "dictionary",
+      "domain": "medicine",
+      "english_definition": "The state arising from abnormality in digestion or absorption of food nutrients across the gastrointestinal tract.",
+      "evidence_files": [
+        "evidence/dict-en/044-en-4a9d73b8c061ed89.json",
+        "evidence/dict-mg/016-mg-a704d36ddd3da79e.json",
+        "term-style-decisions.md",
+        "evidence/country-names.json",
+        "evidence/title-local-pages.json",
+        "evidence/title-local-extracts.json",
+        "evidence/tenymalagasy-gastro-fr.json",
+        "evidence/tenymalagasy-gastro-en.json"
+      ],
+      "malagasy_definition": "Tsy fetezan' ny vatana mandray tsara ny otrikaina avy amin' ny sakafo.",
+      "reason": "Source lists as differential; descriptive phrase.",
+      "source_language": "en",
+      "source_sense": "Disorder of nutrient absorption across gastrointestinal tract.",
+      "source_term": "malabsorption syndrome",
+      "status": "descriptive"
+    },
+    {
+      "alternatives_rejected": [],
+      "chosen_expression": "fivontosan' ny vavony sy ny tsinay",
+      "definition_origin": "editorial_simple_english",
+      "domain": "medicine",
+      "english_definition": "Inflammation of the gastrointestinal tract including stomach and intestine.",
+      "evidence_files": [
+        "evidence/dict-en/000-en-661cfe3190d2540c.json",
+        "evidence/dict-en/002-en-81ddd7b094c3b977.json",
+        "evidence/dict-mg-2/020-mg-0e60fd501d2462cf.json",
+        "evidence/dict-mg/002-mg-7dee8cc437032681.json",
+        "evidence/dict-mg/003-mg-27425cb8eb3d5bc7.json",
+        "term-style-decisions.md",
+        "evidence/country-names.json",
+        "evidence/title-local-pages.json",
+        "evidence/title-local-extracts.json",
+        "evidence/tenymalagasy-gastro-fr.json",
+        "evidence/tenymalagasy-gastro-en.json"
+      ],
+      "malagasy_definition": "Fivontosan' ny lalana mandevona ny sakafo ao anatin' izay ny vavony sy ny tsinay.",
+      "reason": "Same chosen descriptive phrase as title; explain tract in lead.",
+      "source_language": "en",
+      "source_sense": "Definition of gastroenteritis in source lead.",
+      "source_term": "inflammation of the gastrointestinal tract",
+      "status": "descriptive"
+    }
+  ],
+  "schema": 1,
+  "sense_groups": [
+    {
+      "chosen_expressions": [
+        "aretina SHU"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "Syndrome after Shiga toxin infection with low platelets, poor kidney function and hemolytic anemia.",
+        "source_term": "HUS (hemolytic uremic syndrome)"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        37
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "fanaintainan' ny kibo"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "Pain in the abdomen; cramps in gastroenteritis.",
+        "source_term": "abdominal pain"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        6
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "antibiotika"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "Substance that destroys or inhibits bacteria.",
+        "source_term": "antibiotic"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        19
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "fanafody manohitra ny fandoavana"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "Medication against vomiting.",
+        "source_term": "antiemetic"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        27
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "fivontosan' ny kambontsinay"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "Inflammation of the vermiform appendix.",
+        "source_term": "appendicitis"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        25
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "bakteria"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "Microscopic single-celled organisms, some causing disease.",
+        "source_term": "bacteria"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        9
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "fanapoizinana botulisma"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "Poisoning caused by toxin of Clostridium botulinum in improperly prepared food.",
+        "source_term": "botulism"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        33
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "fampinonoana"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "Feeding a baby milk from the breast.",
+        "source_term": "breastfeeding"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        15
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "fiverenan' ny loko amin' ny lalan-dra bitika rehefa tsindriana"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "Time for color/blood to return to a compressed small vessel area; source prolonged is a dehydration sign.",
+        "source_term": "capillary refill"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        38
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "kôlerà"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "Acute infectious disease caused by Vibrio cholerae through contaminated water/food.",
+        "source_term": "cholera"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        30
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "fanapoizinana ciguatera"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "Foodborne poisoning from contaminated predatory fish.",
+        "source_term": "ciguatera poisoning"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        34
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "fahaverezan' ny rano ao amin' ny vatana"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "Body water below normal level, usually from illness or fluid loss.",
+        "source_term": "dehydration"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        7
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "diabeta"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "Metabolic disease with high blood sugar due to insulin/action problems.",
+        "source_term": "diabetes mellitus"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        26
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "fivalanana"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "Frequent soft or watery bowel movements.",
+        "source_term": "diarrhea"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        3
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "fivalanana misy ra"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "Intestinal inflammation with diarrhea, often bloody, fever and abdominal pain.",
+        "source_term": "dysentery"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        31
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "sira sy mineraly ao amin' ny ran' ny vatana"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "Salts and minerals in body fluids.",
+        "source_term": "electrolytes"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        23
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "tazo"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "Higher than normal body temperature usually caused by disease.",
+        "source_term": "fever"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        5
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "holatra"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "Organism of kingdom Fungi; source includes fungi as causes.",
+        "source_term": "fungus"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        11
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "fivontosan' ny vavony sy ny tsinay"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "Inflammation of the mucous membranes of the stomach and small intestine, usually caused by infection.",
+        "source_term": "gastroenteritis"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        0
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "lalan' ny sakafo"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "Passage from stomach through intestines; source includes stomach and intestine.",
+        "source_term": "gastrointestinal tract"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        2
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "fanasana tanana"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "Washing hands with soap to remove contamination.",
+        "source_term": "hand washing"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        12
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "fahadiovana"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "Practices that keep things clean and protect health.",
+        "source_term": "hygiene"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        14
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "fihenan' ny siramamy ao amin' ny ra"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "Too low blood glucose.",
+        "source_term": "hypoglycemia"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        24
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "hery fiarovana"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "Protective resistance against disease.",
+        "source_term": "immunity"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        20
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "fivontosana"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "Local swelling/immune response in tissue, especially stomach and intestine lining.",
+        "source_term": "inflammation"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        1
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "fivontosan' ny vavony sy ny tsinay"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "Definition of gastroenteritis in source lead.",
+        "source_term": "inflammation of the gastrointestinal tract"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        41
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "ranoka ampidirina amin' ny lalan-dra"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "Fluids given directly into a vein.",
+        "source_term": "intravenous fluids"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        17
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "tsy fetezan' ny fandevonan-kanina sy fampidiran' ny otrikaina"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "Disorder of nutrient absorption across gastrointestinal tract.",
+        "source_term": "malabsorption syndrome"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        40
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "vahaolana fanampin' ny rano sotroina"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "Drink made of water, salts and sugar to replace lost fluid.",
+        "source_term": "oral rehydration solution"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        16
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "katsentsitra"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "Organism living on or in another organism and benefiting from it.",
+        "source_term": "parasite"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        10
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "mikraoba mahasoa"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "Food/supplement containing live beneficial bacteria.",
+        "source_term": "probiotic"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        28
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "fikorontanan' ny tonon-taolana aorian' ny aretina"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "Joint inflammation following infection.",
+        "source_term": "reactive arthritis"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        36
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "famerenana ny rano ao amin' ny vatana"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "Replenishment of water and electrolytes lost through dehydration.",
+        "source_term": "rehydration"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        29
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "fidiovana ara-pahasalamana"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "Hygienic disposal of waste and measures protecting health.",
+        "source_term": "sanitation"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        13
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "fikorontanan' ny atidoha mitarika fihetsika tsy voafehy"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "Sudden abnormal brain activity causing uncontrolled movement/behavior; source benign infantile seizures.",
+        "source_term": "seizure"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        35
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "faharetan' ny hoditra hiverina amin' ny endriny rehefa tendrina"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "Skin firmness/elasticity; poor turgor means slow return after pinching.",
+        "source_term": "skin turgor"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        39
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "fitsapana kolontsaina amin' ny fivalanana"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "Laboratory culture of stool to identify infectious organisms.",
+        "source_term": "stool culture"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        22
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "poizina"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "Poisonous substance produced by living organisms.",
+        "source_term": "toxin"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        32
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "vaksiny"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "Biological preparation giving immunity to a disease.",
+        "source_term": "vaccine"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        21
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "viriosy"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "Submicroscopic infectious agent requiring a host cell.",
+        "source_term": "virus"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        8
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "fandoavana"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "Expulsion of stomach contents through the mouth.",
+        "source_term": "vomiting"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        4
+      ]
+    },
+    {
+      "chosen_expressions": [
+        "fanitso"
+      ],
+      "identity": {
+        "domain": "medicine",
+        "source_language": "en",
+        "source_sense": "Chemical element Zn; used as supplement in children.",
+        "source_term": "zinc"
+      },
+      "reconciliation_fields": [],
+      "record_indices": [
+        18
+      ]
+    }
+  ],
+  "status": "review_required",
+  "unclassified_record_indices": [],
+  "unknown_vocabulary_memo_required": false,
+  "unresolved_record_indices": []
+}

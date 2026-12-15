@@ -1,0 +1,77 @@
+{
+  "edition": "mg",
+  "limits": "Pending/exhausted 502 replies are retained evidence, not missing words; resume due lookups later per policy, never in a sleep/poll loop. Statuses do not verify senses. One HTTP request per uncached word through the shared gate.",
+  "output_dir": "evidence/dict-mg-3",
+  "results": [
+    {
+      "file": "evidence/dict-mg-3/000-mg-087d3cdc385186d6.json",
+      "retrieved_at": "2026-12-15T07:48:05.191883+00:00",
+      "sha256": "7363cbde9790e9e863efc54088f1607006b1bcf1d3d9b41627ab3460d7801f81",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/mg/otrikaretina",
+      "word": "otrikaretina"
+    },
+    {
+      "file": "evidence/dict-mg-3/001-mg-0cbb702c6e0855ee.json",
+      "retrieved_at": "2026-12-15T07:48:20.809491+00:00",
+      "sha256": "e96b79e90f7a08b0ce8ae7394dba26ba6b79673a7aa05c4c69554afc29029c4f",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/mg/fivalanandrano",
+      "word": "fivalanandrano"
+    },
+    {
+      "file": "evidence/dict-mg-3/002-mg-1cfbc96c0fbf594a.json",
+      "retrieved_at": "2026-12-15T07:48:20.900647+00:00",
+      "sha256": "7493fa9ebae2507b94d1d5fb315fb4575a0e356ddaedff06d440011a98e5b9bb",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/mg/fitsapana",
+      "word": "fitsapana"
+    },
+    {
+      "file": "evidence/dict-mg-3/003-mg-a81a01bca98f42d7.json",
+      "retrieved_at": "2026-12-15T07:48:25.862995+00:00",
+      "sha256": "556c5fb815c1f8e7648fd35b74814b83611cf0a64e8b4ae93332298510524524",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/mg/kolontsaina",
+      "word": "kolontsaina"
+    },
+    {
+      "file": "evidence/dict-mg-3/004-mg-c2e1641be32f10c8.json",
+      "retrieved_at": "2026-12-15T07:48:39.847088+00:00",
+      "sha256": "8b8216112f5e948980a01a859fe50a864db9d2d4cc71bbe511144513e6eb94ce",
+      "status": "missing",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/mg/aretim-pivalanana",
+      "word": "aretim-pivalanana"
+    },
+    {
+      "file": "evidence/dict-mg-3/005-mg-1107fa984fb3f6f7.json",
+      "retrieved_at": "2026-12-15T07:48:39.907627+00:00",
+      "sha256": "a8054a2db5c6c9485551c14bce78f33d0c5254a28e1df55592fb56f58b66fcd5",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/mg/fahasamihafana",
+      "word": "fahasamihafana"
+    },
+    {
+      "file": "evidence/dict-mg-3/006-mg-3e2d206a9e3ef3f0.json",
+      "retrieved_at": "2026-12-15T07:48:51.915901+00:00",
+      "sha256": "114300b525a305cf09e900fc219b0ccd51f712f85f912d114633ff34a7bb1995",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/mg/fanefana",
+      "word": "fanefana"
+    },
+    {
+      "file": "evidence/dict-mg-3/007-mg-95ff0a6438ecaa36.json",
+      "retrieved_at": "2026-12-15T07:48:51.959524+00:00",
+      "sha256": "65db1faa882594518ac4c3d9dafa309b7242e36581268b3607a61424cc3ddd3b",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/mg/fampitana",
+      "word": "fampitana"
+    }
+  ],
+  "schema": 1,
+  "status": "evidence_only",
+  "status_counts": {
+    "found": 7,
+    "missing": 1
+  }
+}

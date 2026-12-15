@@ -1,0 +1,404 @@
+{
+  "edition": "en",
+  "limits": "Pending/exhausted 502 replies are retained evidence, not missing words; resume due lookups later per policy, never in a sleep/poll loop. Statuses do not verify senses. One HTTP request per uncached word through the shared gate.",
+  "output_dir": "evidence/dict-en",
+  "results": [
+    {
+      "file": "evidence/dict-en/000-en-661cfe3190d2540c.json",
+      "retrieved_at": "2026-12-15T07:39:04.674675+00:00",
+      "sha256": "d6ac8d65f608b19518b5e45e70737feb23625b8883df31fb460ef1210ee582a6",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/gastroenteritis",
+      "word": "gastroenteritis"
+    },
+    {
+      "file": "evidence/dict-en/001-en-68235db671c09807.json",
+      "retrieved_at": "2026-12-15T07:39:09.758120+00:00",
+      "sha256": "1be171f27ee9bdd51f8815c13297e21958ad6d277e99cc3b231bc2b1f6f89fd8",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/inflammation",
+      "word": "inflammation"
+    },
+    {
+      "file": "evidence/dict-en/002-en-81ddd7b094c3b977.json",
+      "retrieved_at": "2026-12-15T07:39:15.416687+00:00",
+      "sha256": "e6938e2324100e4db5f05b956933b09a6c5d3edd92bf2d54e73bf5e36f816ad2",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/gastrointestinal",
+      "word": "gastrointestinal"
+    },
+    {
+      "file": "evidence/dict-en/003-en-d5a0d90574d530f8.json",
+      "retrieved_at": "2026-12-15T07:39:20.895643+00:00",
+      "sha256": "09d7541ebf804c808479248cdfdc211ee904f4a10da41e9fbcde92cc06bab114",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/stomach",
+      "word": "stomach"
+    },
+    {
+      "file": "evidence/dict-en/004-en-b60edd51282489d6.json",
+      "retrieved_at": "2026-12-15T07:39:25.100631+00:00",
+      "sha256": "a361a1c2591cd5d45262ffc7bf4b71a229be4d1f1d7fa32d2de926efb00bea38",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/intestine",
+      "word": "intestine"
+    },
+    {
+      "file": "evidence/dict-en/005-en-e854059ec21a3914.json",
+      "retrieved_at": "2026-12-15T07:39:31.417833+00:00",
+      "sha256": "8835cd7999b4cad3716f1c84737c672b7d9d1a9446020147768615187570f0a2",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/diarrhea",
+      "word": "diarrhea"
+    },
+    {
+      "file": "evidence/dict-en/006-en-c629da3c8da3dc80.json",
+      "retrieved_at": "2026-12-15T07:39:34.833566+00:00",
+      "sha256": "84f1857e571f9477c8cfb5b20fef6e70aa557d3ce567f674eaccea43d29db9b1",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/vomiting",
+      "word": "vomiting"
+    },
+    {
+      "file": "evidence/dict-en/007-en-d6035ba78420e4b7.json",
+      "retrieved_at": "2026-12-15T07:39:41.462016+00:00",
+      "sha256": "6aa07477e2b34e98b24bc758908874d7b3d7e37447024fb9456fdd6b5e31de00",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/abdominal",
+      "word": "abdominal"
+    },
+    {
+      "file": "evidence/dict-en/008-en-1e44a1c45388c81c.json",
+      "retrieved_at": "2026-12-15T07:39:45.403502+00:00",
+      "sha256": "595eaf25a1bb1319631fa3baaf35af957c66e31e632d393f9094ebd4d9e9edee",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/fever",
+      "word": "fever"
+    },
+    {
+      "file": "evidence/dict-en/009-en-9f91500a3e3c3a21.json",
+      "retrieved_at": "2026-12-15T07:39:50.514480+00:00",
+      "sha256": "8c7fa33b0a6120566e0d55ee54230b1bcfdc3f52596a49154160815af61aefc5",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/dehydration",
+      "word": "dehydration"
+    },
+    {
+      "file": "evidence/dict-en/010-en-2898a07b2cf23dda.json",
+      "retrieved_at": "2026-12-15T07:39:57.772959+00:00",
+      "sha256": "54259e1a6a1d09c5a75a0df92e0718d06ce2f3b2029a9518c1622f70766dbc5f",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/virus",
+      "word": "virus"
+    },
+    {
+      "file": "evidence/dict-en/011-en-2ca82203124aaaaf.json",
+      "retrieved_at": "2026-12-15T07:39:59.751216+00:00",
+      "sha256": "25a24cdea0c46594ab48a57063a945a0a77029dfc806697ee92c997c11c3e5c7",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/bacteria",
+      "word": "bacteria"
+    },
+    {
+      "file": "evidence/dict-en/012-en-00937616de1f95d6.json",
+      "retrieved_at": "2026-12-15T07:40:05.172038+00:00",
+      "sha256": "d1ca620258b60c4718626d7edd89f2db750b345d0799aed2892b2fd2886fb218",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/parasite",
+      "word": "parasite"
+    },
+    {
+      "file": "evidence/dict-en/013-en-f9f9c859e5faf2dc.json",
+      "retrieved_at": "2026-12-15T07:40:10.288032+00:00",
+      "sha256": "da2996519dc58e13879be8b60f36edd550a924cac7d731170efdf7c6da27947b",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/fungus",
+      "word": "fungus"
+    },
+    {
+      "file": "evidence/dict-en/014-en-71b483b44e0e7898.json",
+      "retrieved_at": "2026-12-15T07:40:14.737960+00:00",
+      "sha256": "7d37762b6bcd9bb7cabda146f92bd76d8a469fb3505700b979dad5b1e921241c",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/sanitation",
+      "word": "sanitation"
+    },
+    {
+      "file": "evidence/dict-en/015-en-6d0d69a4b6576ea9.json",
+      "retrieved_at": "2026-12-15T07:40:19.750244+00:00",
+      "sha256": "cc076b84f181d44f8036ad97977e1f71278b808f1c5ba3d6e719381281c69b46",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/breastfeeding",
+      "word": "breastfeeding"
+    },
+    {
+      "file": "evidence/dict-en/016-en-81fcbba2c584e6bc.json",
+      "retrieved_at": "2026-12-15T07:40:25.255236+00:00",
+      "sha256": "bb88474774fa395ee9f476cdfcbfd5c1fe86bf264bcf07d257069683e32921e6",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/oral",
+      "word": "oral"
+    },
+    {
+      "file": "evidence/dict-en/017-en-428b9bd04a560a24.json",
+      "retrieved_at": "2026-12-15T07:40:29.740217+00:00",
+      "sha256": "f2d70b756ca677cbf45ec3f8c4cfa7f5e63d734422458a95fc7f3378a8bed41b",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/intravenous",
+      "word": "intravenous"
+    },
+    {
+      "file": "evidence/dict-en/018-en-f78ea752822b6489.json",
+      "retrieved_at": "2026-12-15T07:40:34.962311+00:00",
+      "sha256": "c9166ddde3625810c28bbd2c1b62adfd06aa2448a43ae40a0c6e18a8a1e62e14",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/zinc",
+      "word": "zinc"
+    },
+    {
+      "file": "evidence/dict-en/019-en-856fa50792e3c845.json",
+      "retrieved_at": "2026-12-15T07:40:39.883416+00:00",
+      "sha256": "bec30318be32760c864840a4af10dbcd0b9d86ed1805e88e1f5f0affd851edf8",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/antibiotic",
+      "word": "antibiotic"
+    },
+    {
+      "file": "evidence/dict-en/020-en-43e63f4a1c6b7e73.json",
+      "retrieved_at": "2026-12-15T07:40:44.898643+00:00",
+      "sha256": "9f3d19a6aa3723ba7d1e4bc12d1af5cd8a1df2cc535f40bcc3fef7c94e5e7164",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/immunity",
+      "word": "immunity"
+    },
+    {
+      "file": "evidence/dict-en/021-en-bcc3aa029a10fa3e.json",
+      "retrieved_at": "2026-12-15T07:40:50.074514+00:00",
+      "sha256": "908456e572b9d9cf156f66dc5f97c63facd3f872ab3b8e48ca131a7d84638600",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/vaccine",
+      "word": "vaccine"
+    },
+    {
+      "file": "evidence/dict-en/022-en-f1947f79fdfb8046.json",
+      "retrieved_at": "2026-12-15T07:40:55.627977+00:00",
+      "sha256": "44779bf105b3d6305a320c6d48e07920cd3501bb07be07d19592a0f9eb2e42dd",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/culture",
+      "word": "culture"
+    },
+    {
+      "file": "evidence/dict-en/023-en-fff5ec69d335624c.json",
+      "retrieved_at": "2026-12-15T07:40:59.816362+00:00",
+      "sha256": "cf1663451308276f9cc16c17d478320f627d05f7eb9907dda4b63c2f1f4de0a0",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/electrolyte",
+      "word": "electrolyte"
+    },
+    {
+      "file": "evidence/dict-en/024-en-e31ef3dc1badb35e.json",
+      "retrieved_at": "2026-12-15T07:41:04.792872+00:00",
+      "sha256": "9b1d0cd2b53352e127fa099d2c8ac6ee6199ebc6a43f220545733e5abf263fe8",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/hypoglycemia",
+      "word": "hypoglycemia"
+    },
+    {
+      "file": "evidence/dict-en/025-en-137e232c7608f6bb.json",
+      "retrieved_at": "2026-12-15T07:41:09.905432+00:00",
+      "sha256": "553b2b8191b7cc97206bb778881494d46def78f20fa1f9fb035de258adf9b150",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/appendicitis",
+      "word": "appendicitis"
+    },
+    {
+      "file": "evidence/dict-en/026-en-386cdab8d783c307.json",
+      "retrieved_at": "2026-12-15T07:41:14.883772+00:00",
+      "sha256": "637a5edb8e0e1ff2f9fb73b2d65332c64f8286a005a50b0685ebeb7d267c09e6",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/colitis",
+      "word": "colitis"
+    },
+    {
+      "file": "evidence/dict-en/027-en-6a5d28d69b8b05a6.json",
+      "retrieved_at": "2026-12-15T07:41:20.495490+00:00",
+      "sha256": "c7031aba43686a1cf61a4b904c3fd3ddaf4f3fbb38e88ceda334e0c370d9578a",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/diabetes",
+      "word": "diabetes"
+    },
+    {
+      "file": "evidence/dict-en/028-en-e7c53a71e43c70b7.json",
+      "retrieved_at": "2026-12-15T07:41:24.989576+00:00",
+      "sha256": "7ab6777bd41158bebbcbdd302cc7473aae03958f40213c3132dcd14522ecf425",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/laxative",
+      "word": "laxative"
+    },
+    {
+      "file": "evidence/dict-en/029-en-7b98a4455acd5a32.json",
+      "retrieved_at": "2026-12-15T07:41:29.814546+00:00",
+      "sha256": "cdf571766cb174de89c953e9d255f00d2bb99256c0ccfab1f8e85a5fa60601e6",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/antiemetic",
+      "word": "antiemetic"
+    },
+    {
+      "file": "evidence/dict-en/030-en-7ba9c361b98e6ac3.json",
+      "retrieved_at": "2026-12-15T07:41:34.854526+00:00",
+      "sha256": "02ef15cc7256143d4055cf3d573c87db1c2161bded6df6f14d9a0ee78c6f1953",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/probiotic",
+      "word": "probiotic"
+    },
+    {
+      "file": "evidence/dict-en/031-en-fbdf63871d0640df.json",
+      "retrieved_at": "2026-12-15T07:41:39.795291+00:00",
+      "sha256": "917d059c3a404ef5079782ec7ec4bfdc8595713d81ea53abf8177d0cd87efb78",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/rehydration",
+      "word": "rehydration"
+    },
+    {
+      "file": "evidence/dict-en/032-en-ec77e6e07935686e.json",
+      "retrieved_at": "2026-12-15T07:41:44.834918+00:00",
+      "sha256": "0281238abcc954a55592fd423d2fb7b4154ad1f3ffc7f85da93abe6682bf1833",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/loperamide",
+      "word": "loperamide"
+    },
+    {
+      "file": "evidence/dict-en/033-en-9e844c4d229a04ff.json",
+      "retrieved_at": "2026-12-15T07:41:50.014073+00:00",
+      "sha256": "090359f2297943e3e85cb434041c25bf8573cbc4e4c623352c6018704cde9f4f",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/cholera",
+      "word": "cholera"
+    },
+    {
+      "file": "evidence/dict-en/034-en-27c857019d28a1f3.json",
+      "retrieved_at": "2026-12-15T07:41:55.258419+00:00",
+      "sha256": "e943747cd42ef49a85dddde51cf0dec4521160be6a1c51ee3cc9ff2829b3b8e2",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/dysentery",
+      "word": "dysentery"
+    },
+    {
+      "file": "evidence/dict-en/035-en-3e0bcf7979041b6a.json",
+      "retrieved_at": "2026-12-15T07:41:59.920535+00:00",
+      "sha256": "ac99a8ed474b30e3b5d33693d095efe3345d8584d3cf88d44f814d1d2559b282",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/capillary",
+      "word": "capillary"
+    },
+    {
+      "file": "evidence/dict-en/036-en-988f2cbf29b998d3.json",
+      "retrieved_at": "2026-12-15T07:42:04.861253+00:00",
+      "sha256": "9c0d8089fea8f6fc4e35599936ef69fcf58f0a6115270da0eac9b4ff97e221f2",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/turgor",
+      "word": "turgor"
+    },
+    {
+      "file": "evidence/dict-en/037-en-8c21b9de7be8ca5c.json",
+      "retrieved_at": "2026-12-15T07:42:09.937924+00:00",
+      "sha256": "daaabfcefd0838b37a2fd82351d4e610622d5d76d8837b18b74ab9098072aa47",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/arthritis",
+      "word": "arthritis"
+    },
+    {
+      "file": "evidence/dict-en/038-en-ee1e5e7dd1c6d267.json",
+      "retrieved_at": "2026-12-15T07:42:15.007455+00:00",
+      "sha256": "aeef96735cc68fb2c3a885de551da1842affadce1d5ae2bbcae88d0a66c373b1",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/syndrome",
+      "word": "syndrome"
+    },
+    {
+      "file": "evidence/dict-en/039-en-f7d7bb24f7725509.json",
+      "retrieved_at": "2026-12-15T07:42:19.989030+00:00",
+      "sha256": "fbadee00247c1c9ce2bd90a730d8f266d2facada2f7383aebeebb2336e3c0b92",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/toxin",
+      "word": "toxin"
+    },
+    {
+      "file": "evidence/dict-en/040-en-0f1b2b562b741551.json",
+      "retrieved_at": "2026-12-15T07:42:24.930744+00:00",
+      "sha256": "daee390f0a9886e86dabf1266e79a1630c6c0d831942114bf53d47227098aa17",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/botulism",
+      "word": "botulism"
+    },
+    {
+      "file": "evidence/dict-en/041-en-c6aac96885906972.json",
+      "retrieved_at": "2026-12-15T07:42:29.871649+00:00",
+      "sha256": "30b1e3885fc04644ed9c13322802c68eb762e9d943712679918dc85f377a4446",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/ciguatera",
+      "word": "ciguatera"
+    },
+    {
+      "file": "evidence/dict-en/042-en-0b9403ca6cf8a604.json",
+      "retrieved_at": "2026-12-15T07:42:34.980301+00:00",
+      "sha256": "230e3e61a519f5ba5bdcd91f823b0d5bdc6b83a7810652cca2e217732fe3be1f",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/salmonella",
+      "word": "salmonella"
+    },
+    {
+      "file": "evidence/dict-en/043-en-328faeb29c93660f.json",
+      "retrieved_at": "2026-12-15T07:42:39.883175+00:00",
+      "sha256": "2ce80254886e4bf77569daf502b4a2ccd774d0edcf1f4d62e385756f6679a0a6",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/shigella",
+      "word": "shigella"
+    },
+    {
+      "file": "evidence/dict-en/044-en-4a9d73b8c061ed89.json",
+      "retrieved_at": "2026-12-15T07:42:44.914517+00:00",
+      "sha256": "b0af55de7a448953b1853bc5542aaf9da36173ba2b5b7ade88b0b76ef2fb5c82",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/malabsorption",
+      "word": "malabsorption"
+    },
+    {
+      "file": "evidence/dict-en/045-en-4b879e9f69bb529b.json",
+      "retrieved_at": "2026-12-15T07:42:50.011617+00:00",
+      "sha256": "2d4d02ce5a18a3ae2cb84eeb960503d2bf89b5205512862e15ebe688f16ee5f7",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/seizure",
+      "word": "seizure"
+    },
+    {
+      "file": "evidence/dict-en/046-en-f5398876eb2cebb8.json",
+      "retrieved_at": "2026-12-15T07:42:55.182789+00:00",
+      "sha256": "a6afd1191f12185e63ccf959b3578c1b7b13b39f0709ac08bc2b621dec0c554b",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/ulcer",
+      "word": "ulcer"
+    },
+    {
+      "file": "evidence/dict-en/047-en-5600ae99b14ef8e5.json",
+      "retrieved_at": "2026-12-15T07:43:01.031690+00:00",
+      "sha256": "4b81351883a2a22f4177146efc719146e2aaa6e0dcc01ede7b8e4e4276b0a54f",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/cancer",
+      "word": "cancer"
+    },
+    {
+      "file": "evidence/dict-en/048-en-3e8e40c0af5f5ea5.json",
+      "retrieved_at": "2026-12-15T07:43:05.187783+00:00",
+      "sha256": "3be1b6a921f73700bf828334762722cd31c365ee690af27465d4d9bccc6b97c3",
+      "status": "found",
+      "url": "http://192.168.1.155:8000/wiktionary-pages/en/blood",
+      "word": "blood"
+    }
+  ],
+  "schema": 1,
+  "status": "evidence_only",
+  "status_counts": {
+    "found": 49
+  }
+}

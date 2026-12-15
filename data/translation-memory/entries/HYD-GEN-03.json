@@ -1,0 +1,15 @@
+{
+  "domain": "terminology consistency",
+  "evidence": [],
+  "guidance": "Keep one article-wide first-use gloss per foreign term; after assembly dedupe duplicate glosses and harmonize variant spellings (e.g., maripana) before final audits; record link-target/display-label variants explicitly.",
+  "id": "HYD-GEN-03",
+  "problem": "Independent section workers duplicate first-use glosses and small spelling variants.",
+  "promoted_at": "2026-12-15T23:07:21.578451+00:00",
+  "scope": "general",
+  "source_job": "hidirozenina",
+  "source_language": "en",
+  "source_memory_sha256": "e77a738df834ad1366a6e27cfa78663d883a1261cc6cf843604de2e77f6185e7",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

@@ -1,0 +1,15 @@
+{
+  "domain": "citation conversion",
+  "evidence": [],
+  "guidance": "Expand Google Books positional ids, preserve URLs as opaque tokens when localizing month names, strip archive-service URLs only, and dedupe identical named definitions to first definition plus reuse; inspect resulting ref graph for undefined/conflict.",
+  "id": "HYD-GEN-01",
+  "problem": "Native citation post-processing can corrupt URLs when localizing dates or expanding wrappers.",
+  "promoted_at": "2026-12-15T23:07:21.577915+00:00",
+  "scope": "general",
+  "source_job": "hidirozenina",
+  "source_language": "en",
+  "source_memory_sha256": "e77a738df834ad1366a6e27cfa78663d883a1261cc6cf843604de2e77f6185e7",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

@@ -10,6 +10,7 @@ import re
 from collections import Counter, defaultdict
 from datetime import UTC, datetime
 from pathlib import Path
+from statistics import mean, median
 from typing import Any
 
 from .core import GuardError, Wiki, digest, json_bytes
@@ -258,9 +259,12 @@ def calculate(sample: dict, collector: Collector) -> tuple[dict, list[dict]]:
             }
         )
     counts = dict.fromkeys(("absent", "stubs", "articles", "longarticles"), 0)
+    sizes = []
     for row in rows:
         if not row["english_excluded"]:
             counts[row["category"]] += 1
+            if row["category"] != "absent":
+                sizes.append(row["weighted_chars"])
     raw = counts["stubs"] + 4 * counts["articles"] + 9 * counts["longarticles"]
     included = sum(counts.values())
     if not included:
@@ -276,6 +280,8 @@ def calculate(sample: dict, collector: Collector) -> tuple[dict, list[dict]]:
         "retrieval_finished_at": max(collector.times),
         "counts": counts,
         "english_excluded": len(rows) - included,
+        "mean_article_size": mean(sizes) if sizes else None,
+        "median_article_size": median(sizes) if sizes else None,
         "raw_score": raw,
         "score": score,
         "score_fixed_1000": raw / 90,
@@ -298,7 +304,16 @@ def main(argv: list[str] | None = None) -> int:
         sample = load_sample(args.sample)
         collector = Collector(args.output, sample, resume=args.resume, offline=args.offline)
         report, rows = calculate(sample, collector)
-        collector.write_once("report.json", json_bytes(report))
+        report_name = "report.json"
+        existing_report = collector.output / report_name
+        if args.offline and existing_report.is_file():
+            legacy = {
+                key: value for key, value in report.items()
+                if key not in {"mean_article_size", "median_article_size"}
+            }
+            if existing_report.read_bytes() == json_bytes(legacy):
+                report_name = "report-with-sizes.json"
+        collector.write_once(report_name, json_bytes(report))
         collector.write_once("articles.json", json_bytes(rows))
         csv_text = io.StringIO(newline="")
         writer = csv.DictWriter(csv_text, fieldnames=list(rows[0]))

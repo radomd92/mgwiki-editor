@@ -35,7 +35,8 @@ python3 -m mgwiki_editor.sample_score --output runs/sample-score-2026-12-12 --of
 
 - `sample.json`: pinned manifest, checked on resume.
 - `query-<sha256>.json`: request, response, retrieval time and response digest.
-- `report.json`: score, class counts, excluded-English count, provenance and
+- `report.json`: score, class counts, mean and median article size,
+  excluded-English count, provenance and
   comparison against the dated reference ranking.
 - `articles.json`, `articles.csv`: all 1,000 items, current Malagasy targets,
   revision IDs, timestamps, character counts and classifications.
@@ -45,6 +46,8 @@ API warnings/continuations and corrupt caches abort instead of inventing absence
 Reports are written only after every item is accounted for. Existing artifacts
 are not overwritten with different bytes. Preserve a stopped run; use a new
 directory if its cache is damaged or the manifest changes.
+Running `--offline` on a completed run from before size metrics were added writes
+`report-with-sizes.json` alongside the original report without overwriting it.
 
 ## Pinned sample and method
 
@@ -68,6 +71,10 @@ including its comment-delimiter quirk. English-copy detection likewise retains
 the original word list and thresholds. Classes: zero = absent; 1–9,999 = stub;
 10,000–29,999 = article; 30,000+ = long article. Only linked mainspace pages count,
 never sandbox drafts.
+
+`mean_article_size` and `median_article_size` use weighted Unicode character
+counts for non-absent, non-English-flagged entries in the sample. Both are `null`
+when no articles qualify. Neither changes the score.
 
 Raw score = `stubs + 4*articles + 9*longarticles`. The historical source excludes
 English-flagged entries from both class counts and the denominator; `score`

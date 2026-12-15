@@ -11,7 +11,7 @@ from types import SimpleNamespace
 
 import pytest
 
-from mgwiki_editor.core import GuardError
+from mgwiki_editor.core import GuardError, json_bytes
 from mgwiki_editor.sample_score import (
     DEFAULT_SAMPLE,
     Collector,
@@ -121,6 +121,8 @@ def test_complete_run_and_network_free_offline_replay(tmp_path, sample, monkeypa
     assert report["counts"] == {"absent": 998, "stubs": 1, "articles": 0, "longarticles": 1}
     assert report["score"] == pytest.approx(10 / 90)
     assert report["english_excluded"] == 0
+    assert report["mean_article_size"] == 19999.5
+    assert report["median_article_size"] == 19999.5
     assert len(rows) == 1000
     assert rows[0]["raw_chars"] == 9999
     assert len(wiki.calls) == 21
@@ -220,6 +222,21 @@ def test_cli_offline_artifacts(tmp_path, sample, monkeypatch, capsys):
         Collector(output, sample, offline=True).write_once("report.json", b"different")
 
 
+def test_offline_adds_metrics_without_overwriting_legacy_report(tmp_path, sample, capsys):
+    path = tmp_path / "manifest.json"
+    path.write_text(json.dumps(sample))
+    output = tmp_path / "run"
+    collector = Collector(output, sample, wiki=FakeWiki())
+    report, _ = calculate(sample, collector)
+    legacy = dict(report)
+    del legacy["mean_article_size"], legacy["median_article_size"]
+    collector.write_once("report.json", json_bytes(legacy))
+    assert main(["--sample", str(path), "--output", str(output), "--offline"]) == 0
+    assert json.loads(capsys.readouterr().out) == report
+    assert (output / "report.json").read_bytes() == json_bytes(legacy)
+    assert (output / "report-with-sizes.json").read_bytes() == json_bytes(report)
+
+
 @pytest.mark.parametrize(
     "change,expected",
     [
@@ -258,6 +275,7 @@ def test_target_edge_cases(tmp_path, sample, change, expected):
     report, rows = calculate(sample, collector)
     if change == "english":
         assert report["english_excluded"] == 1
+        assert report["mean_article_size"] == report["median_article_size"] == 30000
         assert report["score"] == pytest.approx(100 / 999)
         assert report["score_fixed_1000"] == 0.1
     elif change == "redirect":

@@ -105,3 +105,32 @@ def test_meta_guard_rejects_non_scoped_requests():
                 send(request)
     finally:
         network._progress_meta_read.reset(token)
+
+
+def test_unconfirmed_save_does_not_block_local_report(tmp_path, monkeypatch, capsys):
+    monkeypatch.setattr(progress, "DIRECTORY", tmp_path)
+    for name in ("MGWIKI_BROKER_SOCKET", "MGWIKI_CAPABILITY_FILE"):
+        monkeypatch.delenv(name, raising=False)
+    state = tmp_path / "publication-state.json"
+    original = b'{"status":"unconfirmed"}'
+    state.write_bytes(original)
+    calls = []
+
+    def score(args):
+        output = Path(args[args.index("--output") + 1])
+        calls.append(output)
+        output.mkdir()
+        (output / "report.json").write_bytes(b"{}")
+        (output / "articles.json").write_bytes(b"[]")
+
+    monkeypatch.setattr(progress, "score_main", score)
+    monkeypatch.setattr(progress, "popular_cache", lambda *_: ({}, {}))
+    monkeypatch.setattr(progress, "render_report", lambda *_: "Local report")
+    monkeypatch.setattr(progress, "Wiki", lambda: pytest.fail("Unexpected publication"))
+    with pytest.raises(SystemExit) as exc:
+        progress.main(["--publish"])
+    assert exc.value.code == 1 and len(calls) == 1
+    candidate, = tmp_path.glob("*/publication-blocked-*/report.wiki")
+    assert candidate.read_text() == "Local report"
+    assert str(candidate) in capsys.readouterr().err
+    assert state.read_bytes() == original

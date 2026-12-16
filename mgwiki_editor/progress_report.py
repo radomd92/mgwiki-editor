@@ -267,8 +267,9 @@ def main(argv: list[str] | None = None) -> int:
             day = DIRECTORY / today.date().isoformat()
             day.mkdir(exist_ok=True)
             state = DIRECTORY / "publication-state.json"
-            if args.publish and state.exists() and read_json(state)["status"] != "confirmed":
-                raise GuardError("Prior report save unconfirmed; reconcile before running again.")
+            publication_blocked = (
+                args.publish and state.exists() and read_json(state)["status"] != "confirmed"
+            )
             score = args.cached_score or day / "score"
             if args.republish and (
                 not (score / "articles.csv").is_file()
@@ -287,7 +288,9 @@ def main(argv: list[str] | None = None) -> int:
             cache, popular = popular_cache(cache_path, today)
             text = render_report(report, articles, cache, popular)
             attempt = day
-            if args.republish:
+            if publication_blocked:
+                attempt = Path(tempfile.mkdtemp(prefix="publication-blocked-", dir=day))
+            elif args.republish:
                 attempt = Path(tempfile.mkdtemp(prefix="correction-", dir=day))
             candidate = attempt / ("report.wiki" if args.publish else "preview-report.wiki")
             if candidate.exists() and args.publish:
@@ -295,6 +298,11 @@ def main(argv: list[str] | None = None) -> int:
                     raise GuardError("Today's publication candidate changed; inspect it first.")
             else:
                 candidate.write_bytes(text.encode())
+            if publication_blocked:
+                raise GuardError(
+                    f"Local report saved to {candidate}. Publication skipped: prior save "
+                    "unconfirmed; reconcile it before any further wiki edit."
+                )
             if args.publish:
                 if datetime.fromisoformat(report["retrieval_finished_at"]).date() != today.date():
                     raise GuardError("Score snapshot is not from today; refusing publication.")

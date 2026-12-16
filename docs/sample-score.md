@@ -106,3 +106,6 @@ day of each month. If refresh fails, the last valid cache remains dated in the r
 First publication requires an absent destination. Later writes require the
 exact last confirmed revision and content. Manual edits, redirects or uncertain
 saves stop publication; inspect local and live evidence instead of replaying writes.
+An unconfirmed prior save does not stop daily scoring or rendering. The script
+saves the candidate in that day's `publication-blocked-*` directory and exits
+nonzero without attempting a wiki edit. Omit `--publish` for manual previews.

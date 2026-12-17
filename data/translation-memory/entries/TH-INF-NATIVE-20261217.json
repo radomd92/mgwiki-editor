@@ -1,0 +1,15 @@
+{
+  "domain": "local infobox template",
+  "evidence": [],
+  "guidance": "After confirming local parse defects and no usable equivalent, use native country-table fallback; preserve chronology, other parameter data and label/alt text. Rerun all affected checks before new proposal.",
+  "id": "TH-INF-NATIVE-20261217",
+  "problem": "Verified template existence need not establish render viability: conditional Formation pays can be missing and wrapper can transclude an irrelevant category.",
+  "promoted_at": "2026-12-17T21:22:52.004153+00:00",
+  "scope": "general",
+  "source_job": "thailand",
+  "source_language": "en",
+  "source_memory_sha256": "0c39e359e614465adf619c12cdd946e5daedaaddba3d9dde6ccba1e653a10175",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

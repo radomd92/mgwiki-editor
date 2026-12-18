@@ -1,0 +1,24 @@
+{
+  "domain": "linguistics",
+  "evidence": [
+    "term-style-decisions.md",
+    "evidence/mg-research2.json",
+    "evidence/dictionary-mg-v1.json"
+  ],
+  "guidance": "In phonetic/phonological prose use zanapeo (spoken vowel sound) and renifeo (spoken consonant sound); use zanatsoratra and renisoratra only when the source explicitly means written characters. Do not link spoken-sound concepts to the written-letter pages; faithful red links Renifeo/Zanapeo are valid.",
+  "id": "TM-20261218-mgwiki-linguistics-sound-vs-letter",
+  "problem": "English vowel/consonant can mean spoken sounds or written letters; Malagasy distinguishes zanapeo/zanatsoratra and renifeo/renisoratra.",
+  "promoted_at": "2026-12-18T00:56:47.400545+00:00",
+  "scope": "general",
+  "source_job": "syllable",
+  "source_language": "en",
+  "source_memory_sha256": "8675183c739c40d3873362f3d6cdc0287ab8b10c530a36756169f4bf6e693929",
+  "source_sections": [
+    "00-lead",
+    "03-components",
+    "04-syllabification",
+    "05-suprasegmental-features"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

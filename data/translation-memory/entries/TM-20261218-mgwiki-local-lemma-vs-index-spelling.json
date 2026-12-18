@@ -1,0 +1,21 @@
+{
+  "domain": "terminology",
+  "evidence": [
+    "notes.wiki",
+    "evidence/mg-research2.json",
+    "evidence/dictionary-mg-v1.json"
+  ],
+  "guidance": "Verify existing mg.wikipedia page title and local usage via guarded reads; preserve the existing article title exactly and standardize new prose to it when it is the same-topic established lemma. Record source-attested variants in vocabulary evidence rather than silently mixing spellings.",
+  "id": "TM-20261218-mgwiki-local-lemma-vs-index-spelling",
+  "problem": "Local Malagasy Wikipedia page title/usage may differ slightly from raw dictionary/index spelling variants.",
+  "promoted_at": "2026-12-18T00:56:47.400928+00:00",
+  "scope": "general",
+  "source_job": "syllable",
+  "source_language": "en",
+  "source_memory_sha256": "8675183c739c40d3873362f3d6cdc0287ab8b10c530a36756169f4bf6e693929",
+  "source_sections": [
+    "00-lead"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

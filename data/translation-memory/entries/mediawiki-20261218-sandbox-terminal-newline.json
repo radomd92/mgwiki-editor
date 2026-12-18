@@ -1,0 +1,19 @@
+{
+  "domain": "publication",
+  "evidence": [
+    "evidence/save-reconciliation.md",
+    "evidence/live-sandbox-read1.json",
+    "receipt.json"
+  ],
+  "guidance": "Keep prepared draft without a terminal newline when possible. If read-back differs by exactly terminal LF, verify via one paced guarded read that live text == draft.rstrip('\\n') and reconcile receipt with evidence; never resubmit save.",
+  "id": "mediawiki-20261218-sandbox-terminal-newline",
+  "problem": "MediaWiki strips a trailing newline on save, causing guarded publish read-back hash mismatch although content is saved.",
+  "promoted_at": "2026-12-18T00:59:15.808117+00:00",
+  "scope": "general",
+  "source_job": "muscle",
+  "source_language": "en",
+  "source_memory_sha256": "b8b02f68305ae4f6cb568d732bb7a29ca5c10379b60aadeb27ff8c709f5050e3",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

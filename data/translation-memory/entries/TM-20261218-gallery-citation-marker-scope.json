@@ -1,0 +1,20 @@
+{
+  "domain": "markup",
+  "evidence": [
+    "sections/05-clinical-significance/notes.wiki",
+    "notes.wiki"
+  ],
+  "guidance": "Keep masked citation markers in protected ref scope; if a source gallery template caption carries a ref marker and is converted to native gallery, place that ref immediately after the gallery closing tag (or otherwise keep marker inside a parser-visible ref) while preserving order and claim adjacency; record the structural reconciliation.",
+  "id": "TM-20261218-gallery-citation-marker-scope",
+  "problem": "Native gallery tag contents are raw to mwparserfromhell; citation markers inside captions lose ref-tag scope and fail restore_markers.",
+  "promoted_at": "2026-12-18T00:51:02.925194+00:00",
+  "scope": "general",
+  "source_job": "liver",
+  "source_language": "en",
+  "source_memory_sha256": "f56d15a46d0b80d9bbe3eb2a211f1d87aa7b9c4699046e95c5971b1d38968386",
+  "source_sections": [
+    "05-clinical-significance"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

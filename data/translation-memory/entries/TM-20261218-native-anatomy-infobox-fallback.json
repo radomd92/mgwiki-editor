@@ -1,0 +1,20 @@
+{
+  "domain": "medicine",
+  "evidence": [
+    "term-style-decisions.md",
+    "notes.wiki"
+  ],
+  "guidance": "Verify local infobox template first; if absent, assemble native wikitable at width 30%, float right, clear:right, margin 0 0 5px 5px, font-size 75%, centered images in full-width cells; preserve field values, Commons filenames, captions/alt and citation markers; omit unsupported/empty fields.",
+  "id": "TM-20261218-native-anatomy-infobox-fallback",
+  "problem": "Source anatomy infobox template absent on local mgwiki; must preserve fields/images without copying foreign template.",
+  "promoted_at": "2026-12-18T00:51:02.924811+00:00",
+  "scope": "general",
+  "source_job": "liver",
+  "source_language": "en",
+  "source_memory_sha256": "f56d15a46d0b80d9bbe3eb2a211f1d87aa7b9c4699046e95c5971b1d38968386",
+  "source_sections": [
+    "00-lead"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

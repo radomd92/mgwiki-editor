@@ -1,0 +1,19 @@
+{
+  "domain": "terminology evidence",
+  "evidence": [
+    "evidence/terminology-review-v1.md",
+    "evidence/teny/mg-rohinofo.json",
+    "evidence/teny/fr-tendon.json"
+  ],
+  "guidance": "Check both source and target headword senses and French glosses before choosing; keep rejected candidate in alternatives_rejected and use accurate descriptive fallback with original term.",
+  "id": "vocab-20261218-tenymalagasy-false-friend",
+  "problem": "Local glossary candidate can be a different anatomical structure (e.g. rohinofo = ligament, not tendon).",
+  "promoted_at": "2026-12-18T00:59:15.808472+00:00",
+  "scope": "general",
+  "source_job": "muscle",
+  "source_language": "en",
+  "source_memory_sha256": "b8b02f68305ae4f6cb568d732bb7a29ca5c10379b60aadeb27ff8c709f5050e3",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

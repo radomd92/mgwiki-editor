@@ -1,0 +1,25 @@
+{
+  "domain": "citations",
+  "evidence": [
+    "evidence/mg-template-metadata.json",
+    "notes.wiki"
+  ],
+  "guidance": "Preserve claims/citation markers; render sfn/harv as readable parenthetical author-year-locator citations matching the full bibliography; convert unsupported citation templates to readable native bibliography preserving authors, titles, dates, pages, URLs and identifiers; remove archive-copy URLs/labels/dates while keeping original URLs and metadata; wrap literal ISBN/DOI identifiers in nowiki where needed to avoid tracking categories.",
+  "id": "TM-20261218-mgwiki-linguistics-citation-templates",
+  "problem": "English sfn/harv short citations and unsupported cite templates do not render locally; restored English citation templates may expose missing fields or archive copies.",
+  "promoted_at": "2026-12-18T00:56:47.401442+00:00",
+  "scope": "general",
+  "source_job": "syllable",
+  "source_language": "en",
+  "source_memory_sha256": "8675183c739c40d3873362f3d6cdc0287ab8b10c530a36756169f4bf6e693929",
+  "source_sections": [
+    "00-lead",
+    "01-etymology",
+    "03-components",
+    "04-syllabification",
+    "05-suprasegmental-features",
+    "09-references"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

@@ -37,9 +37,8 @@ def _outline(source: dict, sections: list) -> list[dict]:
     parents = []
     for section in sections:
         index = str(section["index"])
-        if not index.isdecimal() or section.get("fromtitle", source["title"]).replace(
-            "_", " "
-        ) != source["title"]:
+        origin = section.get("fromtitle") or source["title"]
+        if not index.isdecimal() or origin.replace("_", " ") != source["title"]:
             continue
         level = int(section["level"])
         if not 1 <= level <= 6 or int(index) <= 0:
@@ -144,17 +143,28 @@ def empty_headings(text: str) -> Counter:
     return empty
 
 
-def execution_report(job: Path, *, outline=False, changes=False, usage=None) -> dict:
+def execution_report(
+    job: Path, *, outline=False, changes=False, usage=None, no_change=False
+) -> dict:
+    """Report measured changes and reviewed coverage without contacting Wikimedia."""
     job = job_path(job)
     state, draft, report = _inputs(job)
     review = read_json(evidence_path(job, "review.json"))
     base = state["sandbox"] if state["sandbox"]["revision_id"] else state["existing"]
+    if no_change:
+        if (job / "receipt.json").exists():
+            raise GuardError("Cannot declare no change after a save attempt.")
+        base = state["existing"]
+        draft = base["text"]
+        report = character_budget(state, draft)
+    counters = session_usage(read_json(usage)) if usage else None
     report.update(
         destination=state["destination"],
-        translated_sections=review.get("translated_sections", []),
-        lead_status=review.get("lead_status", "pending"),
+        size_basis="original" if no_change else "draft",
+        translated_sections=[] if no_change else review.get("translated_sections", []),
+        lead_status="unchanged" if no_change else review.get("lead_status", "pending"),
         quality_conflicts=review.get("quality_conflicts", []),
-        token_consumption=session_usage(read_json(usage))["totals"] if usage else None,
+        token_consumption=counters["totals"] if counters and counters["sessions"] else None,
     )
     if outline:
         report["outline"] = budget_outline(state["source"]["text"])

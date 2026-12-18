@@ -848,12 +848,12 @@ def character_budget(state: dict[str, Any], text: str) -> dict[str, Any]:
     size = article_size(text, languages)
     if min(baseline, size) < 0:
         raise GuardError("Negative adjusted size; review article markup.")
-    caps = []
+    caps = {}
     if "max_size_increase" in limits:
-        caps.append(baseline + limits["max_size_increase"])
+        caps["max_size_increase"] = baseline + limits["max_size_increase"]
     if "max_total_size" in limits:
-        caps.append(limits["max_total_size"])
-    cap = min(caps, default=None)
+        caps["max_total_size"] = limits["max_total_size"]
+    cap = min(caps.values(), default=None)
     target = limits.get("target_total_size")
     minimum = limits.get("min_total_size")
     goal = target if target is not None else (minimum if not caps else None)
@@ -877,9 +877,7 @@ def character_budget(state: dict[str, Any], text: str) -> dict[str, Any]:
         "remaining": None if cap is None else cap - size,
         "fits": fits,
         "compliance": {
-            key: (baseline + n >= size if key == "max_size_increase" else
-                  n >= size if key == "max_total_size" else size >= n)
-            for key, n in limits.items()
+            key: size <= caps[key] if key in caps else size >= n for key, n in limits.items()
         },
         "target_remaining": None if target is None else target - size,
         "conflicts": conflicts,

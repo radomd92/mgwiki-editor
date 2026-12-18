@@ -97,6 +97,10 @@ def test_scoped_budget_and_cached_reads(scoped, capsys):
     assert "budget-section-1.wiki" in core.artifact_hashes(path)
     (path / "draft.wiki").write_bytes(b"Rano")
     assert execution_report(path)["stop_expansion"]
+    unchanged = execution_report(path, no_change=True)
+    assert unchanged["original_size"] == unchanged["final_size"] == 0
+    assert unchanged["character_increase"] == 0
+    assert unchanged["translated_sections"] == []
     with pytest.raises(core.GuardError, match="Stop expansion"):
         source_section(wiki, path, 2, False)
     assert len(calls) == 4
@@ -124,3 +128,6 @@ def test_partial_lead_and_soft_conflict_review(scoped):
     assert report["token_consumption"]["input"] == 42
     assert report["translated_sections"] == ["lead"]
     assert report["fits"] and not report["compliance"]["target_total_size"]
+    (path / "draft.wiki").write_bytes(b"'''Rano'''\n== Empty ==")
+    with pytest.raises(core.GuardError, match="New empty section"):
+        core.checked_draft(path)

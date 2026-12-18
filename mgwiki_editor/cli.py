@@ -80,6 +80,7 @@ def parser() -> argparse.ArgumentParser:
     budget.add_argument("--outline", action="store_true", help="Include source priority order")
     budget.add_argument("--changes", action="store_true", help="Audit changed sections and links")
     budget.add_argument("--usage", type=Path, help="Job-specific session counter snapshot")
+    budget.add_argument("--no-change", action="store_true", help="Report unchanged mainspace size")
     part = commands.add_parser("budget-section", help="Read pinned source outline or one section")
     part.add_argument("--job", type=Path, required=True)
     selection = part.add_mutually_exclusive_group(required=True)
@@ -648,6 +649,7 @@ def main(argv: list[str] | None = None) -> int:
         elif args.command == "budget-check":
             result = execution_report(
                 args.job, outline=args.outline, changes=args.changes, usage=args.usage,
+                no_change=args.no_change,
             )
             print(json.dumps(result, ensure_ascii=True, indent=2))
             return int(not result["fits"])

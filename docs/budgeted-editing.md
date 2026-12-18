@@ -113,5 +113,6 @@ pass `--usage PATH` with a job-specific session list in `session-usage` input
 format. Otherwise return `null`; never estimate or double-count. Add disposition
 (`no_change`, `draft_only`, `blocked`, `unconfirmed` or `confirmed`), receipt
 URL/revision when confirmed, and issue paths. Distinguish candidate size from
-live size on blocked or unconfirmed work. For a no-change decision report the
-actual baseline as final. Never label partial coverage a full translation.
+live size on blocked or unconfirmed work. For a no-change decision use
+`budget-check --job runs/JOB --no-change` to report the actual baseline as
+final. Never label partial coverage a full translation.

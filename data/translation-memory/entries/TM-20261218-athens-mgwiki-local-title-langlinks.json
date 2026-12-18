@@ -1,0 +1,23 @@
+{
+  "domain": "translation memory",
+  "evidence": [
+    "evidence/langlinks-en.json",
+    "evidence/link-map.md",
+    "evidence/local-verified-titles.md",
+    "term-style-decisions.md"
+  ],
+  "guidance": "Before dispatch, query enwiki prop=langlinks lllang=mg for key linked titles and mg action=query for local templates/titles; pin mapping in job evidence and give workers a verified-title map. Red links are fine for unverified topics; never link to a wrong-topic existing page (e.g. Stade is a German town, Metro an Indonesian town).",
+  "id": "TM-20261218-athens-mgwiki-local-title-langlinks",
+  "problem": "City articles have many links/templates; blind translated titles risk wrong links/templates.",
+  "promoted_at": "2026-12-18T02:23:22.141320+00:00",
+  "scope": "general",
+  "source_job": "athens",
+  "source_language": "en",
+  "source_memory_sha256": "495730968c262122b769c0248a32187c86f8a22ab2b82e89adf516e9274cea11",
+  "source_sections": [
+    "00-lead",
+    "11-see-also"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

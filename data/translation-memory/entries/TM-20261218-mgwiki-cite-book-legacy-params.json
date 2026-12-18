@@ -1,0 +1,24 @@
+{
+  "domain": "markup",
+  "evidence": [
+    "notes.wiki",
+    "evidence/whole-article-review.md",
+    "evidence/preview-review.md"
+  ],
+  "guidance": "Before final review, normalize Cite book templates in the integrated draft: last/first single or author joined multi pairs; author1..N -> author; page/at -> pages; chapter-url -> chapterurl; access-date -> accessdate; orig-date -> origdate; place -> location; publication-date -> date; add id=ISBN <isbn> to display ISBN while keeping original metadata fields. Preserve all metadata; re-run audits and fresh prepare after draft change; check offline preview references show authors/pages/ISBN with no raw keys.",
+  "id": "TM-20261218-mgwiki-cite-book-legacy-params",
+  "problem": "Local Endrika:Cite book is legacy template: ignores last1/first1/multi-author numbered params, singular page, at, chapter-url, access-date, place, publication-date, and does not display isbn; rendered bibliography loses authors/pages/ISBN.",
+  "promoted_at": "2026-12-18T01:56:09.357052+00:00",
+  "scope": "general",
+  "source_job": "light",
+  "source_language": "en",
+  "source_memory_sha256": "b2f27dfd2d96c0c8d38847b9218491447ca688919c7d42c09891c5b32d34da65",
+  "source_sections": [
+    "00-lead",
+    "01-electromagnetic-spectrum-and-visible-light",
+    "04-light-sources",
+    "07-historical-theories-about-light-in-chronological-order"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

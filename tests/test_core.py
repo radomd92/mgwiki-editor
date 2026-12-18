@@ -120,6 +120,96 @@ def test_valid_sandbox_title() -> None:
     assert sandbox_title("Star Trek: Voyager") == "Mpikambana:Bot-Jagwar/Star Trek: Voyager"
 
 
+@pytest.mark.parametrize(
+    ("flags", "cap"), [
+        (["--max-growth", "0"], 6),
+        (["--max-growth", "1000"], 1006),
+        (["--max-chars", "30000"], 30000),
+        (["--max-growth", "1000", "--max-chars", "10"], 10),
+    ],
+)
+def test_character_budget_cli(tmp_path, monkeypatch, capsys, flags, cap):
+    """Include markup and CRLF; use the existing page even when a sandbox exists."""
+    from mgwiki_editor import cli
+
+    monkeypatch.chdir(tmp_path)
+    wiki = FakeWiki()
+    wiki.put("mg", "Rano", "ô😀a\u0301\r\n", 42)
+    wiki.put("mg", sandbox_title("Rano"), "a larger sandbox", 43)
+    monkeypatch.setattr(cli, "Wiki", lambda: wiki)
+    job = "runs/limited"
+    assert cli.main([
+        "init", "--source-lang", "en", "--source-title", "Water",
+        "--article-title", "Rano", "--job", job, *flags,
+    ]) == 0
+    capsys.readouterr()
+    text = "ô\r\n<ref>A</ref>"
+    Path(job, "draft.wiki").write_bytes(text.encode())
+    assert cli.main(["budget-check", "--job", job]) == int(len(text) > cap)
+    report = json.loads(capsys.readouterr().out)
+    assert report["baseline_revision"] == 42
+    assert report["baseline_chars"] == 6
+    assert report["growth"] == len(text) - 6
+    assert report["effective_cap"] == cap
+    assert report["remaining"] == cap - len(text)
+
+
+def test_budget_outline():
+    from mgwiki_editor.workflow import budget_outline
+
+    rows = budget_outline("Lead\n== A ==\na\n=== A1 ===\nb\n==== A2 ====\nc\n== B ==\nd")
+    assert [row["heading"] for row in rows] == ["lead", "A", "B", "A1", "A2"]
+    assert rows[1]["end"] == 3
+    assert rows[2]["parent"] is None
+    assert rows[3]["parent"] == rows[1]["id"]
+    assert rows[4]["parent"] == rows[3]["id"]
+
+
+def test_budgeted_prepare_and_publish(tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    wiki = FakeWiki()
+    path = tmp_path / "runs" / "limited"
+    with pytest.raises(GuardError, match="existing Malagasy"):
+        initialize(wiki, path, "en", "Water", "Rano", max_growth=10)
+    wiki.put("mg", "Rano", "Rano", 42)
+    with pytest.raises(GuardError, match="nonnegative"):
+        initialize(wiki, path, "en", "Water", "Rano", max_chars=-1)
+    initialize(wiki, path, "en", "Water", "Rano", max_growth=len(ARTICLE) - 4)
+    (path / "notes.wiki").write_text("Scope\nReview\n", encoding="utf-8")
+    write_json(path / "review.json", dict.fromkeys(GATES, True))
+    (path / "draft.wiki").write_bytes(ARTICLE.encode())
+    with pytest.raises(GuardError, match="full_lead, section_priority, retained_claim_citations"):
+        prepare(wiki, path)
+    write_json(path / "review.json", dict.fromkeys(GATES + core.BUDGET_GATES, True))
+    (path / "draft.wiki").write_bytes((ARTICLE + "ô").encode())
+    with pytest.raises(GuardError, match="exceeded by 1"):
+        prepare(wiki, path)
+    assert not (path / "preview.html").exists()
+    (path / "draft.wiki").write_bytes(ARTICLE.encode())
+    prepare(wiki, path)
+    original = (path / "job.json").read_bytes()
+    state = read_json(path / "job.json")
+    state["character_limits"]["max_growth"] += 1
+    write_json(path / "job.json", state)
+    with pytest.raises(GuardError, match="changed after preparation"):
+        publish(wiki, path)
+    assert not wiki.saves
+    (path / "job.json").write_bytes(original)
+    assert publish(wiki, path)["status"] == "confirmed"
+
+
+def test_budget_broker_refuses_unsupported_limits(monkeypatch, capsys):
+    from mgwiki_editor import cli
+
+    monkeypatch.setenv("MGWIKI_BROKER_SOCKET", "unused")
+    monkeypatch.setenv("MGWIKI_CAPABILITY_FILE", "unused")
+    assert cli.main([
+        "init", "--job", "runs/limited", "--source-lang", "en", "--source-title", "Water",
+        "--article-title", "Rano", "--max-growth", "0",
+    ]) == 1
+    assert "Character budgets unsupported" in capsys.readouterr().err
+
+
 def test_prepare_refuses_unrestored_citation_packet_before_remote_calls(job, monkeypatch) -> None:
     wiki, path = job
     (path / "draft.wiki").write_text(ARTICLE + "⟦MGWIKI-CITE-0000000000000000-1⟧", encoding="utf-8")

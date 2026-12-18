@@ -35,21 +35,23 @@ def _editable_job(job: Path) -> None:
             raise GuardError("Prepared/save-attempt job: use a fresh job, not local reassembly.")
 
 
-def heading_ranges(source: str, level: int = 2) -> list[dict[str, Any]]:
+def heading_ranges(
+    source: str, level: int = 2, *, include_levels: bool = False
+) -> list[dict[str, Any]]:
     """Split at top-level parsed headings; keep lead, appendices and every source byte."""
     if not 1 <= level <= 6:
         raise GuardError("Heading level must be between 1 and 6.")
-    boundaries = [(0, "lead")]
+    boundaries = [(0, "lead", 0)]
     offset = 0
     for node in mw.parse(source).nodes:
         if isinstance(node, mw.nodes.Heading) and node.level <= level:
             if offset == 0:
-                boundaries[0] = (0, str(node.title).strip())
+                boundaries[0] = (0, str(node.title).strip(), node.level)
             else:
-                boundaries.append((offset, str(node.title).strip()))
+                boundaries.append((offset, str(node.title).strip(), node.level))
         offset += len(str(node))
     ranges = []
-    for index, (start, heading) in enumerate(boundaries):
+    for index, (start, heading, heading_level) in enumerate(boundaries):
         end = boundaries[index + 1][0] if index + 1 < len(boundaries) else len(source)
         # Heading boundaries occur at line starts; an empty source is rejected by caller.
         slug = re.sub(r"[^\w-]+", "-", heading.casefold()).strip("-")[:60] or "section"
@@ -57,11 +59,25 @@ def heading_ranges(source: str, level: int = 2) -> list[dict[str, Any]]:
             {
                 "id": f"{index:02d}-{slug}",
                 "heading": heading,
+                **({"level": heading_level} if include_levels else {}),
                 "start": source[:start].count("\n") + 1,
                 "end": source[:end].count("\n") + int(end > 0 and source[end - 1] != "\n"),
             }
         )
     return ranges
+
+
+def budget_outline(source: str) -> list[dict[str, Any]]:
+    """Rank heading introductions by depth, keeping source order within each level."""
+    rows = heading_ranges(source, 6, include_levels=True)
+    parents = []
+    for row in rows:
+        while parents and parents[-1]["level"] >= row["level"]:
+            parents.pop()
+        row["parent"] = parents[-1]["id"] if parents else None
+        if row["level"]:
+            parents.append(row)
+    return sorted(rows, key=lambda row: row["level"])
 
 
 AUTO_GROUP_BYTES = 16_000

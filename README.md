@@ -20,6 +20,12 @@ Wikidata write path. Installing or testing the harness never edits Wikipedia.
 
 ## Highlights
 
+- **Character-limited edits.** Select `budgeted-mgwiki-editor` (DeepSeek V4 Pro)
+  and ask, for example, “Expand Rano from English Water by at most 1,000
+  characters” or “Keep the resulting Rano article under or equal to 30,000
+  characters.” The [budget workflow](docs/budgeted-editing.md) counts full
+  wikitext and reports the change against the existing Malagasy article.
+
 - **Section-by-section editing.** A coordinator pins the source, the existing
   Malagasy page and the sandbox snapshot, then delegates one section at a time
   to offline workers. Assembly and whole-article review happen in the

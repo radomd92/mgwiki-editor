@@ -14,14 +14,18 @@ from .batching import evidence_pin, evidence_verify, lookup_batch, offline_audit
 from .citations import citation_audit
 from .core import (
     Wiki,
+    character_budget,
+    check_state,
     country_names,
     digest,
     initialize,
+    job_path,
     json_bytes,
     lint_wikitext,
     lookup,
     prepare,
     publish,
+    read_json,
 )
 from .knowledge import knowledge_index, promote_memory, term_index
 from .licenses import file_name, license_evidence, license_report
@@ -48,7 +52,7 @@ from .transcription import audit_transcription
 from .units import unit_summary
 from .usage import session_usage
 from .vocabulary import vocabulary
-from .workflow import assemble_sections, check_units, coverage_report, plan_sections
+from .workflow import assemble_sections, budget_outline, check_units, coverage_report, plan_sections
 
 
 def parser() -> argparse.ArgumentParser:
@@ -64,6 +68,11 @@ def parser() -> argparse.ArgumentParser:
     init.add_argument("--article-title", required=True)
     init.add_argument("--existing-title")
     init.add_argument("--job", type=Path, required=True)
+    init.add_argument("--max-growth", type=int, help="Maximum growth over mg mainspace in chars")
+    init.add_argument("--max-chars", type=int, help="Maximum total draft wikitext characters")
+    budget = commands.add_parser("budget-check", help="Measure a budgeted draft offline")
+    budget.add_argument("--job", type=Path, required=True)
+    budget.add_argument("--outline", action="store_true", help="Include source priority order")
     read = commands.add_parser("read", help="Read a Wikipedia mainspace page or Bot-Jagwar sandbox")
     read.add_argument("--lang", required=True)
     read.add_argument("--title", required=True)
@@ -517,6 +526,11 @@ def main(argv: list[str] | None = None) -> int:
             print(json.dumps(result, ensure_ascii=True, indent=2))
             return 0 if result.get("ok") else 1
         if broker_socket or capfile:
+            if args.command == "budget-check" or (
+                args.command == "init"
+                and (args.max_growth is not None or args.max_chars is not None)
+            ):
+                raise ValueError("Character budgets unsupported by configured broker; no fallback.")
             if getattr(args, "backlog_qid", None) or os.getenv("MGWIKI_BACKLOG_JOB"):
                 raise ValueError("Backlog preflight unsupported by configured broker; no fallback.")
             if not broker_socket or not capfile:
@@ -593,6 +607,11 @@ def main(argv: list[str] | None = None) -> int:
                 signal(check)
                 raise ValueError("Backlog destination already handled; stop without editing.")
         if args.command == "init":
+            limits = {
+                key: value
+                for key in ("max_growth", "max_chars")
+                if (value := getattr(args, key)) is not None
+            }
             result = initialize(
                 wiki,
                 args.job,
@@ -600,6 +619,7 @@ def main(argv: list[str] | None = None) -> int:
                 args.source_title,
                 args.article_title,
                 args.existing_title,
+                **limits,
             )
             result = {
                 "job": str(args.job),
@@ -607,6 +627,15 @@ def main(argv: list[str] | None = None) -> int:
                 "status": "draft_only",
                 "source_url": result["source"]["url"],
             }
+        elif args.command == "budget-check":
+            job = job_path(args.job)
+            state = read_json(job / "job.json")
+            check_state(state)
+            result = character_budget(state, (job / "draft.wiki").read_bytes().decode("utf-8"))
+            if args.outline:
+                result["outline"] = budget_outline(state["source"]["text"])
+            print(json.dumps(result, ensure_ascii=True, indent=2))
+            return int(not result["fits"])
         elif args.command == "lookup":
             result = lookup(args.edition, args.word)
         elif args.command == "publication-candidates":

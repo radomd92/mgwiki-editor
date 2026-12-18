@@ -786,6 +786,35 @@ def assert_snapshot(expected: dict[str, Any], actual: dict[str, Any]) -> None:
             )
 
 
+BUDGET_GATES = ("full_lead", "section_priority", "retained_claim_citations")
+
+
+def character_budget(state: dict[str, Any], text: str) -> dict[str, Any]:
+    """Measure exact wikitext in Unicode code points against pinned mainspace."""
+    limits = state.get("character_limits")
+    if not isinstance(limits, dict) or not limits or not limits.keys() <= {
+        "max_growth", "max_chars"
+    }:
+        raise GuardError("Expected max_growth and/or max_chars in character_limits.")
+    if any(type(n) is not int or n < 0 for n in limits.values()):
+        raise GuardError("Character limits must be nonnegative integers.")
+    existing = state["existing"]
+    if existing["revision_id"] is None:
+        raise GuardError("Character budgets require an existing Malagasy article.")
+    baseline = len(existing["text"])
+    cap = min(n + baseline if key == "max_growth" else n for key, n in limits.items())
+    return {
+        **limits,
+        "baseline_revision": existing["revision_id"],
+        "baseline_chars": baseline,
+        "draft_chars": len(text),
+        "growth": len(text) - baseline,
+        "effective_cap": cap,
+        "remaining": cap - len(text),
+        "fits": len(text) <= cap,
+    }
+
+
 def initialize(
     wiki: Wiki,
     job: Path,
@@ -793,6 +822,9 @@ def initialize(
     source_title: str,
     article_title: str,
     existing_title: str | None = None,
+    *,
+    max_growth: int | None = None,
+    max_chars: int | None = None,
 ) -> dict[str, Any]:
     """Pin source, mainspace, and sandbox evidence without writing any remote page."""
     job = job_path(job)
@@ -815,6 +847,13 @@ def initialize(
         )
     )
     existing = wiki.snapshot("mg", existing_title)
+    limits = {
+        key: value
+        for key, value in (("max_growth", max_growth), ("max_chars", max_chars))
+        if value is not None
+    }
+    if limits:
+        character_budget({"existing": existing, "character_limits": limits}, existing["text"])
     sandbox = wiki.snapshot("mg", destination, sandbox=True)
     state = {
         "schema": 1,
@@ -824,6 +863,8 @@ def initialize(
         "existing": existing,
         "sandbox": sandbox,
     }
+    if limits:
+        state["character_limits"] = limits
     job.mkdir(parents=True, exist_ok=False)
     write_json(job / "job.json", state)
     for name in ("source", "existing", "sandbox"):
@@ -835,7 +876,7 @@ def initialize(
         "# Source issues\n\nNone recorded. Review pending.\n",
         encoding="utf-8",
     )
-    write_json(job / "review.json", dict.fromkeys(GATES, False))
+    write_json(job / "review.json", dict.fromkeys(GATES + (BUDGET_GATES if limits else ()), False))
     write_json(job / "vocabulary.json", [])
     return state
 
@@ -941,7 +982,17 @@ def checked_draft(job: Path, *, expected: dict[str, str] | None = None) -> str:
     """Read exact UTF-8 bytes, require all editorial attestations, and lint syntax."""
     text = _artifact_text(job, "draft.wiki", expected)
     review = json.loads(_artifact_text(job, "review.json", expected))
-    missing = [gate for gate in GATES if review.get(gate) is not True]
+    state = json.loads(_artifact_text(job, "job.json", expected))
+    gates = GATES
+    if "character_limits" in state:
+        report = character_budget(state, text)
+        if not report["fits"]:
+            raise GuardError(
+                f"Character budget exceeded by {-report['remaining']}: "
+                f"{report['draft_chars']} > {report['effective_cap']}."
+            )
+        gates += BUDGET_GATES
+    missing = [gate for gate in gates if review.get(gate) is not True]
     if missing:
         raise GuardError("Unreviewed gates: " + ", ".join(missing))
     errors = lint_wikitext(text)

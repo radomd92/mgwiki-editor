@@ -1,0 +1,19 @@
+{
+  "domain": "media evidence",
+  "evidence": [
+    "evidence/media-license-00.json",
+    "evidence/media-license-07.json",
+    "evidence/media-review.md"
+  ],
+  "guidance": "For those files use the guarded Wiki site API with iilimit=max, wrap the complete response through mgwiki_editor.licenses.license_evidence, retain origin/source_api/captured_at fields in a new media-license file, then run offline license-report; never fetch image resources.",
+  "id": "media-20261218-license-evidence-continue",
+  "problem": "CLI license-evidence fails for shared files with multiple versions because default API response includes continue pagination.",
+  "promoted_at": "2026-12-18T02:30:40.641137+00:00",
+  "scope": "general",
+  "source_job": "zheng-he",
+  "source_language": "en",
+  "source_memory_sha256": "9f3afffd06c9dad1e0e75a0d09af5645458f4ab33534538ba8cc74815ee957d0",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

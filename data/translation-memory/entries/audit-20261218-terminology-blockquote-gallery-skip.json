@@ -1,0 +1,18 @@
+{
+  "domain": "terminology audit",
+  "evidence": [
+    "evidence/terminology-review.md",
+    "evidence/terminology-audit-v3.json"
+  ],
+  "guidance": "For each missing_expressions finding inspect raw draft context; accept with documented disposition when the only occurrence is in blockquote/gallery/bare link or is a regular plural; do not alter accurate prose solely to satisfy the matcher.",
+  "id": "audit-20261218-terminology-blockquote-gallery-skip",
+  "problem": "terminology-audit misses chosen expressions that occur only inside blockquotes, gallery captions, or bare wikilink targets, reporting false missing_expression_records.",
+  "promoted_at": "2026-12-18T02:30:40.640616+00:00",
+  "scope": "general",
+  "source_job": "zheng-he",
+  "source_language": "en",
+  "source_memory_sha256": "9f3afffd06c9dad1e0e75a0d09af5645458f4ab33534538ba8cc74815ee957d0",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

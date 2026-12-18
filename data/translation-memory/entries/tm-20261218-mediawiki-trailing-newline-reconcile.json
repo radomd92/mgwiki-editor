@@ -1,0 +1,19 @@
+{
+  "domain": "guarded-publication",
+  "evidence": [
+    "receipt.json",
+    "evidence/readback-live.json",
+    "evidence/publication-record.md"
+  ],
+  "guidance": "Prepare draft bytes without a terminal newline when possible. Never replay an uncertain save: inspect the destination once via the paced gateway and reconcile the receipt only when all live bytes equal the draft after removing a single terminal newline; otherwise retain unconfirmed status.",
+  "id": "tm-20261218-mediawiki-trailing-newline-reconcile",
+  "problem": "MediaWiki strips a trailing newline on save, so exact read-back hashing can report a mismatch after a successful edit response.",
+  "promoted_at": "2026-12-18T02:40:33.084645+00:00",
+  "scope": "general",
+  "source_job": "madrid",
+  "source_language": "en",
+  "source_memory_sha256": "ffc04638a0fee28c5166da29c69d9043b5de2ccb8109646969979d56f7d80ab9",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

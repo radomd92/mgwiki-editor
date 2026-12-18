@@ -1,0 +1,19 @@
+{
+  "domain": "citations",
+  "evidence": [
+    "integration-v1/native-map.json",
+    "evidence/citation-audit-v3.json",
+    "evidence/citation-review.md"
+  ],
+  "guidance": "Parse positional params in pairs (author, year) and apply numbered keys 1p/1pp/1loc/2p... by pair index; also include both pp and loc when both exist; then verify native refs contain author names and page locators.",
+  "id": "citations-20261218-sfnm-positional-pairs",
+  "problem": "Converting sfnm templates to native refs can drop author names when sfnm uses positional author/year pairs followed by numbered p/pp/loc keys.",
+  "promoted_at": "2026-12-18T02:30:40.640250+00:00",
+  "scope": "general",
+  "source_job": "zheng-he",
+  "source_language": "en",
+  "source_memory_sha256": "9f3afffd06c9dad1e0e75a0d09af5645458f4ab33534538ba8cc74815ee957d0",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

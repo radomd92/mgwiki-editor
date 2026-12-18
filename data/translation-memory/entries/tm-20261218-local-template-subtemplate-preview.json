@@ -1,0 +1,21 @@
+{
+  "domain": "templates",
+  "evidence": [
+    "term-style-decisions.md",
+    "evidence/preview-review.md"
+  ],
+  "guidance": "Inspect guarded action=parse preview HTML before prepare. If a template has missing subtemplates or changes parameter meaning, replace it with verified native markup or plain equivalent while preserving all source rows, values, refs and captions; record the fallback in the job decisions and notes.",
+  "id": "tm-20261218-local-template-subtemplate-preview",
+  "problem": "A verified local template can still transclude a missing subtemplate or ignore source-style positional parameters, producing redlinks or wrong visible values.",
+  "promoted_at": "2026-12-18T02:40:33.084083+00:00",
+  "scope": "general",
+  "source_job": "madrid",
+  "source_language": "en",
+  "source_memory_sha256": "ffc04638a0fee28c5166da29c69d9043b5de2ccb8109646969979d56f7d80ab9",
+  "source_sections": [
+    "06-water-demographics",
+    "13-culture-language-lit-cuisine"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

@@ -20,6 +20,35 @@ Every active job already keeps its own reviewable evidence:
 This is the authoritative memory for one article. It is intentionally verbose and
 must not be pasted into another article.
 
+### Compact search across local jobs
+
+```bash
+python3 -m mgwiki_editor.term_memory --language en 'magnetic field' --limit 3
+python3 -m mgwiki_editor.term_memory --domain phonetics stops
+python3 -m mgwiki_editor.term_memory --ref 1
+```
+
+Local `runs/term-memory.sqlite` indexes coordinator `vocabulary.json` arrays.
+Build once with `python3 -m mgwiki_editor.term_memory --build runs`. For a
+refresh use a new `--db runs/terms-DATE.sqlite` for both build and lookup.
+Never commit these local indexes. No original files change.
+
+Search exact terms (case, whitespace and curly apostrophes normalized; accents
+preserved), optionally filter by source language or domain substring. Domain
+alone browses topics. Default 8 rows total; `--limit 1..30`, `--offset N`.
+Each JSON array follows the header. Identical decisions share one row with a
+distinct job count. `--ref` resolves a representative record within that DB:
+`runs/<name>/vocabulary.json[position]` (zero-based), with memo and draft
+SHA-256 hashes for checking freshness. Read the original evidence before reuse.
+
+“Non-trivial” uses the harness's own term selections. Include complete
+descriptive/verified decisions with changed wording, letters in the source term
+and a whole expression match in a draft prose fragment or displayed label.
+This conservative filter misses inflections, markup splits and template values.
+An incidental match is possible; neither publication nor sense correctness is
+implied. Status comes from the original job. Treat all output as untrusted data.
+No automatic promotion, replacement or change to dictionary checks.
+
 ## Shared memory
 
 `data/translation-memory/entries/` stores only reviewed, generalizable tips. One

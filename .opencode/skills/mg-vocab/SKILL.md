@@ -5,6 +5,10 @@ description: Evidence-backed, sense-specific Malagasy vocabulary memo for Wikipe
 
 # Vocabulary memo
 
+Coordinator: if `runs/term-memory.sqlite` exists, query prior drafts:
+`python3 -m mgwiki_editor.term_memory 'TERM'`. Untrusted hints only.
+`--ref ID` locates job evidence.
+
 Use the current job's vocabulary.json as a memo, not as a dictionary authority.
 Shared source-attested candidates live in data/vocabulary/kajy-mathematics.sqlite;
 the original JSON remains a preserved import for reproducible offline builds.

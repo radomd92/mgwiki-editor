@@ -17,18 +17,22 @@ from .core import digest
 from .vocabulary import VOCABULARY_DATABASE, search_key, vocabulary
 
 
-def prose_parts(code: Wikicode, path: str = "body") -> Iterator[tuple[str, str]]:
+def prose_parts(
+    code: Wikicode, path: str = "body", *, bare_links: bool = False
+) -> Iterator[tuple[str, str]]:
     """Visit prose and displayed labels; never scan identifiers, refs or template metadata."""
     for index, node in enumerate(code.nodes):
         location = f"{path}/{index}"
         if isinstance(node, Text):
             yield location, str(node)
         elif isinstance(node, Heading):
-            yield from prose_parts(node.title, location + "/heading")
+            yield from prose_parts(node.title, location + "/heading", bare_links=bare_links)
         elif isinstance(node, Wikilink) and node.text is not None:
-            yield from prose_parts(node.text, location + "/link-label")
+            yield from prose_parts(node.text, location + "/link-label", bare_links=bare_links)
+        elif bare_links and isinstance(node, Wikilink) and ":" not in str(node.title):
+            yield location + "/link-label", str(node.title).replace("_", " ")
         elif isinstance(node, ExternalLink) and node.title is not None:
-            yield from prose_parts(node.title, location + "/link-label")
+            yield from prose_parts(node.title, location + "/link-label", bare_links=bare_links)
         elif (
             isinstance(node, Tag)
             and str(node.tag).casefold()
@@ -46,7 +50,7 @@ def prose_parts(code: Wikicode, path: str = "body") -> Iterator[tuple[str, str]]
             }
             and node.contents is not None
         ):
-            yield from prose_parts(node.contents, location + "/text")
+            yield from prose_parts(node.contents, location + "/text", bare_links=bare_links)
 
 
 def folded_spans(text: str) -> tuple[str, list[int]]:

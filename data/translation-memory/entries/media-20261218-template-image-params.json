@@ -1,0 +1,18 @@
+{
+  "domain": "translation coverage",
+  "evidence": [
+    "evidence/whole-article-review-v2.md",
+    "evidence/metadata-audit-v4.json"
+  ],
+  "guidance": "Inventory template image parameters before converting unsupported wrappers; preserve every Commons filename, caption and order; verify shared-repository metadata; explain coverage extra_files and missing archive URLs explicitly.",
+  "id": "media-20261218-template-image-params",
+  "problem": "Plain File-link inventories miss images supplied through template parameters such as multiple image image1/image2.",
+  "promoted_at": "2026-12-18T01:17:03.566975+00:00",
+  "scope": "general",
+  "source_job": "plastic",
+  "source_language": "en",
+  "source_memory_sha256": "4a05ad90af7c7c5d81eb937f4e640dc849a779358d048ec2b98c08a89536f8fa",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

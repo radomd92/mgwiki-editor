@@ -1,0 +1,18 @@
+{
+  "domain": "citations",
+  "evidence": [
+    "evidence/whole-article-review-v2.md",
+    "term-style-decisions.md"
+  ],
+  "guidance": "Convert each citation inside its ref to readable native bibliography, preserving authors/titles/dates/identifiers/URLs/access dates and named-ref/reuse names; strip archive copies and archive labels; use Malagasy access/role labels; omit maintenance tags without dropping claims.",
+  "id": "citation-20261218-native-readable-refs",
+  "problem": "Foreign CS1 templates or old local citation templates can leak raw field keys, lose metadata or leave forbidden archive copies.",
+  "promoted_at": "2026-12-18T01:17:03.566363+00:00",
+  "scope": "general",
+  "source_job": "plastic",
+  "source_language": "en",
+  "source_memory_sha256": "4a05ad90af7c7c5d81eb937f4e640dc849a779358d048ec2b98c08a89536f8fa",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

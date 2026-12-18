@@ -1,0 +1,21 @@
+{
+  "domain": "biography_history",
+  "evidence": [],
+  "evidence_files": [
+    "native-adapt.py",
+    "evidence/citation-review.md",
+    "evidence/native-conversion-map.json",
+    "term-style-decisions.md"
+  ],
+  "guidance": "Preserve masked citation markers and sfn/sfnm calls during section work, then convert coordinator-wide to named native short refs plus readable native bibliography entries; unique page-locator short refs can be named by content hash; strip archive.* copy URLs/dates while keeping original URLs, metadata and access dates; unwrap internal author links inside citations; keep bibliography titles/authors original.",
+  "id": "lenin-native-citations-sfn-20261218",
+  "problem": "English biography articles use hundreds of sfn/sfnm short references and Cite templates absent or inconsistent on mgwiki.",
+  "promoted_at": "2026-12-18T01:03:00.510274+00:00",
+  "scope": "general",
+  "source_job": "vladimir-lenin",
+  "source_language": "en",
+  "source_memory_sha256": "e9461a3fbe3c30089de59c340d3ea19159aa44fe5209de8927f7ec8180659e8a",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

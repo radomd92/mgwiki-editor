@@ -241,9 +241,53 @@ def publish_report(wiki: Wiki, text: str, day: Path, state_path: Path) -> dict:
     return receipt
 
 
+def reconcile_report(wiki: Wiki, state_path: Path) -> dict:
+    """Confirm a timed-out report by read-back only; preserve the original receipt."""
+    state = read_json(state_path)
+    if state.get("destination") != DESTINATION:
+        raise GuardError("Publication state does not identify the fixed report page.")
+    if state.get("status") == "confirmed":
+        return {"status": "already_confirmed", "revision_id": state["revision_id"]}
+    if state.get("status") != "unconfirmed":
+        raise GuardError("Unexpected report publication state.")
+
+    root = state_path.parent
+    receipts = [*root.glob("*/publication.json"), *root.glob("*/correction-*/publication.json")]
+    matches = [
+        path for path in receipts if path.resolve().is_relative_to(root.resolve())
+        and read_json(path) == state
+    ]
+    if len(matches) != 1:
+        raise GuardError("Expected exactly one original receipt matching the unresolved state.")
+    receipt = matches[0]
+    for name, key in (("report.wiki", "sha256"), ("preview.html", "preview_sha256")):
+        artifact = receipt.parent / name
+        if not artifact.is_file() or digest(artifact.read_bytes()) != state[key]:
+            raise GuardError(f"Unconfirmed report evidence missing or changed: {artifact}")
+
+    live = wiki.snapshot("mg", DESTINATION, sandbox=True)
+    revision = live["revision_id"]
+    if (
+        live["title"] != DESTINATION or not revision or revision == state["base_revision_id"]
+        or live["sha256"] != state["sha256"]
+    ):
+        raise GuardError(
+            f"Save remains unconfirmed (live revision {revision}); no edit was sent. "
+            "Retain the receipt; do not retry the write."
+        )
+    confirmed = {
+        **state, "status": "confirmed", "revision_id": revision, "verified_at": now(),
+        "reconciled_from": receipt.relative_to(root).as_posix(),
+    }
+    write_json(state_path, confirmed)
+    return confirmed
+
+
 def main(argv: list[str] | None = None) -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--publish", action="store_true", help="Update the fixed bot subpage")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--publish", action="store_true", help="Update the fixed bot subpage")
+    mode.add_argument("--reconcile", action="store_true", help="Verify an uncertain save, no edit")
     parser.add_argument(
         "--republish", action="store_true", help="Publish a correction from today's completed run"
     )
@@ -251,6 +295,8 @@ def main(argv: list[str] | None = None) -> int:
     parser.add_argument("--cached-score", type=Path, help="Use an existing score directory locally")
     args = parser.parse_args(argv)
     today = datetime.now(UTC)
+    if args.reconcile and (args.scheduled or args.cached_score):
+        parser.error("--reconcile is a standalone manual check.")
     if args.scheduled and today.hour != 21:
         return 0
     if args.publish and args.cached_score:
@@ -264,20 +310,34 @@ def main(argv: list[str] | None = None) -> int:
     try:
         with (DIRECTORY / "run.lock").open("a") as lock:
             fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+            state = DIRECTORY / "publication-state.json"
+            if args.reconcile:
+                if not state.is_file():
+                    raise GuardError("No publication-state.json; nothing to reconcile.")
+                print(json.dumps(reconcile_report(Wiki(), state), ensure_ascii=True))
+                return 0
             day = DIRECTORY / today.date().isoformat()
             day.mkdir(exist_ok=True)
-            state = DIRECTORY / "publication-state.json"
             publication_blocked = (
                 args.publish and state.exists() and read_json(state)["status"] != "confirmed"
             )
             score = args.cached_score or day / "score"
-            if args.republish and (
-                not (score / "articles.csv").is_file()
-                or not (day / "publication.json").is_file()
-                or read_json(day / "publication.json")["status"] != "confirmed"
-                or not state.is_file()
-            ):
-                raise GuardError("Republish requires today's completed score and confirmed report.")
+            if args.republish:
+                first_receipt = day / "publication.json"
+                current = read_json(state) if state.is_file() else {}
+                if (
+                    not (score / "articles.csv").is_file() or not first_receipt.is_file()
+                    or not (
+                        read_json(first_receipt)["status"] == "confirmed"
+                        or current.get("reconciled_from") == first_receipt.relative_to(
+                            DIRECTORY
+                        ).as_posix()
+                    )
+                    or current.get("status") != "confirmed"
+                ):
+                    raise GuardError(
+                        "Republish requires today's completed score and confirmed report."
+                    )
             if not args.cached_score and not (score / "articles.csv").is_file():
                 flags = ["--resume"] if score.exists() else []
                 score_main(["--sample", str(DEFAULT_SAMPLE), "--output", str(score), *flags])

@@ -109,3 +109,10 @@ saves stop publication; inspect local and live evidence instead of replaying wri
 An unconfirmed prior save does not stop daily scoring or rendering. The script
 saves the candidate in that day's `publication-blocked-*` directory and exits
 nonzero without attempting a wiki edit. Omit `--publish` for manual previews.
+
+Run `python -m mgwiki_editor.progress_report --reconcile` in the same environment
+to check an unconfirmed save. It compares the original receipt and local report
+and preview hashes, then reads the live page. Only a new revision with an exact
+match confirms the save and updates local publication state. A missing, unchanged
+or different revision leaves publication blocked. This command never edits the
+wiki or overwrites the original receipt.

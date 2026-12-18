@@ -134,3 +134,34 @@ def test_unconfirmed_save_does_not_block_local_report(tmp_path, monkeypatch, cap
     assert candidate.read_text() == "Local report"
     assert str(candidate) in capsys.readouterr().err
     assert state.read_bytes() == original
+
+
+@pytest.mark.parametrize("outcome", ["applied", "unchanged", "different", "tampered"])
+def test_reconcile_requires_exact_live_and_local_evidence(tmp_path, outcome):
+    day = tmp_path / "2026-12-18"
+    day.mkdir()
+    report, preview = b"Report", b"<p>Report</p>"
+    state = {
+        "destination": progress.DESTINATION, "status": "unconfirmed",
+        "base_revision_id": 10, "sha256": digest(report), "preview_sha256": digest(preview),
+    }
+    state_path = tmp_path / "publication-state.json"
+    raw = progress.json.dumps(state).encode()
+    state_path.write_bytes(raw)
+    receipt = day / "publication.json"
+    receipt.write_bytes(raw)
+    (day / "report.wiki").write_bytes(b"Changed" if outcome == "tampered" else report)
+    (day / "preview.html").write_bytes(preview)
+    wiki = SimpleNamespace(snapshot=lambda *_args, **_kw: {
+        "title": progress.DESTINATION, "revision_id": 10 if outcome == "unchanged" else 11,
+        "sha256": digest(b"Different" if outcome == "different" else report),
+    })
+    if outcome == "applied":
+        result = progress.reconcile_report(wiki, state_path)
+        assert result["status"] == "confirmed" and result["revision_id"] == 11
+        assert read_json(state_path) == result
+    else:
+        with pytest.raises(GuardError):
+            progress.reconcile_report(wiki, state_path)
+        assert state_path.read_bytes() == raw
+    assert receipt.read_bytes() == raw

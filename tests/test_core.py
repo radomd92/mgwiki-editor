@@ -69,6 +69,11 @@ class FakeWiki:
         """Use the supplied Malagasy fallback."""
         return fallback
 
+    def budget_source(self, language: str, page_title: str) -> dict:
+        source = self.snapshot(language, page_title)
+        lead = source["text"].partition("\n==")[0]
+        return {**source, "scope": "lead", "text": lead, "sha256": digest(lead.encode())}
+
     def render(self, destination: str, text: str) -> str:
         """Return a stable offline rendering."""
         return self.html
@@ -169,8 +174,9 @@ def test_budgeted_prepare_and_publish(tmp_path, monkeypatch):
     monkeypatch.chdir(tmp_path)
     wiki = FakeWiki()
     path = tmp_path / "runs" / "limited"
-    with pytest.raises(GuardError, match="existing Malagasy"):
-        initialize(wiki, path, "en", "Water", "Rano", max_growth=10)
+    created = initialize(wiki, path / "new", "en", "Water", "Rano", max_size_increase=10)
+    assert core.character_budget(created, "Rano")["original_size"] == 0
+    path = tmp_path / "runs" / "existing"
     wiki.put("mg", "Rano", "Rano", 42)
     with pytest.raises(GuardError, match="nonnegative"):
         initialize(wiki, path, "en", "Water", "Rano", max_chars=-1)
@@ -178,9 +184,11 @@ def test_budgeted_prepare_and_publish(tmp_path, monkeypatch):
     (path / "notes.wiki").write_text("Scope\nReview\n", encoding="utf-8")
     write_json(path / "review.json", dict.fromkeys(GATES, True))
     (path / "draft.wiki").write_bytes(ARTICLE.encode())
-    with pytest.raises(GuardError, match="full_lead, section_priority, retained_claim_citations"):
+    with pytest.raises(GuardError, match="lead_coverage, section_priority"):
         prepare(wiki, path)
-    write_json(path / "review.json", dict.fromkeys(GATES + core.BUDGET_GATES, True))
+    review = dict.fromkeys(GATES + core.BUDGET_GATES, True)
+    review.update(translated_sections=["lead"], lead_status="complete")
+    write_json(path / "review.json", review)
     (path / "draft.wiki").write_bytes((ARTICLE + "ô").encode())
     with pytest.raises(GuardError, match="exceeded by 1"):
         prepare(wiki, path)

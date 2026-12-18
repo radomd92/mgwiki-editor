@@ -461,6 +461,44 @@ class Wiki:
             else page.full_url(),
         }
 
+    def budget_source(self, language: str, page_title: str) -> dict[str, Any]:
+        """Pin the current article identity and lead without downloading the body."""
+        requested = title(page_title)
+        site = self.site(language)
+        data = site.simple_request(
+            action="query", titles=requested, prop="info", formatversion=2,
+        ).submit()
+        pages = data["query"]["pages"]
+        if len(pages) != 1 or pages[0].get("ns") != 0 or pages[0].get("redirect"):
+            raise GuardError("Budget source requires a resolved mainspace article.")
+        page = pages[0]
+        revision = page.get("lastrevid")
+        if type(revision) is not int or revision <= 0 or page.get("missing"):
+            raise GuardError("Missing or unavailable budget source.")
+        source = {
+            "language": language, "title": page["title"], "requested_title": requested,
+            "revision_id": revision, "scope": "lead",
+            "url": f"https://{language}.wikipedia.org/w/index.php?oldid={revision}",
+        }
+        text = self.source_part(source, 0)
+        return {**source, "text": text, "sha256": digest(text.encode())}
+
+    def source_part(self, source: dict, index: int | None) -> Any:
+        """Read only section metadata or one section of the exact source revision."""
+        params = {} if index is None else {"section": str(index)}
+        field = "sections" if index is None else "wikitext"
+        result = self.site(source["language"]).simple_request(
+            action="parse", oldid=source["revision_id"], prop=f"{field}|revid",
+            formatversion=2, **params,
+        ).submit()["parse"]
+        if (
+            result.get("revid") != source["revision_id"]
+            or result.get("title") != source["title"]
+            or not isinstance(result.get(field), list if index is None else str)
+        ):
+            raise GuardError("Unexpected source section identity or response.")
+        return result[field]
+
     def existing_title(self, language: str, source_title: str, fallback: str) -> str:
         """Prefer a source's Malagasy interlanguage target when available."""
         return self._malagasy_title(language, source_title) or fallback
@@ -786,32 +824,66 @@ def assert_snapshot(expected: dict[str, Any], actual: dict[str, Any]) -> None:
             )
 
 
-BUDGET_GATES = ("full_lead", "section_priority", "retained_claim_citations")
+BUDGET_GATES = ("lead_coverage", "section_priority", "retained_claim_citations", "no_duplicates")
+SIZE_OPTIONS = ("max_size_increase", "max_total_size", "min_total_size", "target_total_size")
 
 
 def character_budget(state: dict[str, Any], text: str) -> dict[str, Any]:
-    """Measure exact wikitext in Unicode code points against pinned mainspace."""
+    """Use the same adjusted counts and pinned language list as the progress report."""
+    from .sample_score import DEFAULT_SAMPLE, article_size, load_sample
+
     limits = state.get("character_limits")
-    if not isinstance(limits, dict) or not limits or not limits.keys() <= {
-        "max_growth", "max_chars"
-    }:
-        raise GuardError("Expected max_growth and/or max_chars in character_limits.")
+    aliases = {"max_growth": "max_size_increase", "max_chars": "max_total_size"}
+    if not isinstance(limits, dict) or not limits:
+        raise GuardError("Missing character limits.")
+    canonical = {aliases.get(k, k): v for k, v in limits.items()}
+    if len(canonical) != len(limits) or not canonical.keys() <= set(SIZE_OPTIONS):
+        raise GuardError("Invalid or duplicate character limits.")
+    limits = canonical
     if any(type(n) is not int or n < 0 for n in limits.values()):
         raise GuardError("Character limits must be nonnegative integers.")
     existing = state["existing"]
-    if existing["revision_id"] is None:
-        raise GuardError("Character budgets require an existing Malagasy article.")
-    baseline = len(existing["text"])
-    cap = min(n + baseline if key == "max_growth" else n for key, n in limits.items())
+    languages = set(load_sample(DEFAULT_SAMPLE)["interwiki_languages"])
+    baseline = article_size(existing["text"], languages)
+    size = article_size(text, languages)
+    if min(baseline, size) < 0:
+        raise GuardError("Negative adjusted size; review article markup.")
+    caps = []
+    if "max_size_increase" in limits:
+        caps.append(baseline + limits["max_size_increase"])
+    if "max_total_size" in limits:
+        caps.append(limits["max_total_size"])
+    cap = min(caps, default=None)
+    target = limits.get("target_total_size")
+    minimum = limits.get("min_total_size")
+    goal = target if target is not None else (minimum if not caps else None)
+    fits = cap is None or size <= cap
+    conflicts = [
+        k for k in ("min_total_size", "target_total_size")
+        if k in limits and cap is not None and limits[k] > cap
+    ]
+    if target is not None and minimum is not None and target < minimum:
+        conflicts.append("target_below_minimum")
     return {
         **limits,
         "baseline_revision": existing["revision_id"],
         "baseline_chars": baseline,
-        "draft_chars": len(text),
-        "growth": len(text) - baseline,
+        "draft_chars": size,
+        "growth": size - baseline,
+        "original_size": baseline,
+        "final_size": size,
+        "character_increase": size - baseline,
         "effective_cap": cap,
-        "remaining": cap - len(text),
-        "fits": len(text) <= cap,
+        "remaining": None if cap is None else cap - size,
+        "fits": fits,
+        "compliance": {
+            key: (baseline + n >= size if key == "max_size_increase" else
+                  n >= size if key == "max_total_size" else size >= n)
+            for key, n in limits.items()
+        },
+        "target_remaining": None if target is None else target - size,
+        "conflicts": conflicts,
+        "stop_expansion": (cap is not None and size >= cap) or (goal is not None and size >= goal),
     }
 
 
@@ -825,6 +897,10 @@ def initialize(
     *,
     max_growth: int | None = None,
     max_chars: int | None = None,
+    max_size_increase: int | None = None,
+    max_total_size: int | None = None,
+    min_total_size: int | None = None,
+    target_total_size: int | None = None,
 ) -> dict[str, Any]:
     """Pin source, mainspace, and sandbox evidence without writing any remote page."""
     job = job_path(job)
@@ -834,7 +910,14 @@ def initialize(
         raise GuardError("Translation source must be a non-Malagasy Wikipedia.")
     source_title, article_title = title(source_title), title(article_title)
     destination = sandbox_title(article_title)
-    source = wiki.snapshot(source_language, source_title)
+    limits = {
+        key: value for key, value in (
+            ("max_growth", max_growth), ("max_chars", max_chars),
+            ("max_size_increase", max_size_increase), ("max_total_size", max_total_size),
+            ("min_total_size", min_total_size), ("target_total_size", target_total_size),
+        ) if value is not None
+    }
+    source = (wiki.budget_source if limits else wiki.snapshot)(source_language, source_title)
     if source["revision_id"] is None:
         raise GuardError("Source article does not exist.")
     existing_title = (
@@ -847,13 +930,6 @@ def initialize(
         )
     )
     existing = wiki.snapshot("mg", existing_title)
-    limits = {
-        key: value
-        for key, value in (("max_growth", max_growth), ("max_chars", max_chars))
-        if value is not None
-    }
-    if limits:
-        character_budget({"existing": existing, "character_limits": limits}, existing["text"])
     sandbox = wiki.snapshot("mg", destination, sandbox=True)
     state = {
         "schema": 1,
@@ -865,6 +941,7 @@ def initialize(
     }
     if limits:
         state["character_limits"] = limits
+        character_budget(state, existing["text"])
     job.mkdir(parents=True, exist_ok=False)
     write_json(job / "job.json", state)
     for name in ("source", "existing", "sandbox"):
@@ -888,6 +965,14 @@ OPTIONAL_ARTIFACTS = ("source-issues.md", "editorial-state.json", "translation-m
 def artifact_hashes(job: Path) -> dict[str, str]:
     """Bind every editable proposal input to exact bytes."""
     names = set(ARTIFACTS)
+    for path in job.glob("budget-section-*.wiki"):
+        if path.is_symlink() or not path.is_file():
+            raise GuardError("Invalid budget section evidence.")
+        names.add(path.name)
+    if (job / "budget-outline.json").exists():
+        if (job / "budget-outline.json").is_symlink():
+            raise GuardError("Invalid budget outline evidence.")
+        names.add("budget-outline.json")
     names.update(name for name in OPTIONAL_ARTIFACTS if (job / name).exists())
     pinned = {}
     if (job / "editorial-state.json").exists():
@@ -966,7 +1051,10 @@ def check_live(wiki: Wiki, state: dict[str, Any]) -> None:
     """Ensure all pinned article evidence is still current."""
     for name in ("source", "existing", "sandbox"):
         old = state[name]
-        new = wiki.snapshot(old["language"], old["requested_title"], sandbox=name == "sandbox")
+        if name == "source" and old.get("scope") == "lead" and "character_limits" in state:
+            new = wiki.budget_source(old["language"], old["requested_title"])
+        else:
+            new = wiki.snapshot(old["language"], old["requested_title"], sandbox=name == "sandbox")
         assert_snapshot(old, new)
 
 
@@ -995,6 +1083,29 @@ def checked_draft(job: Path, *, expected: dict[str, str] | None = None) -> str:
     missing = [gate for gate in gates if review.get(gate) is not True]
     if missing:
         raise GuardError("Unreviewed gates: " + ", ".join(missing))
+    if "character_limits" in state:
+        from .budget import empty_headings
+
+        base = state["sandbox"] if state["sandbox"]["revision_id"] else state["existing"]
+        if empty_headings(text) - empty_headings(base["text"]):
+            raise GuardError("New empty section; add meaningful content or omit its heading.")
+        sections = review.get("translated_sections")
+        if not isinstance(sections, list) or not sections or not all(
+            isinstance(s, str) and s.strip() for s in sections
+        ):
+            raise GuardError("Record translated_sections in the budget review.")
+        if review.get("lead_status") not in {"complete", "already_covered", "partial"}:
+            raise GuardError("Record budget review lead_status.")
+        reasons = review.get("quality_conflicts", [])
+        if not isinstance(reasons, list) or not all(
+            isinstance(s, str) and s.strip() for s in reasons
+        ):
+            raise GuardError("Invalid quality_conflicts in budget review.")
+        if (
+            review["lead_status"] == "partial" or report["conflicts"]
+            or not all(report["compliance"].values())
+        ) and not reasons:
+            raise GuardError("Explain partial lead or missed size goals in quality_conflicts.")
     errors = lint_wikitext(text)
     if errors:
         raise GuardError(" ".join(errors))

@@ -1,89 +1,117 @@
-# Budgeted Malagasy editing
+# Budgeted Malagasy articles
 
-Applies to `budgeted-mgwiki-editor` and its explicitly assigned article jobs.
-Follow the standard editor protocol, including the three skills, complete source,
-existing and sandbox reads, terminology evidence, offline section workers, audits,
-review and guarded sandbox-only publication. Apply the following scope at
-planning, integration and review. Respect draft-only and narrower requests.
+`budgeted-mgwiki-editor` and assigned `mgwiki-article` coordinators follow the
+editor's standard skills, terminology, evidence, recovery and sandbox-only
+rules. The user's budget defines a **partial source scope**. Use the incremental
+steps below instead of the full-source plan and full-article regeneration.
+Preserve draft-only limits. Each article has its own job and limits.
 
-## 1. Pin the user's limit
+## Measure before editing
 
-Use the guarded `python3 -m mgwiki_editor init` with normal job/title arguments
-and at least one of:
+Resolve the exact source topic and same-topic Malagasy title first. Preserve the
+user request in notes. Pass every specified nonnegative integer to guarded
+`python3 -m mgwiki_editor init` with the usual source, title and job arguments.
+Require at least one size parameter; ambiguous input or no budget → report the
+missing constraint. Never retry without the flags. Use the same limits on an
+authorized rebase and report the changed baseline. Explicit broker routing
+currently rejects this mode; no fallback.
 
-- “Increase by at most 1,000 characters” → `--max-growth 1000`.
-- “Result at most 30,000 characters” → `--max-chars 30000`.
-- Both → pass both; the smaller ceiling wins. Zero is valid.
+| Parameter | CLI | Meaning |
+|---|---|---|
+| `max_size_increase` | `--max-size-increase 1000` | Hard: original size + 1,000 |
+| `max_total_size` | `--max-total-size 30000` | Hard: 30,000 total |
+| `min_total_size` | `--min-total-size 10000` | Desired lower bound |
+| `target_total_size` | `--target-total-size 12000` | Preferred stopping point |
 
-Confirm the existing same-topic Malagasy mainspace article. Growth uses its
-pinned revision, even if a longer or shorter sandbox exists. Limits are per
-article. Missing, negative, ambiguous or non-character limits, ambiguous batch
-allocation, or missing article: stop affected work and report what is missing.
-Never infer unlimited scope. Keep original request and limits in notes and batch
-manifest. Preserve flags on any authorized fresh initialization; report a
-changed baseline and replan. Never modify frozen artifacts or retry uncertain
-saves. Configured broker does not support this mode; fail closed.
+Underscore flags also work. Legacy `--max-growth` and `--max-chars` remain
+aliases. Both maxima → smaller ceiling. The baseline is the pinned Malagasy
+mainspace revision, zero for a verified missing page. A prior sandbox is
+preserved and merged; its size does not change the baseline. Initial and
+final measurements call `sample_score.article_size` with the progress report's
+pinned interwiki languages and Malagasy weight 1.0, including its comment
+and interwiki deductions. Never estimate from bytes, raw length or tokens.
 
-## 2. Plan and select
+`init` returns `budget`; `python3 -m mgwiki_editor budget-check --job runs/JOB`
+remeasures offline. `fits: false` (exit 1) blocks publication. Other errors
+require investigation. Read `stop_expansion`, `remaining`, `target_remaining`
+and `conflicts` before requesting more work. If the existing article already
+meets the target, return a no-change report without rewriting or saving.
+Stop adding content once the target or hard ceiling is reached. If only a
+minimum is given, stop when met. A target below the minimum or a preference
+above a ceiling must be reported; respect the target stop and both hard limits.
+Finish necessary citation, merge and validation work before handoff.
 
-Run `python3 -m mgwiki_editor budget-check --job runs/JOB --outline`. It reads
-the pinned source and current draft offline. Exit 1 with `fits: false` means
-the draft needs editing. Any other error needs investigation. The outline uses
-inclusive source lines, level 0 for the article lead, actual MediaWiki heading
-levels and parent IDs. Section introductions stop at the next heading. Review
-unusual nesting and empty introductions manually.
+## Retrieve and patch incrementally
 
-Use `sections-plan --job runs/JOB --level 6 --group-max-bytes 0` for matching
-IDs. Keep the complete plan, readers, marker protection and `sections-assemble`
-checks. Delegate full fragments to mgwiki-section; dispatch lead first, then
-by outline priority. Tell workers the limit, local contributions, claim and
-reference dependencies. Ask for concise natural prose and ranked, removable
-claim groups in notes. Preserve every marker at assembly. Retain the full
-candidate separately; make the scoped selection from restored, reviewed
-wikitext. Delegate prose revisions to the relevant workers.
+1. Read existing and sandbox snapshots and the pinned lead (`source.wiki`).
+   `budget-check --job runs/JOB --outline` shows local structure. Reuse
+   validated terminology and prior reviewed evidence for unchanged material.
+   Preserve accurate relevant facts, useful links, categories, existing
+   citations and local phrasing. Compare meanings before proposing additions.
+2. Fill missing lead information first. Translate the complete lead when
+   possible, counting already present equivalent information as covered.
+   If a measured complete lead exceeds a hard limit, retain essential missing
+   facts, context and citations in fluent Malagasy. Record the full candidate's
+   measured excess, omissions and reason. Never truncate a sentence.
+3. Only when needed, run `python3 -m mgwiki_editor budget-section --job runs/JOB
+   --outline` for the pinned revision's heading index. Select introductions
+   and essential facts in level order (`==`, `===`, progressively deeper),
+   preserving ancestors and reading order. Prefer substantive well-sourced
+   material over lists, examples, detail and repetition. Add secondary material
+   only after higher priorities. No empty headings or orphan subsections.
+4. Fetch individual sections via `budget-section --job runs/JOB --index N`.
+   Reads are cached. MediaWiki may include nested subsections; reuse those
+   local ranges and send only needed passages to workers. `--dependency` is
+   reserved for indispensable evidence such as a named reference definition
+   after a target stop. Never use it to expand further.
+5. Assign each selected passage to `mgwiki-section` with source path/lines,
+   relevant local context, vocabulary, citation dependencies and exclusive
+   `runs/JOB/sections/ID/` output. For citation masking use `section-pack`
+   and `section-restore` on selected complete passages. Preserve exact markers
+   and review restored metadata. Keep pinned originals and a map of source
+   revision, section, ranges, facts and citations in `notes.wiki`. Apply
+   accepted fragments as localized patches to `draft.wiki`. Do not regenerate
+   untouched sections. Reuse workers for targeted corrections. Measure after
+   each integration before dispatching more. Stop at a coherent boundary near
+   target; avoid gratuitous overshoot. No padding or invented references.
 
-1. Translate the **full article lead** faithfully, including qualifications,
-   links and citations. Merge duplicates with the existing lead. No summary,
-   truncation or lead omissions to fit.
-2. Reserve space for unique existing Malagasy/sandbox information, references,
-   categories and required rendering markup. Merge overlaps; preserve local
-   work even in deep sections. Prioritize retained information over new detail.
-3. Allocate remaining space breadth-first: all first-level headings (`==`)
-   with their opening summaries, then second-level (`===`) introductions,
-   then deeper levels. Give siblings meaningful introductions before expanding
-   any one. Prefer central, sourced, nonduplicative claims; break ties by source
-   order. Only then add supporting details in the same priority order. Keep
-   ancestors, coherent transitions and original reading order in the draft.
-   Never add empty headings, orphan subsections or cut mid-sentence. If one
-   introduction cannot fit, try a shorter faithful formulation, then the next
-   eligible sibling. Document omissions and their size constraints.
-4. Treat each fact, qualifications and **all its citations** as one unit.
-   Keep reference definitions even if their original section is omitted:
-   relocate to first retained use, preserving group/name, metadata, locators,
-   bibliography anchors and renderers. Recheck shared references, tables,
-   media and links. Never delete a citation to save space or invent a source.
-   Record retained claim → source lines → citations and omitted units in
-   `notes.wiki`. Check against the original snapshots and restored assembly.
+## Validate and report
 
-## 3. Check and report
+Use `budget-check --job runs/JOB --changes` for changed introductions,
+added/removed links and references, duplicate-line candidates and new empty
+headings. Inspect new targets for same-topic meaning and valid anchors. Review
+each new fact against its source and preserve all associated citations,
+qualifiers, locators, shared definitions and bibliography dependencies. Check
+losses against **both** local snapshots. Resolve duplicate meaning even if
+wording differs. The tool detects structural candidates; semantic decisions
+require editorial review. Keep citations with their claims, including when
+relocating definitions. Drop optional additions as whole units if needed.
 
-Run `python3 -m mgwiki_editor budget-check --job runs/JOB` after each revision
-and on the exact final draft. Counts use Unicode code points in raw UTF-8
-wikitext, including whitespace, headings, links, citations, templates and
-categories. No normalization. `remaining` may be negative. Finalize trailing
-whitespace before review. Keep optional content out if it would exceed the cap.
-If the mandatory material alone still exceeds it, preserve the shortest faithful
-candidate, record the measured excess and blocker in `deferred-issues.md` and
-stop before prepare. Never raise a limit or discard local facts to pass.
+Use all normal final audits, style and raw/rendered checks. `source.wiki`
+contains only the lead: supplement lead coverage with the selected section
+inventory and evidence for each patch. Reuse unchanged hash-bound checks
+where supported. Record evidence for `lead_coverage`, `section_priority`,
+`retained_claim_citations`, `no_duplicates` and ordinary `review.json` gates.
+Set true only after review. Also record in `review.json`:
 
-Review final scoped coverage against the complete inventory, documenting each
-excluded section separately from missing work. Record evidence in `notes.wiki`
-for the extra `review.json` gates: `full_lead`, `section_priority` and
-`retained_claim_citations`. Set each true only after actual editorial review.
-Run all ordinary checks on the final draft, including citation and terminology
-audits and raw/rendered review. Prepare and publish enforce the size and review
-gates independently. No sandbox save for draft-only work.
+- `translated_sections`: list of actual section names or `lead`;
+- `lead_status`: `complete`, `already_covered` or `partial`;
+- `quality_conflicts`: list of explanations for partial lead, conflicting
+  limits or missed preferences. Empty list if none.
 
-Report baseline revision/count, draft count, signed growth, effective cap,
-retained levels, omissions, unresolved issues and receipt status. Never call
-partial coverage a full translation. Keep exact-byte read-back rules.
+If accurate local material and a meaningful cited expansion cannot fit,
+retain work and report the conflict without publishing. Soft goals alone
+never justify removing citations, padding or sacrificing clarity. Finalize
+whitespace before review. Prepare and publish recheck hard limits. Preserve
+all proposal, live revision, preview, receipt and uncertain-save guards.
+
+Return a JSON object per article from `budget-check --job runs/JOB`, including
+`original_size`, `final_size`, `character_increase`, `translated_sections`,
+`lead_status`, `effective_cap`, `fits`, `compliance`, `conflicts`,
+`quality_conflicts` and `token_consumption`. For attributable session counters
+pass `--usage PATH` with a job-specific session list in `session-usage` input
+format. Otherwise return `null`; never estimate or double-count. Add disposition
+(`no_change`, `draft_only`, `blocked`, `unconfirmed` or `confirmed`), receipt
+URL/revision when confirmed, and issue paths. Distinguish candidate size from
+live size on blocked or unconfirmed work. For a no-change decision report the
+actual baseline as final. Never label partial coverage a full translation.

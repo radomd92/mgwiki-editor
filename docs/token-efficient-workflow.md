@@ -47,6 +47,11 @@ or reasoning downgrade. Article prose never shortened for token targets.
   truncation, reopen originals for ambiguities, changes and required re-review.
 - Targeted fix → same section worker/session, changed inputs plus affected context.
   Accepted unrelated sections retained. No new whole-article generation.
+- Fidelity review → complete source/draft section pair, relevant terms/context,
+  exception-only `FIX` / `LOG` findings or `PASS`. Repair material defects;
+  retain nonblocking findings without delaying publication. Follow
+  [terminology consistency doctrine §6](terminology-consistency.md#6-review-every-section-gate-only-on-material-defects).
+  Full assembled review, exact preview and save guards unchanged.
 - Turn-reducing commands: `lookup-batch` (per-word evidence files, one turn),
   `offline-audit` (deterministic checks in one turn, separate reports), and
   `evidence-pin`/`evidence-verify` (replace ad-hoc pin/verify scripts). Same

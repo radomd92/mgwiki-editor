@@ -227,3 +227,44 @@ display, inter-reference spacing and nonempty sections. Structural lint, automat
 counts, dictionary hits and a successful save are not language-quality approval.
 Changed draft/choices invalidate affected review and require fresh preparation.
 Preserve all exact-byte, revision, receipt, cooldown and sandbox guards.
+
+## 6. Review every section; gate only on material defects
+
+Give the reviewer each complete pinned source/draft section pair, relevant
+sense decisions and any context needed to interpret it. Don't replay unrelated
+sections, raw lookup batches or prior transcripts. Compare meaning before style:
+check who did what, to whom, in which direction, by how much and under what
+conditions. Fluent prose is not proof of fidelity. Check numbers, formulas,
+units and citation structure with available local audits; inspect mismatches.
+Scripts cannot verify claim-to-citation alignment. Use `offline-audit --reuse`
+only for eligible unchanged reports.
+
+Report exceptions, not a second draft or a back-translation. Use `PASS` for a
+reviewed section with no findings, or one line per finding:
+`FIX` or `LOG` | location | intended meaning or requirement | defect | action.
+Keep section coverage and reviewed hashes on disk. A compact report does not
+replace reading every section or reviewing the complete assembled draft.
+
+- **`FIX`:** Repair before publication. Examples: reversed claim, wrong entity,
+  missing material qualification, broken citation binding, or loss of sourced
+  local text. Pin the exact passage and evidence. If repair remains blocked,
+  record it in `deferred-issues.md` and finish independent work.
+- **`LOG`:** Record and continue. Examples: awkward but accurate phrasing that
+  meets fluency requirements, preferred terminology when a faithful descriptive
+  term works, approved same-topic red links, or source disagreement faithfully
+  preserved. Put inherited source issues in `source-issues.md`. Do not wait for
+  zero findings or investigate inherited citations just because they look odd.
+  Concrete citation-integrity defects still require repair.
+
+Resolve `FIX` items in the same run with targeted corrections through the
+assigned worker. Recheck changed sections, affected dependencies and audits;
+retain accepted unrelated work. Review the full assembled article and exact
+prepared raw draft and offline preview as usual. No extra sign-off round.
+`LOG` is not a waiver: all existing editorial gates and account, revision,
+merge, pacing, proposal, read-back and uncertain-save guards still apply.
+
+Test workflow changes on short pinned source/draft pairs: known reversals,
+wrong entities and citation defects from the Thermodynamics, Special Relativity
+and Agriculture reviews, plus correct controls. Track critical misses, false
+alarms and total tokens per accepted section, including repair passes. Adopt
+token reductions only if review coverage and defect detection hold.

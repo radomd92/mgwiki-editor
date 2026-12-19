@@ -1,0 +1,32 @@
+{
+  "domain": "numerical analysis",
+  "evidence": [
+    "vocabulary.json",
+    "draft.wiki"
+  ],
+  "guidance": "Minimize the sum of squared residuals. Use toradroa for a numerical square, not a geometric square.",
+  "id": "TM-20261219-na-least-squares",
+  "problem": "Which quantity does least squares minimize?",
+  "promoted_at": "2026-12-19T15:03:10.577272+00:00",
+  "reviewed_vocabulary_sha256": "476d47ba867e87228581c5184d6d77ea8bccdf587d53259e0d5566604c21f0f8",
+  "scope": "general",
+  "source_job": "na-fix-20261219",
+  "source_language": "en",
+  "source_memory_sha256": "172292db2fbe30794afc013aff23e87ae2a90c46ceef0b57e16e0a01d866abd6",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg",
+  "term_candidates": [
+    {
+      "expression": "mampihena araka izay azo atao ny fitambaran' ny toradroan' ny sanda sisa",
+      "index": 77,
+      "sense": "Method minimizing squared differences.",
+      "status": "descriptive",
+      "term": "least squares"
+    }
+  ],
+  "vocabulary_indices": [
+    77
+  ],
+  "vocabulary_sha256": "476d47ba867e87228581c5184d6d77ea8bccdf587d53259e0d5566604c21f0f8"
+}

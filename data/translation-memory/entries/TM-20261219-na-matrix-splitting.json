@@ -1,0 +1,32 @@
+{
+  "domain": "numerical linear algebra",
+  "evidence": [
+    "vocabulary.json",
+    "draft.wiki"
+  ],
+  "guidance": "Describe the operation: a product of matrices for factorization, fahasamihafan' ny vohoka roa for splitting into a difference in an iterative method.",
+  "id": "TM-20261219-na-matrix-splitting",
+  "problem": "Matrix splitting and factorization can share a misleading label.",
+  "promoted_at": "2026-12-19T15:03:10.584331+00:00",
+  "reviewed_vocabulary_sha256": "476d47ba867e87228581c5184d6d77ea8bccdf587d53259e0d5566604c21f0f8",
+  "scope": "general",
+  "source_job": "na-fix-20261219",
+  "source_language": "en",
+  "source_memory_sha256": "172292db2fbe30794afc013aff23e87ae2a90c46ceef0b57e16e0a01d866abd6",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg",
+  "term_candidates": [
+    {
+      "expression": "fanoratana ny vohoka ho fahasamihafan' ny vohoka roa",
+      "index": 89,
+      "sense": "Decomposing a matrix to construct iterative methods.",
+      "status": "descriptive",
+      "term": "matrix splitting"
+    }
+  ],
+  "vocabulary_indices": [
+    89
+  ],
+  "vocabulary_sha256": "476d47ba867e87228581c5184d6d77ea8bccdf587d53259e0d5566604c21f0f8"
+}

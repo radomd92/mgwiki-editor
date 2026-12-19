@@ -1,0 +1,32 @@
+{
+  "domain": "finance",
+  "evidence": [
+    "vocabulary.json",
+    "draft.wiki"
+  ],
+  "guidance": "Use vola miditra for sales revenue. Price times quantity alone does not establish profit; check whether costs were deducted.",
+  "id": "TM-20261219-na-revenue",
+  "problem": "Revenue and profit differ.",
+  "promoted_at": "2026-12-19T15:03:10.601636+00:00",
+  "reviewed_vocabulary_sha256": "476d47ba867e87228581c5184d6d77ea8bccdf587d53259e0d5566604c21f0f8",
+  "scope": "general",
+  "source_job": "na-fix-20261219",
+  "source_language": "en",
+  "source_memory_sha256": "172292db2fbe30794afc013aff23e87ae2a90c46ceef0b57e16e0a01d866abd6",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg",
+  "term_candidates": [
+    {
+      "expression": "vola miditra",
+      "index": 174,
+      "sense": "Total sales receipts before expenses.",
+      "status": "descriptive",
+      "term": "revenue"
+    }
+  ],
+  "vocabulary_indices": [
+    174
+  ],
+  "vocabulary_sha256": "476d47ba867e87228581c5184d6d77ea8bccdf587d53259e0d5566604c21f0f8"
+}

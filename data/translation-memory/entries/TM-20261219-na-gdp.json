@@ -1,0 +1,32 @@
+{
+  "domain": "economics",
+  "evidence": [
+    "vocabulary.json",
+    "draft.wiki"
+  ],
+  "guidance": "Use harin-karena faobe for gross domestic product. Preserve geographic scope and distinguish growth rates from levels.",
+  "id": "TM-20261219-na-gdp",
+  "problem": "Domestic does not mean international.",
+  "promoted_at": "2026-12-19T15:03:10.603228+00:00",
+  "reviewed_vocabulary_sha256": "476d47ba867e87228581c5184d6d77ea8bccdf587d53259e0d5566604c21f0f8",
+  "scope": "general",
+  "source_job": "na-fix-20261219",
+  "source_language": "en",
+  "source_memory_sha256": "172292db2fbe30794afc013aff23e87ae2a90c46ceef0b57e16e0a01d866abd6",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg",
+  "term_candidates": [
+    {
+      "expression": "harin-karena faobe",
+      "index": 173,
+      "sense": "The value of final goods and services produced within a territory over a period.",
+      "status": "descriptive",
+      "term": "gross domestic product"
+    }
+  ],
+  "vocabulary_indices": [
+    173
+  ],
+  "vocabulary_sha256": "476d47ba867e87228581c5184d6d77ea8bccdf587d53259e0d5566604c21f0f8"
+}

@@ -1,0 +1,32 @@
+{
+  "domain": "computing",
+  "evidence": [
+    "vocabulary.json",
+    "draft.wiki"
+  ],
+  "guidance": "Use fahitsiana voafetra when only a limited number of digits can be retained.",
+  "id": "TM-20261219-na-finite-precision",
+  "problem": "Finite precision limits representability.",
+  "promoted_at": "2026-12-19T15:03:10.593823+00:00",
+  "reviewed_vocabulary_sha256": "476d47ba867e87228581c5184d6d77ea8bccdf587d53259e0d5566604c21f0f8",
+  "scope": "general",
+  "source_job": "na-fix-20261219",
+  "source_language": "en",
+  "source_memory_sha256": "172292db2fbe30794afc013aff23e87ae2a90c46ceef0b57e16e0a01d866abd6",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg",
+  "term_candidates": [
+    {
+      "expression": "fahitsiana voafetra",
+      "index": 39,
+      "sense": "limited numerical precision",
+      "status": "descriptive",
+      "term": "finite precision"
+    }
+  ],
+  "vocabulary_indices": [
+    39
+  ],
+  "vocabulary_sha256": "476d47ba867e87228581c5184d6d77ea8bccdf587d53259e0d5566604c21f0f8"
+}

@@ -1,0 +1,40 @@
+{
+  "domain": "mathematics",
+  "evidence": [
+    "vocabulary.json",
+    "draft.wiki"
+  ],
+  "guidance": "Use fetra for a limiting value, sintona for the derivative and fikajiana sintona for differentiation. Identify which quantity approaches zero in a difference quotient.",
+  "id": "TM-20261219-na-calculus",
+  "problem": "A limit and a derivative describe different objects.",
+  "promoted_at": "2026-12-19T15:03:10.599919+00:00",
+  "reviewed_vocabulary_sha256": "476d47ba867e87228581c5184d6d77ea8bccdf587d53259e0d5566604c21f0f8",
+  "scope": "general",
+  "source_job": "na-fix-20261219",
+  "source_language": "en",
+  "source_memory_sha256": "172292db2fbe30794afc013aff23e87ae2a90c46ceef0b57e16e0a01d866abd6",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg",
+  "term_candidates": [
+    {
+      "expression": "fetra",
+      "index": 45,
+      "sense": "limit of a sequence",
+      "status": "descriptive",
+      "term": "limit"
+    },
+    {
+      "expression": "sintona",
+      "index": 67,
+      "sense": "derivative of a function; verb sense 'to differentiate a function'",
+      "status": "descriptive",
+      "term": "derivative / differentiate"
+    }
+  ],
+  "vocabulary_indices": [
+    45,
+    67
+  ],
+  "vocabulary_sha256": "476d47ba867e87228581c5184d6d77ea8bccdf587d53259e0d5566604c21f0f8"
+}

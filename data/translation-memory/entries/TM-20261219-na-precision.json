@@ -1,0 +1,40 @@
+{
+  "domain": "mathematics",
+  "evidence": [
+    "vocabulary.json",
+    "draft.wiki"
+  ],
+  "guidance": "Use fahitsiana azo fidina for selectable precision, fahitsiana voafetra for finite precision and fahitsiana tsy manam-petra for ideal infinite precision. Do not promise exact results from adjustable digit counts.",
+  "id": "TM-20261219-na-precision",
+  "problem": "Arbitrary precision need not be infinite.",
+  "promoted_at": "2026-12-19T15:03:10.590723+00:00",
+  "reviewed_vocabulary_sha256": "476d47ba867e87228581c5184d6d77ea8bccdf587d53259e0d5566604c21f0f8",
+  "scope": "general",
+  "source_job": "na-fix-20261219",
+  "source_language": "en",
+  "source_memory_sha256": "172292db2fbe30794afc013aff23e87ae2a90c46ceef0b57e16e0a01d866abd6",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg",
+  "term_candidates": [
+    {
+      "expression": "kajy amin' ny fahitsiana tsy manam-petra",
+      "index": 37,
+      "sense": "ideal arithmetic with unbounded precision",
+      "status": "descriptive",
+      "term": "infinite precision arithmetic"
+    },
+    {
+      "expression": "kajy amin' ny fahitsiana azo fidina",
+      "index": 131,
+      "sense": "computer arithmetic with precision not fixed in advance",
+      "status": "descriptive",
+      "term": "arbitrary-precision arithmetic"
+    }
+  ],
+  "vocabulary_indices": [
+    37,
+    131
+  ],
+  "vocabulary_sha256": "476d47ba867e87228581c5184d6d77ea8bccdf587d53259e0d5566604c21f0f8"
+}

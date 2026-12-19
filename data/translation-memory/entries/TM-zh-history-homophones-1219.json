@@ -1,0 +1,21 @@
+{
+  "domain": "history",
+  "evidence": [
+    "context-review.md",
+    "notes.wiki"
+  ],
+  "guidance": "Check original characters and roles before merging links. Distinguish people by office or polity; keep characters beside otherwise ambiguous technical labels.",
+  "id": "TM-zh-history-homophones-1219",
+  "problem": "Different historical names or terms share a toneless pinyin spelling.",
+  "promoted_at": "2026-12-19T23:18:10.530911+00:00",
+  "scope": "general",
+  "source_job": "qin-zh-1219-r1",
+  "source_language": "zh",
+  "source_memory_sha256": "92fa2d0fb2d3372e0aa63d09506ac465ecce1fe123467ddddd5b057d5f5bad7e",
+  "source_sections": [
+    "02-历史",
+    "08-經濟"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

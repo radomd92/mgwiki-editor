@@ -1,0 +1,49 @@
+{
+  "domain": "mathematics/arithmetic",
+  "evidence": [
+    "vocabulary.json",
+    "sections/elementary/notes.wiki",
+    "term-style-decisions.md"
+  ],
+  "guidance": "For b | a, b is the mpizara and a is a multiple of b (henenin' ny b). Check against a = bq. For Euclidean division by nonzero b, ambiny includes zero and is less than |b|.",
+  "id": "TM-20261219-divisor-direction",
+  "problem": "Translating divides and is divisible by can reverse the operands.",
+  "promoted_at": "2026-12-19T14:38:55.381957+00:00",
+  "reviewed_vocabulary_sha256": "7577b934c2dd91db51c1ff0c13f11020a807da4835fe23e324c962e19e49436d",
+  "scope": "general",
+  "source_job": "nt-fix-20261219",
+  "source_language": "en",
+  "source_memory_sha256": "1114a61fdc651cd0a3921ca47a3d8b66defcd646b1d2dcd74366b093b145389f",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg",
+  "term_candidates": [
+    {
+      "expression": "mpizara",
+      "index": 20,
+      "sense": "integer that divides another",
+      "status": "descriptive",
+      "term": "divisor"
+    },
+    {
+      "expression": "heneniny",
+      "index": 21,
+      "sense": "product of an integer and another integer",
+      "status": "descriptive",
+      "term": "multiple"
+    },
+    {
+      "expression": "ambiny",
+      "index": 22,
+      "sense": "leftover from integer division",
+      "status": "descriptive",
+      "term": "remainder"
+    }
+  ],
+  "vocabulary_indices": [
+    20,
+    21,
+    22
+  ],
+  "vocabulary_sha256": "7577b934c2dd91db51c1ff0c13f11020a807da4835fe23e324c962e19e49436d"
+}

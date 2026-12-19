@@ -1,0 +1,41 @@
+{
+  "domain": "mathematics/algebraic number theory",
+  "evidence": [
+    "vocabulary.json",
+    "sections/algebra/notes.wiki",
+    "source-issues.md"
+  ],
+  "guidance": "Define vatana isa as a finite extension of the rationals. For prime ideals (idealy voalohany) and units, identify the relevant peratra explicitly. In number field arithmetic this is often the ring of algebraic integers. Check where inverses must lie.",
+  "id": "TM-20261219-number-field-ring",
+  "problem": "A reference to a number field can conceal which ring supplies the ideals or units.",
+  "promoted_at": "2026-12-19T14:38:55.391898+00:00",
+  "reviewed_vocabulary_sha256": "7577b934c2dd91db51c1ff0c13f11020a807da4835fe23e324c962e19e49436d",
+  "scope": "general",
+  "source_job": "nt-fix-20261219",
+  "source_language": "en",
+  "source_memory_sha256": "1114a61fdc651cd0a3921ca47a3d8b66defcd646b1d2dcd74366b093b145389f",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg",
+  "term_candidates": [
+    {
+      "expression": "vatana isa",
+      "index": 51,
+      "sense": "finite extension of rational field",
+      "status": "descriptive",
+      "term": "number field"
+    },
+    {
+      "expression": "idealy voalohany",
+      "index": 112,
+      "sense": "prime ideal of a ring",
+      "status": "descriptive",
+      "term": "prime ideal"
+    }
+  ],
+  "vocabulary_indices": [
+    51,
+    112
+  ],
+  "vocabulary_sha256": "7577b934c2dd91db51c1ff0c13f11020a807da4835fe23e324c962e19e49436d"
+}

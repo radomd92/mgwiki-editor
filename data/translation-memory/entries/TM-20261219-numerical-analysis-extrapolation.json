@@ -1,0 +1,32 @@
+{
+  "domain": "numerical analysis",
+  "evidence": [
+    "vocabulary.json",
+    "draft.wiki"
+  ],
+  "guidance": "For fanohizana ara-kajy, specify estimation beyond the range of known inputs. A missing point between observations calls for interpolation instead.",
+  "id": "TM-20261219-numerical-analysis-extrapolation",
+  "problem": "Extrapolation can sound like ordinary continuation.",
+  "promoted_at": "2026-12-19T14:48:34.711992+00:00",
+  "reviewed_vocabulary_sha256": "385ef8d6d08b2b921a6de8c639ec6029120ef44406530a8f7302c57c5bd10905",
+  "scope": "general",
+  "source_job": "backlog-q11216-numerical-analysis-20261219-a1",
+  "source_language": "en",
+  "source_memory_sha256": "f771f63bfc7f2aa9eed43b9b4603ac2847769d60c84526d77bedaf0808b7b6a5",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg",
+  "term_candidates": [
+    {
+      "expression": "fanohizana ara-kajy",
+      "index": 75,
+      "sense": "Estimating a function value outside known points.",
+      "status": "descriptive",
+      "term": "extrapolation"
+    }
+  ],
+  "vocabulary_indices": [
+    75
+  ],
+  "vocabulary_sha256": "385ef8d6d08b2b921a6de8c639ec6029120ef44406530a8f7302c57c5bd10905"
+}

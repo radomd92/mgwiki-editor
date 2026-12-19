@@ -1,0 +1,41 @@
+{
+  "domain": "mathematics / numerical analysis",
+  "evidence": [
+    "vocabulary.json",
+    "term-style-decisions.md",
+    "draft.wiki"
+  ],
+  "guidance": "Use fomba ara-isa for a numerical method. Reserve fanombanana anelanelany for interpolation within the range of known data. Check where the requested input lies, not where the estimated output falls.",
+  "id": "TM-20261219-numerical-analysis-interpolation",
+  "problem": "Numerical method and interpolation differ in scope.",
+  "promoted_at": "2026-12-19T14:48:34.708747+00:00",
+  "reviewed_vocabulary_sha256": "385ef8d6d08b2b921a6de8c639ec6029120ef44406530a8f7302c57c5bd10905",
+  "scope": "general",
+  "source_job": "backlog-q11216-numerical-analysis-20261219-a1",
+  "source_language": "en",
+  "source_memory_sha256": "f771f63bfc7f2aa9eed43b9b4603ac2847769d60c84526d77bedaf0808b7b6a5",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg",
+  "term_candidates": [
+    {
+      "expression": "fomba ara-isa",
+      "index": 19,
+      "sense": "method using numerical approximation to solve a mathematical problem",
+      "status": "descriptive",
+      "term": "numerical method"
+    },
+    {
+      "expression": "fanombanana anelanelany",
+      "index": 20,
+      "sense": "estimating a function value between known points",
+      "status": "descriptive",
+      "term": "interpolation"
+    }
+  ],
+  "vocabulary_indices": [
+    19,
+    20
+  ],
+  "vocabulary_sha256": "385ef8d6d08b2b921a6de8c639ec6029120ef44406530a8f7302c57c5bd10905"
+}

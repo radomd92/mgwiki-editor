@@ -1,0 +1,48 @@
+{
+  "domain": "mathematics",
+  "evidence": [
+    "vocabulary.json",
+    "draft.wiki"
+  ],
+  "guidance": "Use fanovana ho endrika misaraka for replacing a continuous problem with a discrete model. Name that replacement when explaining discretization error. For truncation, identify the omitted terms or stopped steps. Do not assume the categories are mutually exclusive.",
+  "id": "TM-20261219-numerical-analysis-errors",
+  "problem": "Truncation and discretization errors need the cause stated explicitly.",
+  "promoted_at": "2026-12-19T14:48:34.736669+00:00",
+  "reviewed_vocabulary_sha256": "385ef8d6d08b2b921a6de8c639ec6029120ef44406530a8f7302c57c5bd10905",
+  "scope": "general",
+  "source_job": "backlog-q11216-numerical-analysis-20261219-a1",
+  "source_language": "en",
+  "source_memory_sha256": "f771f63bfc7f2aa9eed43b9b4603ac2847769d60c84526d77bedaf0808b7b6a5",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg",
+  "term_candidates": [
+    {
+      "expression": "fanovana ho endrika misaraka",
+      "index": 54,
+      "sense": "replacing a continuous problem by a discrete one",
+      "status": "descriptive",
+      "term": "discretization"
+    },
+    {
+      "expression": "fahadisoana amin' ny fanapahana ny dingana",
+      "index": 61,
+      "sense": "error from terminating/approximating an iterative or mathematical procedure",
+      "status": "descriptive",
+      "term": "truncation error"
+    },
+    {
+      "expression": "fahadisoana vokatry ny fanovana ho endrika misaraka",
+      "index": 62,
+      "sense": "error from replacing continuous problem by discrete problem",
+      "status": "descriptive",
+      "term": "discretization error"
+    }
+  ],
+  "vocabulary_indices": [
+    54,
+    61,
+    62
+  ],
+  "vocabulary_sha256": "385ef8d6d08b2b921a6de8c639ec6029120ef44406530a8f7302c57c5bd10905"
+}

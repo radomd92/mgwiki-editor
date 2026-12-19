@@ -1,0 +1,41 @@
+{
+  "domain": "mathematics",
+  "evidence": [
+    "vocabulary.json",
+    "term-style-decisions.md",
+    "sections/elementary/notes.wiki"
+  ],
+  "guidance": "For prime integers, use isa tsy azo tsinjaraina. Keep the lower bound greater than one and specify exactly two positive divisors. Use miabo for strictly positive; zero is excluded.",
+  "id": "TM-20261219-positive-prime-integers",
+  "problem": "Prime definitions can lose the restriction to positive divisors or admit 1.",
+  "promoted_at": "2026-12-19T14:38:55.384583+00:00",
+  "reviewed_vocabulary_sha256": "7577b934c2dd91db51c1ff0c13f11020a807da4835fe23e324c962e19e49436d",
+  "scope": "general",
+  "source_job": "nt-fix-20261219",
+  "source_language": "en",
+  "source_memory_sha256": "1114a61fdc651cd0a3921ca47a3d8b66defcd646b1d2dcd74366b093b145389f",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg",
+  "term_candidates": [
+    {
+      "expression": "isa tsy azo tsinjaraina",
+      "index": 250,
+      "sense": "positive integer greater than one with no positive divisors other than one and itself",
+      "status": "descriptive",
+      "term": "prime number"
+    },
+    {
+      "expression": "miabo",
+      "index": 274,
+      "sense": "Greater than zero.",
+      "status": "descriptive",
+      "term": "positive"
+    }
+  ],
+  "vocabulary_indices": [
+    250,
+    274
+  ],
+  "vocabulary_sha256": "7577b934c2dd91db51c1ff0c13f11020a807da4835fe23e324c962e19e49436d"
+}

@@ -1,0 +1,56 @@
+{
+  "domain": "mathematics",
+  "evidence": [
+    "vocabulary.json",
+    "draft.wiki"
+  ],
+  "guidance": "For conditioning, describe how the solution responds to small input changes: mora tohina or tsy mora tohina amin' ny fiovana madinika. For numerical stability (faharetana ara-isa), describe the algorithm's treatment of computational errors.",
+  "id": "TM-20261219-numerical-analysis-conditioning",
+  "problem": "Problem conditioning and algorithm stability can be conflated.",
+  "promoted_at": "2026-12-19T14:48:34.728729+00:00",
+  "reviewed_vocabulary_sha256": "385ef8d6d08b2b921a6de8c639ec6029120ef44406530a8f7302c57c5bd10905",
+  "scope": "general",
+  "source_job": "backlog-q11216-numerical-analysis-20261219-a1",
+  "source_language": "en",
+  "source_memory_sha256": "f771f63bfc7f2aa9eed43b9b4603ac2847769d60c84526d77bedaf0808b7b6a5",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg",
+  "term_candidates": [
+    {
+      "expression": "fahatsapan' ny olana",
+      "index": 51,
+      "sense": "sensitivity of a problem's solution to small input changes",
+      "status": "descriptive",
+      "term": "conditioning"
+    },
+    {
+      "expression": "mora tohina amin' ny fiovana madinika",
+      "index": 52,
+      "sense": "problem highly sensitive to small input changes",
+      "status": "descriptive",
+      "term": "ill-conditioned"
+    },
+    {
+      "expression": "tsy mora tohina amin' ny fiovana madinika",
+      "index": 53,
+      "sense": "problem not highly sensitive to small input changes",
+      "status": "descriptive",
+      "term": "well-conditioned"
+    },
+    {
+      "expression": "faharetana ara-isa",
+      "index": 68,
+      "sense": "algorithm property that errors do not grow much",
+      "status": "descriptive",
+      "term": "numerical stability"
+    }
+  ],
+  "vocabulary_indices": [
+    51,
+    52,
+    53,
+    68
+  ],
+  "vocabulary_sha256": "385ef8d6d08b2b921a6de8c639ec6029120ef44406530a8f7302c57c5bd10905"
+}

@@ -1,0 +1,40 @@
+{
+  "domain": "mathematics",
+  "evidence": [
+    "vocabulary.json",
+    "draft.wiki"
+  ],
+  "guidance": "Contrast fomba mivantana (finite steps under exact arithmetic) with fomba mamerimberina (successive approximations). Preserve precision assumptions and convergence conditions. Neither label guarantees an exact computed result.",
+  "id": "TM-20261219-numerical-analysis-methods",
+  "problem": "Direct and iterative methods can be mistaken for exact and inexact results.",
+  "promoted_at": "2026-12-19T14:48:34.718642+00:00",
+  "reviewed_vocabulary_sha256": "385ef8d6d08b2b921a6de8c639ec6029120ef44406530a8f7302c57c5bd10905",
+  "scope": "general",
+  "source_job": "backlog-q11216-numerical-analysis-20261219-a1",
+  "source_language": "en",
+  "source_memory_sha256": "f771f63bfc7f2aa9eed43b9b4603ac2847769d60c84526d77bedaf0808b7b6a5",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg",
+  "term_candidates": [
+    {
+      "expression": "fomba mivantana",
+      "index": 35,
+      "sense": "method solving a problem in finitely many steps",
+      "status": "descriptive",
+      "term": "direct method"
+    },
+    {
+      "expression": "fomba mamerimberina",
+      "index": 36,
+      "sense": "method forming successive approximations approaching a limit",
+      "status": "descriptive",
+      "term": "iterative method"
+    }
+  ],
+  "vocabulary_indices": [
+    35,
+    36
+  ],
+  "vocabulary_sha256": "385ef8d6d08b2b921a6de8c639ec6029120ef44406530a8f7302c57c5bd10905"
+}

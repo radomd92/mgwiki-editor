@@ -1,0 +1,41 @@
+{
+  "domain": "mathematics/number theory",
+  "evidence": [
+    "vocabulary.json",
+    "sections/analytic/notes.wiki",
+    "notes.wiki"
+  ],
+  "guidance": "Use lefa manisa ny mpizara for the count at one integer. For the summatory function retain isan' ny mpizara inside the sum and specify the range of integers.",
+  "id": "TM-20261219-divisor-count-sums",
+  "problem": "Summing divisor counts can be mistaken for adding the divisors themselves.",
+  "promoted_at": "2026-12-19T14:38:55.387635+00:00",
+  "reviewed_vocabulary_sha256": "7577b934c2dd91db51c1ff0c13f11020a807da4835fe23e324c962e19e49436d",
+  "scope": "general",
+  "source_job": "nt-fix-20261219",
+  "source_language": "en",
+  "source_memory_sha256": "1114a61fdc651cd0a3921ca47a3d8b66defcd646b1d2dcd74366b093b145389f",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg",
+  "term_candidates": [
+    {
+      "expression": "lefa manisa ny mpizara",
+      "index": 198,
+      "sense": "function counting positive divisors",
+      "status": "descriptive",
+      "term": "divisor-counting function"
+    },
+    {
+      "expression": "lefa manome ny tambatry ny isan' ny mpizara",
+      "index": 199,
+      "sense": "summatory function of divisor counts",
+      "status": "descriptive",
+      "term": "divisor summatory function"
+    }
+  ],
+  "vocabulary_indices": [
+    198,
+    199
+  ],
+  "vocabulary_sha256": "7577b934c2dd91db51c1ff0c13f11020a807da4835fe23e324c962e19e49436d"
+}

@@ -60,6 +60,8 @@ if __name__ == "__main__":
         result = langlinks(wiki, "en", titles, "mg")
     elif mode == "mgpages":
         result = query_pages(wiki, "mg", titles)
+    elif mode == "entext":
+        result = query_pages(wiki, "en", titles)
     else:
         raise SystemExit("unknown mode")
     out_path.write_text(json.dumps(result, ensure_ascii=False, indent=2), encoding="utf-8")

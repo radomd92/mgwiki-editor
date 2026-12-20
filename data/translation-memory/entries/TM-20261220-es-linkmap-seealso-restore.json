@@ -1,0 +1,21 @@
+{
+  "domain": "article assembly",
+  "evidence": [
+    "evidence/final-editorial-review.md",
+    "assembly-v1/link-decisions.json"
+  ],
+  "guidance": "After section assembly/link adaptation, restore every Jereo koa entry as a live [[translated title]] link, including red links, and keep ordinary unresolved source links as documented plain-text fallbacks.",
+  "id": "TM-20261220-es-linkmap-seealso-restore",
+  "problem": "Link-map adaptation strips translated See also red links to plain text, violating the live-link rule for Jereo koa entries.",
+  "promoted_at": "2026-12-20T16:49:28.472935+00:00",
+  "scope": "general",
+  "source_job": "ciudad-de-mexico-es-20261220",
+  "source_language": "es",
+  "source_memory_sha256": "94dd075181a50cbe40b92c4e8592d7a82feb8a8ec4a739224c1b35a31d586f23",
+  "source_sections": [
+    "01-toponimia",
+    "27-appendices"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

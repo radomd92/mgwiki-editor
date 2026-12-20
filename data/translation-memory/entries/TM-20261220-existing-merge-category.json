@@ -1,0 +1,20 @@
+{
+  "domain": "existing-article merge",
+  "evidence": [
+    "evidence/final-editorial-review.md",
+    "sections/00-lead/notes.wiki"
+  ],
+  "guidance": "Preserve existing images and exact category links, merge useful local statements, correct malformed/outdated fields from dated source, document every replacement, and append the existing category once at article end.",
+  "id": "TM-20261220-existing-merge-category",
+  "problem": "Short unsourced existing Malay article has its own infobox, images and category; a fresh translation can drop local work or keep stale errors.",
+  "promoted_at": "2026-12-20T16:49:28.473513+00:00",
+  "scope": "general",
+  "source_job": "ciudad-de-mexico-es-20261220",
+  "source_language": "es",
+  "source_memory_sha256": "94dd075181a50cbe40b92c4e8592d7a82feb8a8ec4a739224c1b35a31d586f23",
+  "source_sections": [
+    "00-lead"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

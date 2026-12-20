@@ -1,0 +1,20 @@
+{
+  "domain": "markup/templates",
+  "evidence": [
+    "sections/09-historia-siglo-xxi/notes.wiki",
+    "draft.wiki"
+  ],
+  "guidance": "Convert to a centered native [[File:...|center|width|caption]] embed, preserving the exact Commons filename, width, caption, caption links and refs.",
+  "id": "TM-20261220-es-panorama-native-file",
+  "problem": "Spanish Wikipedia {{Panorama|File|width|caption}} wrappers may be unsupported locally and hide the caption/file relationship.",
+  "promoted_at": "2026-12-20T16:49:28.472234+00:00",
+  "scope": "general",
+  "source_job": "ciudad-de-mexico-es-20261220",
+  "source_language": "es",
+  "source_memory_sha256": "94dd075181a50cbe40b92c4e8592d7a82feb8a8ec4a739224c1b35a31d586f23",
+  "source_sections": [
+    "09-historia-siglo-xxi"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

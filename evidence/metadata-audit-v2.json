@@ -1,0 +1,1039 @@
+{
+  "artifacts": {},
+  "draft": "draft.wiki",
+  "draft_sha256": "622241e6b2f02e79808b222ba597c97ade2fdcf28af48ef943ce8c0be780f2de",
+  "expansions": [],
+  "files": [
+    {
+      "filename": "Able-seaman-scaling-winch.JPG",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Albatun Dod.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Amerigo vespucci 1976 nyc aufgetakelt.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Arklow Valiant (IMO 9772541).jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Atlas pittoresque pl 096.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Borobudur ship.JPG",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Brosen northern side lauching2.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Brosen plimsoll line en.svg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Brosen shipsmovemensonthewave.svg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Bugwinkel39.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "CargoVslBadWeather.JPG",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Colombo.Express.wmt.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Container ships President Truman (IMO 8616283) and President Kennedy (IMO 8616295) at San Francisco.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Containerterminal Altenwerder (Hamburg-Altenwerder).Iris Bolten.4.phb.ajb.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Ferry-rudder-and-propeller.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Freedom of the seas construction.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Hurma, Hans ja Voima.JPG",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Jafrabad Chittagong shipbreaking (8).JPG",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Japanese-Tokugawa-Ship-Ataka-Maru.png",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "K-stack.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Lines plan en.svg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Maler der Grabkammer des Menna 013.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Nao Victoria.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "OilCleanupAfterValdezSpill.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Phoenician ship.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Polarfront.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Queen Mary 2 05 KMJ.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "RMS Titanic 3.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Santa-Maria.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Ship diagram-numbers.svg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Ship pumping ballast water.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Shipbreakingbangladesh2.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Trafalgar-Auguste Mayer.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Two Main Engines, V12.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "USS Harry S. Truman alongside USNS John Lenthall.jpg",
+      "license_approved": false,
+      "metadata": []
+    },
+    {
+      "filename": "Wappen von Köln.JPG",
+      "license_approved": false,
+      "metadata": []
+    }
+  ],
+  "limits": "Caller-supplied pinned evidence, not fresh availability or authenticated origin by itself. Conflicting versions retained, never silently selected. Missing local description pages do not disprove shared-file availability. Review license restrictions, exact call/file mapping, template contracts and final guarded render separately. No resource fetch or gate clearance.",
+  "schema": 1,
+  "status": "review_required",
+  "templates": [
+    {
+      "call": "{{Cite web|url=https://www.britannica.com/technology/ship/History-of-ships|title=Ship - Maritime, Navigation, Exploration &#124; Britannica}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite web| title=Review of Maritime Transport 2024 | website=UNCTAD | date=2024-10-22 | url=https://unctad.org/publication/review-maritime-transport-2024 | access-date=2024-11-07}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{lahatsoratra antsipirihany|Voambolana an-dranomasina (A–L)}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{lahatsoratra antsipirihany|Voambolana an-dranomasina (M–Z)}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Cite journal|last=Cutler|first=Thomas J.|date=October 2017|title=Bluejacket's Manual – Of Ships and Boats and ... |url=https://www.usni.org/magazines/naval-history-magazine/2017/october/bluejackets-manual-ships-and-boats-and|journal=Naval History Magazine|volume=31|issue=5}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Citation|last=Williams |first=Charles Frederic |title=Utmost care to Watercourses |url=https://books.google.com/books?id=2TlJAAAAYAAJ&pg=PA440 |volume=28 |page=440 |year=1895 |editor-last=Merrill |editor-first=John Houston |series=The American and English Encyclopædia of Law |contribution=Vessel |publisher=Edward Thompson Company |editor2-last=Williams |editor2-first=Charles Frederic |editor3-last=Michie |editor3-first=Thomas Johnson |editor4-last=Garland |editor4-first=David Shephard}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book|last1=MacGregor |first1=David R. |title=Merchant sailing ships. 1815–1850: supremacy of sail |date=1984 |publisher=Conway Maritime Press |location=London |isbn=0-85177-294-3}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book|last1=Bennett |first1=Jenny |title=Sailing rigs: an illustrated guide |date=2005 |publisher=Chatham |location=London |isbn=1-86176-243-7 |edition=1. publ}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book|last1=Reid |first1=Phillip |title=The merchant ship in the British Atlantic, 1600–1800: continuity and innovation in a key technology |date=2020 |publisher=Brill |location=Leiden Boston |isbn=978-90-04-42408-1}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book|last1=Underhill |first1=Harold |title=Sailing Ship Rigs and Rigging with authentic plans of famous vessels of the nineteenth and twentieth centuries |date=1955 |publisher=Brown, Son and Ferguson |location=Glasgow |isbn=0-85174-176-2}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Cite web|last=Chief of Naval Operations |author-link=Chief of Naval Operations |date=March 2001 |title=The Saga of the Submarine: Early Years to the Beginning of Nuclear Power |url=http://www.navy.mil/navydata/cno/n87/history/subsaga5.html |access-date=2008-10-03 |publisher=United States Navy}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Cite book|last=Curzan|first=Anne|url=https://books.google.com/books?id=qQ20vvzacXMC&q=ship+as+she|title=Gender Shifts in the History of English|date=2003-04-24|publisher=Cambridge University Press|isbn=978-1-139-43668-7|pages=83–132|language=en}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite web|last=Rumble|first=Robert|url=https://www.iwm.org.uk/history/why-do-ships-have-a-gender|title=Why do ships have a gender?|publisher=[[Imperial War Museum]]|date=2019-04-24|access-date=2025-11-16}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{lahatsoratra antsipirihany|Tantara an-dranomasina}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{lahatsoratra antsipirihany|Sambo lay}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book|last1=Adams |first1=Jonathan |title=A maritime archaeology of ships: innovation and social change in medieval and early modern Europe |date=2013 |location=Oxford, UK |isbn=978-1-84217-297-1 |edition=1st}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book|last1=Casson |first1=Lionel |title=Ships and seamanship in the ancient world |date=1995 |publisher=Johns Hopkins University Press |location=Baltimore |isbn=0-8018-5130-0}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book|last1=Jett |first1=Stephen C. |title=Ancient ocean crossings: reconsidering the case for contacts with the pre-Columbian Americas |date=2017 |publisher=The University of Alabama Press |location=Tuscaloosa |isbn=978-0-8173-1939-7}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite web|title=Alexandria – Civitavecchia distance is 1142 NM – SeaRoutes |url=https://classic.searoutes.com/routing/4294967629/4294968202?speed=20&panama=true&suez=true&kiel=true&rivers=block&roads=block |website=m.classic.searoutes.com |access-date=16 June 2022 |language=en }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{lahatsoratra antsipirihany|Sambo tao Roma taloha}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Cite web|last=Marine |first=Mega |date=2024-08-09 |title=The Eleppu Project: Exploring Shipbuilding and Navigation in the Ancient Near East |url=https://www.shipmachineryparts.com/post/the-eleppu-project-exploring-shipbuilding-and-navigation-in-the-ancient-near-east |access-date=2025-09-28 |website=Mega Marine |language=en }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book|last1=Horridge |first1=Adrian |editor1-last=Bellwood |editor1-first=Peter |title=The Austronesians: historical and comparative perspectives |date=2006 |location=Canberra, ACT |isbn=978-0-7315-2132-6}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Cite journal|last=Doran |first=Edwin Jr. |date=1974 |title=Outrigger Ages |url=http://www.jps.auckland.ac.nz/document//Volume_83_1974/Volume_83%2C_No._2/Outrigger_ages%2C_by_Edwin_Doran_Jnr.%2C_p_130-140/p1 |journal=The Journal of the Polynesian Society |volume=83 |issue=2 |pages=130–140 |access-date=2019-09-29 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Cite book|title=The Phantom Voyagers: Evidence of Indonesian Settlement in Africa in Ancient Times|last=Dick-Read|first=Robert|publisher=Thurlton|year=2005}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Cite journal|last=Manguin |first=Pierre-Yves |date=1993 |title=Trading Ships of the South China Sea. Shipbuilding Techniques and Their Role in the History of the Development of Asian Trade Networks |journal=Journal of the Economic and Social History of the Orient |pages=253–280}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Cite journal|last=Christie |first=Anthony |date=1957 |title=An Obscure Passage from the \"Periplus: ΚΟΛΑΝΔΙΟϕΩΝΤΑ ΤΑ ΜΕΓΙΣΤΑ\" |journal=Bulletin of the School of Oriental and African Studies, University of London |volume=19 |pages=345–353 |doi=10.1017/S0041977X00133105 |s2cid=162840685 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Cite journal|date=2008 |editor-last=Hauser-Schäublin |editor-first=Brigitta |editor2-last=Ardika |editor2-first=I Wayan |title=Burials, Texts and Rituals: Ethnoarchaeological Investigations in North Bali, Indonesia |journal=Göttinger Beiträge zur Ethnologie |doi=10.17875/gup2008-416 |isbn=978-3-940344-12-0 |issn=2512-6814|doi-access=free }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Cite journal|last=Jákl |first=Jiří |date=2020 |title=The Sea and Seacoast in Old Javanese Court Poetry: Fishermen, Ports, Ships, and Shipwrecks in the Literary Imagination |journal=Archipel |volume=100 |issue=100 |pages=69–90 |doi=10.4000/archipel.2078 |s2cid=229391249 |issn=0044-8613|doi-access=free }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Cite journal|last=Manguin |first=Pierre-Yves |year=2021 |title=The assembly of hulls in Southeast Asian shipbuilding traditions: from lashings to treenails |journal=Archaeonautica |volume=21 |issue=21 |pages=137–140 |doi=10.4000/archaeonautica.2397 |s2cid=251869471 |issn=0154-1854|doi-access=free }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book|last1=Mott |first1=Lawrence V. |title=The development of the rudder: a technological tale |date=1997 |publisher=Texas A&M university press |location=College Station |isbn=0-89096-723-7}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book|last1=Pham |first1=Charlotte Minh-Hà L. |url=https://www.academia.edu/10065854 |title=Training Manual for the UNESCO Foundation Course on the Protection and Management of Underwater Cultural Heritage in Asia and the Pacific |date=2012 |publisher=UNESCO Bangkok, Asia and Pacific Regional Bureau for Education |isbn=978-92-9223-414-0 |location=Bangkok |chapter=Unit 14: Asian Shipbuilding (Training Manual for the UNESCO Foundation Course on the Protection and Management of the Underwater Cultural Heritage)}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Cite journal|last=Maguin|first=Pierre-Yves|date=September 1980|title=The Southeast Asian Ship: An Historical Approach|journal=Journal of Southeast Asian Studies|volume=11|issue=2|pages=266–276|doi=10.1017/S002246340000446X|jstor=20070359|s2cid=162220129 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Cite book|author=[[Agatharchides]] |others=in [[Wilfred Harvey Schoff]] (Secretary of the [[Philadelphia Civic Center|Commercial Museum of Philadelphia]]) with a foreword by W.P. Wilson, Sc. Director, [[University of Pennsylvania Museum of Archaeology and Anthropology|The Philadelphia Museums]]. |title=[[Periplus of the Erythraean Sea]]: Travel and Trade in the Indian Ocean by a Merchant of the First Century, Translated from the Greek and Annotated |publisher=Longmans, Green, and Co. |year=1912 |location=New York |pages=50; 57 (for quote)}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite journal|title=The Uluburun shipwreck: an overview |journal=International Journal of Nautical Archaeology |volume=27|issue=3|page=188 |first = Cemal |last = Pulak |year=1998 |doi=10.1111/j.1095-9270.1998.tb00803.x}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Cite book|last=Woodman |first=Richard |title=The History of the Ship |publisher=Lyons Press |year=1987 |location=New York |page=16 |quote=Cabotage refers to navigation along the coastline}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Cite book|last=Turnbull |first=Stephen |title=Samurai Warfare |publisher=Cassell & Co |year=1996 |isbn=1-85409-280-4 |location=London |page=102}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book|title=Empire of the Winds: The Global Role of Asia's Great Archipelago|last=Bowring|first=Philip|publisher=I.B. Tauris & Co. Ltd|place=London, New York|date=2019|isbn=978-1-78831-446-6}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Cite journal|last=Averoes|first=Muhammad|date=2022|title=Re-Estimating the Size of Javanese Jong Ship|journal=HISTORIA: Jurnal Pendidik Dan Peneliti Sejarah|volume=5|issue=1|pages=57–64|doi=10.17509/historia.v5i1.39181|s2cid=247335671|doi-access=free}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{lahatsoratra antsipirihany|Sambo tamin' ny vanimpotoana antenatenany}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Cite book|last1=Bjerg |first1=Line |url=https://books.google.com/books?id=sNYKEAAAQBAJ&dq=cleft+plank+on+boat&pg=PA306 |title=From Goths to Varangians: Communication and Cultural Exchange between the Baltic and the Black Sea |last2=Lind |first2=John H. |last3=Sindbæk |first3=Søren Michael |date=2013 |publisher=Aarhus Universitetsforlag |isbn=978-87-7124-425-0 |page=306 |language=en}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Cite book|last1=Gawronski |first1=Jerzy |url=https://books.google.com/books?id=QphLDwAAQBAJ&dq=cleft+plank+on+boat&pg=PA320 |title=Ships And Maritime Landscapes: Proceedings of the Thirteenth International Symposium on Boat and Ship Archaeology, Amsterdam 2012 |last2=Holk |first2=André van |last3=Schokkenbroek |first3=Joost |date=2017-09-25 |publisher=Barkhuis |isbn=978-94-92444-29-5 |page=320 |language=en}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Cite web|url=https://www.musee-marine.fr/enseignants/dossiers-pedagogiques/la-guerre-sur-la-mer-revolution-et-empire.html|title=La guerre sur la mer / Révolution et Empire|website=www.musee-marine.fr}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book| last=Woodman | first=Richard | title=Masters Under God | publisher=History Press Limited | publication-place=Stroud, Gloucestershire | date=2009 | isbn=978-0-7524-4820-6 | oclc=604940166 | page=}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book| last=Aldcroft | first=Derek Howard | title=Transport in the Industrial Revolution | publisher=Manchester University Press | publication-place=Manchester | date=1983 | isbn=978-0-7190-0839-9 | pages=1–28}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book|last=Corbett|first=E C B |editor1-first=Robert |editor1-last= Gardiner |editor2-first=Dr Basil |editor2-last=Greenhill |date=1993 |title=The Advent of Steam – The Merchant Steamship before 1900 |publisher=Conway Maritime Press |pages=83–105 |chapter=4: The Screw Propeller and Merchant Shipping 1840–1865 |isbn=0-85177-563-2}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book|last=Jarvis |first=Adrian |editor1-first=Robert |editor1-last= Gardiner |editor2-first=Dr Basil |editor2-last=Greenhill |date=1993 |title=The Advent of Steam – The Merchant Steamship before 1900 |publisher=Conway Maritime Press |pages=158–159 |chapter=9: Alfred Holt and the Compound Engine |isbn=0-85177-563-2}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book|last=Griffiths|first=Denis|editor1-first=Robert|editor1-last= Gardiner|editor2-first=Dr. Basil|editor2-last= Greenhill|title=The Advent of Steam – The Merchant Steamship before 1900 |publisher=Conway Maritime Press Ltd |date=1993 |pages=106–126|chapter=Chapter 5: Triple Expansion and the First Shipping Revolution |isbn=0-85177-563-2}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book|last1=Gardiner |first1=Robert J |last2=Greenhill |first2=Basil |title=Sail's Last Century: the Merchant Sailing Ship 1830–1930 |date=1993 |publisher=Conway Maritime Press |location=London |isbn=0-85177-565-9}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book| last=Fox | first=Stephen | title=Transatlantic | publisher=Harper Collins | date=2004 | isbn=978-0-06-095549-6}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book| last=Morton | first=Thomas D. | title=Reeds Vol 9: Steam Engineering Knowledge for Marine Engineers | publisher=Thomas Reed | date=2008 | isbn=978-0-7136-6736-3}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book| last=Munro-Smith | first=Ross | title=Ships and naval architecture | publisher=Institute of Maritime Engineering, Science and Technology | publication-place=London | date=2020 | isbn=978-1-85609-896-0 | page=}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book| title=21st century seamanship | publisher=[[Witherby Publishing Group]] | publication-place=Livingston | date=2015 | isbn=978-1-85609-632-4 | page=179}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book| last=Levinson | first=Marc | title=The Box | publisher=Princeton University Press | publication-place=Princeton Oxford | date=2016-04-05 | isbn=978-0-691-17081-7}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book| last1=Dowling | first1=Ross | last2=Weeden | first2=Clare | title=Cruise Ship Tourism, 2nd Edition | publisher=CABI | publication-place=Wallingford Boston, MA | year=2017 | isbn=978-1-78064-608-4}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite web| url = https://unctad.org/en/pages/PublicationWebflyer.aspx?publicationid=2563| title = UNCTAD Review of maritime transport 2019, p. 37}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite web| title=WhatsNewNews | website=International Maritime Organization| date=2023-03-09 | url=https://www.imo.org/en/MediaCentre/Pages/WhatsNew-1841.aspx | access-date=2024-11-07}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite web| title=Alternative fuels: the options | website=DNV | date=2020-01-01 | url=https://www.dnv.com/expert-story/maritime-impact/alternative-fuels/ | access-date=2024-11-07}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite journal| last1=Wang | first1=Qiuwen | last2=Zhang | first2=Hu | last3=Huang | first3=Jiabei | last4=Zhang | first4=Pengfei | title=The use of alternative fuels for maritime decarbonization: Special marine environmental risks and solutions from an international law perspective | journal=Frontiers in Marine Science | publisher=Frontiers Media SA | volume=9 | date=2023-01-04 | issn=2296-7745 | doi=10.3389/fmars.2022.1082453 | doi-access=free | article-number=1082453 | bibcode=2023FrMaS...982453W }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite news|last1=Leicester |first1=John |title=Climate solution: Sails make a comeback in shipping, to dent its huge carbon footprint |url=https://www.washingtonpost.com/world/2024/12/02/climate-clean-shipping-sail-carbon-emissions-environment/ceec3e2e-b06d-11ef-9d23-e5faa22ad216_story.html |access-date=4 December 2024 |agency=Washington Post |date=2 December 2024}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite web|last1=Favino |first1=Caterina |title=Navigating Towards Sustainability: Wind-Powered Cargo Ships and the Future of the Shipping Industry |url=https://earth.org/navigating-towards-sustainability-wind-powered-cargo-ships-and-the-future-of-the-shipping-industry/ |website=Earth.org |date=20 September 2023 |access-date=4 December 2024}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite news|last1=Kennedy |first1=Pagan |title=The Climate Crisis Gives Sailing Ships a Second Wind |url=https://www.newyorker.com/news/annals-of-a-warming-planet/the-climate-crisis-gives-sailing-ships-a-second-wind |work=The New Yorker |access-date=4 December 2024}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{lahatsoratra antsipirihany|Lisitry ny sambo}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{lahatsoratra antsipirihany|Lisitry ny karazana sambo miaramila}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{lahatsoratra antsipirihany|Lisitry ny karazana sambo kely}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book|last=Paulet |first=Dominique |author2=Presles, Dominique|title=Architecture navale, connaissance et pratique |year=1999 |publisher=Éditions de la Villette |location=Paris |language=fr|isbn=978-2-903539-46-7}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Cite news|url=https://www.britannica.com/technology/naval-architecture|title=Naval architecture|work=Encyclopedia Britannica|access-date=2018-09-04|language=en}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{lahatsoratra antsipirihany|Sambo ara-barotra}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Cite web|url=https://www.marineinsight.com/main-engine/different-types-of-marine-propulsion-systems-used-in-the-shipping-world/|website=www.marineinsight.com|access-date=2020-05-14|title=Different Types of Marine Propulsion Systems Used in the Shipping World|date=25 August 2019}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book| title=21st century seamanship | publisher=[[Witherby Publishing Group]] | publication-place=Livingston | date=2015 | isbn=978-1-85609-632-4 | page=38}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book| title=21st century seamanship | publisher=[[Witherby Publishing Group]] | publication-place=Livingston | date=2015 | isbn=978-1-85609-632-4 | page=434}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{lahatsoratra antsipirihany|Sambo fiambenana ny toetrandro}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite news|url=https://books.google.com/books?id=ICoDAAAAMBAJ&pg=PA121|page=121|date=August 1927|work=Popular Science|publisher=Popular Science Publishing Company, Inc.|volume=111|issue=2|title=The First Plane to Germany|author=George Lee Dowd, Jr.}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite journal|url=https://library.oarcloud.noaa.gov/docs.lib/htdocs/rescue/mwr/095/mwr-095-03-0121.pdf|title=Some Aspects of the Development of Hurricane Dorothy|author=Carl O. Erickson|pages=121–30|journal=[[Monthly Weather Review]]|date=March 1967|volume=95|issue=3|access-date=2011-01-18|doi=10.1175/1520-0493(1967)095<0121:SAOTDO>2.3.CO;2|bibcode=1967MWRv...95..121E}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite news|url=https://books.google.com/books?id=nCLWnFozM6EC&pg=PA25|title=Romeo Would Have Spied the Storm|work=New Scientist|date=1987-10-22|page=22|volume=116|issue=1583|publisher=IPC Magazines}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite web|url=http://www.navy.mil/navydata/our_ships.asp |title=U.S. Navy Ships |access-date=2008-04-20 |author=United States Navy |author-link=United States Navy |publisher=United States Navy }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{lahatsoratra antsipirihany|Ara-drafitra an-dranomasina}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{lahatsoratra antsipirihany|Vatan-tsambo (sambo)}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite web|title=Boats – Why do they float?|url=https://betterplaneteducation.org.uk/factsheets/boats-how-boats-float|publisher=Better Planet Education (formerly YPTE) |access-date=16 September 2024 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{lahatsoratra antsipirihany|Fanosehana an-dranomasina}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Cite web|title=LPG Propulsion Explained |url=https://www.bwlpg.com/vlgc_fleet/lpg-propulsion/lpg-propulsion-explained/ |access-date=2024-04-04 |website=BW LPG |language=en-US}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Cite web|last=Martin |first=Bradley |last2=Yardley |first2=Roland |last3=Pardue |first3=Phillip |last4=Tannehill |first4=Brynn |last5=Westerman |first5=Emma |last6=Duke |first6=Jessica |title=An Approach to Life-Cycle Management of Shipboard Equipment |url=https://www.rand.org/content/dam/rand/pubs/research_reports/RR2500/RR2510/RAND_RR2510.pdf |access-date=June 30, 2026 |website=[[RAND]] |page=9}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Cite web|title=Ground tackle definition |url=https://www.collinsdictionary.com/us/dictionary/english/ground-tackle|access-date=2021-03-06|website=Collins English Dictionary |date=13 February 2020 |language=en-US }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{lahatsoratra antsipirihany|Statikan' ny ranoka}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Cite web|date=2021-01-09|title=Ship Stability – What Makes a Ship Unstable?|url=https://www.marineinsight.com/naval-architecture/ship-stability-makes-ship-unstable/ |first1=Soumya |last1=Chakraborty |access-date=2021-10-13|website=Marine Insight|language=en-US}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{lahatsoratra antsipirihany|Dinamikan' ny ranoka}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{lahatsoratra antsipirihany|Famolavolana sambo}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{lahatsoratra antsipirihany|Fanamboarana sambo}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{lahatsoratra antsipirihany|Fanariana sambo}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Cite news|last=Watson |first=T. |date=30 August 2004 |title=Ship pollution clouds USA's skies  |url=https://www.usatoday.com/news/nation/2004-08-30-ship-pollution_x.htm |website=USAtoday.com |access-date=November 1, 2006}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{lahatsoratra antsipirihany|Fiparitahan' ny solika}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite web|title=Frequently asked questions about the Exxon Valdez Oil Spill |url=http://www.evostc.state.ak.us/History/FAQ.htm |publisher=State of Alaska }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{lahatsoratra antsipirihany|Famoahana ny rano vesatra fanarenana sy ny tontolo iainana}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite news|url=https://www.bbc.co.uk/news/science-environment-22397076|title=Scientists map global routes of ship-borne invasive species|newspaper=BBC News|access-date=4 May 2015|date=2013-05-05|last1=McGrath|first1=Matt}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{lahatsoratra antsipirihany|Fanapahana sambo}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite web|url=http://www.greenpeaceweb.org/shipbreak/ |title=Shipbreaking |publisher=Greenpeace |date=March 16, 2006 |access-date=2007-08-27 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book|first1= Waruno|last1= Mahdi|editor1-last= Blench|editor1-first= Roger |editor2-last=Spriggs|editor2-first=Matthew|title= Archaeology and Language III: Artefacts languages, and texts|chapter = The Dispersal of Austronesian boat forms in the Indian Ocean|volume = 34|publisher = Routledge|series = One World Archaeology |year = 1999|pages = 144–179|isbn = 978-0-415-10054-0}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book|first1=Patrick Vinton|last1=Kirch|title =A Shark Going Inland Is My Chief: The Island Civilization of Ancient Hawaiʻi|publisher =University of California Press|year =2012|pages=25–26|isbn = 978-0-520-95383-3|url =https://books.google.com/books?id=CDQy8OOicF4C&pg=PA25}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book|first1=Timothy|last1=Gallaher|editor1-first=Lia O'Neill M.A.|editor1-last=Keawe|editor2-first=Marsha|editor2-last=MacDowell|editor3-first=C. Kurt|editor3-last=Dewhurst|title =ʻIke Ulana Lau Hala: The Vitality and Vibrancy of Lau Hala Weaving Traditions in Hawaiʻi|chapter =The Past and Future of Hala (''Pandanus tectorius'') in Hawaii|publisher =Hawaiʻinuiakea School of Hawaiian Knowledge; University of Hawaiʻi Press |year =2014|doi= 10.13140/RG.2.1.2571.4648|isbn =978-0-8248-4093-8 |chapter-url =https://www.researchgate.net/publication/276291081}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book|last1=Doran |first1=Edwin B. |title=Wangka: Austronesian Canoe Origins |date=1981 |publisher=Texas A&M University Press |isbn=978-0-89096-107-0}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Cite book|title=The Seacraft of Prehistory|last=Johnstone|first= Paul|publisher=Harvard University Press|year=1980 |isbn= 978-0-674-79595-2|location=Cambridge|pages=93–4}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{ISBN|0-8248-1285-9}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Citation| last1 = Hoffmann | first1 = Jan | first2 = Regina | last2 = Asariotis | first3 = Hassiba | last3 = Benamara | first4 = Anila | last4 = Premti | first5 = Vincent | last5 = Valentine | first6 = Frida | last6 = Yousse | chapter = Review of Maritime Transport 2016 | title = Review of Maritime Transport | publisher = United Nations | page = 104 | year = 2016 | chapter-url = http://unctad.org/en/PublicationsLibrary/rmt2016_en.pdf | isbn = 978-92-1-112904-5 | issn = 0566-7682}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book|url=https://books.google.com/books?id=T5A9LCujs08C&pg=PA129|pages=127–30|author=Malcolm Francis Willoughby|title=The U.S. Coast Guard in World War II|date=June 1980|publisher=Arno Press |isbn=978-0-405-13081-6}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite news| title = Britain's First Weather Ship |work=Popular Mechanics | volume=89 | issue=1 | page=136 | publisher=Hearst Magazines | date=January 1948 | url = https://books.google.com/books?id=QtkDAAAAMBAJ&pg=PA136| issn=0032-4558}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book|url=https://books.google.com/books?id=8sHp9ml7G6YC&pg=PA371|pages=369–71|title=Ocean surface waves: their physics and prediction|author=Stanislaw R. Massel|year=1996|publisher=World Scientific|isbn=978-981-02-2109-6}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite web|url=http://www.itopf.com/information-services/data-and-statistics/statistics/ |title=International Tanker Owners Pollution Federation Statistics |publisher=Itopf.com |date=2005-06-09 |access-date=2009-04-21 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Cite news|last=Harrabin |first=R. |date= 25 June 2003|title=EU Faces Ship Clean-up Call |work=BBC News |url=https://news.bbc.co.uk/2/hi/europe/3019686.stm |access-date=November 1, 2006}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{ISBN|978-81-7534-783-0}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book| last = Goldstein | first = Jack | title = 101 Amazing Facts about Ships and Boats | publisher = Andrews UK Limited | date = 2014 | page = 35 | url = https://books.google.com/books?id=2Ce2BAAAQBAJ&pg=PT5 | isbn = 978-1-78333-525-1}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Cite book| last=Fredrik C. Jonsson | title=Maritime sniper manual: precision fire from seaborne platforms. | date=2011 | publisher=Paladin Press, U S | isbn=978-1-61004-669-5 | oclc=941718687}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book| last1 = Ridley | first1 = Jonathan | last2 = Patterson | first2 = Christopher | title = Ship Stability, Powering and Resistance | publisher = A&C Black | series = Reeds Marine Engineering and Technology | volume = 13 | date = 2014 | page = 784 | url = https://books.google.com/books?id=lvcqAwAAQBAJ&pg=PA717 | isbn = 978-1-4081-7614-6}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book| last = Faltinsen | first = Odd M. | title = Hydrodynamics of High-Speed Marine Vehicles | publisher = Cambridge University Press | date = 2005 | page = 454 | url = https://books.google.com/books?id=Rv4Iep_NTAUC&pg=PA384 | isbn = 978-0-521-84568-7}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book|last=Gubbins |first=Edmund J. |url = https://books.google.com/books?id=z-1nHalOC2gC&q=Cargo+shipping+industry&pg=PA58 |title=The Shipping Industry: The Technology and Economics of Specialisation |year=1986 |publisher=Taylor & Francis |isbn=978-2-88124-063-8 |language=en}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book|title=Physics of the marine atmosphere|author=Hans Ulrich Roll|pages=14–15|publisher=Academic Press|isbn=978-0-12-593650-7|year=1965}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book|url=https://books.google.com/books?id=2zQrAAAAYAAJ&pg=PA40|page=40|author=National Research Council (U.S.). Ocean Science Committee, National Research Council (U.S.). Study Panel on Ocean Atmosphere Interaction|title=The role of the ocean in predicting climate: a report of workshops conducted by Study Panel on Ocean Atmosphere Interaction under the auspices of the Ocean Science Committee of the Ocean Affairs Board, Commission on Natural Resources, National Research Council|year=1974|publisher=National Academies |isbn=978-0-309-33815-8 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{ISBN|1-85044-049-2}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Cite book|last=Jaffee |first=Capt. Walter W. |title=The Lane Victory: The Last Victory Ship in War and Peace |publisher=Glencannon Press |year=1997 |isbn=0-9637586-9-1 |edition=2nd |location=Palo Alto, California |pages=4–9, 15–32}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Cite book|last=Herman |first=Arthur |title=Freedom's Forge: How American Business Produced Victory in World War II |publisher=Random House |year=2012 |isbn=978-1-4000-6964-4 |location=New York |pages=135–36; 178–80}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{Cite book|last=Albion, Robert Greenhalgh |first=Pope, Jennie Barnes |title=Sea Lanes in Wartime – The American Experience 1775–1945; 2nd edition |publisher=Archon Books |year=1968}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book|author=European Parliament |author-link=European Parliament |title=Directive 2005/35/EC of the European Parliament and of the Council of 7 September 2005 on ship-source pollution and on the introduction of penalties for infringements|year=2005 |url=http://eur-lex.europa.eu/LexUriServ/LexUriServ.do?uri=OJ:L:2005:255:0011:01:EN:HTML |access-date=2008-02-22}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book| first = Nathaniel | last = Bowditch | author-link = Nathaniel Bowditch | title = The American Practical Navigator | publisher = [[National Imagery and Mapping Agency]] | url = http://www.irbs.com/bowditch/ | location = Bethesda, MD | year = 2002 | isbn = 978-0-939837-54-0 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book| author = Central Intelligence Agency| author-link = Central Intelligence Agency| title = CIA World Factbook 2008| access-date = 2008-02-22| year = 2007| publisher = Skyhorse Publishing| isbn = 978-1-60239-080-5}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book| last=Chatterton| first=Edward Keble| title=Sailing Ships and Their Story: The Story of Their Development from the Earliest Times to the Present Day| year=1915| publisher=J.B. Lippincott Company| location=Philadelphia}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book| last1=Cotterill| first1=Charles Clement| author2=Little, Edward Delanoy| title=Ships and sailors, ancient and modern| url=https://books.google.com/books?id=j1wBAAAAQAAJ| year=1868| publisher=Seeley, Jackson and Halliday| location=London}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book|author=Cutler, Thomas J. |title=The Bluejacket's Manual (Bluejacket's Manual, 22nd ed) |publisher=Naval Institute Press |location=Annapolis, MD |year=1999 |isbn=978-1-55750-065-6 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book| last = Cutler | first = Thomas J.   | title = Dutton's Nautical Navigation  | edition = 15th  |date=December 2003 | publisher = Naval Institute Press | location = Annapolis, MD  | isbn = 978-1-55750-248-3 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book|author=Fisheries and Aquacultures Department |title=The State of World Fisheries and Aquaculture 2006 |url=http://www.fao.org/docrep/009/a0699e/A0699E00.HTM |year=2007 |publisher=Food and Agriculture Organization of the United Nations |location=Rome |chapter=The Status of the Fishing Fleet |chapter-url=http://www.fao.org/docrep/009/a0699e/A0699E04.htm#4.1.5 |access-date=2008-04-20 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book|last=Georgen |first=William |title=Stability and Trim for the Ship's Officer |year=2005 |publisher=Cornell Maritime Press |location=Centreville, MD |isbn=978-0-87033-564-8 |url-access=registration }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book|last=Hayler |first=William B. |author2=Keever, John M.  |title=American Merchant Seaman's Manual |year=2003 |publisher= Cornell Maritime Pr |isbn= 978-0-87033-549-5 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book|first=Mark| last=Huber |title=Tanker operations: a handbook for the person-in-charge (PIC) |publisher=Cornell Maritime Press |location=Cambridge, MD |year=2001 |isbn=978-0-87033-528-0 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book|author=Lavery, Brian |title=Ship: The Epic Story of Maritime Adventure (Smithsonian) |publisher=DK Publishing Inc |location=New York |year=2004 |isbn=978-0-7566-0496-7 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book| last = Maloney | first = Elbert S. | title = Chapman Piloting and Seamanship | edition = 64th | date = December 2003 | publisher = Hearst Communications | location = New York | isbn = 978-1-58816-089-8 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite web|url=http://www.marad.dot.gov/MARAD_statistics/2005%20STATISTICS/World%20Merchant%20Fleet%202005.pdf |title=World Merchant Fleet 2001–2005 |author=Office of Data and Economic Analysis |date=July 2006 |publisher=United States Maritime Administration }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite web|url=http://www.osg.com/uploadedFiles/2222008FleetlistDownload.xls |title=Overseas Shipholding Group Fleet List |author=Overseas Shipholding Group |date=2008-02-22 |publisher=Overseas Shipholding Group }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book|author1=Sawyer, L.A. |author2=Mitchell, W.O. |title=Sailing ship to supertanker: the hundred-year story of British Esso and its ships |publisher=Terence Dalton |location=Lavenham, Suffolk |year=1987 |isbn=978-0-86138-055-8}}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite news|last=Singh |first=Baljit |date=July 11, 1999 |title=The world's biggest ship |newspaper=The Times of India |url=https://www.tribuneindia.com/1999/99jul11/sunday/head3.htm |access-date=2008-04-07 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book| last1 = Turpin | first1 = Edward A. |last2 = McEwen |first2 = William A. |title = Merchant Marine Officers' Handbook |edition = 4th | year = 1980 | publisher = Cornell Maritime Press  | location = Centreville, MD | isbn = 978-0-87033-056-8 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book|author=United Nations Conference on Trade and Development (UNCTAD) |author-link=United Nations Conference on Trade and Development |title=Review of Maritime Transport, 2006 |url=http://www.unctad.org/en/docs/rmt2006_en.pdf |year=2006 |publisher=United Nations |location=New York and Geneva |access-date=2008-04-17 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book|author=United Nations Conference on Trade and Development (UNCTAD) |author-link=United Nations Conference on Trade and Development |title=Review of Maritime Transport, 2007 |url=http://www.unctad.org/en/docs/rmt2007_en.pdf |year=2007 |publisher=United Nations |location=New York and Geneva |access-date=2008-04-21 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book|last=Stopford |first=Martin |url=https://books.google.com/books?id=_R-YB70kly8C |title=Maritime economics |publisher=Routledge |location=New York |year=1997 |isbn=978-0-415-15309-6 }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    },
+    {
+      "call": "{{cite book|author=[[Inter-Governmental Maritime Consultative Organization]] |chapter=International Convention on Load Lines, 1966 (with annexes) |location=London |year=1966 |title=United Nations Treaty Series |title-link=United Nations Treaty Series |volume=640 |pages=133–300 |chapter-url=https://treaties.un.org/doc/Publication/UNTS/Volume%20640/volume-640-I-9159-English.pdf }}",
+      "core_parser_function": false,
+      "metadata": [],
+      "parameter_contract_approved": false
+    }
+  ]
+}

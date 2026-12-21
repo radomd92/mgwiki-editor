@@ -218,11 +218,7 @@ python3 -m mgwiki_editor transcription-audit --draft runs/JOB/draft.wiki
 ## Development
 
 ```bash
-python3 -m pytest
-ruff check mgwiki_editor tests
-ruff format --check mgwiki_editor tests
-make native
-make test-native
+make ci PYTHON=.venv/bin/python
 ```
 
 The Python suite is offline. The native scanner uses Go's standard library only;

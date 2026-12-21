@@ -18,17 +18,20 @@ class Fake:
             "langlinks": [{"lang": "mg", "title": "Rano"}],
         }
         self.redirects = [{"from": "A", "to": "Resolved"}]
+        self.main = {"ns": 0, "title": "Rano", "pageprops": {"wikibase_item": "Q1"}}
         self.sandbox = {"ns": 2, "title": "Mpikambana:Bot-Jagwar/Rano", "missing": True}
         self.history = []
+        self.text = "abc"
 
     def site(self, lang):
         def request(**args):
             if lang == "en":
                 assert args["lllang"] == "mg" and args["redirects"] == 1
                 query = {"pages": [self.source], "redirects": self.redirects}
-            elif args["prop"] == "info":
+            elif args["prop"] == "info|pageprops":
                 assert lang == "mg" and "redirects" not in args
-                query = {"pages": [{"ns": 0, "title": "Rano"}, self.sandbox]}
+                assert args["ppprop"] == "wikibase_item"
+                query = {"pages": [self.main, self.sandbox]}
             else:
                 assert lang == "mg" and args["rvuser"] == "Bot-Jagwar"
                 query = {"pages": [{"title": args["titles"], "revisions": self.history}]}
@@ -37,7 +40,20 @@ class Fake:
         return SimpleNamespace(simple_request=request)
 
     def snapshot(self, lang, name):
-        return {"text": "abc"}
+        assert (lang, name) == ("mg", self.main["title"])
+        return {"text": self.text}
+
+
+def test_preflight_returns_item_ids_and_wikitext_character_count():
+    wiki = Fake()
+    wiki.text = "ô" * 30_001
+    result = preflight(wiki, "en", "A", "Q1")
+    assert result["exists"]
+    assert result["source_qid"] == result["target_qid"] == "Q1"
+    assert result["chars"] == 30_001
+
+    del wiki.main["pageprops"]
+    assert preflight(wiki, "en", "A", "Q1")["target_qid"] is None
 
 
 def test_redirect_tracks_queue_and_final_article_separately():

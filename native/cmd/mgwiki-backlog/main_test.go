@@ -305,9 +305,10 @@ func TestRunOneSkipsLargeExistingArticles(t *testing.T) {
 	check := func(_ paths, entry backlog.Entry) (existingStatus, error) {
 		switch entry.QID {
 		case "Q1":
-			return existingStatus{TargetTitle: "Alfa", Exists: true, Chars: minExistingChars + 1}, nil
+			return existingStatus{TargetTitle: "Alfa", SourceQID: "Q1", TargetQID: "Q1", Exists: true, Chars: 30_001}, nil
 		case "Q2":
-			return existingStatus{TargetTitle: "Beta", Exists: true, Chars: 25000}, nil
+			// A resolved redirect can have a different item from the queue row.
+			return existingStatus{TargetTitle: "Beta", SourceQID: "Q20", TargetQID: "Q20", Exists: true, Chars: 50_000}, nil
 		default:
 			return existingStatus{}, nil
 		}
@@ -340,23 +341,34 @@ func TestRunOneSkipsLargeExistingArticles(t *testing.T) {
 	}
 }
 
-func TestRunOneDoesNotSkipAtThreshold(t *testing.T) {
-	project := prepareRunProject(t)
-	fake := writeFakeOpenCode(t, false)
-	t.Setenv("OPENCODE_BIN", fake)
-	p := newPaths(project)
-	check := func(_ paths, _ backlog.Entry) (existingStatus, error) {
-		return existingStatus{TargetTitle: "Alfa", Exists: true, Chars: minExistingChars}, nil
+func TestExistingArticleSizeSkipRequiresMatchingItemAndMoreThan30k(t *testing.T) {
+	tests := []struct {
+		name                 string
+		sourceQID, targetQID string
+		exists               bool
+		chars                int
+	}{
+		{"at threshold", "Q1", "Q1", true, 30_000},
+		{"below threshold", "Q1", "Q1", true, 25_000},
+		{"no source item", "", "Q1", true, 30_001},
+		{"no target item", "Q1", "", true, 30_001},
+		{"different item", "Q1", "Q2", true, 30_001},
+		{"invalid item", "Q0", "Q0", true, 30_001},
+		{"missing article", "Q1", "Q1", false, 0},
 	}
-	if err := runOneWithChecker(p, "openai/gpt-6-sol#medium", "deepseek/deepseek-flash", time.Minute, check); err != nil {
-		t.Fatal(err)
-	}
-	entries, err := backlog.LoadCSV(p.dataset)
-	if err != nil {
-		t.Fatal(err)
-	}
-	if entries[0].Status != backlog.StatusDone || entries[0].Attempts != 1 {
-		t.Fatalf("threshold-sized article was skipped: %#v", entries[0])
+	for _, tt := range tests {
+		t.Run(tt.name, func(t *testing.T) {
+			entries := []backlog.Entry{{QID: "Q1", PreferredLang: "en", Status: backlog.StatusPending}}
+			next, err := selectEntry(newPaths(t.TempDir()), entries, func(paths, backlog.Entry) (existingStatus, error) {
+				return existingStatus{
+					TargetTitle: "Alfa", SourceQID: tt.sourceQID, TargetQID: tt.targetQID,
+					Exists: tt.exists, Chars: tt.chars,
+				}, nil
+			})
+			if err != nil || next != &entries[0] || entries[0].Status != backlog.StatusPending {
+				t.Fatalf("expected article to remain eligible: next=%#v entry=%#v err=%v", next, entries[0], err)
+			}
+		})
 	}
 }
 
@@ -391,7 +403,7 @@ while [ "$#" -gt 0 ]; do
     *) shift ;;
   esac
 done
-printf '{"exists":true,"chars":12000,"target_title":"Rano"}\n' > "$out"
+printf '{"exists":true,"chars":30001,"source_qid":"Q1","target_qid":"Q1","target_title":"Rano"}\n' > "$out"
 `
 	if err := os.WriteFile(fakePython, []byte(script), 0o755); err != nil {
 		t.Fatal(err)
@@ -404,7 +416,7 @@ printf '{"exists":true,"chars":12000,"target_title":"Rano"}\n' > "$out"
 	if err != nil {
 		t.Fatal(err)
 	}
-	if !status.Exists || status.Chars != 12000 || status.TargetTitle != "Rano" {
+	if !status.Exists || status.Chars != 30_001 || status.TargetTitle != "Rano" || status.SourceQID != "Q1" || status.TargetQID != "Q1" {
 		t.Fatalf("status = %#v", status)
 	}
 }

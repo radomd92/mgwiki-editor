@@ -479,9 +479,7 @@ normal command-result JSON remains on stdout.
 ## Verification
 
 ```bash
-python3 -m pytest
-ruff check mgwiki_editor tests
-ruff format --check mgwiki_editor tests
+make ci PYTHON=.venv/bin/python
 ```
 
 Tests are offline. Live Wikipedia login/read/render/save must be smoke-tested by

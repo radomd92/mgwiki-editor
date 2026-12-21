@@ -127,10 +127,12 @@ applies the priority columns again.
 ## Existing-article skip
 
 Before creating a job, the runner performs a read-only guarded check for the
-source page's linked Malagasy mainspace article. If that article exists with more
-than 10,000 characters, the row is marked `skipped` and the runner immediately
-tries the next pending row. Skipping creates no control directory, reader,
-proposal, sandbox page or article job.
+source page's linked Malagasy mainspace article. If both pages share a Wikidata
+item and the Malagasy article has more than 30,000 wikitext characters (not
+bytes), the row is marked `skipped` and the runner immediately tries the next
+pending row. Exactly 30,000 does not trigger a size skip. Skipping creates no
+control directory, reader, proposal, sandbox page or article job. Previously
+skipped rows are not reopened.
 
 `existing-article --backlog-qid Q…` resolves the source on the assigned wiki,
 following redirects to the final mainspace article even if its Wikidata item
@@ -201,8 +203,9 @@ Statuses:
 - `failed`: terminal. `timeout` / `deferred`: recover only with a matching ticket.
 - `needs-review`: uncertain save, agent-reported block, or stale run. Never
   retried automatically.
-- `skipped`: the linked Malagasy article already exists with more than 10,000
-  characters. No job is created; the next pending row is tried.
+- `skipped`: the linked Malagasy article shares the source Wikidata item and has
+  more than 30,000 wikitext characters. No job is created; the next pending row
+  is tried.
 
 The runner creates `runs/backlog-control/<job>/` for the rendered prompt, request
 metadata, OpenCode log and per-attempt result. The article job itself is created

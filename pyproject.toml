@@ -32,7 +32,7 @@ Repository = "https://github.com/radomd92/mgwiki-editor"
 Issues = "https://github.com/radomd92/mgwiki-editor/issues"
 
 [project.optional-dependencies]
-test = ["pytest>=8,<10", "ruff>=0.9"]
+test = ["pytest>=8,<10", "ruff==0.16.3"]
 
 [project.scripts]
 mgwiki-editor = "mgwiki_editor.cli:main"

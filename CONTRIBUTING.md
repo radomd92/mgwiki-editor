@@ -23,13 +23,17 @@ python3 -m venv .venv
 
 ## Checks
 
-Run all three before opening a pull request:
+Run the same checks as GitHub Actions before opening a pull request (Go 1.19
+required):
 
 ```bash
-python3 -m pytest
-ruff check mgwiki_editor tests
-ruff format --check mgwiki_editor tests
+make ci PYTHON=.venv/bin/python
 ```
+
+GitHub runs `make ci-python` on Python 3.11, 3.12 and 3.13, and `make ci-native`
+on Python 3.11. To reproduce a matrix entry, use an environment for that Python
+version and pass its interpreter as `PYTHON`. `make test` also builds the scanner
+before pytest; `make lint` includes the formatting check.
 
 Tests must stay offline. Use fakes for Wikipedia, dictionary and broker
 boundaries; never add a test that logs in, edits a wiki page, downloads packages

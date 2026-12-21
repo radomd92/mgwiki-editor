@@ -30,11 +30,12 @@ const (
 	absentTitlesPath = "data/absent-english-titles.json"
 	datasetPath      = "data/backlog/popular-articles.csv"
 	promptPath       = "docs/prompts/backlog-article-prompt.txt"
-	minExistingChars = 10000
+	skipAboveChars   = 30_000
 	existingTimeout  = 2 * time.Minute
 )
 
 var errLocked = errors.New("another backlog run is active")
+var wikidataItemID = regexp.MustCompile(`^Q[1-9][0-9]*$`)
 
 type paths struct {
 	project      string
@@ -99,7 +100,9 @@ type existingStatus struct {
 	Evidence       int64  `json:"evidence"`
 	SourceLanguage string `json:"source_language"`
 	SourceTitle    string `json:"source_title"`
+	SourceQID      string `json:"source_qid"`
 	TargetTitle    string `json:"target_title"`
+	TargetQID      string `json:"target_qid"`
 	RevisionID     int64  `json:"revision_id"`
 	Exists         bool   `json:"exists"`
 	Chars          int    `json:"chars"`
@@ -303,13 +306,14 @@ func selectEntry(p paths, entries []backlog.Entry, check existingChecker) (*back
 			fmt.Printf("finished %s: %s\n", next.QID, reason)
 			continue
 		}
-		if !status.Exists || status.Chars <= minExistingChars {
+		if !status.Exists || status.Chars <= skipAboveChars ||
+			!wikidataItemID.MatchString(status.SourceQID) || status.SourceQID != status.TargetQID {
 			return next, nil
 		}
 		next.Status = backlog.StatusSkipped
 		next.FinishedAt = time.Now().Format(time.RFC3339)
-		next.LastError = fmt.Sprintf("existing mg article %q has %d chars (> %d); skipped",
-			status.TargetTitle, status.Chars, minExistingChars)
+		next.LastError = fmt.Sprintf("existing mg article %q (%s) has %d chars (> %d); skipped",
+			status.TargetTitle, status.TargetQID, status.Chars, skipAboveChars)
 		if err := backlog.SaveCSV(p.dataset, entries); err != nil {
 			return nil, err
 		}

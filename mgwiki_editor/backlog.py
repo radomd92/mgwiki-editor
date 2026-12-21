@@ -44,7 +44,11 @@ def destination_status(wiki: Wiki, target: str) -> dict:
     sandbox = sandbox_title(target)
     site = wiki.site("mg")
     data = site.simple_request(
-        action="query", titles=f"{target}|{sandbox}", prop="info", formatversion=2
+        action="query",
+        titles=f"{target}|{sandbox}",
+        prop="info|pageprops",
+        ppprop="wikibase_item",
+        formatversion=2,
     ).submit()
     pages = {p["ns"]: p for p in _pages(data)}
     if set(pages) != {0, 2} or pages[2]["title"] != sandbox:
@@ -52,6 +56,7 @@ def destination_status(wiki: Wiki, target: str) -> dict:
     main = pages[0]
     result = dict(
         target_title=main["title"],
+        target_qid=main.get("pageprops", {}).get("wikibase_item"),
         exists=not main.get("missing"),
         chars=0,
         revision_id=main.get("lastrevid"),

@@ -91,14 +91,14 @@ or name:
 - The source /o/ sound is written `ô`.
 - The source /u/ sound is written `o`.
 
-Apply them to new transcriptions only. Preserve quotations, original titles,
-citation metadata, exact link targets, identifiers, URLs and established Malagasy
-spellings. Do not guess pronunciation; record unresolved sound or spelling
-uncertainty in section notes or vocabulary review instead of inventing a form.
-Run `python3 -m mgwiki_editor transcription-audit --draft PATH` and review every
-candidate before attesting the terminology and fluency gates; use `--strict` to
-make remaining candidates fail the audit. Section workers record uncertain
-transcriptions in notes.wiki.
+Protect established spellings and exact originals. Check memory by sense.
+Use `transcribe` with pinned simplified French IPA for new phonetic forms
+only. Do not guess pronunciation. Without French, explain in Malagasy using
+a checked English gloss. Supported romanizations remain valid.
+Before fluency/terminology attestation run
+`python3 -m mgwiki_editor transcription-audit --draft PATH` with job records as
+applicable; review every finding. Workers log uncertainties in notes.wiki.
+Format and limits: `docs/usage.md`.
 
 Coordinator reads `docs/terminology-consistency.md`; workers apply its supplied
 consistency/first-use/grammar contract, not the full guide.
@@ -121,9 +121,9 @@ consistency/first-use/grammar contract, not the full guide.
   A clear descriptive expression is acceptable without a confirmed one-word
   equivalent; record editorial definitions honestly, not as dictionary evidence.
 - Medical first use: `[Malagasy transcription] (na [Malagasy explanation])`, or
-  descriptive Malagasy + original term if pronunciation is unavailable. New
-  transcriptions: French-first; English only if French is unsuitable, unavailable,
-  misleading, or English is established Malagasy usage. Use `asma` for asthma.
+  descriptive Malagasy + English gloss if useful when pronunciation is unavailable.
+  New transcriptions use French IPA only. An English equivalent supports the
+  description without supplying a new phonetic form. Use `asma` for asthma.
   Sense-reviewed user forms are preferences, not dictionary proof. Explain without
   unsupported claims or invented established spellings. Apply docs/editorial-fallbacks.md.
 - Resolve ambiguity by sense and subject domain, not surface resemblance. Check

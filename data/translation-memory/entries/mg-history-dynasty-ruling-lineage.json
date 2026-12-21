@@ -1,0 +1,14 @@
+{
+  "id": "mg-history-dynasty-ruling-lineage",
+  "status": "reviewed",
+  "scope": "general",
+  "domain": "history",
+  "source_language": "en",
+  "target_language": "mg",
+  "problem": "A phonetic loan can displace an established project choice for a hereditary ruling lineage.",
+  "guidance": "Use tarana-mpanjaka for the ruling-lineage sense. Do not extend the preference to nonroyal dynasties or entities with an established title.",
+  "preferred_terms": [
+    {"term": "dynasty", "sense": "ruling lineage", "expression": "tarana-mpanjaka", "avoid": ["dinastia"]}
+  ],
+  "evidence": ["docs/usage.md#french-ipa-and-name-form-review"]
+}

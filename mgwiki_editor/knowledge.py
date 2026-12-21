@@ -38,6 +38,29 @@ def validate_entry(entry: Any) -> dict[str, Any]:
             raise GuardError("Expected one bilingual memory example.")
         for field in pair:
             _text(pair, field)
+    if "preferred_terms" in entry:
+        rows = entry["preferred_terms"]
+        if not isinstance(rows, list) or not rows or any(not isinstance(row, dict) for row in rows):
+            raise GuardError("Expected reviewed preferred terminology records.")
+        values["preferred_terms"] = [
+            {key: _text(row, key) for key in ("term", "sense", "expression")} for row in rows
+        ]
+        for raw, preferred in zip(rows, values["preferred_terms"], strict=True):
+            if "avoid" in raw:
+                forms = raw["avoid"]
+                if not isinstance(forms, list):
+                    raise GuardError("Expected a list of rejected spellings.")
+                preferred["avoid"] = [_text({"form": form}, "form") for form in forms]
+                if preferred["expression"].casefold() in {form.casefold() for form in forms}:
+                    raise GuardError("Preferred expression also marked for avoidance.")
+        if (entry.get("scope"), entry.get("status"), values["target_language"]) != (
+            "general",
+            "reviewed",
+            "mg",
+        ) or not entry.get("evidence"):
+            raise GuardError(
+                "Preferred terms require reviewed general Malagasy guidance and evidence."
+            )
     if not ID_PATTERN.fullmatch(values["id"]):
         raise GuardError("Translation-memory ID must be filename-safe.")
     if entry.get("status") not in STATUSES:
@@ -303,9 +326,16 @@ def term_index(
         raise GuardError("Term matching needs domain, source language and a JSON term list.")
     if any(not isinstance(t, str) or not t.strip() for t in requested):
         raise GuardError("Terms must be nonempty strings.")
-    wanted = set(requested)
+    return exact_term_index(root, set(requested), domain, language, database=database)
+
+
+def exact_term_index(
+    root: Path, wanted: set[str], domain: str, language: str, *, database: Path | None = None
+) -> dict:
+    """Look up exact source forms. Project preferences are not dictionary evidence."""
     matches = {}
     origins = {}
+    rejected = {}
     if not root.is_dir():
         raise GuardError("Translation-memory directory is missing.")
     for path in sorted(root.glob("*.json")):
@@ -319,20 +349,30 @@ def term_index(
             or entry["source_language"] != language
             or entry["target_language"] != "mg"
             or entry["domain"] != domain
-            or not entry.get("term_candidates")
         ):
             continue
-        if (
-            entry["id"] != path.stem
-            or not re.fullmatch(r"[a-f0-9]{64}", entry.get("vocabulary_sha256", ""))
-            or entry["vocabulary_sha256"] != entry.get("reviewed_vocabulary_sha256")
+        candidates = entry.get("term_candidates", [])
+        preferred = entry.get("preferred_terms", [])
+        if not candidates and not preferred:
+            continue
+        if entry["id"] != path.stem or (
+            candidates
+            and (
+                not isinstance(candidates, list)
+                or not re.fullmatch(r"[a-f0-9]{64}", entry.get("vocabulary_sha256", ""))
+                or entry["vocabulary_sha256"] != entry.get("reviewed_vocabulary_sha256")
+            )
         ):
             raise GuardError(f"Invalid terminology provenance: {path.name}")
-        for row in entry["term_candidates"]:
+        rows = candidates + [
+            {**row, "index": idx, "status": "project_preference"}
+            for idx, row in enumerate(preferred)
+        ]
+        for row in rows:
             term = _text(row, "term")
             if term not in wanted:
                 continue
-            if row["status"] not in {"verified", "descriptive"}:
+            if row["status"] not in {"verified", "descriptive", "project_preference"}:
                 raise GuardError("Unresolved term in shared memory.")
             origins[path.stem] = digest(raw)
             key = (term, _text(row, "sense"))
@@ -340,6 +380,8 @@ def term_index(
             options.setdefault(_text(row, "expression"), []).append(
                 [path.stem, row["index"], row["status"]]
             )
+            if row["status"] == "project_preference" and row.get("avoid"):
+                rejected.setdefault(key, set()).update(row["avoid"])
     return {
         **(
             {"suggestions": _memory_matches(root, database, domain, language, wanted)}
@@ -351,7 +393,13 @@ def term_index(
         "source_language": language,
         "entry_sha256": origins,
         "matches": [
-            {"term": term, "sense": sense, "options": options, "conflict": len(options) > 1}
+            {
+                "term": term,
+                "sense": sense,
+                "options": options,
+                "conflict": len(options) > 1,
+                **({"avoid": sorted(rejected[term, sense])} if (term, sense) in rejected else {}),
+            }
             for (term, sense), options in sorted(matches.items())
         ],
         "missing": sorted(wanted - {term for term, _ in matches}),

@@ -300,10 +300,13 @@ independent work and review. Apply the sentence-level omission fallback in
 `docs/editorial-fallbacks.md` when the sentence is nonessential. Do not relabel an
 unknown meaning merely to pass a gate.
 If literal wording fails to convey the technical sense, use an accurate Malagasy
-paraphrase; if that is awkward or insufficient, consider an explained
-new transcription from a suitable French term, then English only if French is
-unsuitable/unavailable or distorts meaning. Follow mgwiki-style spelling and
-transcription-audit; never claim an unverified coinage is established.
+paraphrase; if that is awkward or insufficient, consider an explained new
+transcription from pinned simplified French IPA. Check exact source and French
+terms against shared memory, separately by sense. Before section dispatch,
+generate records with `transcribe` (see `docs/usage.md`) and supply the selected
+forms to workers. When French is unsuitable or unavailable, use a verified English
+equivalent to explain the concept in Malagasy; do not generate a phonetic loan.
+Never claim an unverified coinage is established.
 
 For mathematical terminology, use data/vocabulary/kajy-mathematics.sqlite via the
 read-only vocab CLI, not a JSON search or remembered word list. Follow mg-vocab's
@@ -328,12 +331,10 @@ cannot establish complete translation. Existing jobs are not bulk-rewritten.
 
 Medical first mentions use a Malagasy transcription or established equivalent
 followed by a simple explanation: [Malagasy transcription] (na [Malagasy
-explanation]). Base a new medical transcription on the French term when one
-exists, recording that source language; use English only if no suitable French
-term exists or English is established Malagasy usage. The English term can be
-added in parentheses. Use asma for asthma.
-When pronunciation is unavailable, accurate descriptive Malagasy plus the original
-term satisfies first mention without a new phonetic form. Accept sense-reviewed
+explanation]). Base a new medical transcription on French IPA. The English
+equivalent can be added in parentheses when useful. Use asma for asthma.
+When pronunciation is unavailable, accurate descriptive Malagasy satisfies
+first mention without a new phonetic form. Accept sense-reviewed
 user terms as article-specific preferences, not dictionary evidence. Missing
 pronunciation for an unnecessary new coinage alone does not block publication.
 Do not invent diagnoses, treatment advice or unsupported patient-specific detail.
@@ -431,6 +432,8 @@ notes.wiki; set each review.json gate true only when actually checked:
   quotations, bibliographic material, or explained original terms. Check one
   space after Malagasy elision apostrophes (amin' ny, an' Andriamanitra,
   amin' izao) in new prose, not protected source text or wiki delimiters.
+  Review elided `-n'` before personal and place names: add `i` where required
+  by the construction; preserve valid `-n' ny` and established expressions.
 * coverage: all intended sections, tables, images/galleries, captions, internal
   links, and references accounted for against the source inventory; every omitted
   or replaced image and unresolved-link fallback has a recorded reason.
@@ -445,7 +448,11 @@ notes.wiki; set each review.json gate true only when actually checked:
   Malagasy gloss for computing/math/physics, and French plus Malagasy gloss for
   European history/geography Latin terms. Review transcription-audit findings:
   new Malagasy transcriptions avoid geminated consonants, write source /o/ as ô
-  and source /u/ as o; protected originals stay unchanged. Run terminology-audit
+  and source /u/ as o; protected originals stay unchanged. For inventoried forms
+  and names, run `transcription-audit` with `--job` and `--records` on the final
+  draft and pin the inventory, records and report with existing review evidence.
+  Check all new forms are inventoried and review captions, galleries, templates
+  and translated notes manually. Run terminology-audit
   against the assembled draft and review missing expressions, untranslated
   source-term hits and competing choices before attesting this gate.
   Book/movie/paper titles use MediaWiki italics without corrupting citation
@@ -478,6 +485,11 @@ the separate exact-surface and excluded-context review required by
 docs/terminology-consistency.md. Check first actual acronym use across infobox,
 prose and captions; repeated legends, translated notes and citation display too.
 Native citations must be readable bibliography, not raw programming field keys.
+Check heading, caption and label italics independently of body prose. Keep
+ordinary Malagasy descriptions roman; italicize retained foreign labels where
+required. Compare spellings and exact link targets separately; preserve anchors.
+Keep source-language aliases only when they add precision, fidelity or useful
+navigation beyond the Malagasy explanation.
 Review grammar/antecedents/conditional logic independently; no silent empty section
 after unverified-navigation omission. Bind the sheet/review to exact draft/memo
 hashes through existing evidence mechanisms. This is editorial review, not a new

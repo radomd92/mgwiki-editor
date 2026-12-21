@@ -46,7 +46,7 @@ from .reporting import report_summary
 from .slicing import json_slice
 from .terminology import audit_mathematical_terms
 from .terminology_audit import audit_terminology
-from .transcription import audit_transcription
+from .transcription import audit_transcription, transcription_records
 from .units import unit_summary
 from .usage import session_usage
 from .vocabulary import vocabulary
@@ -142,15 +142,23 @@ def parser() -> argparse.ArgumentParser:
     audit.add_argument("--output", type=Path)
     transcription = commands.add_parser(
         "transcription-audit",
-        help="Report possible geminated consonants and /o/, /u/ transcription review items",
+        help="Review Malagasy transcription and optionally revalidate job records",
     )
     transcription.add_argument("--draft", type=Path, required=True)
+    transcription.add_argument("--job", type=Path)
+    transcription.add_argument("--records", help="Job-relative generated transcription record JSON")
     transcription.add_argument("--output", type=Path)
     transcription.add_argument(
         "--strict",
         action="store_true",
         help="Exit nonzero when candidates need review",
     )
+    transcribe = commands.add_parser(
+        "transcribe", help="Resolve reviewed terms and render simplified French IPA offline"
+    )
+    transcribe.add_argument("--job", type=Path, required=True)
+    transcribe.add_argument("--inventory", required=True, help="Job-relative term inventory JSON")
+    transcribe.add_argument("--output", type=Path)
     consistency = commands.add_parser(
         "terminology-audit",
         help="Reconcile vocabulary decisions with the assembled draft; report only",
@@ -560,6 +568,7 @@ def main(argv: list[str] | None = None) -> int:
                 "lookup-batch",
                 "offline-audit",
                 "transcription-audit",
+                "transcribe",
                 "terminology-audit",
                 "knowledge-promote",
                 "knowledge-index",
@@ -671,7 +680,9 @@ def main(argv: list[str] | None = None) -> int:
         elif args.command == "vocab-audit":
             result = audit_mathematical_terms(args.draft)
         elif args.command == "transcription-audit":
-            result = audit_transcription(args.draft)
+            result = audit_transcription(args.draft, job=args.job, records=args.records)
+        elif args.command == "transcribe":
+            result = transcription_records(args.job, args.inventory)
         elif args.command == "terminology-audit":
             result = audit_terminology(args.job, args.draft)
         elif args.command == "knowledge-promote":

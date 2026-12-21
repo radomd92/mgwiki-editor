@@ -179,10 +179,10 @@ hashes, source row numbers, and original cell text are cached with the pairs.
 ## Medical terms
 
 Medical first use: `[Malagasy transcription] (na [Malagasy explanation])`, or
-descriptive Malagasy + original term if pronunciation is unavailable. Use a
-French base when suitable; English only if French is unsuitable, unavailable,
-misleading, or English is established Malagasy usage. Record source language;
-retain originals when useful. Sense-reviewed user forms are preferences, not
+descriptive Malagasy if pronunciation is unavailable. Use pinned simplified French
+IPA and check exact memory first. If French is unsuitable or unavailable, use a
+checked English equivalent as a gloss or basis for descriptive Malagasy, not as
+a phonetic input. Record source language. Sense-reviewed user forms are preferences, not
 dictionary proof. Apply docs/editorial-fallbacks.md. Example:
 `asma (na aretina mitaiza
 izay mahatonga ny lalan-drivotra hivonto sy ho tery ka manasarotra ny fifohana

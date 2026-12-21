@@ -114,9 +114,9 @@ Vocabulary: define unfamiliar senses in simple English, then Malagasy; label
 manual definitions honestly, retain originals when useful. Medical first use:
 transcription/equivalent + explanation, or descriptive Malagasy + original term
 if pronunciation is unavailable. User terms: sense-reviewed preferences, not
-dictionary proof. Asthma = asma. New medical transcriptions: French-first;
-English only if French is unavailable/unsuitable, misstates meaning, or English
-is established Malagasy usage. Above 100 distinct
+dictionary proof. Asthma = asma. Check memory by sense, then use `transcribe`
+with pinned simplified French IPA. If unavailable, explain in Malagasy from
+a checked English gloss. Above 100 distinct
 uncertain English vocabulary items, keep a job-local unknown-vocabulary.wiki
 linked via vocabulary.json evidence_files. Missing label: prefer faithful literal
 Malagasy, else paraphrase. Try supported transcription if no usable expression

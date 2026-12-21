@@ -8,7 +8,8 @@ from pathlib import Path
 import pytest
 
 from mgwiki_editor import cli
-from mgwiki_editor.core import digest
+from mgwiki_editor.core import GuardError, digest
+from mgwiki_editor.french_transcription import render_french_ipa
 from mgwiki_editor.transcription import audit_transcription
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -110,3 +111,121 @@ def test_cli_strict_transcription_audit_fails_on_candidates(
     draft.write_text("Ny kommissiona.\n", encoding="utf-8")
     assert cli.main(["transcription-audit", "--draft", str(draft), "--strict"]) == 1
     assert json.loads(capsys.readouterr().out)["finding_count"] == 1
+
+
+@pytest.mark.parametrize(
+    ("ipa", "expression"),
+    [
+        ("/ku.ɑ̃.tik/", "koantika"),
+        ("/u.ʁa.ni.ɔm/", "oraniôma"),
+        ("ottik", "ôtika"),
+        ("kɑ\u0303tik", "kantika"),
+    ],
+)
+def test_simplified_french_ipa(ipa, expression):
+    assert render_french_ipa(ipa)["expression"] == expression
+
+
+@pytest.mark.parametrize("ipa", ["", "/liquid/", "k/ui", "/kəˈto/", "/i.o.a/", "/akta/"])
+def test_transcriber_rejects_unsupported_input(ipa):
+    with pytest.raises(GuardError):
+        render_french_ipa(ipa)
+
+
+def test_cli_resolves_memory_and_audits_inventory(tmp_path, monkeypatch, capsys):
+    monkeypatch.chdir(tmp_path)
+    memory = tmp_path / "data/translation-memory/entries"
+    memory.mkdir(parents=True)
+    name = "mg-history-dynastie-ruling-lineage.json"
+    (memory / name).write_bytes((ROOT / "data/translation-memory/entries" / name).read_bytes())
+    job = tmp_path / "runs/job"
+    job.mkdir(parents=True)
+    (job / "pronunciation.txt").write_text("Reviewed test evidence")
+    inventory = {
+        "terms": [
+            {
+                "source_language": "de",
+                "source_term": "Dynastie",
+                "domain": "history",
+                "sense": "ruling lineage",
+                "french": "dynastie",
+                "evidence": ["pronunciation.txt"],
+            },
+            {
+                "source_language": "de",
+                "source_term": "Uran",
+                "domain": "chemistry",
+                "sense": "chemical element",
+                "french": "uranium",
+                "ipa": "/u.ʁa.ni.ɔm/",
+                "evidence": ["pronunciation.txt"],
+                "rejected_forms": ["uraniôma"],
+            },
+            {
+                "source_language": "de",
+                "source_term": "Beispiel",
+                "domain": "test",
+                "sense": "illustration",
+                "method": "english-description",
+                "english_gloss": "example",
+                "expression": "ohatra",
+                "evidence": ["pronunciation.txt"],
+            },
+        ],
+        "proper_names": ["Marie Curie", "Paris", "Tanàna"],
+        "name_exceptions": ["an' Tanàna"],
+    }
+    (job / "inventory.json").write_text(json.dumps(inventory))
+    records = job / "records.json"
+    assert (
+        cli.main(
+            [
+                "transcribe",
+                "--job",
+                str(job),
+                "--inventory",
+                "inventory.json",
+                "--output",
+                str(records),
+            ]
+        )
+        == 0
+    )
+    data = json.loads(records.read_bytes())
+    assert data["terms"][0]["expression"] == "tarana-mpanjaka"
+    assert data["terms"][1]["expression"] == "oraniôma"
+    assert data["terms"][2]["expression"] == "ohatra"
+    assert [row["method"] for row in data["terms"]] == [
+        "memory",
+        "french-ipa",
+        "english-description",
+    ]
+    capsys.readouterr()
+
+    draft = job / "draft.wiki"
+    draft.write_text(
+        "== Oraniôma ==\nOhatra ny tarana-mpanjaka. Tsy dinastia ny tranon' ny olona.\n"
+        "Ny tranon' [[Marie Curie]] sy ny faritr'an' Paris; an' Tanàna.\n"
+        "<ref>dinastia</ref> « uraniôma » an' i Paris.\n",
+        encoding="utf-8",
+    )
+    args = [
+        "transcription-audit",
+        "--draft",
+        str(draft),
+        "--job",
+        str(job),
+        "--records",
+        "records.json",
+    ]
+    assert cli.main([*args, "--strict"]) == 1
+    audit = json.loads(capsys.readouterr().out)
+    assert [(row["kind"], row["word"]) for row in audit["findings"]] == [
+        ("rejected_form", "dinastia"),
+        ("missing_name_particle", "tranon' Marie Curie"),
+        ("missing_name_particle", "an' Paris"),
+    ]
+
+    (job / "pronunciation.txt").write_text("Changed evidence")
+    assert cli.main(args) == 1
+    assert "Stale transcription records" in capsys.readouterr().err

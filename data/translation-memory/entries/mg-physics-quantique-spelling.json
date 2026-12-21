@@ -1,0 +1,14 @@
+{
+  "id": "mg-physics-quantique-spelling",
+  "status": "reviewed",
+  "scope": "general",
+  "domain": "physics",
+  "source_language": "fr",
+  "target_language": "mg",
+  "problem": "An unreviewed phonetic form can retain u in the quantum physics adjective.",
+  "guidance": "Use the project spelling koantika for this sense, not kuantika.",
+  "preferred_terms": [
+    {"term": "quantique", "sense": "quantum physics adjective", "expression": "koantika", "avoid": ["kuantika"]}
+  ],
+  "evidence": ["docs/usage.md#french-ipa-and-name-form-review"]
+}

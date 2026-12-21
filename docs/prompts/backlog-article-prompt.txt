@@ -74,6 +74,9 @@ REQUIRED WORKFLOW
    other rows keep ordinary section assignments. Keep automatic groups intact.
 4. Delegate translation/editing section by section to fresh mgwiki-section
    workers. No single whole-article generation and no silent fallback to one.
+   Resolve new phonetic forms with `transcribe` against reviewed memory and
+   pinned simplified French IPA, and supply records to workers before drafting.
+   Without a suitable French base, use an English gloss to explain in Malagasy.
    Workers write only their assigned section directory; the coordinator makes all
    Wikipedia/dictionary requests, merges evidence and assembles the draft.
 5. Run units-check where applicable. Repair only failing IDs with same worker;
@@ -82,6 +85,8 @@ REQUIRED WORKFLOW
    Reconcile cross-section terminology, anchors, links, images, infoboxes,
    categories, hatnotes, references and protected metadata. Follow every
    mandatory audit and whole-article review gate.
+   Run inventory-backed `transcription-audit` where applicable. Review name
+   particles, foreign-label italics in headings/captions, spelling and aliases.
 6. Before setting any review gate, run offline-audit on root draft.wiki with
    current evidence. Cron removes terminal line endings before this audit.
    Review the resulting exact bytes. Never edit a frozen proposal or receipt.

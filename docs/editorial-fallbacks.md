@@ -8,13 +8,13 @@ No live operation follows from editing this policy.
 ## 1. Missing label is not missing meaning
 
 If the source sense is clear, prefer established Malagasy, then a faithful
-literal translation or concise descriptive Malagasy. French/Latin-based
-transcriptions are allowed when their sense and spelling can be supported;
-medical transcriptions stay French-first. Preserve scientific Latin names and
+literal translation or concise descriptive Malagasy. Generate new phonetic forms
+only from pinned simplified French IPA, after checking reviewed memory. Preserve scientific Latin names and
 protected originals. Do not invent pronunciation, standard usage or dictionary
-evidence. If pronunciation is unavailable, use descriptive Malagasy plus the
-original term; no new phonetic form is required. This fallback applies to medical
-first mentions too: an accurate explanation plus original medical term satisfies
+evidence. If a suitable French base or pronunciation is unavailable, use a
+checked English equivalent to write descriptive Malagasy. Retain the English
+term when useful. This fallback applies to medical first mentions too:
+an accurate explanation satisfies
 first-mention wording without a compulsory coined transcription.
 
 User-supplied terms are article-specific terminology preferences after sense

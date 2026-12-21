@@ -203,10 +203,11 @@ may follow in parentheses. Label editorial definitions and failed lookups
 honestly. Missing label, clear sense: use literal Malagasy if faithful, else
 paraphrase. Mark descriptive. For medical first mentions use a Malagasy transcription
 or established equivalent followed by `(na [Malagasy explanation])`; use asma
-for asthma. Base new medical transcriptions on the French term when available
-and record that source language; use English only when no suitable French term
-exists or English is established Malagasy usage. Do not add unsupported medical claims. Domain acronyms and Malagasy
-transcription spelling follow mgwiki-style: medical French/English fallback;
+for asthma. Generate new transcriptions only from pinned simplified French IPA,
+using `transcribe` after checking same-sense memory. When French is unavailable,
+use English for a gloss or descriptive Malagasy, never for a new phonetic form.
+Do not add unsupported medical claims. Domain acronyms follow mgwiki-style:
+medical French/English acronym fallback;
 official-language agency acronyms; English plus Malagasy gloss for
 computing/math/physics; French plus Malagasy gloss for European Latin terms; no
 geminated consonants, source /o/ as ô and /u/ as o. Run transcription-audit and

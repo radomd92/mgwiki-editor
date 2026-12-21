@@ -258,13 +258,59 @@ only if no usable term exists and supported transcription fails.
 
 Medical terms use a Malagasy transcription or established equivalent followed
 by (na [Malagasy explanation]); asthma is asma. Base new medical transcriptions
-on the French term when one exists and record the source language; use English
-only if no suitable French term exists or English is established Malagasy usage.
+on pinned simplified French IPA. If French is unsuitable, use a checked English
+equivalent to explain the concept in Malagasy.
 The explanation must not invent
 medical claims about the subject. Above 100 distinct uncertain English vocabulary
 items (101 or more), keep unknown-vocabulary.wiki in the job for later review,
 with sense, tentative wording and next action. Include it in the relevant
 vocabulary.json evidence_files so proposal hashes protect that evidence too.
+
+### French IPA and name-form review
+
+Check established Malagasy usage locally, then compare reviewed memory for the
+exact term, language, domain and sense. Record your choices in a job-local
+inventory before assigning workers. Example inventory:
+
+```json
+{
+  "terms": [
+    {"source_language":"en","source_term":"quantum","domain":"physics","sense":"quantum physics adjective","french":"quantique","ipa":"/ku.ɑ̃.tik/","evidence":["evidence/quantique.json"],"rejected_forms":["kuantika"]}
+  ],
+  "proper_names": ["Marie Curie", "Paris"],
+  "name_exceptions": []
+}
+```
+
+```bash
+python3 -m mgwiki_editor transcribe --job runs/JOB --inventory transcription-input.json --output runs/JOB/transcription-records.json
+python3 -m mgwiki_editor transcription-audit --job runs/JOB --records transcription-records.json --draft runs/JOB/draft.wiki
+```
+
+- `french` and `ipa` supply an evidence-backed French base and **project**
+  simplified IPA. This notation is not standard phonemic French: the project
+  fixtures `/ku.ɑ̃.tik/` → `koantika` and `/u.ʁa.ni.ɔm/` → `oraniôma` are
+  user-selected adaptations, not claims about French pronunciation. No spelling
+  inference. Use one pronunciation, optional slash delimiters and dots for
+  syllables. Unlisted sounds or output clusters fail. Rules and version live in
+  `mgwiki_editor/french_transcription.py`.
+- If sense and local evidence establish a form, provide `expression` and
+  `"method":"established"`. With no usable French base or reading, supply a
+  descriptive Malagasy `expression`, `"method":"english-description"` and
+  `english_gloss`; cite local evidence. Add an English gloss in the article
+  only when useful. Record unverified wording in job notes, not as prose TODOs.
+- Review all memory hits, including other senses. Reviewed project preferences
+  outrank older advisory terms for the same sense; conflicts within the selected
+  tier require review. For a ruling lineage, the project preference is
+  `tarana-mpanjaka`, not `dinastia`; use sense `ruling lineage` and domain
+  `history` when applicable.
+- List verified personal and place names. `name_exceptions` contains exact
+  constructions reviewed as grammatical, not isolated name spellings; explain
+  them in notes. The audit flags candidates in visible prose and headings, not
+  protected references or exact link targets. Check names and terms manually in
+  captions, galleries, templates and other excluded contexts. `--strict` makes
+  findings fail; the report never rewrites the draft. Regenerate records to a new
+  path when evidence, memory matches, or rules change.
 The list and threshold never waive editorial gates or exact content-integrity checks.
 
 External references and External links URLs are preserved, not accessed by any

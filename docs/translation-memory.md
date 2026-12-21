@@ -81,6 +81,14 @@ rejected tips and article-specific guidance stay in the job. Promotion records
 the source job, job-memo digest and timestamp; it does not copy the article or
 approve the job.
 
+For a reviewed project preference, add `preferred_terms` as a list of objects
+with `term`, `sense`, `expression`, and optional `avoid` spellings for that sense.
+Use the entry's source language and
+domain. `knowledge-index --terms` and `transcribe` both query these exact choices;
+`project_preference` is not dictionary status. Pin the evidence and keep
+article-specific spellings in job notes. Older memo-derived `term_candidates`
+remain advisory.
+
 ```bash
 python3 -m mgwiki_editor knowledge-promote \
   --job runs/JOB \

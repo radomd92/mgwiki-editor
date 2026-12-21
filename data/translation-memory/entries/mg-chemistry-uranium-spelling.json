@@ -1,0 +1,14 @@
+{
+  "id": "mg-chemistry-uranium-spelling",
+  "status": "reviewed",
+  "scope": "general",
+  "domain": "chemistry",
+  "source_language": "fr",
+  "target_language": "mg",
+  "problem": "An unreviewed phonetic form can retain initial u in the element name.",
+  "guidance": "Use the project spelling oraniôma for the element, not uraniôma. Preserve literal identifiers and titles.",
+  "preferred_terms": [
+    {"term": "uranium", "sense": "chemical element", "expression": "oraniôma", "avoid": ["uraniôma"]}
+  ],
+  "evidence": ["docs/usage.md#french-ipa-and-name-form-review"]
+}

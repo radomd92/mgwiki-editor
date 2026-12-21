@@ -84,8 +84,7 @@ preserving accepted text. Missing context goes to coordinator, never a guess.
 Write current sense decisions only: raw lookup/check metadata and review history
 stay in pinned evidence files, not duplicated inside every vocabulary entry.
 
-Apply the supplied contract/choices from docs/terminology-consistency.md offline;
-no full coordinator-guide read.
+Use supplied terms and transcriptions; apply docs/terminology-consistency.md.
 
 Apply mg-vocab's grounded mathematical substitutions: inventory every untranslated
 mathematical term in your section, then use the coordinator's pinned SQLite query

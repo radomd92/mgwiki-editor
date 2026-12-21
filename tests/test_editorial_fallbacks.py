@@ -57,7 +57,8 @@ def test_medical_missing_pronunciation_has_descriptive_fallback() -> None:
     assert "This fallback applies to medical first mentions too" in policy
     assert "Do not invent pronunciation" in policy
     assert "User-supplied terms are article-specific terminology preferences" in policy
-    assert "medical transcriptions stay French-first" in policy
+    assert "only from pinned simplified French IPA" in policy
+    assert "checked English equivalent to write descriptive Malagasy" in policy
     assert "unresolved material meaning" in policy.lower()
 
 

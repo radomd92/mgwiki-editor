@@ -1,0 +1,22 @@
+{
+  "domain": "grammar",
+  "evidence": [
+    "source.wiki#L6",
+    "sandbox.wiki#L7",
+    "sections/00-lead/section.wiki",
+    "sections/00-lead/notes.wiki"
+  ],
+  "guidance": "Resolve the original antecedent before recasting. When the nearer noun could take the modifier, repeat the intended head in a short explicit clause without moving its citation to a different claim.",
+  "id": "mg-grammar-repeat-head-for-material-modifier",
+  "problem": "A composition relative clause after an enclosing object can describe the wrong object.",
+  "promoted_at": "2026-12-21T18:41:03.951641+00:00",
+  "scope": "general",
+  "source_job": "vera",
+  "source_language": "de",
+  "source_memory_sha256": "5fc946980217ce756121b7ab2d686b91ad554506f259343e4a90c6775c222ff7",
+  "source_sections": [
+    "00-lead"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

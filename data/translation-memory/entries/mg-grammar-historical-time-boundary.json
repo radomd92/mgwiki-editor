@@ -1,0 +1,25 @@
+{
+  "domain": "grammar",
+  "evidence": [
+    "source.wiki#L37",
+    "source.wiki#L96",
+    "sandbox.wiki#L49",
+    "sandbox.wiki#L112",
+    "sections/01-nomenclature/notes.wiki",
+    "sections/03-history-medieval/notes.wiki"
+  ],
+  "guidance": "Read the time marker before rewriting: by YEAR describes an attested state at that boundary, not the date of the change; the late YEARs are the end of a decade. Verify date, range, approximation and attachment against the source after tightening prose.",
+  "id": "mg-grammar-historical-time-boundary",
+  "problem": "A date boundary becomes a dated event, or a decade becomes a single year.",
+  "promoted_at": "2026-12-21T18:41:03.471124+00:00",
+  "scope": "general",
+  "source_job": "sambo",
+  "source_language": "en",
+  "source_memory_sha256": "a9d87cffcdfe04d242a34d7e53178e14270f0d3ce3cc3f7c3bdcdbf74a1e942d",
+  "source_sections": [
+    "01-nomenclature",
+    "03-history-medieval"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

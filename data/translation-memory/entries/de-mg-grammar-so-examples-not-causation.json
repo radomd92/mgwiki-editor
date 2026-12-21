@@ -1,0 +1,22 @@
+{
+  "domain": "grammar",
+  "evidence": [
+    "source.wiki#L370",
+    "sandbox.wiki#L392",
+    "sections/05-geschichte-der-glasherstellung/section.wiki",
+    "sections/05-geschichte-der-glasherstellung/notes.wiki"
+  ],
+  "guidance": "Read both adjacent sentences. For illustration, use `Ohatra` or another example marker; reserve consequence connectors for a real inference or result supported by the source.",
+  "id": "de-mg-grammar-so-examples-not-causation",
+  "problem": "Discourse-initial German `So` can introduce an example; a causal connective invents a consequence.",
+  "promoted_at": "2026-12-21T18:41:03.951835+00:00",
+  "scope": "general",
+  "source_job": "vera",
+  "source_language": "de",
+  "source_memory_sha256": "5fc946980217ce756121b7ab2d686b91ad554506f259343e4a90c6775c222ff7",
+  "source_sections": [
+    "05-geschichte-der-glasherstellung"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

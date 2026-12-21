@@ -1,0 +1,22 @@
+{
+  "domain": "citation wording",
+  "evidence": [
+    "source.wiki#L564",
+    "sandbox.wiki#L535",
+    "sections/08-siehe-auch/section.wiki",
+    "sections/08-siehe-auch/notes.wiki"
+  ],
+  "guidance": "Use a Malagasy editorial-role label such as `mpandrindra` where the source indicates the editor of a work. Keep distinct from author or publisher; preserve original names, titles and identifiers.",
+  "id": "de-mg-citations-editor-not-founder",
+  "problem": "German `Hrsg.` in a bibliography labels an editor, not a founder.",
+  "promoted_at": "2026-12-21T18:41:03.952222+00:00",
+  "scope": "general",
+  "source_job": "vera",
+  "source_language": "de",
+  "source_memory_sha256": "5fc946980217ce756121b7ab2d686b91ad554506f259343e4a90c6775c222ff7",
+  "source_sections": [
+    "08-siehe-auch"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

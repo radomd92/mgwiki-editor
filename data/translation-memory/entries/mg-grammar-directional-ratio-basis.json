@@ -1,0 +1,22 @@
+{
+  "domain": "grammar",
+  "evidence": [
+    "source.wiki#L480",
+    "sandbox.wiki#L502",
+    "sections/08-siehe-auch/section.wiki",
+    "sections/08-siehe-auch/notes.wiki"
+  ],
+  "guidance": "State the ratio as `tahan' ny A amin' ny B` in source order. Keep the basis explicit (for example, moles, not mass); distinguish nearby mass percentages from that ratio.",
+  "id": "mg-grammar-directional-ratio-basis",
+  "problem": "A loose 'relationship between A and B' can hide the order and basis of a numerical ratio.",
+  "promoted_at": "2026-12-21T18:41:03.952030+00:00",
+  "scope": "general",
+  "source_job": "vera",
+  "source_language": "de",
+  "source_memory_sha256": "5fc946980217ce756121b7ab2d686b91ad554506f259343e4a90c6775c222ff7",
+  "source_sections": [
+    "08-siehe-auch"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

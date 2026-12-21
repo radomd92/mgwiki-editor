@@ -1,0 +1,25 @@
+{
+  "domain": "grammar",
+  "evidence": [
+    "source.wiki#L269",
+    "source.wiki#L281",
+    "sandbox.wiki#L289",
+    "sandbox.wiki#L301",
+    "sections/08-design/section.wiki#L12",
+    "sections/08-design/section.wiki#L24",
+    "sections/08-design/notes.wiki"
+  ],
+  "guidance": "Put the quantity on both sides of the comparison. Make the measured ratio the subject of mihoatra, not the object carrying that measurement. Read condition and consequence separately; preserve comparator polarity, thresholds, units and exact formulas.",
+  "id": "mg-grammar-compare-like-quantities",
+  "problem": "A sentence compares an object with a rate, or claims that the object itself exceeds a numerical ratio.",
+  "promoted_at": "2026-12-21T18:41:03.471395+00:00",
+  "scope": "general",
+  "source_job": "sambo",
+  "source_language": "en",
+  "source_memory_sha256": "a9d87cffcdfe04d242a34d7e53178e14270f0d3ce3cc3f7c3bdcdbf74a1e942d",
+  "source_sections": [
+    "08-design"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

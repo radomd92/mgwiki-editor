@@ -1,0 +1,22 @@
+{
+  "domain": "grammar",
+  "evidence": [
+    "existing.wiki#L3",
+    "sandbox.wiki#L16",
+    "sections/00-lead/section.wiki#L16",
+    "sections/00-lead/notes.wiki"
+  ],
+  "guidance": "Read the list's governing phrase. Use parallel nominal forms for noun slots, or rewrite the whole list as parallel predicates. Name the actor when passenger, operator, tool or object could be confused. Preserve the underlying activities and alternatives.",
+  "id": "mg-grammar-noun-list-parallel-and-referent",
+  "problem": "An activity list headed by a nominal expression mixes action verbs and action nouns, and the same pronoun carries unrelated roles.",
+  "promoted_at": "2026-12-21T18:41:03.471633+00:00",
+  "scope": "general",
+  "source_job": "sambo",
+  "source_language": "mg",
+  "source_memory_sha256": "a9d87cffcdfe04d242a34d7e53178e14270f0d3ce3cc3f7c3bdcdbf74a1e942d",
+  "source_sections": [
+    "00-lead"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

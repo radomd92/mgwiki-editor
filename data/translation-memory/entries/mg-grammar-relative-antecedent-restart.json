@@ -1,0 +1,22 @@
+{
+  "domain": "grammar",
+  "evidence": [
+    "source.wiki#L29",
+    "sandbox.wiki#L41",
+    "sections/01-nomenclature/section.wiki#L8",
+    "sections/01-nomenclature/notes.wiki"
+  ],
+  "guidance": "Name the antecedent in a short clause when a relative would be ambiguous. Use samy only where the source applies the claim to each member. Do not duplicate pronoun and relative just to preserve source syntax.",
+  "id": "mg-grammar-relative-antecedent-restart",
+  "problem": "An English relative with a quantified antecedent acquires both izay and a repeated pronoun, obscuring what each refers to.",
+  "promoted_at": "2026-12-21T18:41:03.470609+00:00",
+  "scope": "general",
+  "source_job": "sambo",
+  "source_language": "en",
+  "source_memory_sha256": "a9d87cffcdfe04d242a34d7e53178e14270f0d3ce3cc3f7c3bdcdbf74a1e942d",
+  "source_sections": [
+    "01-nomenclature"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

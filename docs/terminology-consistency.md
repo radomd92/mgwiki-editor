@@ -185,6 +185,31 @@ Malagasy translated quotations may be improved for fidelity/grammar; originals
 remain exact. Linguistic sample/gloss corrections need separate source comparison
 and explicit correction provenance, never a vocabulary normalization shortcut.
 
+Use a source-aligned grammar pass on new translations and grammar-only edits.
+Check the whole sentence and its neighbors, including prose in captions,
+tables, and notes:
+
+- **Roles and antecedents:** identify actor, affected entity, and what each
+  pronoun, relative clause, or modifier describes. Repeat the intended noun or
+  restart the clause if a nearer noun could take the modifier. Distinguish
+  ability, intention, and actual action. In etymologies, name the original word
+  and language rather than attaching its origin to the Malagasy headword.
+- **Parallel structure and scope:** read the phrase governing each list. Use
+  nouns in noun slots or recast the list as parallel predicates. Check what
+  each negation, exception, and condition governs. Where the source excludes
+  both events, make both negatives clear; retain genuine alternatives.
+  Distinguish examples from causes or consequences.
+- **Comparisons and time:** compare the same measured property on both sides.
+  State ratio order and basis when the source gives them; retain thresholds,
+  signs, units, and qualifications. Distinguish a state attested *by* a date
+  from an event *in* that year, a decade from a single year, and a forecast
+  from an observed outcome.
+
+Record material grammar corrections with source and draft locations and the
+meaning preserved. Fix in context; do not replace connectors, pronouns, or
+verb forms globally. Keep protected wording and citations attached to the same
+claims. Log source ambiguity separately rather than resolving it by grammar.
+
 Citation metadata is not exempt from presentation review. Render semantic native
 bibliography or a verified local citation template; do not expose raw keys such as
 `editor1`, `access-date`, `url-status` or `df`. Use Malagasy role/access/archive

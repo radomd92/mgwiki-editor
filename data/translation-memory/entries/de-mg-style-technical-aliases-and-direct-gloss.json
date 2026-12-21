@@ -1,0 +1,19 @@
+{
+  "domain": "terminology presentation",
+  "evidence": [
+    "notes.wiki",
+    "evidence/changes.diff#L47-L50",
+    "https://mg.wikipedia.org/w/index.php?diff=1158713&oldid=1158710"
+  ],
+  "guidance": "Prefer a clear Malagasy process explanation at first mention. Avoid stacking source-language aliases that only repeat it; retain aliases when they identify a distinct concept, matter for nomenclature, or are needed for fidelity or navigation.",
+  "id": "de-mg-style-technical-aliases-and-direct-gloss",
+  "problem": "Source-language aliases in parentheses can repeat a process definition already explained in Malagasy.",
+  "promoted_at": "2026-12-21T19:44:15.041851+00:00",
+  "scope": "general",
+  "source_job": "vera-jagwar-diff-20261221",
+  "source_language": "de",
+  "source_memory_sha256": "c4c345b6aa15e5f50a3b40376ffa78cec3295b9395d08ddf9ecb01e43e668db8",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

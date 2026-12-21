@@ -1,0 +1,19 @@
+{
+  "domain": "art-history terminology",
+  "evidence": [
+    "notes.wiki",
+    "evidence/changes.diff#L16-L21",
+    "https://mg.wikipedia.org/w/index.php?diff=1158713&oldid=1158710"
+  ],
+  "guidance": "Record the edit as contextual evidence, not dictionary verification. Check heading, prose and labels separately for the same sense before adopting a spelling. Preserve exact link targets and document any plain-text fallback; a removed link is not evidence that the target is wrong.",
+  "id": "mg-terminology-editorial-spelling-heading-vs-body",
+  "problem": "A human edit may change art-period spelling in a heading without changing body spellings or link labels.",
+  "promoted_at": "2026-12-21T19:44:15.041496+00:00",
+  "scope": "general",
+  "source_job": "vera-jagwar-diff-20261221",
+  "source_language": "de",
+  "source_memory_sha256": "c4c345b6aa15e5f50a3b40376ffa78cec3295b9395d08ddf9ecb01e43e668db8",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

@@ -1,0 +1,20 @@
+{
+  "domain": "wikitext-presentation",
+  "evidence": [
+    "notes.wiki",
+    "evidence/changes.diff#L7-L8",
+    "evidence/changes.diff#L29-L49",
+    "https://mg.wikipedia.org/w/index.php?diff=1158713&oldid=1158710"
+  ],
+  "guidance": "Keep ordinary Malagasy descriptions in roman. Italicize only the retained foreign label where the term convention applies, including in headings. Do not generalize to proper names or protected text. Verify anchors after a heading change.",
+  "id": "mg-style-foreign-label-italics-in-headings",
+  "problem": "Ordinary Malagasy period descriptions inherit source italics while retained foreign art or process labels lose italics in headings.",
+  "promoted_at": "2026-12-21T19:44:15.040849+00:00",
+  "scope": "general",
+  "source_job": "vera-jagwar-diff-20261221",
+  "source_language": "de",
+  "source_memory_sha256": "c4c345b6aa15e5f50a3b40376ffa78cec3295b9395d08ddf9ecb01e43e668db8",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

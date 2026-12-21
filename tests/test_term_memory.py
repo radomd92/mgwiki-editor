@@ -7,11 +7,23 @@ from mgwiki_editor.core import GuardError, digest
 
 
 def test_local_memory(tmp_path, capsys):
-    row = dict(source_language="fr", source_term="champ", chosen_expression="saha",
-               domain="physics", source_sense="field", status="descriptive")
-    rows = [row, dict(row, source_sense="region"), dict(row, status="unresolved"),
-            dict(row, chosen_expression="champ"), dict(row, chosen_expression="hidden"),
-            dict(row, chosen_expression="sah"), dict(row, domain="")]
+    row = dict(
+        source_language="fr",
+        source_term="champ",
+        chosen_expression="saha",
+        domain="physics",
+        source_sense="field",
+        status="descriptive",
+    )
+    rows = [
+        row,
+        dict(row, source_sense="region"),
+        dict(row, status="unresolved"),
+        dict(row, chosen_expression="champ"),
+        dict(row, chosen_expression="hidden"),
+        dict(row, chosen_expression="sah"),
+        dict(row, domain=""),
+    ]
     raw = json.dumps(rows).encode()
     for name in ["a", "b"]:
         job = tmp_path / name

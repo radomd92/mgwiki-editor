@@ -24,26 +24,42 @@ def test_meta_fixture_and_all_size_classes(popular_text):
     assert popular["Q30"][1][0] == ("az", "ABŞ", 623084)
     with pytest.raises(GuardError, match="Incomplete"):
         progress.parse_popular("\n".join(popular_text.splitlines()[:10]))
-    articles = [{"item": f"Q{i}", "english_excluded": False, "category": "absent"}
-                for i in range(1, 1001)]
-    for i, size, category in ((30, 2000, "stubs"), (60, 20000, "articles"),
-                              (17, 45000, "longarticles")):
-        articles[i - 1].update(category=category, weighted_chars=size,
-                               title="Fitiliana", resolved_title=None)
+    articles = [
+        {"item": f"Q{i}", "english_excluded": False, "category": "absent"} for i in range(1, 1001)
+    ]
+    for i, size, category in (
+        (30, 2000, "stubs"),
+        (60, 20000, "articles"),
+        (17, 45000, "longarticles"),
+    ):
+        articles[i - 1].update(
+            category=category, weighted_chars=size, title="Fitiliana", resolved_title=None
+        )
     report = {
-        "sample_count": 1000, "counts": dict(absent=997, stubs=1, articles=1, longarticles=1),
-        "score": 14 / 90, "english_excluded": 0, "retrieval_finished_at": "2026-12-15T21:00:00Z",
-        "reference_date": "2026-12-05", "mean_article_size": 22333.3,
-        "median_article_size": 20000, "rank_against_reference": 200,
+        "sample_count": 1000,
+        "counts": dict(absent=997, stubs=1, articles=1, longarticles=1),
+        "score": 14 / 90,
+        "english_excluded": 0,
+        "retrieval_finished_at": "2026-12-15T21:00:00Z",
+        "reference_date": "2026-12-05",
+        "mean_article_size": 22333.3,
+        "median_article_size": 20000,
+        "rank_against_reference": 200,
     }
-    text = progress.render_report(report, articles, {
-        "revision_id": 31373087, "retrieved_at": "2026-12-06T21:00:00Z",
-    }, popular)
+    text = progress.render_report(
+        report,
+        articles,
+        {
+            "revision_id": 31373087,
+            "retrieved_at": "2026-12-06T21:00:00Z",
+        },
+        popular,
+    )
     assert text.count('{| class="wikitable sortable"') == 4
     assert (
         '| data-sort-value="2000" | {{formatnum:2000}}\n| [https://az.wikipedia.org/wiki/' in text
     )
-    assert 'az: {{formatnum:623084}}]' in text
+    assert "az: {{formatnum:623084}}]" in text
     assert 'data-sort-value="0.16" | {{formatnum:0.16}}' in text
     assert 'data-sort-value="20000.0" | {{formatnum:20000.0}}' in text
     assert 'data-sort-value="8000" | {{formatnum:8000}}' in text
@@ -54,9 +70,17 @@ def test_meta_fixture_and_all_size_classes(popular_text):
 def test_refresh_validates_and_reuses_monthly_cache(popular_text, tmp_path, monkeypatch):
     path = tmp_path / "popular.json"
     monkeypatch.setattr(progress, "now", lambda: "2026-12-06T21:00:00Z")
-    monkeypatch.setattr(progress, "progress_meta_section", lambda: {"parse": {
-        "title": progress.PROGRESS_META_PAGE, "revid": 123, "wikitext": popular_text,
-    }})
+    monkeypatch.setattr(
+        progress,
+        "progress_meta_section",
+        lambda: {
+            "parse": {
+                "title": progress.PROGRESS_META_PAGE,
+                "revid": 123,
+                "wikitext": popular_text,
+            }
+        },
+    )
     value, _ = progress.popular_cache(path, datetime(2026, 12, 6, tzinfo=UTC))
     assert value["revision_id"] == 123
 
@@ -78,8 +102,11 @@ def test_publish_confirms_exact_read_back_and_refuses_unconfirmed(tmp_path):
         assert read_json(state)["status"] == "unconfirmed"
         stored.update(revision_id=123, sha256=digest(content.encode()))
 
-    wiki = SimpleNamespace(snapshot=lambda *_args, **_kw: stored.copy(), save=save,
-                           render=lambda *args: "<p>Tatitra</p>")
+    wiki = SimpleNamespace(
+        snapshot=lambda *_args, **_kw: stored.copy(),
+        save=save,
+        render=lambda *args: "<p>Tatitra</p>",
+    )
     assert progress.publish_report(wiki, text, tmp_path, state)["status"] == "confirmed"
     assert progress.publish_report(wiki, text, tmp_path, state)["status"] == "unchanged"
     stored["revision_id"] = 124
@@ -130,7 +157,7 @@ def test_unconfirmed_save_does_not_block_local_report(tmp_path, monkeypatch, cap
     with pytest.raises(SystemExit) as exc:
         progress.main(["--publish"])
     assert exc.value.code == 1 and len(calls) == 1
-    candidate, = tmp_path.glob("*/publication-blocked-*/report.wiki")
+    (candidate,) = tmp_path.glob("*/publication-blocked-*/report.wiki")
     assert candidate.read_text() == "Local report"
     assert str(candidate) in capsys.readouterr().err
     assert state.read_bytes() == original
@@ -142,8 +169,11 @@ def test_reconcile_requires_exact_live_and_local_evidence(tmp_path, outcome):
     day.mkdir()
     report, preview = b"Report", b"<p>Report</p>"
     state = {
-        "destination": progress.DESTINATION, "status": "unconfirmed",
-        "base_revision_id": 10, "sha256": digest(report), "preview_sha256": digest(preview),
+        "destination": progress.DESTINATION,
+        "status": "unconfirmed",
+        "base_revision_id": 10,
+        "sha256": digest(report),
+        "preview_sha256": digest(preview),
     }
     state_path = tmp_path / "publication-state.json"
     raw = progress.json.dumps(state).encode()
@@ -152,10 +182,13 @@ def test_reconcile_requires_exact_live_and_local_evidence(tmp_path, outcome):
     receipt.write_bytes(raw)
     (day / "report.wiki").write_bytes(b"Changed" if outcome == "tampered" else report)
     (day / "preview.html").write_bytes(preview)
-    wiki = SimpleNamespace(snapshot=lambda *_args, **_kw: {
-        "title": progress.DESTINATION, "revision_id": 10 if outcome == "unchanged" else 11,
-        "sha256": digest(b"Different" if outcome == "different" else report),
-    })
+    wiki = SimpleNamespace(
+        snapshot=lambda *_args, **_kw: {
+            "title": progress.DESTINATION,
+            "revision_id": 10 if outcome == "unchanged" else 11,
+            "sha256": digest(b"Different" if outcome == "different" else report),
+        }
+    )
     if outcome == "applied":
         result = progress.reconcile_report(wiki, state_path)
         assert result["status"] == "confirmed" and result["revision_id"] == 11

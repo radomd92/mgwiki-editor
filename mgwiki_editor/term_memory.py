@@ -62,7 +62,8 @@ def build(root, output):
             for index, row in enumerate(records):
                 stats["records"] += 1
                 if not isinstance(row, dict) or row.get("status") not in (
-                    "descriptive", "verified"
+                    "descriptive",
+                    "verified",
                 ):
                     stats["excluded"] += 1
                     continue
@@ -78,8 +79,18 @@ def build(root, output):
                     continue
                 db.execute(
                     "INSERT INTO choices VALUES(?,?,?,?,?,?,?,?,?,?)",
-                    (lang, term, mg, domain, sense, row["status"], job_id, index,
-                     key(term), key(domain)),
+                    (
+                        lang,
+                        term,
+                        mg,
+                        domain,
+                        sense,
+                        row["status"],
+                        job_id,
+                        index,
+                        key(term),
+                        key(domain),
+                    ),
                 )
                 stats["indexed"] += 1
         if not stats["indexed"]:
@@ -101,12 +112,16 @@ def lookup(database, terms, language=None, domain=None, limit=8, offset=0):
     if domain:
         filters.append("instr(topic, ?) > 0")
         args.append(key(domain))
-    sql = """
+    sql = (
+        """
         SELECT lang,term,mg,domain,sense,status,min(rowid),count(distinct job)
-        FROM choices WHERE """ + " AND ".join(filters) + """
+        FROM choices WHERE """
+        + " AND ".join(filters)
+        + """
         GROUP BY lang,term,mg,domain,sense,status
         ORDER BY 8 DESC, 1,2,3,4,5,6 LIMIT ? OFFSET ?
     """
+    )
     with closing(sqlite3.connect(database.resolve().as_uri() + "?mode=ro", uri=True)) as db:
         return db.execute(sql, [*args, limit + 1, offset]).fetchall()
 
@@ -132,17 +147,20 @@ def main(argv=None):
         elif args.ref is not None:
             with closing(sqlite3.connect(args.db.resolve().as_uri() + "?mode=ro", uri=True)) as db:
                 db.row_factory = sqlite3.Row
-                row = db.execute("""
+                row = db.execute(
+                    """
                     SELECT name,position,memo_sha,draft_sha FROM choices c JOIN jobs j ON c.job=j.id
                     WHERE c.rowid=?
-                """, (args.ref,)).fetchone()
+                """,
+                    (args.ref,),
+                ).fetchone()
                 if row is None:
                     raise GuardError("Unknown reference.")
                 print(json.dumps(dict(row), ensure_ascii=False))
         else:
             rows = lookup(args.db, args.terms, args.language, args.domain, args.limit, args.offset)
             print("lang|term|mg|domain|sense|job status|ref|jobs")
-            for row in rows[:args.limit]:
+            for row in rows[: args.limit]:
                 print(json.dumps(row, ensure_ascii=False, separators=(",", ":")))
             if len(rows) > args.limit:
                 print(f"more: --offset {args.offset + args.limit}")

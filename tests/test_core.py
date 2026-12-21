@@ -126,7 +126,8 @@ def test_valid_sandbox_title() -> None:
 
 
 @pytest.mark.parametrize(
-    ("flags", "cap"), [
+    ("flags", "cap"),
+    [
         (["--max-growth", "0"], 6),
         (["--max-growth", "1000"], 1006),
         (["--max-chars", "30000"], 30000),
@@ -143,10 +144,23 @@ def test_character_budget_cli(tmp_path, monkeypatch, capsys, flags, cap):
     wiki.put("mg", sandbox_title("Rano"), "a larger sandbox", 43)
     monkeypatch.setattr(cli, "Wiki", lambda: wiki)
     job = "runs/limited"
-    assert cli.main([
-        "init", "--source-lang", "en", "--source-title", "Water",
-        "--article-title", "Rano", "--job", job, *flags,
-    ]) == 0
+    assert (
+        cli.main(
+            [
+                "init",
+                "--source-lang",
+                "en",
+                "--source-title",
+                "Water",
+                "--article-title",
+                "Rano",
+                "--job",
+                job,
+                *flags,
+            ]
+        )
+        == 0
+    )
     capsys.readouterr()
     text = "ô\r\n<ref>A</ref>"
     Path(job, "draft.wiki").write_bytes(text.encode())
@@ -211,10 +225,24 @@ def test_budget_broker_refuses_unsupported_limits(monkeypatch, capsys):
 
     monkeypatch.setenv("MGWIKI_BROKER_SOCKET", "unused")
     monkeypatch.setenv("MGWIKI_CAPABILITY_FILE", "unused")
-    assert cli.main([
-        "init", "--job", "runs/limited", "--source-lang", "en", "--source-title", "Water",
-        "--article-title", "Rano", "--max-growth", "0",
-    ]) == 1
+    assert (
+        cli.main(
+            [
+                "init",
+                "--job",
+                "runs/limited",
+                "--source-lang",
+                "en",
+                "--source-title",
+                "Water",
+                "--article-title",
+                "Rano",
+                "--max-growth",
+                "0",
+            ]
+        )
+        == 1
+    )
     assert "Character budgets unsupported" in capsys.readouterr().err
 
 

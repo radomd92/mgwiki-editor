@@ -13,7 +13,8 @@ backlog:
 test-native:
 	cd native && go vet ./... && go test ./...
 
-test:
+# Build first so the wrapper tests exercise the scanner instead of skipping it.
+test: native
 	$(PYTHON) -m pytest
 
 lint:
@@ -22,10 +23,7 @@ lint:
 
 ci: ci-python ci-native
 
-ci-python: lint native test
-
-# Build first so the wrapper tests exercise the scanner instead of skipping it.
-test: native
+ci-python: lint test
 
 ci-native: native test-native
 	$(PYTHON) -m pytest tests/test_native.py

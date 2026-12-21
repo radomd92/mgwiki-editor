@@ -271,8 +271,13 @@ class RequestGate:
 PROGRESS_META_PAGE = "List of Wikipedias by sample of articles/Neglected"
 PROGRESS_META_API = "https://meta.wikimedia.org/w/api.php"
 PROGRESS_META_PARAMS = {
-    "action": "parse", "page": PROGRESS_META_PAGE, "section": "1",
-    "prop": "wikitext|revid", "format": "json", "formatversion": "2", "maxlag": "5",
+    "action": "parse",
+    "page": PROGRESS_META_PAGE,
+    "section": "1",
+    "prop": "wikitext|revid",
+    "format": "json",
+    "formatversion": "2",
+    "maxlag": "5",
 }
 _progress_meta_read: ContextVar[bool] = ContextVar("progress_meta_read", default=False)
 
@@ -284,9 +289,13 @@ def progress_meta_section() -> dict:
     install_wikimedia_transport()
     token = _progress_meta_read.set(True)
     try:
-        response = http.fetch(PROGRESS_META_API, params=PROGRESS_META_PARAMS, headers={
-            "User-Agent": "Bot-Jagwar/1.0 (https://mg.wikipedia.org/wiki/Mpikambana:Bot-Jagwar)",
-        })
+        response = http.fetch(
+            PROGRESS_META_API,
+            params=PROGRESS_META_PARAMS,
+            headers={
+                "User-Agent": "Bot-Jagwar/1.0 (https://mg.wikipedia.org/wiki/Mpikambana:Bot-Jagwar)",
+            },
+        )
         response.raise_for_status()
         return response.json()
     finally:
@@ -309,7 +318,8 @@ def api_url_allowed(url: str) -> bool:
         and port in {None, 443}
         and parsed.path == "/w/api.php"
         and (
-            host.endswith(".wikipedia.org") or host == "login.wikimedia.org"
+            host.endswith(".wikipedia.org")
+            or host == "login.wikimedia.org"
             or (host == "meta.wikimedia.org" and _progress_meta_read.get())
         )
     )
@@ -336,7 +346,8 @@ def guarded_send(
             allowed_hosts.add(f"{source}.wikipedia.org")
         if host == "meta.wikimedia.org" and _progress_meta_read.get():
             if (
-                prepared.method != "GET" or prepared.body
+                prepared.method != "GET"
+                or prepared.body
                 or parse_qs(urlsplit(prepared.url).query, keep_blank_values=True)
                 != {k: [v] for k, v in PROGRESS_META_PARAMS.items()}
             ):

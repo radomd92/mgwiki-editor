@@ -308,7 +308,8 @@ def main(argv: list[str] | None = None) -> int:
         existing_report = collector.output / report_name
         if args.offline and existing_report.is_file():
             legacy = {
-                key: value for key, value in report.items()
+                key: value
+                for key, value in report.items()
                 if key not in {"mean_article_size", "median_article_size"}
             }
             if existing_report.read_bytes() == json_bytes(legacy):

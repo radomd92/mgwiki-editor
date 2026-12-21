@@ -15,8 +15,12 @@ def test_progress_metric_and_goals():
     draft = "Ôra\n<!--different-->\n[[en:Clock]]\n"
     state = {
         "existing": {"text": original, "revision_id": 7},
-        "character_limits": {"max_size_increase": 2, "max_total_size": 100,
-                             "min_total_size": 50, "target_total_size": 40},
+        "character_limits": {
+            "max_size_increase": 2,
+            "max_total_size": 100,
+            "min_total_size": 50,
+            "target_total_size": 40,
+        },
     }
     report = core.character_budget(state, draft)
     languages = set(load_sample(DEFAULT_SAMPLE)["interwiki_languages"])
@@ -67,8 +71,14 @@ def scoped(tmp_path, monkeypatch):
 
     def snapshot(lang, name, **kwargs):
         assert lang == "mg"
-        return {"language": lang, "title": name, "requested_title": name,
-                "revision_id": None, "text": "", "sha256": core.digest(b"")}
+        return {
+            "language": lang,
+            "title": name,
+            "requested_title": name,
+            "revision_id": None,
+            "text": "",
+            "sha256": core.digest(b""),
+        }
 
     wiki = core.Wiki()
     monkeypatch.setattr(wiki, "snapshot", snapshot)
@@ -79,11 +89,28 @@ def scoped(tmp_path, monkeypatch):
 
 def test_scoped_budget_and_cached_reads(scoped, capsys):
     wiki, path, calls = scoped
-    assert cli.main([
-        "init", "--source-lang", "en", "--source-title", "Water", "--article-title", "Rano",
-        "--existing-title", "Rano", "--job", str(path),
-        "--target_total_size", "4", "--min-total-size", "3",
-    ]) == 0
+    assert (
+        cli.main(
+            [
+                "init",
+                "--source-lang",
+                "en",
+                "--source-title",
+                "Water",
+                "--article-title",
+                "Rano",
+                "--existing-title",
+                "Rano",
+                "--job",
+                str(path),
+                "--target_total_size",
+                "4",
+                "--min-total-size",
+                "3",
+            ]
+        )
+        == 0
+    )
     report = json.loads(capsys.readouterr().out)["budget"]
     assert report["original_size"] == 0 and report["effective_cap"] is None
     assert report["token_consumption"] is None and not report["stop_expansion"]
@@ -108,8 +135,9 @@ def test_scoped_budget_and_cached_reads(scoped, capsys):
 
 def test_partial_lead_and_soft_conflict_review(scoped):
     wiki, path, _ = scoped
-    core.initialize(wiki, path, "en", "Water", "Rano", "Rano", max_total_size=30,
-                    target_total_size=50)
+    core.initialize(
+        wiki, path, "en", "Water", "Rano", "Rano", max_total_size=30, target_total_size=50
+    )
     (path / "draft.wiki").write_bytes(b"'''Rano''' dia ranoka.")
     (path / "notes.wiki").write_bytes(b"Lead\nEvidence")
     review = dict.fromkeys(core.GATES + core.BUDGET_GATES, True)
@@ -121,9 +149,20 @@ def test_partial_lead_and_soft_conflict_review(scoped):
     core.write_json(path / "review.json", review)
     assert core.checked_draft(path)
     usage = path / "usage.json"
-    core.write_json(usage, [{"id": "test", "tokens": {
-        "input": 42, "output": 5, "reasoning": 1, "cache": {"read": 0, "write": 0},
-    }}])
+    core.write_json(
+        usage,
+        [
+            {
+                "id": "test",
+                "tokens": {
+                    "input": 42,
+                    "output": 5,
+                    "reasoning": 1,
+                    "cache": {"read": 0, "write": 0},
+                },
+            }
+        ],
+    )
     report = execution_report(path, usage=usage)
     assert report["token_consumption"]["input"] == 42
     assert report["translated_sections"] == ["lead"]

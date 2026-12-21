@@ -73,7 +73,11 @@ def parser() -> argparse.ArgumentParser:
         ("target_total_size", "Preferred final size; stop expansion when reached", []),
     ):
         init.add_argument(
-            "--" + key.replace("_", "-"), "--" + key, *aliases, type=int, help=help_text,
+            "--" + key.replace("_", "-"),
+            "--" + key,
+            *aliases,
+            type=int,
+            help=help_text,
         )
     budget = commands.add_parser("budget-check", help="Measure a budgeted draft offline")
     budget.add_argument("--job", type=Path, required=True)
@@ -623,9 +627,7 @@ def main(argv: list[str] | None = None) -> int:
                 raise ValueError("Backlog destination already handled; stop without editing.")
         if args.command == "init":
             limits = {
-                key: value
-                for key in SIZE_OPTIONS
-                if (value := getattr(args, key)) is not None
+                key: value for key in SIZE_OPTIONS if (value := getattr(args, key)) is not None
             }
             result = initialize(
                 wiki,
@@ -648,7 +650,10 @@ def main(argv: list[str] | None = None) -> int:
             result = source_section(wiki, args.job, args.index, args.dependency)
         elif args.command == "budget-check":
             result = execution_report(
-                args.job, outline=args.outline, changes=args.changes, usage=args.usage,
+                args.job,
+                outline=args.outline,
+                changes=args.changes,
+                usage=args.usage,
                 no_change=args.no_change,
             )
             print(json.dumps(result, ensure_ascii=True, indent=2))

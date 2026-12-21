@@ -36,9 +36,7 @@ SECTIONS = (
     ("longarticles", "Antsipirihany amin'ireo lahatsoratra lava", None),
 )
 NUMBER = r"(?:[1-9][0-9]{0,2}(?:,[0-9]{3})+|[1-9][0-9]*|0)"
-PEER = re.compile(
-    rf"\[\[([a-z0-9-]+):([^\[\]|\r\n]+)\|\1:({NUMBER})\]\]", re.ASCII
-)
+PEER = re.compile(rf"\[\[([a-z0-9-]+):([^\[\]|\r\n]+)\|\1:({NUMBER})\]\]", re.ASCII)
 
 
 def parse_popular(text: str) -> dict:
@@ -75,7 +73,8 @@ def cache_entry(path: Path) -> tuple[dict, dict]:
     value = read_json(path)
     if (
         value["sha256"] != digest(value["text"].encode())
-        or type(value["revision_id"]) is not int or value["revision_id"] <= 0
+        or type(value["revision_id"]) is not int
+        or value["revision_id"] <= 0
     ):
         raise GuardError("Invalid comparison cache digest or revision.")
     datetime.fromisoformat(value["retrieved_at"])
@@ -92,14 +91,17 @@ def popular_cache(path: Path, today: datetime) -> tuple[dict, dict]:
         if (
             any(key in response for key in ("error", "warnings"))
             or page["title"] != PROGRESS_META_PAGE
-            or type(page["revid"]) is not int or page["revid"] <= 0
+            or type(page["revid"]) is not int
+            or page["revid"] <= 0
         ):
             raise GuardError("Unexpected Meta API response.")
         text = page["wikitext"]
         parsed = parse_popular(text)
         value = {
-            "revision_id": page["revid"], "retrieved_at": now(),
-            "text": text, "sha256": digest(text.encode()),
+            "revision_id": page["revid"],
+            "retrieved_at": now(),
+            "text": text,
+            "sha256": digest(text.encode()),
         }
     except Exception:
         if prior:
@@ -148,7 +150,7 @@ def render_report(report: dict, articles: list, cache: dict, popular: dict) -> s
     fetched = datetime.fromisoformat(cache["retrieved_at"]).astimezone(UTC)
     mean, median = report["mean_article_size"], report["median_article_size"]
     summary = [
-        ("Isa (amin'ny 100)", f'{report["score"]:.2f}'),
+        ("Isa (amin'ny 100)", f"{report['score']:.2f}"),
         ("Lahatsoratra tsy misy", int(counts["absent"])),
         ("Lahatsoratra vangovango (1–9 999)", int(counts["stubs"])),
         ("Lahatsoratra (10 000–29 999)", int(counts["articles"])),
@@ -164,14 +166,18 @@ def render_report(report: dict, articles: list, cache: dict, popular: dict) -> s
         "== Ambangovangony ==",
         "Vokatry ny fandrefesana ny lahatsoratra fototra 1 000 "
         f"tamin'ny {stamp:%Y-%m-%d %H:%M} UTC.",
-        table(("Mari-pandrefesana", 'data-sort-type="number" | Vokatra'), [
-            (label, numeric_cell(value) if value is not None else "—") for label, value in summary
-        ]),
+        table(
+            ("Mari-pandrefesana", 'data-sort-type="number" | Vokatra'),
+            [
+                (label, numeric_cell(value) if value is not None else "—")
+                for label, value in summary
+            ],
+        ),
         "Refesina amin'ny isan'ny tarehintsoratra ny habe, fa tsy ny kalitaon'ny lahatsoratra.",
         f"Ny laharana tombanana dia mifototra amin'ny isa tamin'ny {reference:%Y-%m-%d} "
         "ho an'ireo Wikipedias hafa.",
         "Loharanon'ny fampitahana: [https://meta.wikimedia.org/w/index.php?oldid="
-        f'{int(cache["revision_id"])}#Popular_Articles Popular Articles], '
+        f"{int(cache['revision_id'])}#Popular_Articles Popular Articles], "
         f"nalaina {fetched:%Y-%m-%d} UTC.",
     ]
     for category, heading, threshold in SECTIONS:
@@ -183,18 +189,25 @@ def render_report(report: dict, articles: list, cache: dict, popular: dict) -> s
             size = int(r["weighted_chars"])
             row = (
                 f"[{wiki_url('mg', title)} {cell_text(title)}]",
-                numeric_cell(rank) if rank is not None else "—", numeric_cell(size),
+                numeric_cell(rank) if rank is not None else "—",
+                numeric_cell(size),
                 " · ".join(
                     f"[{wiki_url(lang, name)} {lang}: {formatnum(n)}]" for lang, name, n in peers
-                ) or "—",
+                )
+                or "—",
             )
             rows.append((*row, numeric_cell(threshold - size)) if threshold else row)
-        heads = ("Lahatsoratra", 'data-sort-type="number" | Laharana ao amin\'ny Meta',
-                 'data-sort-type="number" | Habe amin\'ny teny malagasy',
-                 "Haben'ny lahatsoratra efatra lehibe indrindra araka ny Meta")
+        heads = (
+            "Lahatsoratra",
+            'data-sort-type="number" | Laharana ao amin\'ny Meta',
+            'data-sort-type="number" | Habe amin\'ny teny malagasy',
+            "Haben'ny lahatsoratra efatra lehibe indrindra araka ny Meta",
+        )
         if threshold:
-            heads += (f'data-sort-type="number" | Tarehintsoratra tsy ampy hahatratra '
-                      f'{formatnum(threshold)}',)
+            heads += (
+                f'data-sort-type="number" | Tarehintsoratra tsy ampy hahatratra '
+                f"{formatnum(threshold)}",
+            )
         parts += [f"== {heading} ==", table(heads, rows)]
     return unicodedata.normalize("NFC", "\n\n".join(parts))
 
@@ -211,9 +224,10 @@ def publish_report(wiki: Wiki, text: str, day: Path, state_path: Path) -> dict:
     if (
         base["title"] != DESTINATION
         or (prior is None and base["revision_id"] is not None)
-        or (prior and (
-            base["revision_id"] != prior["revision_id"] or base["sha256"] != prior["sha256"]
-        ))
+        or (
+            prior
+            and (base["revision_id"] != prior["revision_id"] or base["sha256"] != prior["sha256"])
+        )
     ):
         raise GuardError("Report page is not owned by this run history or changed since last save.")
     if base["revision_id"] is not None and base["sha256"] == candidate_hash:
@@ -221,8 +235,11 @@ def publish_report(wiki: Wiki, text: str, day: Path, state_path: Path) -> dict:
     html = wiki.render(DESTINATION, text)
     (day / "preview.html").write_bytes(html.encode())
     receipt = {
-        "destination": DESTINATION, "status": "unconfirmed", "attempted_at": now(),
-        "base_revision_id": base["revision_id"], "sha256": candidate_hash,
+        "destination": DESTINATION,
+        "status": "unconfirmed",
+        "attempted_at": now(),
+        "base_revision_id": base["revision_id"],
+        "sha256": candidate_hash,
         "preview_sha256": digest(html.encode()),
     }
     with (day / "publication.json").open("x", encoding="utf-8") as stream:
@@ -231,7 +248,8 @@ def publish_report(wiki: Wiki, text: str, day: Path, state_path: Path) -> dict:
     wiki.save(DESTINATION, text, base, "Fanavaozana ny tatitra momba ireo lahatsoratra fototra")
     actual = wiki.snapshot("mg", DESTINATION, sandbox=True)
     if (
-        actual["title"] != DESTINATION or not actual["revision_id"]
+        actual["title"] != DESTINATION
+        or not actual["revision_id"]
         or actual["sha256"] != candidate_hash
     ):
         raise GuardError("Report save unconfirmed: revision or read-back differs.")
@@ -254,8 +272,9 @@ def reconcile_report(wiki: Wiki, state_path: Path) -> dict:
     root = state_path.parent
     receipts = [*root.glob("*/publication.json"), *root.glob("*/correction-*/publication.json")]
     matches = [
-        path for path in receipts if path.resolve().is_relative_to(root.resolve())
-        and read_json(path) == state
+        path
+        for path in receipts
+        if path.resolve().is_relative_to(root.resolve()) and read_json(path) == state
     ]
     if len(matches) != 1:
         raise GuardError("Expected exactly one original receipt matching the unresolved state.")
@@ -268,7 +287,9 @@ def reconcile_report(wiki: Wiki, state_path: Path) -> dict:
     live = wiki.snapshot("mg", DESTINATION, sandbox=True)
     revision = live["revision_id"]
     if (
-        live["title"] != DESTINATION or not revision or revision == state["base_revision_id"]
+        live["title"] != DESTINATION
+        or not revision
+        or revision == state["base_revision_id"]
         or live["sha256"] != state["sha256"]
     ):
         raise GuardError(
@@ -276,7 +297,10 @@ def reconcile_report(wiki: Wiki, state_path: Path) -> dict:
             "Retain the receipt; do not retry the write."
         )
     confirmed = {
-        **state, "status": "confirmed", "revision_id": revision, "verified_at": now(),
+        **state,
+        "status": "confirmed",
+        "revision_id": revision,
+        "verified_at": now(),
         "reconciled_from": receipt.relative_to(root).as_posix(),
     }
     write_json(state_path, confirmed)
@@ -326,12 +350,12 @@ def main(argv: list[str] | None = None) -> int:
                 first_receipt = day / "publication.json"
                 current = read_json(state) if state.is_file() else {}
                 if (
-                    not (score / "articles.csv").is_file() or not first_receipt.is_file()
+                    not (score / "articles.csv").is_file()
+                    or not first_receipt.is_file()
                     or not (
                         read_json(first_receipt)["status"] == "confirmed"
-                        or current.get("reconciled_from") == first_receipt.relative_to(
-                            DIRECTORY
-                        ).as_posix()
+                        or current.get("reconciled_from")
+                        == first_receipt.relative_to(DIRECTORY).as_posix()
                     )
                     or current.get("status") != "confirmed"
                 ):

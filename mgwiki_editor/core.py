@@ -466,7 +466,10 @@ class Wiki:
         requested = title(page_title)
         site = self.site(language)
         data = site.simple_request(
-            action="query", titles=requested, prop="info", formatversion=2,
+            action="query",
+            titles=requested,
+            prop="info",
+            formatversion=2,
         ).submit()
         pages = data["query"]["pages"]
         if len(pages) != 1 or pages[0].get("ns") != 0 or pages[0].get("redirect"):
@@ -476,8 +479,11 @@ class Wiki:
         if type(revision) is not int or revision <= 0 or page.get("missing"):
             raise GuardError("Missing or unavailable budget source.")
         source = {
-            "language": language, "title": page["title"], "requested_title": requested,
-            "revision_id": revision, "scope": "lead",
+            "language": language,
+            "title": page["title"],
+            "requested_title": requested,
+            "revision_id": revision,
+            "scope": "lead",
             "url": f"https://{language}.wikipedia.org/w/index.php?oldid={revision}",
         }
         text = self.source_part(source, 0)
@@ -487,10 +493,17 @@ class Wiki:
         """Read only section metadata or one section of the exact source revision."""
         params = {} if index is None else {"section": str(index)}
         field = "sections" if index is None else "wikitext"
-        result = self.site(source["language"]).simple_request(
-            action="parse", oldid=source["revision_id"], prop=f"{field}|revid",
-            formatversion=2, **params,
-        ).submit()["parse"]
+        result = (
+            self.site(source["language"])
+            .simple_request(
+                action="parse",
+                oldid=source["revision_id"],
+                prop=f"{field}|revid",
+                formatversion=2,
+                **params,
+            )
+            .submit()["parse"]
+        )
         if (
             result.get("revid") != source["revision_id"]
             or result.get("title") != source["title"]
@@ -859,7 +872,8 @@ def character_budget(state: dict[str, Any], text: str) -> dict[str, Any]:
     goal = target if target is not None else (minimum if not caps else None)
     fits = cap is None or size <= cap
     conflicts = [
-        k for k in ("min_total_size", "target_total_size")
+        k
+        for k in ("min_total_size", "target_total_size")
         if k in limits and cap is not None and limits[k] > cap
     ]
     if target is not None and minimum is not None and target < minimum:
@@ -909,11 +923,16 @@ def initialize(
     source_title, article_title = title(source_title), title(article_title)
     destination = sandbox_title(article_title)
     limits = {
-        key: value for key, value in (
-            ("max_growth", max_growth), ("max_chars", max_chars),
-            ("max_size_increase", max_size_increase), ("max_total_size", max_total_size),
-            ("min_total_size", min_total_size), ("target_total_size", target_total_size),
-        ) if value is not None
+        key: value
+        for key, value in (
+            ("max_growth", max_growth),
+            ("max_chars", max_chars),
+            ("max_size_increase", max_size_increase),
+            ("max_total_size", max_total_size),
+            ("min_total_size", min_total_size),
+            ("target_total_size", target_total_size),
+        )
+        if value is not None
     }
     source = (wiki.budget_source if limits else wiki.snapshot)(source_language, source_title)
     if source["revision_id"] is None:
@@ -1088,8 +1107,10 @@ def checked_draft(job: Path, *, expected: dict[str, str] | None = None) -> str:
         if empty_headings(text) - empty_headings(base["text"]):
             raise GuardError("New empty section; add meaningful content or omit its heading.")
         sections = review.get("translated_sections")
-        if not isinstance(sections, list) or not sections or not all(
-            isinstance(s, str) and s.strip() for s in sections
+        if (
+            not isinstance(sections, list)
+            or not sections
+            or not all(isinstance(s, str) and s.strip() for s in sections)
         ):
             raise GuardError("Record translated_sections in the budget review.")
         if review.get("lead_status") not in {"complete", "already_covered", "partial"}:
@@ -1100,7 +1121,8 @@ def checked_draft(job: Path, *, expected: dict[str, str] | None = None) -> str:
         ):
             raise GuardError("Invalid quality_conflicts in budget review.")
         if (
-            review["lead_status"] == "partial" or report["conflicts"]
+            review["lead_status"] == "partial"
+            or report["conflicts"]
             or not all(report["compliance"].values())
         ) and not reasons:
             raise GuardError("Explain partial lead or missed size goals in quality_conflicts.")

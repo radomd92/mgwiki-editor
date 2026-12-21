@@ -46,7 +46,9 @@ def _outline(source: dict, sections: list) -> list[dict]:
         while parents and parents[-1]["level"] >= level:
             parents.pop()
         row = {
-            "index": int(index), "level": level, "heading": section["line"],
+            "index": int(index),
+            "level": level,
+            "heading": section["line"],
             "parent": parents[-1]["index"] if parents else None,
         }
         rows.append(row)
@@ -95,7 +97,7 @@ def _parts(text: str) -> dict[tuple[str, int], str]:
     for row in budget_outline(text):
         heading = row["heading"]
         counts[heading] += 1
-        parts[heading, counts[heading]] = "".join(lines[row["start"] - 1:row["end"]])
+        parts[heading, counts[heading]] = "".join(lines[row["start"] - 1 : row["end"]])
     return parts
 
 
@@ -122,7 +124,8 @@ def change_report(before: str, after: str) -> dict:
         "added_references": list((refs - old_refs).elements()),
         "removed_references": list((old_refs - refs).elements()),
         "duplicate_line_candidates": [
-            line for line, count in current.items()
+            line
+            for line, count in current.items()
             if count > max(1, prior[line]) and len(line) > 20
         ],
     }

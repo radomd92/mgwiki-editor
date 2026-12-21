@@ -1,0 +1,18 @@
+{
+  "domain": "grammar",
+  "evidence": [
+    "evidence/accepted-sections.tsv",
+    "term-style-decisions.md"
+  ],
+  "guidance": "Use the noun in noun slots; keep the corresponding verb in predicative use. Check each occurrence in context; protect exact titles, targets and quotations.",
+  "id": "mg-grammar-mi-verbs-vs-nominal-forms",
+  "problem": "Verbal form imported into Malagasy noun slot.",
+  "promoted_at": "2026-12-21T12:56:22.463824+00:00",
+  "scope": "general",
+  "source_job": "motera",
+  "source_language": "en",
+  "source_memory_sha256": "784047e11549a0dd14f2eecdf3d73a8ce05b948e9091c80cffc5d6a9f43d7534",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

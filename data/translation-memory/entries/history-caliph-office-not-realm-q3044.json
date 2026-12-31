@@ -1,0 +1,32 @@
+{
+  "domain": "history",
+  "evidence": [
+    "source.wiki",
+    "vocabulary.json"
+  ],
+  "guidance": "Kalifa denotes the ruler; distinguish the person from the realm governed.",
+  "id": "history-caliph-office-not-realm-q3044",
+  "problem": "caliph vs caliphate",
+  "promoted_at": "2026-12-26T02:08:33.502409+00:00",
+  "reviewed_vocabulary_sha256": "57f30c7c14b882bd3c648a4cef9fa671021c9c504b4728ee0c75f1281acb66b3",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-21",
+  "source_language": "en",
+  "source_memory_sha256": "ddb8372e16087db1512f1715adb6b2d2e4d5eb8c1285fe91050624c54872f98f",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg",
+  "term_candidates": [
+    {
+      "expression": "kalifa",
+      "index": 3,
+      "sense": "Abbasid ruler",
+      "status": "descriptive",
+      "term": "caliph"
+    }
+  ],
+  "vocabulary_indices": [
+    3
+  ],
+  "vocabulary_sha256": "57f30c7c14b882bd3c648a4cef9fa671021c9c504b4728ee0c75f1281acb66b3"
+}

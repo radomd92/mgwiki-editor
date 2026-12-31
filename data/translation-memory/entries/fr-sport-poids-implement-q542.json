@@ -1,0 +1,19 @@
+{
+  "domain": "sport",
+  "evidence": [
+    "source.wiki",
+    "term-style-decisions.md",
+    "sections/03-environnement-du-stade/notes.wiki"
+  ],
+  "guidance": "Distinguish baolina vy (implement) from lanja (measured weight); retain source precision including trailing decimal zeros.",
+  "id": "fr-sport-poids-implement-q542",
+  "problem": "Poids in athletics equipment tables can denote the shot or the measured weight.",
+  "promoted_at": "2026-12-26T08:55:51.997048+00:00",
+  "scope": "general",
+  "source_job": "cron26-q542",
+  "source_language": "fr",
+  "source_memory_sha256": "22f916fce2d118f3b46e99296e361ffdcf5845f3a4dfb9c72b224938ec77fc7b",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

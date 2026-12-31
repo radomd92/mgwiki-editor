@@ -1,0 +1,18 @@
+{
+  "domain": "religion",
+  "evidence": [
+    "source.wiki",
+    "term-style-decisions.md"
+  ],
+  "guidance": "Distinguish recognition of existence (finoana ny fisian' ny ...) from religious service (fanompoana). Preserve or vs and, plus time and scope of worship.",
+  "id": "religion-belief-vs-worship-p39",
+  "problem": "Belief in several deities need not entail worship of each one.",
+  "promoted_at": "2026-12-29T22:24:18.851564+00:00",
+  "scope": "general",
+  "source_job": "b59dec29-39",
+  "source_language": "en",
+  "source_memory_sha256": "49580b49de16fc7319c1d8b018743b0f56181d03185904095fbd392ca0d7785c",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

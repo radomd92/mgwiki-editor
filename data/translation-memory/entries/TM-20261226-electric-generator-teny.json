@@ -1,0 +1,25 @@
+{
+  "domain": "electrical engineering",
+  "evidence": [
+    "teny27.json",
+    "cached-en-27.json"
+  ],
+  "guidance": "For mechanical conversion to electricity, prefer mpihary herinaratra. Distinguish steam generation (mpihary etona) and abstract algebra.",
+  "id": "TM-20261226-electric-generator-teny",
+  "preferred_terms": [
+    {
+      "expression": "mpihary herinaratra",
+      "sense": "Machine converting mechanical energy to electrical energy",
+      "term": "generator"
+    }
+  ],
+  "problem": "Generator may denote an electrical machine or a steam generator.",
+  "promoted_at": "2026-12-26T02:18:31.717930+00:00",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-22",
+  "source_language": "en",
+  "source_memory_sha256": "b785dfc344328ea71b76f933c94067952c13dc039d5cbdc9a24f4d1183b13d93",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

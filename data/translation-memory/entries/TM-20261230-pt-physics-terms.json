@@ -1,0 +1,88 @@
+{
+  "domain": "physics",
+  "evidence": [
+    "vocabulary.json",
+    "draft.wiki"
+  ],
+  "guidance": "Distinguish fluid flow without viscosity from electrical conduction without resistance.",
+  "id": "TM-20261230-pt-physics-terms",
+  "problem": "Superfluidez and supercondutividade describe different transport phenomena.",
+  "promoted_at": "2026-12-30T16:28:56.222472+00:00",
+  "reviewed_vocabulary_sha256": "866e2f00465be54cf2ffa720937a31156a6febbc76d93db0c682aa35541230c8",
+  "scope": "general",
+  "source_job": "abs20-20261228-q11430",
+  "source_language": "pt",
+  "source_memory_sha256": "75d2d1c8e89a30c4d35e122db56375f894c81a9f14c844ca12fa70a0198913ff",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg",
+  "term_candidates": [
+    {
+      "expression": "toetry ny akora",
+      "index": 0,
+      "sense": "physical form of matter",
+      "status": "descriptive",
+      "term": "estado físico da matéria"
+    },
+    {
+      "expression": "hadiry",
+      "index": 3,
+      "sense": "occupied space",
+      "status": "descriptive",
+      "term": "volume"
+    },
+    {
+      "expression": "plasma",
+      "index": 4,
+      "sense": "state with free charges",
+      "status": "descriptive",
+      "term": "plasma"
+    },
+    {
+      "expression": "mitovy toetra amin' ny zotra rehetra",
+      "index": 26,
+      "sense": "direction independence",
+      "status": "descriptive",
+      "term": "isotrópico"
+    },
+    {
+      "expression": "vainga tsy manana firafitra kristaly",
+      "index": 34,
+      "sense": "noncrystalline solid",
+      "status": "descriptive",
+      "term": "sólido amorfo"
+    },
+    {
+      "expression": "faza anelanelany",
+      "index": 42,
+      "sense": "intermediate phase",
+      "status": "descriptive",
+      "term": "mesofase"
+    },
+    {
+      "expression": "fikorianana tsy misy fitsiloly",
+      "index": 83,
+      "sense": "flow without viscosity",
+      "status": "descriptive",
+      "term": "superfluidez"
+    },
+    {
+      "expression": "fampitana aratra tsy misy fanoherana",
+      "index": 96,
+      "sense": "superconducting state",
+      "status": "descriptive",
+      "term": "supercondutividade"
+    }
+  ],
+  "vocabulary_indices": [
+    0,
+    3,
+    4,
+    26,
+    34,
+    42,
+    83,
+    96
+  ],
+  "vocabulary_sha256": "866e2f00465be54cf2ffa720937a31156a6febbc76d93db0c682aa35541230c8"
+}

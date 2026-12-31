@@ -152,13 +152,26 @@ python3 -m mgwiki_editor lookup --edition en --word water --output runs/water-00
 python3 -m mgwiki_editor lookup --edition mg --word rano --output runs/water-001/lookup-mg-rano.json
 ```
 
-init pins complete source, existing Malagasy mainspace, and sandbox snapshots.
+Translation sources: English (`en`), French (`fr`) or Spanish (`es`) Wikipedia only.
+`init` pins complete source, existing Malagasy mainspace, and sandbox snapshots.
 Use --existing-title if the intended Malagasy mainspace title differs from the
 source's mg interlanguage link. Missing source is an error; missing target is a
 normal new-page case. Redirects require explicit resolution. Existing sandbox
 text becomes the initial draft; existing mainspace text is used when no sandbox
 exists. Source and existing .wiki files are reference copies; job.json holds the
 canonical pinned snapshots used for conflict detection.
+
+For requested edits after publication, verify the live article and use:
+
+```sh
+python3 -m mgwiki_editor init --source-lang en --source-title Water --article-title Rano --replace-sandbox --job runs/water-update-001
+```
+
+`init` starts `draft.wiki` from published `Rano` and records the exact current
+`Mpikambana:Bot-Jagwar/Rano` in `sandbox.wiki`, even if it redirects. The usual
+`publish` replaces that sandbox in one edit after review and revision checks.
+No mainspace write. Broker runs require `"replace_sandbox": true` in the trusted
+manifest. Backlog cron keeps duplicate detection and cannot use this option.
 
 Follow docs/edition-protocol.md. The coordinator reads the complete snapshots,
 plans ordered sections (including lead and appendices), and delegates each to

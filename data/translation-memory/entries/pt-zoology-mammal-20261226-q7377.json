@@ -1,0 +1,26 @@
+{
+  "domain": "zoology",
+  "evidence": [
+    "existing.wiki",
+    "evidence/ten-mammal.json",
+    "sections/00-lead/source.wiki"
+  ],
+  "guidance": "Use biby mampinono for the animal. Identify the Portuguese word before explaining its Latin origin.",
+  "id": "pt-zoology-mammal-20261226-q7377",
+  "preferred_terms": [
+    {
+      "expression": "biby mampinono",
+      "sense": "animal of class Mammalia",
+      "term": "mamífero"
+    }
+  ],
+  "problem": "Portuguese mamífero names an animal; its etymology does not describe the Malagasy compound.",
+  "promoted_at": "2026-12-27T01:25:39.488881+00:00",
+  "scope": "general",
+  "source_job": "cron10-20261226-q7377",
+  "source_language": "pt",
+  "source_memory_sha256": "41cce143031f4dd9653664bf61db87abbbe0b411d47d3bd0b75cf3b40dc8b166",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

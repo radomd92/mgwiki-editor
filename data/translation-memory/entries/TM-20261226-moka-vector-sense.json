@@ -1,0 +1,22 @@
+{
+  "domain": "medicine",
+  "evidence": [
+    "source.wiki",
+    "existing.wiki",
+    "memory.txt",
+    "term-style-decisions.md"
+  ],
+  "guidance": "For an organism transmitting disease, prefer mpampita aretina or explicit mpampita otrikaretina for pathogen transmission. Do not import geometric vektera from unrelated memory hits.",
+  "id": "TM-20261226-moka-vector-sense",
+  "problem": "Vector in a disease context can collide with mathematical terminology.",
+  "promoted_at": "2026-12-26T05:15:51.188960+00:00",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-57",
+  "source_language": "en",
+  "source_memory_sha256": "9ca289cb4086038ce5bb4a411b997cb447ec660ef3e15c58903d059813088385",
+  "source_sections": [
+    "00-lead"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

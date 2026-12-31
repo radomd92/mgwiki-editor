@@ -1,0 +1,19 @@
+{
+  "domain": "physics",
+  "evidence": [
+    "source.wiki",
+    "evidence/teny-fr.json",
+    "source-issues.md"
+  ],
+  "guidance": "Check net charge against proton and electron counts: excess electrons mean iôna miiba (aniôna); excess protons mean iôna miabo (katiôna). Keep charge separate from energy.",
+  "id": "physics-atomic-ion-sign-20261229-36",
+  "problem": "Sign of charge in atomic anions versus cations; index gloss can reverse anion.",
+  "promoted_at": "2026-12-29T22:07:23.278231+00:00",
+  "scope": "general",
+  "source_job": "b59dec29-36",
+  "source_language": "en",
+  "source_memory_sha256": "1f81ebfce9a7d4a75354ae12fe5eea30af4c4a8f3f2fc177d88383b15f504c7e",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

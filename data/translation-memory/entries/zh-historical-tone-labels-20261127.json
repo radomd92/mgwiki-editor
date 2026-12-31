@@ -1,0 +1,21 @@
+{
+  "domain": "historical_linguistics",
+  "evidence": [
+    "evidence/dictionary-editorial-review.md",
+    "evidence/whole-article-review.json"
+  ],
+  "guidance": "Keep historical category identity distinct from modern pronunciation. Explain categories descriptively; preserve dialect-specific merger/split and initial-class distinctions.",
+  "id": "zh-historical-tone-labels-20261127",
+  "problem": "Historical tone names misread as invariant modern pitch contours.",
+  "promoted_at": "2026-12-30T16:28:55.850179+00:00",
+  "scope": "general",
+  "source_job": "mandarin-chinese-zh-20261127",
+  "source_language": "zh",
+  "source_memory_sha256": "dbffdf83be6c777d7ee108893a9a44bee9c57e4e5f02a9d14f8d7837c11e201d",
+  "source_sections": [
+    "03-分区",
+    "04-特征"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

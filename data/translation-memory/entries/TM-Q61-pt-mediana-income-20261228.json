@@ -1,0 +1,23 @@
+{
+  "domain": "statistics",
+  "evidence": [
+    "kajy.json",
+    "median.json",
+    "sections/13-demografia/notes.wiki",
+    "notes.wiki"
+  ],
+  "guidance": "For median income, describe the midpoint of incomes ordered low to high. Avoid arithmetic mean.",
+  "id": "TM-Q61-pt-mediana-income-20261228",
+  "problem": "Renda mediana versus renda média.",
+  "promoted_at": "2026-12-30T16:28:55.840079+00:00",
+  "scope": "general",
+  "source_job": "grammar6-20261228-q61",
+  "source_language": "pt",
+  "source_memory_sha256": "d3451116138fc79c75e8b175be897dd8ef48b429f058848236b0b7bf04d17292",
+  "source_sections": [
+    "13-demografia",
+    "17-economia"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

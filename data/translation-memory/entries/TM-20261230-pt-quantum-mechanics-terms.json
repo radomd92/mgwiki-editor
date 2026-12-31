@@ -1,0 +1,120 @@
+{
+  "domain": "quantum mechanics",
+  "evidence": [
+    "vocabulary.json",
+    "draft.wiki"
+  ],
+  "guidance": "Use lefan' onja for the wave function. Preserve the modulus and square when describing position probability density.",
+  "id": "TM-20261230-pt-quantum-mechanics-terms",
+  "problem": "Função de onda and its squared modulus have different roles.",
+  "promoted_at": "2026-12-30T16:28:56.263028+00:00",
+  "reviewed_vocabulary_sha256": "d6aec042771be2d9e004df5c2e9a2786ec1ae40c3cd2b3744f441c7f36666735",
+  "scope": "general",
+  "source_job": "abs20-20261228-q944",
+  "source_language": "pt",
+  "source_memory_sha256": "d4154f5b5979cea53be928fdd0212d15730a23a40546c61de999cc4fd1e1d479",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg",
+  "term_candidates": [
+    {
+      "expression": "lefan' onja",
+      "index": 1,
+      "sense": "L1 electron state in position space",
+      "status": "descriptive",
+      "term": "função de onda"
+    },
+    {
+      "expression": "fandraisana sanda miavaka tsara tsy mitohy",
+      "index": 6,
+      "sense": "L9 phenomenon and quantized bound electron energy",
+      "status": "descriptive",
+      "term": "quantização"
+    },
+    {
+      "expression": "toetra voafatotra",
+      "index": 7,
+      "sense": "L9 bound state",
+      "status": "descriptive",
+      "term": "estados ligados"
+    },
+    {
+      "expression": "fitsinjaran' ny fiangambana",
+      "index": 8,
+      "sense": "measurement outcomes, L34",
+      "status": "descriptive",
+      "term": "distribuições de probabilidades"
+    },
+    {
+      "expression": "vekteran-toetra",
+      "index": 10,
+      "sense": "Dirac ket L40–58",
+      "status": "descriptive",
+      "term": "vetor de estado"
+    },
+    {
+      "expression": "fifamatotra koantika",
+      "index": 30,
+      "sense": "06 L1–19 nonseparability",
+      "status": "descriptive",
+      "term": "emaranhamento"
+    },
+    {
+      "expression": "fonosan' onja miendrika lefan' i Gauss",
+      "index": 37,
+      "sense": "Gaussian profile",
+      "status": "descriptive",
+      "term": "pacote de ondas gaussiano"
+    },
+    {
+      "expression": "toradroan' ny môdiolin' ny lefan' onja",
+      "index": 40,
+      "sense": "probability density",
+      "status": "descriptive",
+      "term": "quadrado do módulo da função de onda"
+    },
+    {
+      "expression": "mpiasa mampiakatra na mampidina ambaratonga",
+      "index": 47,
+      "sense": "ladder operator",
+      "status": "descriptive",
+      "term": "operador escada"
+    },
+    {
+      "expression": "fampimiran' i Schrödinger",
+      "index": 71,
+      "sense": "time evolution, L2; equations of motion L12",
+      "status": "descriptive",
+      "term": "equação de Schrödinger"
+    },
+    {
+      "expression": "mpiasan' i Hamilton",
+      "index": 72,
+      "sense": "operator L5",
+      "status": "descriptive",
+      "term": "hamiltoniano"
+    },
+    {
+      "expression": "habakan' i Hilbert",
+      "index": 83,
+      "sense": "L2 state space",
+      "status": "descriptive",
+      "term": "espaço de Hilbert"
+    }
+  ],
+  "vocabulary_indices": [
+    1,
+    6,
+    7,
+    8,
+    10,
+    30,
+    37,
+    40,
+    47,
+    71,
+    72,
+    83
+  ],
+  "vocabulary_sha256": "d6aec042771be2d9e004df5c2e9a2786ec1ae40c3cd2b3744f441c7f36666735"
+}

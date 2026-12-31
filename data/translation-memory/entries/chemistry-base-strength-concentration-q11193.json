@@ -1,0 +1,18 @@
+{
+  "domain": "chemistry",
+  "evidence": [
+    "source.wiki#L28",
+    "term-style-decisions.md"
+  ],
+  "guidance": "Use mahery for base strength. For concentration specify the proportion of substance in solution; do not infer strength from concentration.",
+  "id": "chemistry-base-strength-concentration-q11193",
+  "problem": "Strong versus concentrated in solution chemistry",
+  "promoted_at": "2026-12-28T10:35:22.301511+00:00",
+  "scope": "general",
+  "source_job": "abs20-20261228-q11193",
+  "source_language": "en",
+  "source_memory_sha256": "1e4ba1b475a07337e97b9e6a5b9c29647d6e3ab2bd6283aa401e8226229c58fb",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

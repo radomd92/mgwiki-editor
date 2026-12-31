@@ -1,0 +1,20 @@
+{
+  "domain": "astronomy",
+  "evidence": [
+    "term-style-decisions.md",
+    "source-issues.md"
+  ],
+  "guidance": "For the hemisphere turned away from the observer, use lafy lavitra. Reserve maizina for illumination or an explicitly qualified nickname.",
+  "id": "TM-20261226-astronomy-lunar-visibility-53",
+  "problem": "Far side and dark side can conflate observer position with absence of light.",
+  "promoted_at": "2026-12-26T04:44:05.860085+00:00",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-53",
+  "source_language": "en",
+  "source_memory_sha256": "26372e7ae0dd17c2cd7aca4e9d5db3e1bdca4dc2443e61e10084e362532cbd56",
+  "source_sections": [
+    "00-lead"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

@@ -1,0 +1,18 @@
+{
+  "domain": "geography",
+  "evidence": [
+    "term-style-decisions.md",
+    "notes.wiki"
+  ],
+  "guidance": "Describe the separate territory as tany mitokana and specify the main territory it is separated from. Do not infer landlocked status or sovereignty from separation.",
+  "id": "TM-20261226-geography-exclave-separation",
+  "problem": "Exclave describes separation from a state's main territory, not necessarily complete enclosure by one neighbour.",
+  "promoted_at": "2026-12-26T05:11:37.138952+00:00",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-55",
+  "source_language": "en",
+  "source_memory_sha256": "224dcee29b1b557d456a9a2b6b3842502c4ca229f3660d24f9e6e166c509f8de",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

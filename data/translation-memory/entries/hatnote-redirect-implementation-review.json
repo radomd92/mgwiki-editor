@@ -1,0 +1,19 @@
+{
+  "domain": "local template evidence",
+  "evidence": [
+    "evidence/hatnote-target-review-v3.md",
+    "evidence/local-hatnote-history-targets-v3.json",
+    "evidence/media-hatnote-icon-version-v3.json"
+  ],
+  "guidance": "Review the actual redirect target include-body, positional parameters and dependencies. A file introduced by a verified local hatnote remains an output dependency even when absent from source image inventory; pin its availability/version/rights metadata and account for it in offline preview. No resource fetch or blanket license approval follows from template existence.",
+  "id": "hatnote-redirect-implementation-review",
+  "problem": "A local template redirect alone does not establish parameter support or included dependencies.",
+  "promoted_at": "2026-12-30T16:28:55.815414+00:00",
+  "scope": "general",
+  "source_job": "complex-number-en-20261203",
+  "source_language": "en",
+  "source_memory_sha256": "6fe0e005ef772356ba15a0b942c4e058618c1e8689340ca4387686e3ff3f4ada",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

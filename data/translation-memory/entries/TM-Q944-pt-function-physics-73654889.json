@@ -1,0 +1,19 @@
+{
+  "domain": "physics",
+  "evidence": [
+    "evidence/kajy/0.json",
+    "term-style-decisions.md",
+    "notes.wiki"
+  ],
+  "guidance": "In wave mechanics use lefa for a mathematical function (Kajy FR fonction 215); lefan' onja for função de onda. Do not select the occupation sense.",
+  "id": "TM-Q944-pt-function-physics-73654889",
+  "problem": "Função can mean a job or mathematical mapping.",
+  "promoted_at": "2026-12-30T16:28:55.792191+00:00",
+  "scope": "general",
+  "source_job": "abs20-20261228-q944",
+  "source_language": "pt",
+  "source_memory_sha256": "7ed6d4991a64bd7e43a86c25095299f3577308fe2f6d98e87b024967f443794b",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

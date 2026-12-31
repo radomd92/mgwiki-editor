@@ -1,0 +1,21 @@
+{
+  "domain": "literature",
+  "evidence": [
+    "evidence/dict/003-en-b35ce4fd7c8fbe70.json",
+    "evidence/tm-en-metre.json",
+    "evidence/dict/004-mg-d7a9c5a1d9455923.json"
+  ],
+  "guidance": "Check whether metre denotes rhythmic organisation of language. In verse, distinguish the recurring pattern (refy ara-gadona, descriptive) from rhythm in general (gadona). Do not use the SI unit metatra for that sense.",
+  "id": "en-mg-literature-metre-20261229-45",
+  "problem": "Metre in poetry vs physical length",
+  "promoted_at": "2026-12-29T23:20:01.328695+00:00",
+  "scope": "general",
+  "source_job": "b59dec29-45",
+  "source_language": "en",
+  "source_memory_sha256": "f4d7bb8a31932b7abad2d1031364a1ce04f6afc463601d7dcd1e9fe9c2b0421b",
+  "source_sections": [
+    "lead"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

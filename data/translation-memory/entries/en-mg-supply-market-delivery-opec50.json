@@ -1,0 +1,19 @@
+{
+  "domain": "economics",
+  "evidence": [
+    "term-style-decisions.md",
+    "sections/members/vocabulary.json",
+    "sections/market/vocabulary.json"
+  ],
+  "guidance": "Use tolotra for the amount offered on a market, especially opposite tinady. Use famatsiana for supplying users or continuity of delivery.",
+  "id": "en-mg-supply-market-delivery-opec50",
+  "problem": "Supply can mean either a market quantity or delivery to users.",
+  "promoted_at": "2026-12-26T04:38:15.533603+00:00",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-50",
+  "source_language": "en",
+  "source_memory_sha256": "397da014a8a8013006de0def6aed57997b92ca5798d84b61126351dedcd70f42",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

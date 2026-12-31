@@ -1,0 +1,23 @@
+{
+  "domain": "music",
+  "evidence": [
+    "source.wiki",
+    "existing.wiki",
+    "term-style-decisions.md",
+    "evidence/tenymalagasy-mg-fizarana.json"
+  ],
+  "guidance": "A movement is a distinct section heard in sequence (fizarana). A player's part is what that musician plays (anjara, feo); several parts may sound simultaneously. Use mitendry, not milalao, for performing on an instrument.",
+  "id": "music-movement-vs-part-mg-20261230",
+  "problem": "movement vs instrumental part",
+  "promoted_at": "2026-12-30T16:49:18.774485+00:00",
+  "scope": "general",
+  "source_job": "symphony",
+  "source_language": "en",
+  "source_memory_sha256": "73b4040a7fcd7dd3609dc79c4a35f37dbfed4d7ff652a55d0f0832a97130ccfb",
+  "source_sections": [
+    "lead",
+    "Galant and classical eras"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

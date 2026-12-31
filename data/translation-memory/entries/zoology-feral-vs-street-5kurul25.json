@@ -1,0 +1,18 @@
+{
+  "domain": "zoology",
+  "evidence": [
+    "source.wiki#98",
+    "existing.wiki#1"
+  ],
+  "guidance": "For formerly domestic animals living wild, use niverina ho bibidia. For street animals describe where they roam; do not infer wild status from location.",
+  "id": "zoology-feral-vs-street-5kurul25",
+  "problem": "Feral and street populations need not be identical.",
+  "promoted_at": "2026-12-26T02:29:54.043515+00:00",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-25",
+  "source_language": "en",
+  "source_memory_sha256": "bca2590b7b191809fa9d1e83bf14b59595d096b92403287f9ef11a816729c76c",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

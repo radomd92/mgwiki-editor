@@ -1,0 +1,18 @@
+{
+  "domain": "government",
+  "evidence": [
+    "t-seal.json",
+    "term-style-decisions.md"
+  ],
+  "guidance": "For a physical instrument used to stamp documents, fitombokase distinguishes the tool from its mark. Check context before applying to emblems.",
+  "id": "ka20-003-seal-instrument",
+  "problem": "Seal may denote instrument, impression or emblem.",
+  "promoted_at": "2026-12-29T09:07:28.817003+00:00",
+  "scope": "general",
+  "source_job": "ka20-003",
+  "source_language": "en",
+  "source_memory_sha256": "18f82e1690ba66532512ce718a31d56aab15d2e33f101030809887e912abca9f",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

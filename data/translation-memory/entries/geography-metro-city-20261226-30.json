@@ -1,0 +1,23 @@
+{
+  "domain": "geography",
+  "evidence": [
+    "source.wiki#112",
+    "existing.wiki#51",
+    "source-issues.md"
+  ],
+  "example": {
+    "source": "the capital and its metropolitan area",
+    "translation": "ny renivohitra sy ny tanàna manodidina azy"
+  },
+  "guidance": "Retain the surrounding settlements in the label; compare ranks only for the same geographic unit and period.",
+  "id": "geography-metro-city-20261226-30",
+  "problem": "Metropolitan area population mistaken for city proper population",
+  "promoted_at": "2026-12-26T02:47:47.817984+00:00",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-30",
+  "source_language": "en",
+  "source_memory_sha256": "8e6c18ad1376fbf23fdb5b58431a930758abe77a9f9349b338dfa44c5d661430",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

@@ -1,0 +1,40 @@
+{
+  "domain": "linguistics",
+  "evidence": [
+    "term-style-decisions.md",
+    "evidence/whole-review.md"
+  ],
+  "guidance": "Translate reported home use as usage, not as native acquisition. Distinguish tenin-dreny from fiteny faharoa and from legal status.",
+  "id": "linguistics-home-vs-native-b59dec29-27",
+  "problem": "Primary language at home versus first language",
+  "promoted_at": "2026-12-29T20:32:47.997252+00:00",
+  "reviewed_vocabulary_sha256": "30b0ee046fa3fd293e5962f39df7d4667077e763e2c51e0c69e93455a4f71473",
+  "scope": "general",
+  "source_job": "b59dec29-27",
+  "source_language": "en",
+  "source_memory_sha256": "7809d042f3522d2139fb96e7384881f4835620727f1d9de0266660122baa91a4",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg",
+  "term_candidates": [
+    {
+      "expression": "tenin-dreny",
+      "index": 3,
+      "sense": "native acquisition",
+      "status": "descriptive",
+      "term": "first language"
+    },
+    {
+      "expression": "fiteny faharoa",
+      "index": 4,
+      "sense": "additional language",
+      "status": "descriptive",
+      "term": "second language"
+    }
+  ],
+  "vocabulary_indices": [
+    3,
+    4
+  ],
+  "vocabulary_sha256": "30b0ee046fa3fd293e5962f39df7d4667077e763e2c51e0c69e93455a4f71473"
+}

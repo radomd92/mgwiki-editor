@@ -1,0 +1,29 @@
+{
+  "domain": "geography",
+  "evidence": [
+    "memory.txt",
+    "existing.wiki",
+    "term-style-decisions.md"
+  ],
+  "guidance": "Use renivohitra for a seat of government, not economic renivola. Attribute claims separately from actual administration and international recognition.",
+  "id": "geography-capital-seat-jer-29",
+  "preferred_terms": [
+    {
+      "avoid": [
+        "renivola"
+      ],
+      "expression": "renivohitra",
+      "sense": "seat of government",
+      "term": "capital city"
+    }
+  ],
+  "problem": "Capital city versus capital as wealth",
+  "promoted_at": "2026-12-26T02:50:50.461947+00:00",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-29",
+  "source_language": "en",
+  "source_memory_sha256": "fe02c2d53fdf05b4e1cb8e36a23422633a2599978b080b1eb093dda1beacc00b",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

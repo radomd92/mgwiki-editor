@@ -1,0 +1,21 @@
+{
+  "domain": "meteorology",
+  "evidence": [
+    "term-style-decisions.md",
+    "evidence/previous.txt",
+    "source.wiki"
+  ],
+  "guidance": "Air at dew point: name water vapour explicitly (voky eton-drano). Do not carry over colour or organic-chemistry terminology.",
+  "id": "TM-20261229-rahona-meteorological-saturation",
+  "problem": "Saturation has unrelated colour and chemistry senses.",
+  "promoted_at": "2026-12-29T22:07:18.528498+00:00",
+  "scope": "general",
+  "source_job": "b59dec29-37",
+  "source_language": "en",
+  "source_memory_sha256": "8b485f0fc5fc46e94be032bb0100ef067e815f062a5ded30e8714b27c1075d05",
+  "source_sections": [
+    "00-lead"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

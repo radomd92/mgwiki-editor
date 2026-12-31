@@ -1,0 +1,21 @@
+{
+  "domain": "theology",
+  "evidence": [
+    "term-style-decisions.md",
+    "source.wiki",
+    "existing.wiki"
+  ],
+  "guidance": "Use fahasoavana mialoha for grace preceding human response; explain that it is not earned by the recipient. Avoid tsy manam-pahamendrehana modifying grace itself.",
+  "id": "TM-20261226-prevenient-grace-merit",
+  "problem": "Prevenient and unmerited describe different aspects of divine grace.",
+  "promoted_at": "2026-12-26T03:42:37.831950+00:00",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-41",
+  "source_language": "en",
+  "source_memory_sha256": "940cf71acd8a68c4f9942492fbdc2c8678d49f30c5a6bcbc6c760050cb407db4",
+  "source_sections": [
+    "lead"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

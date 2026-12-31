@@ -1,0 +1,23 @@
+{
+  "domain": "editorial audit",
+  "evidence": [
+    "issue-resolutions/TERM-AUDIT-001.md"
+  ],
+  "guidance": "Map each finding to actual raw/preview location or documented exclusion. Grouped memo string need not appear contiguously. Counts alone neither prove coverage nor justify dismissal.",
+  "id": "term-audit-table-groups-20261121",
+  "problem": "Exact phrase audit can miss table cells, grouped terms and interrupted markup.",
+  "promoted_at": "2026-12-30T16:28:55.870752+00:00",
+  "scope": "general",
+  "source_job": "tsinay-kely-fix-20261121",
+  "source_language": "en",
+  "source_memory_sha256": "1251a28368a36e9d14c53859f5a327c550065586a427048bd9835d11d5d36090",
+  "source_sections": [
+    "00-lead",
+    "01-structure",
+    "02-function",
+    "03-clinical-significance",
+    "04-other-animals"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

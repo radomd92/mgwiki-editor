@@ -1,0 +1,20 @@
+{
+  "domain": "history",
+  "evidence": [
+    "notes.wiki",
+    "source-issues.md"
+  ],
+  "guidance": "Check both endpoints against century boundaries; separate lifespan from death estimates and identify each dating tradition.",
+  "id": "TM-20261231-bce-lifespan-overlap",
+  "problem": "Alternative BCE lifespans can overlap a century without starting in it.",
+  "promoted_at": "2026-12-31T15:36:52.718390+00:00",
+  "scope": "general",
+  "source_job": "d20-30",
+  "source_language": "en",
+  "source_memory_sha256": "58e37d49383b08f80061b4e89cbecc32a7448511927681f4589038df8b5b75b8",
+  "source_sections": [
+    "00-lead"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

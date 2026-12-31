@@ -1,0 +1,19 @@
+{
+  "domain": "marine ecology",
+  "evidence": [
+    "evidence/t-coral.json",
+    "term-style-decisions.md",
+    "source.wiki"
+  ],
+  "guidance": "Distinguish the living animal (haran-dranomasina) from the physical feature (harambato). Where the material is explicit, harambato voaforon' ny haran-dranomasina describes a coral reef. Do not equate loss of living coral cover with disappearance of the structure.",
+  "id": "marine-reef-organism-7343",
+  "problem": "Coral and reef may denote different things in the same sentence.",
+  "promoted_at": "2026-12-26T10:29:41.135010+00:00",
+  "scope": "general",
+  "source_job": "cron26-q7343",
+  "source_language": "en",
+  "source_memory_sha256": "c70b30de263ae96cf7021d58483a6e2598e5a89e3245f376f6866f2621cc2647",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

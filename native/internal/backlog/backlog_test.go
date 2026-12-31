@@ -33,13 +33,13 @@ func TestParseWikiSelectsPreferredLargestSource(t *testing.T) {
 		t.Fatalf("got %d entries, want 4", len(entries))
 	}
 	alpha := entries[0]
-	if alpha.PreferredLang != "de" || alpha.SourceChars != 999999 {
-		t.Fatalf("Alpha source = %q/%d, want de/999999 (character count wins)", alpha.PreferredLang, alpha.SourceChars)
+	if alpha.PreferredLang != "fr" || alpha.SourceChars != 200000 {
+		t.Fatalf("Alpha source = %q/%d, want fr/200000", alpha.PreferredLang, alpha.SourceChars)
 	}
 	if alpha.SourceTitle != "Alpha" {
 		t.Fatalf("Alpha source title = %q", alpha.SourceTitle)
 	}
-	if !strings.Contains(alpha.SourceURL, "de.wikipedia.org/wiki/") {
+	if !strings.Contains(alpha.SourceURL, "fr.wikipedia.org/wiki/") {
 		t.Fatalf("unexpected source URL %q", alpha.SourceURL)
 	}
 	beta := entries[1]
@@ -56,11 +56,11 @@ func TestParseWikiSelectsPreferredLargestSource(t *testing.T) {
 }
 
 func TestSourceLanguageOrderAndNames(t *testing.T) {
-	want := []string{"en", "fr", "es", "pt", "de"}
+	want := []string{"en", "fr", "es"}
 	if strings.Join(PreferredLanguages, ",") != strings.Join(want, ",") {
 		t.Fatalf("source languages = %v, want %v", PreferredLanguages, want)
 	}
-	if len(LanguageNames) != len(want) || LanguageNames["de"] != "German" {
+	if len(LanguageNames) != len(want) || LanguageNames["es"] != "Spanish" {
 		t.Fatalf("language names = %v", LanguageNames)
 	}
 	for i, lang := range want {
@@ -76,12 +76,32 @@ func TestSourceLanguageOrderAndNames(t *testing.T) {
 			t.Fatalf("equal-size sources %q: got %s, want %s", entry.Largest, entry.PreferredLang, lang)
 		}
 	}
-	for _, lang := range []string{"zh", "ko", "ja", "ar"} {
+	for _, lang := range []string{"pt", "de", "zh", "ko", "ja", "ar"} {
 		entry := Entry{Largest: "[[" + lang + ":Alpha|" + lang + ":999,999]]"}
 		selectSource(&entry)
 		if entry.Status != StatusUnsupported || entry.PreferredLang != "" {
 			t.Fatalf("removed source language selected: %#v", entry)
 		}
+	}
+}
+
+func TestRefreshRemovedLanguages(t *testing.T) {
+	entries := []Entry{
+		{Rank: 1, Status: StatusPending, PreferredLang: "pt", SourceTitle: "Old", SourceURL: "old", SourceChars: 20, Largest: "[[pt:Old|pt:20]]"},
+		{Rank: 2, Status: StatusPending, PreferredLang: "de", Largest: "[[de:Alt|de:90]] [[fr:Un|fr:30]] [[es:Uno|es:40]]"},
+		{Rank: 3, Status: StatusDone, PreferredLang: "pt", Receipt: "receipt.json"},
+	}
+	if Next(entries) != nil || !ApplyPriorities(entries, nil, nil) {
+		t.Fatal("stale sources dispatchable or refresh skipped")
+	}
+	if e := entries[0]; e.Status != StatusUnsupported || e.SourceTitle != "" || e.SourceURL != "" || e.SourceChars != 0 || e.PreferredLang != "" {
+		t.Fatalf("stale selection: %#v", e)
+	}
+	if e := Next(entries); e == nil || e.PreferredLang != "es" || e.SourceTitle != "Uno" {
+		t.Fatalf("wrong replacement: %#v", e)
+	}
+	if entries[2].PreferredLang != "pt" || entries[2].Receipt != "receipt.json" || ApplyPriorities(entries, nil, nil) {
+		t.Fatal("history changed or refresh not idempotent")
 	}
 }
 

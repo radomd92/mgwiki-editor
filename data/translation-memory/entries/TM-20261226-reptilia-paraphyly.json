@@ -1,0 +1,18 @@
+{
+  "domain": "biology",
+  "evidence": [
+    "term-style-decisions.md",
+    "notes.wiki"
+  ],
+  "guidance": "Use razambe iraisana sy ny taranany rehetra for the complete descent group. For paraphyly make the missing descendants explicit, not the absence of a common ancestor.",
+  "id": "TM-20261226-reptilia-paraphyly",
+  "problem": "Distinguishing clades from paraphyletic groups.",
+  "promoted_at": "2026-12-26T02:42:20.721857+00:00",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-28",
+  "source_language": "en",
+  "source_memory_sha256": "3c4c501eabb65d8254a61f7246f1168a61d41d18fe6a090e409110ebcfb0ebd3",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

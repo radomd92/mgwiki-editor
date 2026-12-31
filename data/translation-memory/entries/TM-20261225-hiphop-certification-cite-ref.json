@@ -1,0 +1,20 @@
+{
+  "domain": "citations",
+  "evidence": [
+    "notes.wiki",
+    "source-issues.md"
+  ],
+  "guidance": "Convert each Certification Cite Ref template to a readable named inline <ref> with a stable name (e.g. SnoopRIAA/RIAA), then account for the added named reference calls/names in coverage review while preserving certification metadata.",
+  "id": "TM-20261225-hiphop-certification-cite-ref",
+  "problem": "Source music articles can contain {{Certification Cite Ref}} templates that generate inline references without visible <ref> tags in raw wikitext.",
+  "promoted_at": "2026-12-25T14:14:03.265048+00:00",
+  "scope": "general",
+  "source_job": "backlog-q11401-hip-hop-20261225-a1",
+  "source_language": "en",
+  "source_memory_sha256": "c28dd1bd6568bca41ffa1f96b0a12160d54d531d1a8d5031144c7e470a72e8c4",
+  "source_sections": [
+    "04-1979-1983-end-of-old-school"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

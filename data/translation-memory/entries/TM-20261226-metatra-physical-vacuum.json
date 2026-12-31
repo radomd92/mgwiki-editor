@@ -1,0 +1,19 @@
+{
+  "domain": "physics",
+  "evidence": [
+    "prior.json",
+    "e/k8.json",
+    "term-style-decisions.md"
+  ],
+  "guidance": "Use habaka banga for physical vacuum. Do not select foana from the mathematics gloss vide without checking the sense.",
+  "id": "TM-20261226-metatra-physical-vacuum",
+  "problem": "Vacuum in light propagation versus mathematical emptiness.",
+  "promoted_at": "2026-12-26T03:34:52.407626+00:00",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-39",
+  "source_language": "en",
+  "source_memory_sha256": "6495b4aa7448c49bcf56cde7478b6a2e75882e46b5241fdbc2ce53edff5b33be",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

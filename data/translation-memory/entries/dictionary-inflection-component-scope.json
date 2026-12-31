@@ -1,0 +1,19 @@
+{
+  "domain": "terminology evidence",
+  "evidence": [
+    "sections/00-lead/notes.wiki",
+    "sections/07-see-also/notes.wiki",
+    "evidence/dictionary-index-complete-v3.json"
+  ],
+  "guidance": "Read actual sense definitions. A plural-of entry supplies morphology, not the underlying specialist definition; a general component sense does not verify a technical compound. Reuse an actually checked same-sense singular/component when adequate, record exact aliases and retain honestly descriptive explanations. Distinguish unread or absent evidence, structured missing pages, language-filter misses and unrelated found senses.",
+  "id": "dictionary-inflection-component-scope",
+  "problem": "Plural-only definitions and general component senses can look like complete technical verification.",
+  "promoted_at": "2026-12-30T16:28:55.814823+00:00",
+  "scope": "general",
+  "source_job": "complex-number-en-20261203",
+  "source_language": "en",
+  "source_memory_sha256": "6fe0e005ef772356ba15a0b942c4e058618c1e8689340ca4387686e3ff3f4ada",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

@@ -1,0 +1,20 @@
+{
+  "domain": "political theory",
+  "evidence": [
+    "term-style-decisions.md",
+    "existing.wiki",
+    "cache/mg-07979d15fcb509b2.json",
+    "cache/mg-72c6f300db6cb836.json"
+  ],
+  "guidance": "For a people sharing an identity use firenena; distinguish fanjakana as a polity from fitondram-panjakana as its governing administration. Check whether state instead means a constituent unit.",
+  "id": "TM-20261226-nation-state-distinction-12",
+  "problem": "Nation, state and government can denote different actors in the same political argument.",
+  "promoted_at": "2026-12-26T01:20:42.881180+00:00",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-12",
+  "source_language": "en",
+  "source_memory_sha256": "162aa125192a5c58bc3f86f54aa3190769662d74f52325e6ce8b5f2206ed8b1d",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

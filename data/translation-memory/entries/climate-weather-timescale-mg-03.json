@@ -1,0 +1,33 @@
+{
+  "domain": "climatology",
+  "evidence": [
+    "existing.wiki",
+    "teny/tm0fr.json",
+    "teny/tm1en.json",
+    "cache/0en.json",
+    "cache/6en.json"
+  ],
+  "guidance": "Use toetany for the long-term pattern, toetrandro for short-term atmospheric conditions. Do not narrow precipitation to rainfall if frozen forms count.",
+  "id": "climate-weather-timescale-mg-03",
+  "preferred_terms": [
+    {
+      "expression": "toetany",
+      "sense": "long-term weather pattern",
+      "term": "climate"
+    },
+    {
+      "expression": "toetrandro",
+      "sense": "short-term atmospheric conditions",
+      "term": "weather"
+    }
+  ],
+  "problem": "Weather and climate may share a gloss but differ in timescale.",
+  "promoted_at": "2026-12-30T16:28:55.826943+00:00",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-03",
+  "source_language": "en",
+  "source_memory_sha256": "d978c4cc4675c5a2943f8aa28fbb7a5a3be7f96ae501513ff525200d45b27324",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

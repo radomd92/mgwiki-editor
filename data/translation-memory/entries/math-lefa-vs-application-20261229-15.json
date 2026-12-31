@@ -1,0 +1,20 @@
+{
+  "domain": "mathematics",
+  "evidence": [
+    "e/8/en.json",
+    "e/8/k.json",
+    "before.json",
+    "term-style-decisions.md"
+  ],
+  "guidance": "For a mathematical function consider lefa, explaining that every input has just one output. Keep practical application distinct; it need not denote a mapping.",
+  "id": "math-lefa-vs-application-20261229-15",
+  "problem": "Function versus practical application",
+  "promoted_at": "2026-12-29T18:12:03.938360+00:00",
+  "scope": "general",
+  "source_job": "b59dec29-15",
+  "source_language": "en",
+  "source_memory_sha256": "a17df48cdafc24925d23e65ee3440dfd1418420aea06d7e605eb809e27f53b1c",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

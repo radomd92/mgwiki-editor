@@ -1,0 +1,22 @@
+{
+  "domain": "workflow",
+  "evidence": [
+    "worker-input-views.json",
+    "sections/00-lead/notes.wiki",
+    "sections/01-conceptual-definitions/notes.wiki"
+  ],
+  "guidance": "Pin originals unchanged; provide lossless ordered short-string JSON views plus hashes. Verify decoded concatenation byte-equals original; wrap worker prompts before dispatch. Read complete views, never infer tails from summary.",
+  "id": "lossless-worker-long-lines",
+  "problem": "Read/grep previews truncate individual long lines, hiding source/citation or assignment tails.",
+  "promoted_at": "2026-12-30T16:28:55.854399+00:00",
+  "scope": "general",
+  "source_job": "reinkarnasiona-rework-20261121",
+  "source_language": "any",
+  "source_memory_sha256": "10446af27c94214222dc0057fb82be8d8c0684464817997da8bcf91240fa230c",
+  "source_sections": [
+    "00-lead",
+    "01-conceptual-definitions"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

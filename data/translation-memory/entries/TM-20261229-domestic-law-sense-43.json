@@ -1,0 +1,19 @@
+{
+  "domain": "law",
+  "evidence": [
+    "term-style-decisions.md",
+    "source.wiki",
+    "evidence/review.md"
+  ],
+  "guidance": "When context explicitly means domestic law, use lalàna anatiny. Check jurisdiction before applying to local government.",
+  "id": "TM-20261229-domestic-law-sense-43",
+  "problem": "Municipal law can contrast with international law rather than describe a city ordinance.",
+  "promoted_at": "2026-12-29T23:12:19.873352+00:00",
+  "scope": "general",
+  "source_job": "b59dec29-43",
+  "source_language": "en",
+  "source_memory_sha256": "6fe5990e33828a13c314b08cda27c4ed7339e9ffe2e34bd68ea4cfa40481112b",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

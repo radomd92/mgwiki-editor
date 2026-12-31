@@ -1,0 +1,18 @@
+{
+  "domain": "citation conversion",
+  "evidence": [
+    "evidence/citation-editorial-review-v2.md",
+    "evidence/audits-assembly-v1-citation-audit.json"
+  ],
+  "guidance": "Inspect each finding against complete pinned citation and bibliography metadata. A native reference already naming author, title, version, publisher and locator needs no invented replacement. Exact author/year bibliography matches can identify a supplied work, but anchors or matching surnames alone never verify citation relevance or claim support. Keep unresolved source-relevance suspicions separate from demonstrated citation loss or fabrication.",
+  "id": "native-title-citation-audit-triage",
+  "problem": "Short-citation heuristics can flag full native title-bearing bibliography as unidentified shorthand.",
+  "promoted_at": "2026-12-30T16:28:55.815148+00:00",
+  "scope": "general",
+  "source_job": "complex-number-en-20261203",
+  "source_language": "en",
+  "source_memory_sha256": "6fe0e005ef772356ba15a0b942c4e058618c1e8689340ca4387686e3ff3f4ada",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

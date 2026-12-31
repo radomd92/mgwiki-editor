@@ -1,0 +1,21 @@
+{
+  "domain": "finance",
+  "evidence": [
+    "evidence/teny/en4.json",
+    "evidence/teny/fr4.json",
+    "term-style-decisions.md"
+  ],
+  "guidance": "For investment funds crossing borders use renivola. Do not select renivohitra (city) or substitute production costs from a shared gloss.",
+  "id": "TM-20261229-fanatontoloana-capital-sense",
+  "problem": "Capital: funds, costs or seat of government?",
+  "promoted_at": "2026-12-29T21:16:24.997461+00:00",
+  "scope": "general",
+  "source_job": "b59dec29-30",
+  "source_language": "en",
+  "source_memory_sha256": "7b63c00eef2c9a6e079d684c5224426b747a99b80eb2d7befdea7e537b8479f1",
+  "source_sections": [
+    "00-lead"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

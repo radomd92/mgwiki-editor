@@ -1,0 +1,20 @@
+{
+  "domain": "government",
+  "evidence": [
+    "term-style-decisions.md",
+    "notes.wiki"
+  ],
+  "guidance": "When the text enumerates territories by system of law, use faritra with a description of the applicable law. Preserve territories grouped under one system; do not infer one system per constituent country.",
+  "id": "TM-20261226-uk-jurisdiction-territory",
+  "problem": "Jurisdiction can mean either a legal power or the territory in which a legal system applies.",
+  "promoted_at": "2026-12-26T00:37:15.905160+00:00",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-02",
+  "source_language": "en",
+  "source_memory_sha256": "7d8a23bc6e8c9a83e44be97172f8ce34a35203fb5d393c170a18b27670bd74ac",
+  "source_sections": [
+    "00-lead"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

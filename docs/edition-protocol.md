@@ -23,6 +23,8 @@ labels or local pages alone are nonblocking; preserve meaning, safety and all
 technical/save guards. Reuse existing citation/media evidence without repeated
 source-reputation or copyright investigations.
 
+Use only English (`en`), French (`fr`) or Spanish (`es`) Wikipedia as translation
+sources. Never silently substitute a different language for an explicit source.
 Determine source Wikipedia language/title (or parse a supplied Wikipedia URL),
 desired full/partial scope, and translation versus revision intent from the
 request and unambiguous evidence. Select the Malagasy article title using the
@@ -164,8 +166,8 @@ Run init with --source-lang, --source-title, --article-title, and a new --job
 directory under runs/. An optional --existing-title selects a known Malagasy
 article. Otherwise an mg interlanguage link is preferred, then article-title.
 Pywikibot loads source, existing mainspace, and exact sandbox revision/text.
-Redirects are not silently followed: inspect and reinitialize with the resolved
-title. Missing source, non-mainspace source, and source=mg are blockers for this
+Never follow redirects silently. Resolve source and mainspace redirects before
+init; for sandbox redirects see below. Missing source, non-mainspace source, and source=mg are blockers for this
 translation workflow. Missing target/sandbox is legitimate new-page state.
 `init` reports `draft_only` for successful initialization; this does not change
 the authorized scope or prevent later preparation and sandbox publication.
@@ -174,14 +176,33 @@ Classify in local editorial notes:
 * New article: no existing Malagasy article and no sandbox text.
 * Existing article: preserve and improve sourced Malagasy content rather than
   replacing it with a fresh translation.
-* Existing sandbox: treat it as user work. Compare against both source and
+* Existing sandbox outside post-publication edits: treat it as user work. Compare against both source and
   existing article; reuse or merge explicitly. Never erase it blindly.
-* Conflicting title, disambiguation, redirect, or uncertain topic match: resolve
+* Conflicting title, disambiguation, source/mainspace redirect, or uncertain topic match: resolve
   from permitted evidence only when unambiguous; otherwise record a blocker and
   stop without asking. Interlanguage linkage is evidence, not semantic proof.
 
 Keep pinned source URL/revision, existing revision, and sandbox revision.
 Do not refresh snapshots under an already prepared proposal.
+
+### Post-publication edits
+
+For an explicit edit to a published article outside backlog cron, verify the
+live Malagasy title and topic, then use `init --article-title "<title>"
+--replace-sandbox`. Use the exact original `Mpikambana:Bot-Jagwar/<title>`.
+No suffix, alternate page, preliminary clearing edit or extra signoff.
+
+Start from the current mainspace revision. Preserve intervening article edits.
+Pin the entire old sandbox in `sandbox.wiki` for evidence and conflict checks.
+Whatever its contents (redirect, unrelated text, older draft or blank), replace
+them in one reviewed save. Never follow the redirect. Sandbox-only content,
+including categories, need not be merged. This exception takes precedence over
+general sandbox preservation rules. Record the two base revisions and replacement
+in `notes.wiki`. Review the actual sandbox diff and compare against `existing.wiki`.
+
+Keep all review, revision, proposal, receipt and uncertain-save checks. Report
+the confirmed sandbox revision and live article baseline. Mainspace application
+remains separate. Draft-only and no-save requests still prohibit saving.
 
 ## 3. Edition plan
 
@@ -474,7 +495,8 @@ notes.wiki; set each review.json gate true only when actually checked:
   through a blacklist. Do not sanitize/rewrite source quotations, titles or
   citation metadata; preserve meaningful technical/legal qualifications.
 * existing_preserved: sourced mainspace and sandbox contributions deliberately
-  retained/merged; every removal explained. New pages explicitly mark this N/A
+  retained/merged; every removal explained. For §2 replacement, check mainspace
+  preservation and document the sandbox replacement once. New pages explicitly mark this N/A
   in notes before setting the boolean true.
 * wikitext_only: raw wikitext visually reviewed; no Markdown or output wrapper.
 

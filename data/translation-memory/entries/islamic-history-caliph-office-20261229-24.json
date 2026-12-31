@@ -1,0 +1,19 @@
+{
+  "domain": "Islamic history",
+  "evidence": [
+    "existing.wiki",
+    "source.wiki",
+    "term-style-decisions.md"
+  ],
+  "guidance": "Use kalifa for the ruler and kalifata for the polity. For a period in office, check whether fitondrana or fotoana naha-kalifa expresses the intended sense better. Local usage; not dictionary verification.",
+  "id": "islamic-history-caliph-office-20261229-24",
+  "problem": "Caliph versus caliphate: a person and the polity under that person's rule.",
+  "promoted_at": "2026-12-29T19:52:45.165230+00:00",
+  "scope": "general",
+  "source_job": "b59dec29-24",
+  "source_language": "en",
+  "source_memory_sha256": "9bcfd013889fafba6a9b58596df5a26b51f012733c4c1bef947873d946d93830",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

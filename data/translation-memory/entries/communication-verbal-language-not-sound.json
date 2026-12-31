@@ -1,0 +1,20 @@
+{
+  "domain": "translation-sense-selection",
+  "evidence": [
+    "evidence/dictionary-en-01-review.md",
+    "sections/04-verbal/notes.wiki"
+  ],
+  "guidance": "Check source distinction. Broad linguistic sense includes written/signed language; use am-bava only for explicitly oral sense. Keep body language distinct from grammatical sign language.",
+  "id": "communication-verbal-language-not-sound",
+  "problem": "Verbal communication can mean language-based communication, not only speech.",
+  "promoted_at": "2026-12-30T16:28:55.861943+00:00",
+  "scope": "general",
+  "source_job": "serasera-20261203",
+  "source_language": "en",
+  "source_memory_sha256": "3549863a500a71df7c446016c6f2f71f505d02cacbe5c214cec8cb8632f0f9cc",
+  "source_sections": [
+    "04-verbal"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

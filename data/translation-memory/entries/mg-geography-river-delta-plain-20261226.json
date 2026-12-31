@@ -1,0 +1,21 @@
+{
+  "domain": "geography",
+  "evidence": [
+    "vocabulary.json",
+    "cache/001-mg-29b6f16bd73dc12f.json",
+    "cache/005-mg-1e0f595eda667067.json"
+  ],
+  "guidance": "For a low depositional plain at a river mouth, distinguish lemaka vinany from vinany alone; use possessive lemaka vinanin' before the river name with the appropriate article. Not a mathematical sense.",
+  "id": "mg-geography-river-delta-plain-20261226",
+  "problem": "River delta as landform, not just the outlet.",
+  "promoted_at": "2026-12-26T01:21:56.694908+00:00",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-11",
+  "source_language": "en",
+  "source_memory_sha256": "0714144087b33728bc79f411c8f8f0134c719927e0c5cf88ab31ef765b723d55",
+  "source_sections": [
+    "00-lead"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

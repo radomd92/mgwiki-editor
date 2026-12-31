@@ -1,0 +1,21 @@
+{
+  "domain": "mathematics",
+  "evidence": [
+    "source-aliases.json",
+    "squared-triangular-source-reflow.txt",
+    "square-triangular-sense.json",
+    "sections/15-span-id-legacy-of-the-gupta-empire-legacy-and-innovations-sp/notes.wiki"
+  ],
+  "guidance": "Inspect the exact linked page and explicit contrast hatnotes before selecting a sense. Squared triangular number and square triangular number differ; never infer equivalence from spelling alone.",
+  "id": "exact-linked-math-title-20261122",
+  "problem": "Similar technical Wikipedia titles can denote different mathematical concepts; a plausible assumed redirect can corrupt meaning.",
+  "promoted_at": "2026-12-30T16:28:55.845216+00:00",
+  "reason": "Actual pinned pages and source quotation reviewed; erroneous initial interpretation corrected before preparation. Source-independent sense-checking lesson, not article prose.",
+  "scope": "general",
+  "source_job": "gupta-empire-20261122",
+  "source_language": "en",
+  "source_memory_sha256": "c9fdadcf4b5793a8ef9a2748e09c5bb84c17f19489cbc35a7a76b23be2e02455",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

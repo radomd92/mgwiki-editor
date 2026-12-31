@@ -1,0 +1,22 @@
+{
+  "domain": "cooking",
+  "evidence": [
+    "existing.wiki",
+    "term-style-decisions.md",
+    "notes.wiki"
+  ],
+  "guidance": "For aromatic leaves, flowers or stems used to season food, consider anana manitra. Do not import a non-woody growth criterion from a botanical entry.",
+  "id": "TM-20261226-culinary-herb-sense-38",
+  "problem": "Herb can refer to a plant growth form or to culinary use.",
+  "promoted_at": "2026-12-26T03:54:10.561714+00:00",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-38",
+  "source_language": "en",
+  "source_memory_sha256": "c5cfd88e6b642bbb53577ee546a98f3eff774d3e32010e05a6ddd3da79d97350",
+  "source_sections": [
+    "00-lead",
+    "01-definition"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

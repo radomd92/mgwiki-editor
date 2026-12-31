@@ -1,0 +1,21 @@
+{
+  "domain": "urban geography",
+  "evidence": [
+    "sections/02-géographie/source.wiki",
+    "sections/02-géographie/section.wiki",
+    "terms/t8.json"
+  ],
+  "guidance": "Keep commuting catchment, continuity of buildings and administrative municipality distinct. Aire here describes work-related travel, not surface area. Use descriptive Malagasy and preserve each population column and year.",
+  "id": "fr-urban-geography-q142-20261226",
+  "problem": "French census rankings may list three different territorial units for one city.",
+  "promoted_at": "2026-12-26T10:55:14.467866+00:00",
+  "scope": "general",
+  "source_job": "cron26-q142",
+  "source_language": "fr",
+  "source_memory_sha256": "a92b7b81ff55a617447b7bb7ffb4ba56aac3d4935b4037cfe25832e977cea02b",
+  "source_sections": [
+    "02-géographie"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

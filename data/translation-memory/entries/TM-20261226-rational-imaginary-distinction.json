@@ -1,0 +1,22 @@
+{
+  "domain": "mathematics",
+  "evidence": [
+    "sections/local/notes.wiki",
+    "term-style-decisions.md",
+    "evidence/L16-fr.json",
+    "cache/en-fcb6473fdef603a4.json"
+  ],
+  "guidance": "Distinguish isa voasaina (ratio of integers, nonzero denominator) from isa sainina (real multiple of the imaginary unit). In a + ib, distinguish the term ib from its real coefficient b.",
+  "id": "TM-20261226-rational-imaginary-distinction",
+  "problem": "Similar Malagasy labels for rational and imaginary numbers can change the meaning of complex-number formulas.",
+  "promoted_at": "2026-12-30T16:28:55.830148+00:00",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-04",
+  "source_language": "en",
+  "source_memory_sha256": "d974463a9d15301e14ab1ed80a4063cf015b5a9e434d39effb8961f20ec2c1d7",
+  "source_sections": [
+    "local"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

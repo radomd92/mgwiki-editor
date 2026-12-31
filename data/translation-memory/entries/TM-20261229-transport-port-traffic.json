@@ -1,0 +1,21 @@
+{
+  "domain": "transport",
+  "evidence": [
+    "sections/01-intro/notes.wiki",
+    "cache/en-port.json",
+    "evidence/extra-port.json"
+  ],
+  "guidance": "Render busiest port as seranan-tsambo be fifamoivoizana indrindra. Do not imply the largest area or invent a tonnage or passenger metric.",
+  "id": "TM-20261229-transport-port-traffic",
+  "problem": "A port can be ranked by traffic rather than physical size.",
+  "promoted_at": "2026-12-29T21:42:34.236592+00:00",
+  "scope": "general",
+  "source_job": "rebase",
+  "source_language": "en",
+  "source_memory_sha256": "e689dae92509e09e86ae87e8f21bbc595baaad165fd6d65b1432aa6621c68e6d",
+  "source_sections": [
+    "01-intro"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

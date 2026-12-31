@@ -1,0 +1,48 @@
+{
+  "domain": "climate statistics",
+  "evidence": [
+    "vocabulary.json",
+    "draft.wiki"
+  ],
+  "guidance": "Keep salanisa separate from fiparitahan' ny sanda and specify the observation period.",
+  "id": "TM-20261230-en-climate-statistics-terms",
+  "problem": "Average climate values can conceal variation.",
+  "promoted_at": "2026-12-30T16:28:55.945584+00:00",
+  "reviewed_vocabulary_sha256": "59c25220234c7b9d0162335639b79196c3f2367b4915e2ca07fa7b94de2550f5",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-03",
+  "source_language": "en",
+  "source_memory_sha256": "724e5cf350dafe2499dd2d72581251d85860fab68917c4c4ff07378b5c15df9f",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg",
+  "term_candidates": [
+    {
+      "expression": "salanisa",
+      "index": 2,
+      "sense": "average of measured values",
+      "status": "descriptive",
+      "term": "mean"
+    },
+    {
+      "expression": "salanisa",
+      "index": 3,
+      "sense": "time average",
+      "status": "descriptive",
+      "term": "average"
+    },
+    {
+      "expression": "fiparitahan' ny sanda",
+      "index": 4,
+      "sense": "statistical variability",
+      "status": "descriptive",
+      "term": "dispersion"
+    }
+  ],
+  "vocabulary_indices": [
+    2,
+    3,
+    4
+  ],
+  "vocabulary_sha256": "59c25220234c7b9d0162335639b79196c3f2367b4915e2ca07fa7b94de2550f5"
+}

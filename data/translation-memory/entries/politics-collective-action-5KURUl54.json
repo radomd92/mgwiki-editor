@@ -1,0 +1,41 @@
+{
+  "domain": "politics",
+  "evidence": [
+    "existing.wiki",
+    "source.wiki",
+    "term-style-decisions.md"
+  ],
+  "guidance": "Distinguish collective political activity (pôlitika) from its academic study (siansa ara-pôlitika). Do not use public administration as a blanket synonym for the latter.",
+  "id": "politics-collective-action-5KURUl54",
+  "problem": "politics versus political science",
+  "promoted_at": "2026-12-26T04:50:36.868988+00:00",
+  "reviewed_vocabulary_sha256": "42c70000bba9893de91dd03dda6b5174d0beca614f3379a8a175d47e82523b6e",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-54",
+  "source_language": "en",
+  "source_memory_sha256": "b2450adee4dfdf24bb0c1bd390207d8ee95afbb192d3d62b1070d47627d9f6c3",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg",
+  "term_candidates": [
+    {
+      "expression": "pôlitika",
+      "index": 0,
+      "sense": "Settling matters and making decisions in an organized society.",
+      "status": "descriptive",
+      "term": "politics"
+    },
+    {
+      "expression": "siansa ara-pôlitika",
+      "index": 1,
+      "sense": "Social science studying politics and government.",
+      "status": "descriptive",
+      "term": "political science"
+    }
+  ],
+  "vocabulary_indices": [
+    0,
+    1
+  ],
+  "vocabulary_sha256": "42c70000bba9893de91dd03dda6b5174d0beca614f3379a8a175d47e82523b6e"
+}

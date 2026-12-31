@@ -1,0 +1,25 @@
+{
+  "domain": "zoology",
+  "evidence": [
+    "evidence/t-scale.json",
+    "evidence/memory.txt"
+  ],
+  "guidance": "Fish skin covering: consider kira. Reject maridrefy (measurement) and mizana (weighing) in that sense. Specify shape separately where relevant.",
+  "id": "zoology-fish-scale-b59dec29-34",
+  "preferred_terms": [
+    {
+      "expression": "kira",
+      "sense": "one of the small structures covering a fish's skin",
+      "term": "scale"
+    }
+  ],
+  "problem": "scale: fish anatomy versus measurement",
+  "promoted_at": "2026-12-29T21:41:28.347285+00:00",
+  "scope": "general",
+  "source_job": "b59dec29-34",
+  "source_language": "en",
+  "source_memory_sha256": "6e8a5560dd1ae344f444ef6d2b687ef40526cfa5a08fcdce95f56ab671f2e5c5",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

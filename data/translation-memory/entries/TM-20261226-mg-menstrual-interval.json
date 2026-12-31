@@ -1,0 +1,18 @@
+{
+  "domain": "medicine",
+  "evidence": [
+    "term-style-decisions.md",
+    "evidence/fr-menstruation.json"
+  ],
+  "guidance": "Distinguish fadimbolana (menstrual bleeding) from tsingerin' ny fadimbolana (cycle). When the source defines an interval by successive first days, retain both endpoints explicitly.",
+  "id": "TM-20261226-mg-menstrual-interval",
+  "problem": "Period may denote bleeding or a time interval.",
+  "promoted_at": "2026-12-26T03:08:03.405723+00:00",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-34",
+  "source_language": "en",
+  "source_memory_sha256": "8240c707ad48af8549c24f9febc6059ecf0ce9e64dcb0715baf7ce0650fd8770",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

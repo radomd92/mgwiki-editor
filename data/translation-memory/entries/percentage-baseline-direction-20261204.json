@@ -1,0 +1,21 @@
+{
+  "domain": "quantitative translation",
+  "evidence": [
+    "sections/07-environmental-impact/source.wiki",
+    "sections/07-environmental-impact/notes.wiki",
+    "source-issues.md"
+  ],
+  "guidance": "Retain denominator, baseline year and comparison direction. Translate above/by/of/to explicitly; never resolve missing source baseline by guessing.",
+  "id": "percentage-baseline-direction-20261204",
+  "problem": "Percent of baseline, percent reduction, increase by and increase to encode different quantities.",
+  "promoted_at": "2026-12-30T16:28:55.799155+00:00",
+  "scope": "general",
+  "source_job": "aircraft-20261204-previewfix",
+  "source_language": "en",
+  "source_memory_sha256": "961c01201a6702813be3a9d1725296a193e4ff2629e8df56dd562274ff1703e7",
+  "source_sections": [
+    "07-environmental-impact"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

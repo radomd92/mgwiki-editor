@@ -1,0 +1,18 @@
+{
+  "domain": "linguistics",
+  "evidence": [
+    "source.wiki",
+    "term-style-decisions.md"
+  ],
+  "guidance": "For everyday speech use fiteny andavanandro. Use tenin-dreny for first language. Loss of regular daily speech need not mean loss of liturgical or written use.",
+  "id": "hebrew-vernacular-first-43",
+  "problem": "vernacular versus first language",
+  "promoted_at": "2026-12-26T03:48:35.569542+00:00",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-43",
+  "source_language": "en",
+  "source_memory_sha256": "06bd4dbf387598463b606af109b424537e2cd5e91530a8c0bd6ab2d11e436e9d",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

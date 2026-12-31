@@ -1,0 +1,19 @@
+{
+  "domain": "history",
+  "evidence": [
+    "existing.wiki",
+    "source.wiki",
+    "evidence/fr-consul.json"
+  ],
+  "guidance": "Check period and powers. For Roman magistracy prefer kônsoly, not modern diplomatic masoivoho.",
+  "id": "roman-consul-office-vs-envoy-mg-20261229",
+  "problem": "Consul: Roman office vs diplomatic representative.",
+  "promoted_at": "2026-12-29T21:55:34.255810+00:00",
+  "scope": "general",
+  "source_job": "b59dec29-35",
+  "source_language": "en",
+  "source_memory_sha256": "ec878ea5575cac18741be7742fed34187102151243d633dc0029cc550af92c68",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

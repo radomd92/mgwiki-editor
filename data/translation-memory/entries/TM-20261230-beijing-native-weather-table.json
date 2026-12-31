@@ -1,0 +1,20 @@
+{
+  "domain": "geography / templates",
+  "evidence": [
+    "whole-article-review.md",
+    "notes.wiki"
+  ],
+  "guidance": "Render weather-box data as native wikitables preserving every month/year value, location/caption and source refs when local subtemplate dependencies are incomplete; verify rendered preview for unresolved template links, not just parent template existence.",
+  "id": "TM-20261230-beijing-native-weather-table",
+  "problem": "Local Endrika:Weather box exists but its helper subpages (oneline, Max/Month, Min/Month) are missing, so transcluding it creates template redlinks even though parent template appears present.",
+  "promoted_at": "2026-12-30T14:20:00.553188+00:00",
+  "scope": "general",
+  "source_job": "backlog-q956-beijing-20261230-a1",
+  "source_language": "en",
+  "source_memory_sha256": "242a7be537ad982fd310bf2028774db969a48da4c703318f4c0dfdad48c48dd8",
+  "source_sections": [
+    "04-geography"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

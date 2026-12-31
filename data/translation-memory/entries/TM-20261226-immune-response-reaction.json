@@ -1,0 +1,20 @@
+{
+  "domain": "medicine",
+  "evidence": [
+    "term-style-decisions.md",
+    "vocabulary.json"
+  ],
+  "guidance": "For the body's reaction to infection or vaccination use fihetsiky ny hery fiarovan' ny vatana; distinguish the protection itself (hery fiarovana).",
+  "id": "TM-20261226-immune-response-reaction",
+  "problem": "Immune response and immunity may be confused.",
+  "promoted_at": "2026-12-26T04:12:02.906018+00:00",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-46",
+  "source_language": "en",
+  "source_memory_sha256": "d3ab6f32d4ab7d58277f6fb0bd46a3e959a6cdd526dee741e5221dd283c78e10",
+  "source_sections": [
+    "00-lead"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

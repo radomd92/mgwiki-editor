@@ -1,0 +1,21 @@
+{
+  "domain": "chemistry",
+  "evidence": [
+    "notes.wiki",
+    "links.json",
+    "index/en0.json"
+  ],
+  "guidance": "Check symbols and local topic links before choosing names in comparisons. Distinguish tsỳ (steel) from vy (iron); use firamainty for lead (Pb).",
+  "id": "chemistry-alloy-element-5KURUl60",
+  "problem": "Similar local metal names may identify different elements or alloys.",
+  "promoted_at": "2026-12-26T05:15:14.992856+00:00",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-60",
+  "source_language": "en",
+  "source_memory_sha256": "48b8e3392ed1d4bfc063e03cb09e9227782b17f711ee71095b8ea5fc2033e9a8",
+  "source_sections": [
+    "00-lead"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

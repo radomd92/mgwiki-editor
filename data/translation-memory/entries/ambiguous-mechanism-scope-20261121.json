@@ -1,0 +1,19 @@
+{
+  "domain": "medical translation",
+  "evidence": [
+    "issue-resolutions/SRC-REVIEW-001.md"
+  ],
+  "guidance": "Do not guess intended mechanism. Pin authorized context; document scoped exclusion/replacement, preserve source history, cite only supported replacement. Source disagreement remains separate from adopted meaning review.",
+  "id": "ambiguous-mechanism-scope-20261121",
+  "problem": "Malformed source sentence can force unsupported physiological partners/direction.",
+  "promoted_at": "2026-12-30T16:28:55.870220+00:00",
+  "scope": "general",
+  "source_job": "tsinay-kely-fix-20261121",
+  "source_language": "en",
+  "source_memory_sha256": "1251a28368a36e9d14c53859f5a327c550065586a427048bd9835d11d5d36090",
+  "source_sections": [
+    "02-function"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

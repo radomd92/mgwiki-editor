@@ -1,0 +1,19 @@
+{
+  "domain": "economics",
+  "evidence": [
+    "terms-body.md",
+    "evidence/t19.json",
+    "budget-section-3.wiki"
+  ],
+  "guidance": "For financial instruments, express ease of conversion to money (mora avadika ho vola), not the physical state ranoka.",
+  "id": "TM-20261226-economics-liquid-instruments-vola47",
+  "problem": "Liquid in finance can retrieve a physical-state translation.",
+  "promoted_at": "2026-12-26T04:15:26.597809+00:00",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-47",
+  "source_language": "en",
+  "source_memory_sha256": "7b463b2afd290c164f71bdd8e9eed682096a60a63555bdd664125dd5937410ec",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

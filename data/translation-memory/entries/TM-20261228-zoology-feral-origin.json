@@ -1,0 +1,21 @@
+{
+  "domain": "zoology",
+  "evidence": [
+    "review-notes.md",
+    "notes.wiki"
+  ],
+  "guidance": "For feral populations convey descent from domestic stock as well as current free living. Reserve unqualified dia for genuinely wild lineages when the distinction matters.",
+  "id": "TM-20261228-zoology-feral-origin",
+  "problem": "Wild and feral may describe animals living in the same habitat but with different origins.",
+  "promoted_at": "2026-12-30T16:28:55.787907+00:00",
+  "scope": "general",
+  "source_job": "abs20-20261228-q7375",
+  "source_language": "en",
+  "source_memory_sha256": "7ae910c65245cf3d96f799f70b17510d9ce8ef00aec9bbb2c0e5e9c1289ffa0b",
+  "source_sections": [
+    "07-evolution",
+    "13-religion"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

@@ -1,0 +1,21 @@
+{
+  "domain": "entomology",
+  "evidence": [
+    "existing.wiki",
+    "evidence/tm0.json",
+    "evidence/fr2.json",
+    "evidence/fr3.json",
+    "evidence/fr9.json"
+  ],
+  "guidance": "Check entity before linking. Where insect and product co-occur, distinguish tantely (insect) from mamin-tantely (food); distinguish both from mamimbony (nectar) and vovobony (pollen).",
+  "id": "mg-insect-product-tantely-20261229-32",
+  "problem": "Bee and honey can both map to tantely.",
+  "promoted_at": "2026-12-29T21:14:43.659554+00:00",
+  "scope": "general",
+  "source_job": "b59dec29-32",
+  "source_language": "en",
+  "source_memory_sha256": "f4796558a9e9abf4c6c37cf652c4a8241975feba5cea9a09c76a1948a1e87183",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

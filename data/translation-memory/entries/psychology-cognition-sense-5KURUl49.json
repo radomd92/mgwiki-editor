@@ -1,0 +1,26 @@
+{
+  "domain": "psychology",
+  "evidence": [
+    "reuse/en-cognition.json",
+    "reuse/mg-fahalalana.json",
+    "t-cognition.json"
+  ],
+  "guidance": "For the process of acquiring and using knowledge, distinguish cognition from a single eritreritra. Inflect the descriptive phrase to fit the sentence.",
+  "id": "psychology-cognition-sense-5KURUl49",
+  "preferred_terms": [
+    {
+      "expression": "fahazoana sy fampiasana fahalalana",
+      "sense": "process of knowing, acquiring and applying knowledge",
+      "term": "cognition"
+    }
+  ],
+  "problem": "cognition vs an individual thought",
+  "promoted_at": "2026-12-26T04:23:39.805375+00:00",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-49",
+  "source_language": "en",
+  "source_memory_sha256": "0d95424ed0a7610dd50b1927b7339a38d4c9ce435a1bfae6ec1e1a6541cd41c2",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

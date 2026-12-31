@@ -1,0 +1,30 @@
+{
+  "domain": "government",
+  "evidence": [
+    "term-style-decisions.md",
+    "source.wiki"
+  ],
+  "guidance": "Use zo hifidy for the entitlement; reserve fifidianana for the electoral event.",
+  "id": "TM-20261226-democracy-suffrage-vote",
+  "preferred_terms": [
+    {
+      "avoid": [
+        "fifidianana"
+      ],
+      "expression": "zo hifidy",
+      "sense": "right to vote in political elections",
+      "term": "suffrage"
+    }
+  ],
+  "problem": "Suffrage denotes a right, not an election event.",
+  "promoted_at": "2026-12-26T02:22:53.061747+00:00",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-24",
+  "source_language": "en",
+  "source_memory_sha256": "ed2b3ca37873f506bce6f7fe728ccc5bc98bb2994eed548530e5f55ec69e6602",
+  "source_sections": [
+    "00-lead"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

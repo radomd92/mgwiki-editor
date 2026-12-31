@@ -1,0 +1,23 @@
+{
+  "domain": "geography",
+  "evidence": [
+    "term-style-decisions.md",
+    "evidence/fr-delta.json",
+    "evidence/fr-embouchure.json",
+    "evidence/fr-affluent.json"
+  ],
+  "guidance": "Distinguish vinany (outlet) from hefaka (delta landform). A sakelidrano in the tributary sense flows into a larger stream; check flow direction before using it for a branch.",
+  "id": "TM-b59dec29-44-fluvial-branches",
+  "problem": "A river mouth, delta and tributary describe different geographic features.",
+  "promoted_at": "2026-12-29T23:16:07.784268+00:00",
+  "scope": "general",
+  "source_job": "b59dec29-44",
+  "source_language": "en",
+  "source_memory_sha256": "3678229e11f9bf32b6b04deb576c6d0ea069dad1e10b4eea7fdf034172791b42",
+  "source_sections": [
+    "00-lead",
+    "01-local"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

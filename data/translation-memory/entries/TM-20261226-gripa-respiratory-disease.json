@@ -1,0 +1,21 @@
+{
+  "domain": "medicine",
+  "evidence": [
+    "existing.wiki",
+    "source.wiki",
+    "term-style-decisions.md"
+  ],
+  "guidance": "Use gripa for influenza. Do not equate it with sery mahazatra (common cold) on the basis of shared symptoms.",
+  "id": "TM-20261226-gripa-respiratory-disease",
+  "problem": "Flu and common cold can be confused in descriptions of respiratory illness.",
+  "promoted_at": "2026-12-26T01:39:26.467579+00:00",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-14",
+  "source_language": "en",
+  "source_memory_sha256": "6c5a1430f8731fe1f43112c97f69207c688d8883500a18961919f835d13b131f",
+  "source_sections": [
+    "01-clinical"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

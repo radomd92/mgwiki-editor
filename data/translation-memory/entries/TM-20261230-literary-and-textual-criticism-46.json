@@ -1,0 +1,21 @@
+{
+  "domain": "literary studies",
+  "evidence": [
+    "term-style-decisions.md",
+    "evidence/links.json",
+    "evidence/prior/en-literary-criticism.json"
+  ],
+  "guidance": "For evaluation and interpretation of literary works use fitsikerana literatiora. For study of transmitted texts distinguish fitsikerana lahatsoratra; check the actual scope of each discipline in context.",
+  "id": "TM-20261230-literary-and-textual-criticism-46",
+  "problem": "Literary criticism and textual criticism can both be mistaken for fault-finding.",
+  "promoted_at": "2026-12-29T23:36:26.018735+00:00",
+  "scope": "general",
+  "source_job": "b59dec29-46",
+  "source_language": "en",
+  "source_memory_sha256": "734dc26ed74e397ea9b13deb32561cfc426bb3dec8690642ce620cc52752179f",
+  "source_sections": [
+    "00-lead"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

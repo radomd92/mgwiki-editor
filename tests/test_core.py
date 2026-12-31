@@ -59,10 +59,14 @@ class FakeWiki:
             "url": f"https://{language}.wikipedia.org/w/index.php?oldid={revision}",
         }
 
-    def snapshot(self, language: str, title: str, *, sandbox: bool = False) -> dict:
+    def snapshot(self, language: str, title: str, *, sandbox=False, raw_sandbox=False) -> dict:
         """Return isolated fake evidence."""
         if (language, title) not in self.pages:
             self.put(language, title, "", None)
+        if self.pages[language, title]["text"].startswith("#REDIRECT") and not (
+            sandbox and raw_sandbox
+        ):
+            raise GuardError("Redirect requires explicit resolution")
         return copy.deepcopy(self.pages[language, title])
 
     def existing_title(self, language: str, title: str, fallback: str) -> str:
@@ -485,6 +489,90 @@ def test_init_preserves_existing_and_sandbox(
     assert wiki.saves == []
     with pytest.raises(GuardError, match="already exists"):
         initialize(wiki, path, "en", "Water", "Rano")
+
+
+@pytest.mark.parametrize("prior", ["#REDIRECT [[Elsewhere]]", "Old draft", ""])
+def test_post_publication_review_sandbox(tmp_path, monkeypatch, prior):
+    """Replace the exact sandbox from current mainspace; retain old evidence."""
+    monkeypatch.chdir(tmp_path)
+    wiki = FakeWiki()
+    wiki.put("mg", "Rano", ARTICLE, 41)
+    old = sandbox_title("Rano")
+    wiki.put("mg", old, prior, 42)
+    path = tmp_path / "runs" / "water-update-001"
+    initialize(wiki, path, "en", "Water", "Rano", replace_sandbox=True)
+    assert (path / "draft.wiki").read_text() == ARTICLE
+    assert (path / "sandbox.wiki").read_text() == prior
+    assert not wiki.saves
+    updated = ARTICLE.replace("ranoka", "ranoka mangarahara")
+    (path / "draft.wiki").write_text(updated)
+    (path / "notes.wiki").write_text("# Review\nCompared lead and retained references.\n")
+    write_json(path / "review.json", dict.fromkeys(GATES, True))
+    proposal = prepare(wiki, path)
+    assert "oldid=41" in proposal["summary"]
+    assert publish(wiki, path, proposal["digest"])["status"] == "confirmed"
+    assert [save[:2] for save in wiki.saves] == [(old, updated)]
+    assert wiki.saves[0][2]["revision_id"] == 42
+    assert wiki.pages["mg", "Rano"]["revision_id"] == 41
+
+
+@pytest.mark.parametrize("language", ["en", "fr", "es", "pt", "de", "ja"])
+def test_translation_languages(tmp_path, monkeypatch, language):
+    monkeypatch.chdir(tmp_path)
+    path = tmp_path / "runs" / "translation"
+    wiki = FakeWiki()
+    wiki.put(language, "Source", "Text", 12)
+    if language in {"en", "fr", "es"}:
+        state = initialize(wiki, path, language, "Source", "Rano")
+        assert state["source"]["language"] == language
+    else:
+        with pytest.raises(GuardError, match="Translation source"):
+            initialize(wiki, path, language, "Source", "Rano")
+        assert not path.exists()
+
+
+def test_replacement_limits(tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    wiki = FakeWiki()
+    path = tmp_path / "runs" / "update"
+    args = wiki, path, "en", "Water", "Rano"
+    with pytest.raises(GuardError, match="published article"):
+        initialize(*args, replace_sandbox=True)
+    wiki.put("mg", "Rano", ARTICLE, 41)
+    wiki.put("mg", sandbox_title("Rano"), "#REDIRECT [[Rano]]", 42)
+    with pytest.raises(GuardError, match="Redirect"):
+        initialize(*args)
+    with pytest.raises(GuardError, match="same published"):
+        initialize(*args, existing_title="Other", replace_sandbox=True)
+    monkeypatch.setenv("MGWIKI_BACKLOG_JOB", str(path))
+    with pytest.raises(GuardError, match="backlog"):
+        initialize(*args, replace_sandbox=True)
+    monkeypatch.delenv("MGWIKI_BACKLOG_JOB")
+    state = initialize(*args, replace_sandbox=True)
+    wiki.put("mg", sandbox_title("Rano"), "Concurrent edit", 43)
+    with pytest.raises(GuardError, match="revision_id"):
+        core.check_live(wiki, state)
+    assert not wiki.saves
+
+
+def test_raw_sandbox_reads_redirect_itself(monkeypatch):
+    wiki = Wiki()
+    destination = sandbox_title("Rano")
+
+    def get(*, force, get_redirect):
+        assert force and get_redirect
+        return "#REDIRECT [[Rano]]"
+
+    page = SimpleNamespace(
+        namespace=lambda: 2,
+        title=lambda with_ns=True: destination if with_ns else "Bot-Jagwar/Rano",
+        latest_revision=SimpleNamespace(revid=42, timestamp="2026-01-01T00:00:00Z"),
+        get=get,
+    )
+    monkeypatch.setattr(wiki, "page", lambda *args: page)
+    snapshot = core.sandbox_snapshot(wiki, destination, True)
+    assert snapshot["text"] == "#REDIRECT [[Rano]]"
+    assert snapshot["title"] == destination
 
 
 def test_prepare_and_publish_exact_draft(job: tuple[FakeWiki, Path]) -> None:

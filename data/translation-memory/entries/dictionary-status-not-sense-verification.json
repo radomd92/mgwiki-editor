@@ -1,0 +1,18 @@
+{
+  "domain": "translation-evidence",
+  "evidence": [
+    "evidence/dictionary-mg-00-review.md",
+    "evidence/dictionary-en-00-review.md"
+  ],
+  "guidance": "Read actual sense, reject unrelated homonyms. Found alone never verifies chosen technical meaning. Preserve missing/no_matching_language/failure distinctions; accurate editorial explanation can remain descriptive.",
+  "id": "dictionary-status-not-sense-verification",
+  "problem": "Found dictionary replies may contain malformed or wrong-domain definitions.",
+  "promoted_at": "2026-12-30T16:28:55.862272+00:00",
+  "scope": "general",
+  "source_job": "serasera-20261203",
+  "source_language": "en",
+  "source_memory_sha256": "3549863a500a71df7c446016c6f2f71f505d02cacbe5c214cec8cb8632f0f9cc",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

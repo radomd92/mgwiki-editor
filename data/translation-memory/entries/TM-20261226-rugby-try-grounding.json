@@ -1,0 +1,21 @@
+{
+  "domain": "rugby",
+  "evidence": [
+    "term-style-decisions.md",
+    "notes.wiki"
+  ],
+  "guidance": "For scoring by grounding the ball, use descriptive fanindriana baolina; reserve andrana for testing rules.",
+  "id": "TM-20261226-rugby-try-grounding",
+  "problem": "Try or ensayo can indicate a score rather than a trial.",
+  "promoted_at": "2026-12-26T09:06:27.464802+00:00",
+  "scope": "general",
+  "source_job": "cron26-q5378",
+  "source_language": "es",
+  "source_memory_sha256": "2a48112e21f2d86a8d527184931addf5a6ac9f734093ed8ac6f9e495d41630e5",
+  "source_sections": [
+    "03a",
+    "04a"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

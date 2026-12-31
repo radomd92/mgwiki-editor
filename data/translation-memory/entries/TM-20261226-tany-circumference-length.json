@@ -1,0 +1,19 @@
+{
+  "domain": "geometry",
+  "evidence": [
+    "ten8.json",
+    "term-style-decisions.md",
+    "notes.wiki"
+  ],
+  "guidance": "When a distance is given, use refin' ny manodidina for the measured length rather than naming the circle alone.",
+  "id": "TM-20261226-tany-circumference-length",
+  "problem": "Circumference can denote a boundary or its measured length.",
+  "promoted_at": "2026-12-26T03:03:49.924878+00:00",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-33",
+  "source_language": "en",
+  "source_memory_sha256": "364879a96e72e0b3dde3dc9eb329b7177bef54fb98f03e7381751b3a414737a4",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

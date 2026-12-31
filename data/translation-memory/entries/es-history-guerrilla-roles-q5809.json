@@ -1,0 +1,22 @@
+{
+  "domain": "history",
+  "evidence": [
+    "links.json",
+    "term-style-decisions.md",
+    "source.wiki"
+  ],
+  "guidance": "Distinguish ady anaty akata (warfare), vondrona mpiady anaty akata (group), mpiady anaty akata (fighter). Check verb and referent before choosing.",
+  "id": "es-history-guerrilla-roles-q5809",
+  "problem": "Spanish guerrilla can name warfare or an armed group. Guerrillero can name a fighter or qualify activity.",
+  "promoted_at": "2026-12-27T01:07:30.328443+00:00",
+  "scope": "general",
+  "source_job": "cron10-20261226-q5809",
+  "source_language": "es",
+  "source_memory_sha256": "c2613d9c874991cd1ffe780cd87ee9e5306a5da2524d6f4ae4ce79a13d4e9987",
+  "source_sections": [
+    "La Revolución cubana",
+    "Pensamiento"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

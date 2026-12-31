@@ -1,0 +1,240 @@
+{
+  "domain": "arithmetic",
+  "evidence": [
+    "vocabulary.json",
+    "draft.wiki"
+  ],
+  "guidance": "Distinguish isa from tarehimarika. Keep the base of a numeral system separate from the sign of a number.",
+  "id": "TM-20261230-en-arithmetic-terms",
+  "problem": "A numeral, a digit and the value represented have different roles.",
+  "promoted_at": "2026-12-30T16:28:56.029423+00:00",
+  "reviewed_vocabulary_sha256": "97ae66fa224219e515e85ddc4f9247c94b96d213a39cfcabdebb6718cdc94ad9",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-04",
+  "source_language": "en",
+  "source_memory_sha256": "326bd78c4d63d28fbac594fa705e81bc8537179eb09ed0b3d8a07c23915e7d1f",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg",
+  "term_candidates": [
+    {
+      "expression": "asa marika",
+      "index": 2,
+      "sense": "numerical operation",
+      "status": "descriptive",
+      "term": "operation"
+    },
+    {
+      "expression": "fanampiana",
+      "index": 3,
+      "sense": "plus",
+      "status": "descriptive",
+      "term": "addition"
+    },
+    {
+      "expression": "fanalana",
+      "index": 4,
+      "sense": "minus",
+      "status": "descriptive",
+      "term": "subtraction"
+    },
+    {
+      "expression": "fampitomboana",
+      "index": 5,
+      "sense": "product operation",
+      "status": "descriptive",
+      "term": "multiplication"
+    },
+    {
+      "expression": "fizaràna",
+      "index": 6,
+      "sense": "quotient operation",
+      "status": "descriptive",
+      "term": "division"
+    },
+    {
+      "expression": "fanatorahana",
+      "index": 7,
+      "sense": "raising to a power",
+      "status": "descriptive",
+      "term": "exponentiation"
+    },
+    {
+      "expression": "faka",
+      "index": 8,
+      "sense": "nth root",
+      "status": "descriptive",
+      "term": "root"
+    },
+    {
+      "expression": "anaîsa",
+      "index": 9,
+      "sense": "exponent for given base",
+      "status": "descriptive",
+      "term": "logarithm"
+    },
+    {
+      "expression": "isa",
+      "index": 10,
+      "sense": "numerical value",
+      "status": "descriptive",
+      "term": "number"
+    },
+    {
+      "expression": "isa tsimivaky",
+      "index": 11,
+      "sense": "signed whole number or zero",
+      "status": "descriptive",
+      "term": "integer"
+    },
+    {
+      "expression": "miabo",
+      "index": 12,
+      "sense": "strict sign",
+      "status": "descriptive",
+      "term": "positive"
+    },
+    {
+      "expression": "miiba",
+      "index": 13,
+      "sense": "strict sign",
+      "status": "descriptive",
+      "term": "negative"
+    },
+    {
+      "expression": "ampaha",
+      "index": 14,
+      "sense": "integer quotient representation",
+      "status": "descriptive",
+      "term": "fraction"
+    },
+    {
+      "expression": "isa voatsapa",
+      "index": 15,
+      "sense": "real line",
+      "status": "descriptive",
+      "term": "real number"
+    },
+    {
+      "expression": "isa voasaina",
+      "index": 16,
+      "sense": "ratio of integers",
+      "status": "descriptive",
+      "term": "rational number"
+    },
+    {
+      "expression": "isa tsivoasaina",
+      "index": 17,
+      "sense": "nonrational real",
+      "status": "descriptive",
+      "term": "irrational number"
+    },
+    {
+      "expression": "rafi-panisana",
+      "index": 18,
+      "sense": "number notation",
+      "status": "descriptive",
+      "term": "numeral system"
+    },
+    {
+      "expression": "tafolo",
+      "index": 19,
+      "sense": "base ten",
+      "status": "descriptive",
+      "term": "decimal"
+    },
+    {
+      "expression": "taroa",
+      "index": 20,
+      "sense": "base two",
+      "status": "descriptive",
+      "term": "binary"
+    },
+    {
+      "expression": "tarehimarika",
+      "index": 21,
+      "sense": "basic numeral",
+      "status": "descriptive",
+      "term": "digit"
+    },
+    {
+      "expression": "aritmetika amin' ny solosaina",
+      "index": 22,
+      "sense": "computer implementation",
+      "status": "descriptive",
+      "term": "computer arithmetic"
+    },
+    {
+      "expression": "aritmetikan' ny heba",
+      "index": 24,
+      "sense": "operations on intervals",
+      "status": "descriptive",
+      "term": "interval arithmetic"
+    },
+    {
+      "expression": "aotra",
+      "index": 30,
+      "sense": "number",
+      "status": "descriptive",
+      "term": "zero"
+    },
+    {
+      "expression": "milina fikajiana",
+      "index": 33,
+      "sense": "device",
+      "status": "descriptive",
+      "term": "calculator"
+    },
+    {
+      "expression": "kajy",
+      "index": 34,
+      "sense": "computing a result",
+      "status": "descriptive",
+      "term": "calculation"
+    },
+    {
+      "expression": "isa haro",
+      "index": 36,
+      "sense": "nombre complexe",
+      "status": "descriptive",
+      "term": "complex number"
+    },
+    {
+      "expression": "isa sainina",
+      "index": 37,
+      "sense": "nombre imaginaire, term ib in a + ib",
+      "status": "descriptive",
+      "term": "imaginary number"
+    }
+  ],
+  "vocabulary_indices": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20,
+    21,
+    22,
+    24,
+    30,
+    33,
+    34,
+    36,
+    37
+  ],
+  "vocabulary_sha256": "97ae66fa224219e515e85ddc4f9247c94b96d213a39cfcabdebb6718cdc94ad9"
+}

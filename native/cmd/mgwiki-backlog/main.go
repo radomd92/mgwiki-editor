@@ -170,8 +170,15 @@ func execute() error {
 		return initDataset(p)
 	case "status":
 		return printStatus(p)
+	case "refresh-sources":
+		unlock, err := lockFile(filepath.Join(filepath.Dir(p.dataset), ".lock"))
+		if err != nil {
+			return err
+		}
+		defer unlock()
+		return inspectDataset(p, true)
 	default:
-		return fmt.Errorf("unknown command %q (use run, init, status, unblock, resume-unblocked or blocked-status)", command)
+		return fmt.Errorf("unknown command %q (use run, init, status, refresh-sources, unblock, resume-unblocked or blocked-status)", command)
 	}
 }
 
@@ -217,6 +224,10 @@ func initDataset(p paths) error {
 }
 
 func printStatus(p paths) error {
+	return inspectDataset(p, false)
+}
+
+func inspectDataset(p paths, persist bool) error {
 	if _, err := os.Stat(p.dataset); err != nil {
 		if errors.Is(err, os.ErrNotExist) {
 			return fmt.Errorf("dataset missing; run: %s init", filepath.Base(os.Args[0]))
@@ -227,8 +238,14 @@ func printStatus(p paths) error {
 	if err != nil {
 		return err
 	}
-	if _, err := applyPriorities(p, entries); err != nil {
+	changed, err := applyPriorities(p, entries)
+	if err != nil {
 		return err
+	}
+	if persist && changed {
+		if err := backlog.SaveCSV(p.dataset, entries); err != nil {
+			return err
+		}
 	}
 	printSummary(p, entries)
 	return nil

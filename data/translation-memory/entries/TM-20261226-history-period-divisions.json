@@ -1,0 +1,21 @@
+{
+  "domain": "history",
+  "evidence": [
+    "existing.wiki",
+    "source.wiki",
+    "term-style-decisions.md"
+  ],
+  "guidance": "Match named periods by date ranges in same-topic local usage before translating adjectives; check the sequence in headings, tables and prose.",
+  "id": "TM-20261226-history-period-divisions",
+  "problem": "High and Early labels in historical period names can invert order if translated literally.",
+  "promoted_at": "2026-12-26T02:33:41.199772+00:00",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-26",
+  "source_language": "en",
+  "source_memory_sha256": "0b526666452af9adee7af79cfaa4958757acc92c87884c27e92348d3dbac77b4",
+  "source_sections": [
+    "00-lead"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

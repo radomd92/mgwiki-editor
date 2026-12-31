@@ -1,0 +1,20 @@
+{
+  "domain": "medical translation",
+  "evidence": [
+    "evidence/terminology-decisions.md"
+  ],
+  "guidance": "Select source-context sense; inspect both editions. Related respiratory wording does not verify digestive uptake. Keep accurate explicit description; label editorial origin, never invented standard usage.",
+  "id": "medical-dictionary-sense-20261121",
+  "problem": "Candidate dictionary word may describe different bodily process.",
+  "promoted_at": "2026-12-30T16:28:55.869907+00:00",
+  "scope": "general",
+  "source_job": "tsinay-kely-fix-20261121",
+  "source_language": "en",
+  "source_memory_sha256": "1251a28368a36e9d14c53859f5a327c550065586a427048bd9835d11d5d36090",
+  "source_sections": [
+    "00-lead",
+    "02-function"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

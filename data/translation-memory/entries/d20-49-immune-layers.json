@@ -1,0 +1,19 @@
+{
+  "domain": "immunology",
+  "evidence": [
+    "existing.wiki",
+    "source.wiki",
+    "budget-section-1.wiki"
+  ],
+  "guidance": "Keep physical barriers distinct from innate and adaptive responses when reconciling classifications. Preserve which units each count describes.",
+  "id": "d20-49-immune-layers",
+  "problem": "Layer counts may differ from immune subsystem counts.",
+  "promoted_at": "2026-12-31T17:10:07.769162+00:00",
+  "scope": "general",
+  "source_job": "d20-49",
+  "source_language": "en",
+  "source_memory_sha256": "9ee2f50eaba34d6c9a192d9ffcdec65affddd5e5009c966b487246985aa4a242",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

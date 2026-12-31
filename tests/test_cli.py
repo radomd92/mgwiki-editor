@@ -114,16 +114,17 @@ def test_cli_country_cache(
     assert json.loads(capsys.readouterr().out)["titles"] == ["Etazonia"]
 
 
-def test_cli_init(monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture) -> None:
+@pytest.mark.parametrize("replace", [False, True])
+def test_cli_init(monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture, replace) -> None:
     """Return a compact draft-only initialization result, not an apparent save."""
-    monkeypatch.setattr(
-        cli,
-        "initialize",
-        lambda *args: {
+    def fake_initialize(*args, replace_sandbox):
+        assert replace_sandbox is replace
+        return {
             "destination": "Mpikambana:Bot-Jagwar/Rano",
             "source": {"url": "permanent-source"},
-        },
-    )
+        }
+
+    monkeypatch.setattr(cli, "initialize", fake_initialize)
     assert (
         cli.main(
             [
@@ -136,6 +137,7 @@ def test_cli_init(monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture
                 "Rano",
                 "--job",
                 "runs/test",
+                *(["--replace-sandbox"] if replace else []),
             ]
         )
         == 0

@@ -14,6 +14,7 @@ from .core import (
     character_budget,
     check_state,
     digest,
+    draft_base,
     job_path,
     json_bytes,
     read_json,
@@ -153,7 +154,7 @@ def execution_report(
     job = job_path(job)
     state, draft, report = _inputs(job)
     review = read_json(evidence_path(job, "review.json"))
-    base = state["sandbox"] if state["sandbox"]["revision_id"] else state["existing"]
+    base = draft_base(state)
     if no_change:
         if (job / "receipt.json").exists():
             raise GuardError("Cannot declare no change after a save attempt.")

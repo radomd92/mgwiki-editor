@@ -1,0 +1,20 @@
+{
+  "domain": "geography",
+  "evidence": [
+    "source-issues.md",
+    "notes.wiki"
+  ],
+  "guidance": "Pair a dated estimate with its own reporting year. Preserve the broader range and separate midyear figures with attribution in the note; distinguish estimates from census counts.",
+  "id": "TM-20261227-F026-population-range",
+  "problem": "Population estimate ranges combine different years under a single infobox year.",
+  "promoted_at": "2026-12-27T01:43:04.016826+00:00",
+  "scope": "general",
+  "source_job": "firenena-12500-20261226-F026",
+  "source_language": "en",
+  "source_memory_sha256": "d29ec4e7e00de3c97c466f19aa909965bbbd5347c2ecd321448574d662c4b1d3",
+  "source_sections": [
+    "00-box"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

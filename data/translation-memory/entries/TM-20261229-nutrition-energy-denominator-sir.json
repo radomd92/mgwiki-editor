@@ -1,0 +1,19 @@
+{
+  "domain": "nutrition",
+  "evidence": [
+    "evidence/whole-review.md"
+  ],
+  "guidance": "Identify the nutrient contributing energy separately from total dietary energy. Preserve strict inequalities and distinguish a recommendation from an additional encouraged reduction.",
+  "id": "TM-20261229-nutrition-energy-denominator-sir",
+  "problem": "Nutrient intake shares can lose the denominator during translation.",
+  "promoted_at": "2026-12-29T20:56:36.768645+00:00",
+  "scope": "general",
+  "source_job": "b59dec29-29",
+  "source_language": "en",
+  "source_memory_sha256": "4d1cd089ef2683ebb9f854ec8d92c540e1d1d05771fbf14528301ab38fa3169b",
+  "source_sections": [
+    "00-lead"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

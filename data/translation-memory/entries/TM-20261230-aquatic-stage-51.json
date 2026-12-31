@@ -1,0 +1,21 @@
+{
+  "domain": "zoology",
+  "evidence": [
+    "term-style-decisions.md",
+    "evidence/teny-aquatique.json",
+    "evidence/whole-review.md"
+  ],
+  "guidance": "For a life stage in water, use the locative an-drano. Preserve qualifiers about how generally this holds; distinguish freshwater an-dranomamy.",
+  "id": "TM-20261230-aquatic-stage-51",
+  "problem": "Aquatic describes a life stage, not necessarily swimming or complete submersion.",
+  "promoted_at": "2026-12-29T23:42:37.220957+00:00",
+  "scope": "general",
+  "source_job": "b59dec29-51",
+  "source_language": "en",
+  "source_memory_sha256": "16bf3aa72df5074204fe6a910593cdf259e030eda318dc85c6db586332f5c268",
+  "source_sections": [
+    "01-cycle"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

@@ -1,0 +1,152 @@
+{
+  "domain": "music",
+  "evidence": [
+    "vocabulary.json",
+    "draft.wiki"
+  ],
+  "guidance": "Use gadona for rhythm and hafaingan' ny gadona for tempo. Distinguish a live album from the performance itself.",
+  "id": "TM-20261230-fr-music-terms",
+  "problem": "Recording and performance terminology can overlap.",
+  "promoted_at": "2026-12-30T16:28:55.895384+00:00",
+  "reviewed_vocabulary_sha256": "8aa069e24c70b3528fef02b3a92d8adc69dca3d902a6ea035aa4829aa8298116",
+  "scope": "general",
+  "source_job": "samba-mozika-rework-20261229",
+  "source_language": "fr",
+  "source_memory_sha256": "e8b5b4e116e99fea16c39a1e1334e2ffde72049528224023925f13155af19e4d",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg",
+  "term_candidates": [
+    {
+      "expression": "fitaovana mamerina santionam-peo",
+      "index": 29,
+      "sense": "sampler",
+      "status": "descriptive",
+      "term": "échantillonneur"
+    },
+    {
+      "expression": "rakikira noraisim-peo nandritra ny fampisehoana",
+      "index": 30,
+      "sense": "concert recording",
+      "status": "descriptive",
+      "term": "album live"
+    },
+    {
+      "expression": "kapila mangirana",
+      "index": 32,
+      "sense": "audio CD",
+      "status": "descriptive",
+      "term": "disque compact"
+    },
+    {
+      "expression": "feon-kira mifamaly amin' ny feon-kira fototra",
+      "index": 35,
+      "sense": "countermelody",
+      "status": "descriptive",
+      "term": "contre-chant"
+    },
+    {
+      "expression": "fitendrena manaraka ny feo fototra",
+      "index": 36,
+      "sense": "supporting instrumental part",
+      "status": "descriptive",
+      "term": "accompagnement"
+    },
+    {
+      "expression": "kapila",
+      "index": 48,
+      "sense": "Physical disc bearing recorded sound.",
+      "status": "descriptive",
+      "term": "disque"
+    },
+    {
+      "expression": "rakikira",
+      "index": 49,
+      "sense": "Collection of recordings issued together.",
+      "status": "descriptive",
+      "term": "album"
+    },
+    {
+      "expression": "rakipeo",
+      "index": 50,
+      "sense": "Recorded sound.",
+      "status": "descriptive",
+      "term": "enregistrement"
+    },
+    {
+      "expression": "fandraketam-peo",
+      "index": 51,
+      "sense": "Process of recording sounds.",
+      "status": "descriptive",
+      "term": "enregistrement"
+    },
+    {
+      "expression": "orinasa mpamoaka rakipeo",
+      "index": 52,
+      "sense": "Company issuing recordings.",
+      "status": "descriptive",
+      "term": "maison de disques"
+    },
+    {
+      "expression": "fiverenana",
+      "index": 55,
+      "sense": "Recurring section of a song.",
+      "status": "descriptive",
+      "term": "refrain"
+    },
+    {
+      "expression": "feon-kira",
+      "index": 56,
+      "sense": "Succession of notes forming a tune.",
+      "status": "descriptive",
+      "term": "mélodie"
+    },
+    {
+      "expression": "gadona",
+      "index": 57,
+      "sense": "Time pattern of sounds.",
+      "status": "descriptive",
+      "term": "rythme"
+    },
+    {
+      "expression": "hafaingan' ny gadona",
+      "index": 58,
+      "sense": "Speed of the beat.",
+      "status": "descriptive",
+      "term": "tempo"
+    },
+    {
+      "expression": "zavamaneno velezina",
+      "index": 63,
+      "sense": "Instrument sounded by striking it.",
+      "status": "descriptive",
+      "term": "instrument de percussion"
+    },
+    {
+      "expression": "andininy",
+      "index": 64,
+      "sense": "Verse of a song.",
+      "status": "descriptive",
+      "term": "couplet"
+    }
+  ],
+  "vocabulary_indices": [
+    29,
+    30,
+    32,
+    35,
+    36,
+    48,
+    49,
+    50,
+    51,
+    52,
+    55,
+    56,
+    57,
+    58,
+    63,
+    64
+  ],
+  "vocabulary_sha256": "8aa069e24c70b3528fef02b3a92d8adc69dca3d902a6ea035aa4829aa8298116"
+}

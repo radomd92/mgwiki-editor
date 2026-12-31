@@ -1,0 +1,19 @@
+{
+  "domain": "MediaWiki source fidelity",
+  "evidence": [
+    "evidence/literal-marker-diff-v6-07-grammar.diff",
+    "evidence/literal-marker-diff-v6-10-references.diff",
+    "evidence/assembly-audit-v6-validate.json"
+  ],
+  "guidance": "Inspect exact match/context. Preserve displayed source marker and italics; native nowiki escaping can disambiguate literal asterisks without deleting originals or weakening lint. Revalidate and inspect actual rendered result.",
+  "id": "literal-asterisk-native-escaping",
+  "problem": "Conservative Markdown lint may pair source linguistic/title asterisks with another literal marker or native list marker.",
+  "promoted_at": "2026-12-30T16:28:55.822670+00:00",
+  "scope": "general",
+  "source_job": "english-language-20261201",
+  "source_language": "en",
+  "source_memory_sha256": "49335bdce458d6f49ea2d5d5675198fed2302fd520ec6bae7284f16465043037",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

@@ -113,6 +113,9 @@ func readSignals(path string) (string, bool) {
 }
 
 func canResume(p paths, e *backlog.Entry) bool {
+	if backlog.LanguageNames[e.PreferredLang] == "" {
+		return false
+	}
 	id := filepath.Base(e.Job)
 	if e.Receipt != "" || e.Job != "runs/"+id || !regexp.MustCompile(`^backlog-[a-z0-9-]+$`).MatchString(id) {
 		return false
@@ -220,7 +223,7 @@ func resumeDue(p paths, entries []backlog.Entry, timeout time.Duration) (bool, e
 	}
 	for i := range entries {
 		e := &entries[i]
-		if e.Status != backlog.StatusDeferred && e.Status != backlog.StatusTimeout {
+		if backlog.LanguageNames[e.PreferredLang] == "" || (e.Status != backlog.StatusDeferred && e.Status != backlog.StatusTimeout) {
 			continue
 		}
 		var r ticket

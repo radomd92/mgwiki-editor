@@ -64,15 +64,13 @@ const (
 
 // PreferredLanguages is the requested source preference order. It is used to
 // break ties between equally large source articles; character count wins.
-var PreferredLanguages = []string{"en", "fr", "es", "pt", "de"}
+var PreferredLanguages = []string{"en", "fr", "es"}
 
 // LanguageNames maps wiki language codes to names used in the agent prompt.
 var LanguageNames = map[string]string{
 	"en": "English",
 	"fr": "French",
 	"es": "Spanish",
-	"pt": "Portuguese",
-	"de": "German",
 }
 
 var (
@@ -202,6 +200,7 @@ func selectSource(entry *Entry) {
 		}
 	}
 	if bestLang == "" {
+		entry.PreferredLang, entry.SourceTitle, entry.SourceChars, entry.SourceURL = "", "", 0, ""
 		entry.Status = StatusUnsupported
 		return
 	}
@@ -511,6 +510,11 @@ func ApplyPriorities(entries []Entry, absent []AbsentEntry, englishTitles map[st
 		beforePriority, beforeQueue, beforeOrigin := entry.Priority, entry.QueueRank, entry.Origin
 		beforeStatus, beforeLanguage := entry.Status, entry.PreferredLang
 		beforeTitle, beforeURL, beforeChars := entry.SourceTitle, entry.SourceURL, entry.SourceChars
+		// Re-select stale cached sources only before a job has been attempted.
+		if entry.Status == StatusPending && entry.Attempts == 0 && entry.Job == "" &&
+			entry.Receipt == "" && entry.PreferredLang != "" && !isPreferred(entry.PreferredLang) {
+			selectSource(entry)
+		}
 		if item, ok := byQID[entry.QID]; ok {
 			entry.Priority = 0
 			entry.QueueRank = item.Rank
@@ -576,7 +580,7 @@ func Sort(entries []Entry) {
 // Next returns the first pending supported article in queue order.
 func Next(entries []Entry) *Entry {
 	for i := range entries {
-		if entries[i].Status == StatusPending && entries[i].PreferredLang != "" {
+		if entries[i].Status == StatusPending && isPreferred(entries[i].PreferredLang) {
 			return &entries[i]
 		}
 	}
@@ -596,7 +600,7 @@ func Counts(entries []Entry) map[string]int {
 func Usable(entries []Entry) int {
 	total := 0
 	for _, entry := range entries {
-		if entry.PreferredLang != "" {
+		if isPreferred(entry.PreferredLang) {
 			total++
 		}
 	}

@@ -1,0 +1,21 @@
+{
+  "domain": "art",
+  "evidence": [
+    "notes.wiki",
+    "term-style-decisions.md"
+  ],
+  "guidance": "Name the source language and italicize its word when tracing earlier meanings; keep the Malagasy topic label distinct.",
+  "id": "TM-20261229-art-word-history-26",
+  "problem": "A word history can be misread as the history of the Malagasy equivalent.",
+  "promoted_at": "2026-12-29T20:12:11.951285+00:00",
+  "scope": "general",
+  "source_job": "b59dec29-26",
+  "source_language": "en",
+  "source_memory_sha256": "6922c33f953fa3c2fd2cd0e5fd8587067110c8f78b8f81fb0189cda3d6304651",
+  "source_sections": [
+    "00-lead",
+    "01-overview"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

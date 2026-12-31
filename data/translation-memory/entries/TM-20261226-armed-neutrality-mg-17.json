@@ -1,0 +1,19 @@
+{
+  "domain": "diplomatic history",
+  "evidence": [
+    "term-style-decisions.md"
+  ],
+  "guidance": "Use tsy fiandaniana for not taking sides. For armed neutrality, state separately that military defence is maintained; do not imply disarmament.",
+  "id": "TM-20261226-armed-neutrality-mg-17",
+  "problem": "Neutrality in war can be confused with independence or lack of armed forces.",
+  "promoted_at": "2026-12-26T01:49:00.670431+00:00",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-17",
+  "source_language": "en",
+  "source_memory_sha256": "54f1fa68bbcf5f0258ee09ad871ddb62815e55163ace71441691d84dc43f1c1d",
+  "source_sections": [
+    "00-lead"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

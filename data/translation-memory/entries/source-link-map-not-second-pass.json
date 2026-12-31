@@ -1,0 +1,19 @@
+{
+  "domain": "MediaWiki translation integration",
+  "evidence": [
+    "evidence/integration-changes-v4.json",
+    "evidence/integration-changes-v5.json",
+    "evidence/integrated-review-v6.md"
+  ],
+  "guidance": "Determine whether fragments already contain accepted local markup. Assemble without a second source-map pass when appropriate; inspect exact candidate diff and retain rejected candidates. Never let automatic mapping override verified same-topic targets or required See-also redlinks.",
+  "id": "source-link-map-not-second-pass",
+  "problem": "Applying a source-language link map to already-translated worker fragments can strip verified local links and required redlinks.",
+  "promoted_at": "2026-12-30T16:28:55.822974+00:00",
+  "scope": "general",
+  "source_job": "english-language-20261201",
+  "source_language": "en",
+  "source_memory_sha256": "49335bdce458d6f49ea2d5d5675198fed2302fd520ec6bae7284f16465043037",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

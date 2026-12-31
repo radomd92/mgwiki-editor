@@ -44,10 +44,12 @@ class MemoryWiki:
             "url": f"https://{language}.wikipedia.org/w/index.php?oldid={revision}",
         }
 
-    def snapshot(self, language, title, *, sandbox=False):
+    def snapshot(self, language, title, *, sandbox=False, raw_sandbox=False):
         self.calls.append(("snapshot", language, title))
         if (language, title) not in self.pages:
             self.put(language, title, "", None)
+        if self.pages[language, title]["text"].startswith("#REDIRECT"):
+            assert sandbox and raw_sandbox
         return copy.deepcopy(self.pages[language, title])
 
     def existing_title(self, language, title, fallback):
@@ -449,6 +451,22 @@ def test_activation_authenticates_existing_local_broker_scope_without_any_wiki_c
     assert result["status"] == "authenticated_configuration_checked_not_launched"
     assert wiki.calls == wiki.saves == []
     assert token not in json.dumps(result)
+
+
+def test_replacement_requires_trusted_manifest_and_rechecks_redirect(rig):
+    gateway, store, wiki, _, now = rig
+    manifest = {**store.get("runs", "water")["manifest"], "replace_sandbox": True}
+    with pytest.raises(StateError, match="trusted run manifest"):
+        dispatch(rig, "init", expected_manifest=manifest)
+    manifest["article_title"] = "Rano vaovao"
+    token = gateway.provision("update", manifest, expires_at=5000)
+    update = gateway, store, wiki, token, now
+    target = core.sandbox_title("Rano vaovao")
+    wiki.put("mg", "Rano vaovao", "Published", 41)
+    wiki.put("mg", target, "#REDIRECT [[Rano vaovao]]", 42)
+    prepared(update)
+    assert dispatch(update, "publish")["status"] == "confirmed"
+    assert [destination for destination, _ in wiki.saves] == [target]
 
 
 def test_complete_manifest_sections_review_proposal_save_and_readback(rig):

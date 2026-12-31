@@ -1,0 +1,18 @@
+{
+  "domain": "physics",
+  "evidence": [
+    "source.wiki#L32",
+    "term-style-decisions.md"
+  ],
+  "guidance": "Keep toetra for physical state distinct from faza for a homogeneous part of a system. One state can contain different phases. Do not apply to wave phase or process stages.",
+  "id": "TM-20261228-pt-phase-state-contrast",
+  "problem": "Estado físico vs fase in thermodynamics",
+  "promoted_at": "2026-12-30T16:28:55.781021+00:00",
+  "scope": "general",
+  "source_job": "abs20-20261228-q11430",
+  "source_language": "pt",
+  "source_memory_sha256": "e9464cbaa3dd8fa1446eddc2d11026322d78bb05792f97209e8c7658a4f04714",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

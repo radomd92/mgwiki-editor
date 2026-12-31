@@ -1,0 +1,17 @@
+{
+  "domain": "chemistry",
+  "evidence": [
+    "https://pt.wikipedia.org/w/index.php?oldid=73645961"
+  ],
+  "guidance": "A counts protons and neutrons (isa faobe); lanja atômika denotes mass. Preserve integer count versus measured value and units.",
+  "id": "pt-chemistry-mass-count-q11344-v1",
+  "problem": "número de massa versus massa atômica",
+  "promoted_at": "2026-12-30T16:28:55.778149+00:00",
+  "scope": "general",
+  "source_job": "abs20-20261228-q11344",
+  "source_language": "pt",
+  "source_memory_sha256": "0822ec84ee4d2c95d7bdb50e071d876cf84da152769036aa5703babde7446c36",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

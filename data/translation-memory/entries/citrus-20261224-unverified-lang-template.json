@@ -1,0 +1,20 @@
+{
+  "domain": "source template adaptation",
+  "evidence": [
+    "sections/03-etymology/notes.wiki",
+    "evidence/selected/03-etymology.wiki"
+  ],
+  "guidance": "Preserve the exact foreign word and source-provided romanization as italic foreign-word text, avoid copying unverified lang templates, and record the template fallback in section notes.",
+  "id": "citrus-20261224-unverified-lang-template",
+  "problem": "Source uses language templates (for example Greek word plus romanization) that may not be locally verified or supported.",
+  "promoted_at": "2026-12-24T14:30:36.733189+00:00",
+  "scope": "general",
+  "source_job": "citrus",
+  "source_language": "en",
+  "source_memory_sha256": "81583585196775f508cdf29255db39966ff09735aec563d79b8821de43eb609d",
+  "source_sections": [
+    "03-etymology"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

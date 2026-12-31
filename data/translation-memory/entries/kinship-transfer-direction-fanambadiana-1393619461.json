@@ -1,0 +1,19 @@
+{
+  "domain": "kinship",
+  "evidence": [
+    "source.wiki",
+    "t-dowry.json",
+    "term-style-decisions.md"
+  ],
+  "guidance": "Distinguish transfers by direction. Describe who supplies the property and who receives it; avoid importing a local ceremony into another culture.",
+  "id": "kinship-transfer-direction-fanambadiana-1393619461",
+  "problem": "Dowry and bride price can be confused when both are described as marriage gifts.",
+  "promoted_at": "2026-12-31T14:40:39.289970+00:00",
+  "scope": "general",
+  "source_job": "d20-20",
+  "source_language": "en",
+  "source_memory_sha256": "28845fb637f77bb9fcd1778873a3a233e973afb9cac28834828e29fb9d06f6ad",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

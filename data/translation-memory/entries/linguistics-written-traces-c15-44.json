@@ -1,0 +1,18 @@
+{
+  "domain": "linguistics",
+  "evidence": [
+    "source.wiki#72",
+    "term-style-decisions.md"
+  ],
+  "guidance": "Distinguish soritra in another language's texts from sustained writing in the language itself. Neither dates the birth of the spoken language.",
+  "id": "linguistics-written-traces-c15-44",
+  "problem": "Earliest written traces vs systematic written use",
+  "promoted_at": "2026-12-31T11:58:00.566329+00:00",
+  "scope": "general",
+  "source_job": "c15-44",
+  "source_language": "en",
+  "source_memory_sha256": "d339b49574f8cf88052c7407161a0897c87958ab4dd8986a7a59eaff39b1080c",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

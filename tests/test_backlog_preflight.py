@@ -9,6 +9,12 @@ from mgwiki_editor.backlog import clean_before_audit, preflight
 from mgwiki_editor.core import GuardError
 
 
+@pytest.mark.parametrize("language", ["pt", "de", "mg", "ja"])
+def test_unsupported_source_rejected_before_requests(language):
+    with pytest.raises(GuardError, match="Translation source"):
+        preflight(None, language, "Alpha", "Q1")
+
+
 class Fake:
     def __init__(self):
         self.source = {

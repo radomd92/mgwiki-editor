@@ -1,0 +1,20 @@
+{
+  "domain": "linguistics",
+  "evidence": [
+    "source.wiki",
+    "notes.wiki"
+  ],
+  "guidance": "When the source distinguishes the label dead language from continuity through daughter languages, state the native-speaker criterion and describe the historical development separately. Do not infer wholesale abandonment from the label alone.",
+  "id": "latin-register-grammar-20261226-18",
+  "problem": "Historical language labels can conflate lack of native speakers with disappearance through replacement.",
+  "promoted_at": "2026-12-26T01:56:38.598852+00:00",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-18",
+  "source_language": "en",
+  "source_memory_sha256": "ff10a798e79008f3ac434d4686f217438835704b9fcdce0a3014bf13a9aa80ed",
+  "source_sections": [
+    "00-lead"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

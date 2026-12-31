@@ -1,0 +1,272 @@
+{
+  "domain": "chemistry",
+  "evidence": [
+    "vocabulary.json",
+    "draft.wiki"
+  ],
+  "guidance": "Use laharana atômika for proton count and isa faobe for total proton and neutron count. Distinguish fusion (fitambaran' ny ôvana) from fission (fivakisan' ny ôvana).",
+  "id": "TM-20261230-pt-chemistry-terms",
+  "problem": "Número atômico and número de massa both count nuclear particles.",
+  "promoted_at": "2026-12-30T16:28:56.120656+00:00",
+  "reviewed_vocabulary_sha256": "b33469594ac5e61b9658de789c20f9e39b15d46c42e0e25f29adbe107de18ce8",
+  "scope": "general",
+  "source_job": "abs20-20261228-q11344",
+  "source_language": "pt",
+  "source_memory_sha256": "7391b4d7849f3dfd68b8ca36eec90fc4aad89447e41451ab647ec6d328236dba",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg",
+  "term_candidates": [
+    {
+      "expression": "fatorana simika ifampizarana elektrôna",
+      "index": 19,
+      "sense": "sharing electrons",
+      "status": "descriptive",
+      "term": "ligação covalente"
+    },
+    {
+      "expression": "fahasamihafan' ny firafitry ny singa iray",
+      "index": 20,
+      "sense": "structural forms of one element",
+      "status": "descriptive",
+      "term": "alotropia"
+    },
+    {
+      "expression": "singa simika",
+      "index": 55,
+      "sense": "chemical element",
+      "status": "descriptive",
+      "term": "elemento químico"
+    },
+    {
+      "expression": "atôma",
+      "index": 56,
+      "sense": "atom",
+      "status": "descriptive",
+      "term": "átomo"
+    },
+    {
+      "expression": "prôtôna",
+      "index": 57,
+      "sense": "proton",
+      "status": "descriptive",
+      "term": "próton"
+    },
+    {
+      "expression": "neotrôna",
+      "index": 58,
+      "sense": "neutron",
+      "status": "descriptive",
+      "term": "nêutron"
+    },
+    {
+      "expression": "elektrôna",
+      "index": 59,
+      "sense": "electron",
+      "status": "descriptive",
+      "term": "elétron"
+    },
+    {
+      "expression": "laharana atômika",
+      "index": 60,
+      "sense": "atomic number",
+      "status": "descriptive",
+      "term": "número atômico"
+    },
+    {
+      "expression": "isa faobe",
+      "index": 61,
+      "sense": "mass number",
+      "status": "descriptive",
+      "term": "número de massa"
+    },
+    {
+      "expression": "fe-potoana ahasimban' ny antsasany",
+      "index": 64,
+      "sense": "half-life",
+      "status": "descriptive",
+      "term": "meia-vida"
+    },
+    {
+      "expression": "lanja atômika",
+      "index": 65,
+      "sense": "atomic mass",
+      "status": "descriptive",
+      "term": "massa atômica"
+    },
+    {
+      "expression": "tabilaon' ny singa",
+      "index": 66,
+      "sense": "periodic table",
+      "status": "descriptive",
+      "term": "tabela periódica"
+    },
+    {
+      "expression": "taharo simika",
+      "index": 67,
+      "sense": "chemical compound",
+      "status": "descriptive",
+      "term": "composto químico"
+    },
+    {
+      "expression": "iôna",
+      "index": 71,
+      "sense": "ion",
+      "status": "descriptive",
+      "term": "íon"
+    },
+    {
+      "expression": "ôvana",
+      "index": 72,
+      "sense": "nucleus",
+      "status": "descriptive",
+      "term": "núcleo"
+    },
+    {
+      "expression": "metaly",
+      "index": 73,
+      "sense": "metal",
+      "status": "descriptive",
+      "term": "metal"
+    },
+    {
+      "expression": "manasa-metaly",
+      "index": 74,
+      "sense": "metalloid",
+      "status": "descriptive",
+      "term": "semimetal"
+    },
+    {
+      "expression": "tsy metaly",
+      "index": 75,
+      "sense": "nonmetal",
+      "status": "descriptive",
+      "term": "não metal"
+    },
+    {
+      "expression": "fatorana simika",
+      "index": 76,
+      "sense": "chemical bond",
+      "status": "descriptive",
+      "term": "ligação química"
+    },
+    {
+      "expression": "môlekiola",
+      "index": 77,
+      "sense": "molecule",
+      "status": "descriptive",
+      "term": "molécula"
+    },
+    {
+      "expression": "fitambaran' ny ôvana",
+      "index": 78,
+      "sense": "nuclear fusion",
+      "status": "descriptive",
+      "term": "fusão nuclear"
+    },
+    {
+      "expression": "fivakisan' ny ôvana",
+      "index": 79,
+      "sense": "nuclear fission",
+      "status": "descriptive",
+      "term": "fissão nuclear"
+    },
+    {
+      "expression": "fahasimbana radiôaktifa",
+      "index": 80,
+      "sense": "radioactive decay",
+      "status": "descriptive",
+      "term": "decaimento radioativo"
+    },
+    {
+      "expression": "hakitroka",
+      "index": 87,
+      "sense": "density",
+      "status": "descriptive",
+      "term": "densidade"
+    },
+    {
+      "expression": "elektrôna mandray anjara amin' ny fatorana simika",
+      "index": 89,
+      "sense": "valence",
+      "status": "descriptive",
+      "term": "elétron de valência"
+    },
+    {
+      "expression": "firafitry ny elektrôna",
+      "index": 90,
+      "sense": "electron configuration",
+      "status": "descriptive",
+      "term": "configuração eletrônica"
+    },
+    {
+      "expression": "angôvo ilaina hanesorana elektrôna",
+      "index": 91,
+      "sense": "ionization energy",
+      "status": "descriptive",
+      "term": "energia de ionização"
+    },
+    {
+      "expression": "metaly alkaly",
+      "index": 92,
+      "sense": "alkali metal",
+      "status": "descriptive",
+      "term": "metal alcalino"
+    },
+    {
+      "expression": "entona mihaja",
+      "index": 93,
+      "sense": "noble gas",
+      "status": "descriptive",
+      "term": "gás nobre"
+    },
+    {
+      "expression": "halôzenina",
+      "index": 94,
+      "sense": "halogen",
+      "status": "descriptive",
+      "term": "halogênio"
+    },
+    {
+      "expression": "metaly tetezamita",
+      "index": 95,
+      "sense": "transition metal",
+      "status": "descriptive",
+      "term": "metal de transição"
+    }
+  ],
+  "vocabulary_indices": [
+    19,
+    20,
+    55,
+    56,
+    57,
+    58,
+    59,
+    60,
+    61,
+    64,
+    65,
+    66,
+    67,
+    71,
+    72,
+    73,
+    74,
+    75,
+    76,
+    77,
+    78,
+    79,
+    80,
+    87,
+    89,
+    90,
+    91,
+    92,
+    93,
+    94,
+    95
+  ],
+  "vocabulary_sha256": "b33469594ac5e61b9658de789c20f9e39b15d46c42e0e25f29adbe107de18ce8"
+}

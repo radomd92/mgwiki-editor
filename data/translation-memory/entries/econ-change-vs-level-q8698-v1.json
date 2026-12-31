@@ -1,0 +1,21 @@
+{
+  "domain": "economic history",
+  "evidence": [
+    "source.wiki",
+    "draft.wiki"
+  ],
+  "guidance": "Use nihena for a fall by a percentage and nidina ho for a fall to a percentage. Check baseline and sign in captions and tables.",
+  "id": "econ-change-vs-level-q8698-v1",
+  "problem": "A percentage may express a change or the remaining share of an earlier level.",
+  "promoted_at": "2026-12-26T09:27:05.655678+00:00",
+  "scope": "general",
+  "source_job": "cron26-q8698",
+  "source_language": "en",
+  "source_memory_sha256": "2db3bc89c27bdd7e182965a596fa497bcdb4ba1980dd6310b2d5ad3b3742a6e5",
+  "source_sections": [
+    "Overview",
+    "Canada"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

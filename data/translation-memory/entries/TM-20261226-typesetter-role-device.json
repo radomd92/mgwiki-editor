@@ -1,0 +1,42 @@
+{
+  "domain": "printing",
+  "evidence": [
+    "notes.wiki",
+    "term-style-decisions.md"
+  ],
+  "guidance": "Distinguish mpandahatra soram-pirinty (worker) from milina fandaharana soram-pirinty (machine), not the printing press.",
+  "id": "TM-20261226-typesetter-role-device",
+  "problem": "Typesetter may denote a worker or a machine.",
+  "promoted_at": "2026-12-26T02:53:01.195662+00:00",
+  "reviewed_vocabulary_sha256": "3824a47a1a3ec80991379cf4546084d7481ba08906f1ee6c8e90c52d67a5408f",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-31",
+  "source_language": "en",
+  "source_memory_sha256": "ff171788fbe424aba53733736c25522196a1618c8f308043719faaecfaf2b7b0",
+  "source_sections": [
+    "00-lead"
+  ],
+  "status": "reviewed",
+  "target_language": "mg",
+  "term_candidates": [
+    {
+      "expression": "mpandahatra soram-pirinty",
+      "index": 0,
+      "sense": "A worker who arranges type for printing.",
+      "status": "descriptive",
+      "term": "typesetter"
+    },
+    {
+      "expression": "milina fandaharana soram-pirinty",
+      "index": 13,
+      "sense": "mechanical typesetter",
+      "status": "descriptive",
+      "term": "typesetter"
+    }
+  ],
+  "vocabulary_indices": [
+    0,
+    13
+  ],
+  "vocabulary_sha256": "3824a47a1a3ec80991379cf4546084d7481ba08906f1ee6c8e90c52d67a5408f"
+}

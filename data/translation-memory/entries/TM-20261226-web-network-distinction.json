@@ -1,0 +1,21 @@
+{
+  "domain": "computing",
+  "evidence": [
+    "occurrences.md",
+    "term-style-decisions.md"
+  ],
+  "guidance": "Distinguish Aterineto (network infrastructure), Tranonkala (the Web) and vohikala (individual site). Check context before reusing a site title as a common noun.",
+  "id": "TM-20261226-web-network-distinction",
+  "problem": "Network infrastructure, the Web and a single website can all be called Internet colloquially.",
+  "promoted_at": "2026-12-26T03:23:00.916393+00:00",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-37",
+  "source_language": "en",
+  "source_memory_sha256": "6898acb80b30763f8eb0c958c8a68eeaf5a2c49a026cc0f445c939e6d93a2a34",
+  "source_sections": [
+    "00-lead",
+    "04-local"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

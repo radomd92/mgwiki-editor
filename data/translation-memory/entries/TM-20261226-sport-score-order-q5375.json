@@ -1,0 +1,18 @@
+{
+  "domain": "sport",
+  "evidence": [
+    "notes.wiki",
+    "sections/22-umpires-and-scorers/notes.wiki"
+  ],
+  "guidance": "Identify each count and its local display order. Preserve paired examples in their original order rather than normalizing or translating them as ratios.",
+  "id": "TM-20261226-sport-score-order-q5375",
+  "problem": "A slash in a sports score may look like a fraction.",
+  "promoted_at": "2026-12-30T16:28:55.818863+00:00",
+  "scope": "general",
+  "source_job": "cron26-q5375",
+  "source_language": "en",
+  "source_memory_sha256": "6d93b7b7a20906aed7abaea99037aadfdf79a7b1f5ffc27512afccccf875d6ca",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

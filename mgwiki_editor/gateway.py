@@ -66,10 +66,12 @@ class _CapturedWiki:
     def __init__(self, wiki) -> None:
         self.wiki, self.pages, self.preview = wiki, {}, None
 
-    def snapshot(self, language, title, *, sandbox=False):
+    def snapshot(self, language, title, *, sandbox=False, raw_sandbox=False):
         key = (language, title, sandbox)
         if key in self.pages:
             return self.pages.pop(key)
+        if raw_sandbox:
+            return self.wiki.snapshot(language, title, sandbox=sandbox, raw_sandbox=True)
         return self.wiki.snapshot(language, title, sandbox=sandbox)
 
     def render(self, destination, text):
@@ -126,15 +128,20 @@ class Gateway:
         _shape(
             manifest,
             {"intent", "source_language", "source_title", "article_title"},
-            {"existing_title"},
+            {"existing_title", "replace_sandbox"},
         )
+        if "replace_sandbox" in manifest and manifest["replace_sandbox"] is not True:
+            raise StateError("Sandbox replacement requires explicit true.")
         intent = RunIntent(manifest["intent"])
         if not isinstance(manifest["source_language"], str) or not re.fullmatch(
             r"[a-z]{2,12}(?:-[a-z0-9]{1,12})*", manifest["source_language"]
         ):
             raise StateError("Invalid source Wikipedia language.")
-        if intent is RunIntent.SANDBOX_EDIT and manifest["source_language"] == "mg":
-            raise StateError("Translation source must be non-Malagasy.")
+        if (
+            intent is RunIntent.SANDBOX_EDIT
+            and manifest["source_language"] not in core.TRANSLATION_LANGUAGES
+        ):
+            raise StateError("Translation source must be English, French or Spanish.")
         core.title(manifest["source_title"])
         destination = core.sandbox_title(manifest["article_title"])
         if expires_at <= self.clock() or expires_at - self.clock() > 86400 * 30:
@@ -378,6 +385,7 @@ class Gateway:
         if core.digest(self._read(run, "job.json")) != state["job_sha256"]:
             raise StateError("Pinned job identity changed.")
         core.check_state(job_state)
+        core.require_translation_language(job_state["source"]["language"])
         target = TargetFacts("mg.wikipedia.org", state["destination"], 2)
         facts = Facts(
             network=self._network(write=publish), target=target, workflow=self._workflow(run)
@@ -391,7 +399,10 @@ class Gateway:
         for name in ("source", "existing", "sandbox"):
             old = job_state[name]
             key = (old["language"], old["requested_title"], name == "sandbox")
-            actual = self.wiki.snapshot(key[0], key[1], sandbox=key[2])
+            if key[2]:
+                actual = core.sandbox_snapshot(self.wiki, key[1], old.get("replace", False))
+            else:
+                actual = self.wiki.snapshot(key[0], key[1])
             captured.pages[key] = actual
             try:
                 core.assert_snapshot(old, actual)
@@ -744,6 +755,7 @@ class Gateway:
                 manifest["source_title"],
                 manifest["article_title"],
                 manifest.get("existing_title"),
+                replace_sandbox=manifest.get("replace_sandbox", False),
             )
             self._update(
                 run,

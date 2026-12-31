@@ -1,0 +1,19 @@
+{
+  "domain": "chemistry",
+  "evidence": [
+    "source.wiki#L66",
+    "source.wiki#L123",
+    "term-style-decisions.md"
+  ],
+  "guidance": "Describe the fraction of particles that accept protons, not the fraction of a proton accepted. Keep the donor and recipient explicit.",
+  "id": "grammar6-chemical-base-proton-acceptance-11193",
+  "problem": "Incomplete protonation versus partial proton transfer",
+  "promoted_at": "2026-12-28T18:23:45.013420+00:00",
+  "scope": "general",
+  "source_job": "grammar6-20261228-q11193",
+  "source_language": "en",
+  "source_memory_sha256": "31fe60b1c6042012fb1ebf96b88e007d2fe45780977080b74dfe9bbd328f4b44",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

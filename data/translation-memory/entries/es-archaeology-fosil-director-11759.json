@@ -1,0 +1,21 @@
+{
+  "domain": "archaeology",
+  "evidence": [
+    "source.wiki"
+  ],
+  "guidance": "Check referent. For an identifying stone tool or pottery type, describe what identifies the culture or phase, not fossilized remains. Preserve separate palaeontological sense.",
+  "id": "es-archaeology-fosil-director-11759",
+  "problem": "Fósil director can denote a diagnostic manufactured artefact.",
+  "promoted_at": "2026-12-26T09:11:12.262691+00:00",
+  "scope": "general",
+  "source_job": "cron26-q11759",
+  "source_language": "es",
+  "source_memory_sha256": "09385ac249c987e7eabf472bc9763c95f24d267b625fd7ad41f4728919cb70a4",
+  "source_sections": [
+    "01-áfrica",
+    "11-paleolítico-en-oriente-medio",
+    "17-europa"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

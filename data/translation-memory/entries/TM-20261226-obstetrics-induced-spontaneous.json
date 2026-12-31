@@ -1,0 +1,20 @@
+{
+  "domain": "medicine",
+  "evidence": [
+    "term-style-decisions.md",
+    "vocabulary.json"
+  ],
+  "guidance": "Use fanalan-jaza for induced abortion and fahafahan-jaza for miscarriage. Distinguish intervention from consent; do not infer consent from induced.",
+  "id": "TM-20261226-obstetrics-induced-spontaneous",
+  "problem": "Induced and spontaneous pregnancy loss can be confused when consent is uncertain.",
+  "promoted_at": "2026-12-26T02:36:47.509819+00:00",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-27",
+  "source_language": "en",
+  "source_memory_sha256": "669fa7115191d0232e3832b01090bab4311bec53305657891bd2a7a470a2bc92",
+  "source_sections": [
+    "intro"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

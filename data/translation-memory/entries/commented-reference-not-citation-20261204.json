@@ -1,0 +1,21 @@
+{
+  "domain": "citation integrity",
+  "evidence": [
+    "sections/07-environmental-impact/source.wiki",
+    "sections/07-environmental-impact/notes.wiki",
+    "source-issues.md"
+  ],
+  "guidance": "Inspect raw markup. Comments neither define nor reuse citations; never invent bibliography or attach unrelated support to make reference graph look complete. Record source weakness separately.",
+  "id": "commented-reference-not-citation-20261204",
+  "problem": "Comment-shaped reference names resemble active named references.",
+  "promoted_at": "2026-12-30T16:28:55.799424+00:00",
+  "scope": "general",
+  "source_job": "aircraft-20261204-previewfix",
+  "source_language": "en",
+  "source_memory_sha256": "961c01201a6702813be3a9d1725296a193e4ff2629e8df56dd562274ff1703e7",
+  "source_sections": [
+    "07-environmental-impact"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

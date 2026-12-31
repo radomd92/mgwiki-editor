@@ -1,0 +1,20 @@
+{
+  "domain": "ornithology",
+  "evidence": [
+    "teny/passerine.json",
+    "notes.wiki"
+  ],
+  "guidance": "For the whole order use Passeriformes with a perching-bird explanation. Check narrower common names against the taxon before reuse.",
+  "id": "TM-20261226-aves-passerine-order",
+  "problem": "Passerine glosses can denote particular sunbirds rather than the order.",
+  "promoted_at": "2026-12-26T00:38:27.643290+00:00",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-01",
+  "source_language": "en",
+  "source_memory_sha256": "501d2582a72fb3f8b3dbff4a24ddc2639e2cda90a0b228615b376a306a45c361",
+  "source_sections": [
+    "01-biology"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

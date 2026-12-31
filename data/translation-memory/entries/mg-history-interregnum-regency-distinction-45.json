@@ -1,0 +1,21 @@
+{
+  "domain": "history",
+  "evidence": [
+    "source.wiki",
+    "term-style-decisions.md",
+    "m-mpisolo.json"
+  ],
+  "guidance": "Describe the interval between reigns, not necessarily absence of government. Distinguish a temporary mpisolo toerana from a monarch who succeeds to the throne.",
+  "id": "mg-history-interregnum-regency-distinction-45",
+  "problem": "Interregnum can coincide with a regency.",
+  "promoted_at": "2026-12-26T04:07:07.605765+00:00",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-45",
+  "source_language": "en",
+  "source_memory_sha256": "4ce63050a33272e455f8f09e2294176fb09ddd9911f9f5fcf58f41fc953b3a46",
+  "source_sections": [
+    "00-lead"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

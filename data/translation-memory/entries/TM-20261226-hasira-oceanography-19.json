@@ -1,0 +1,35 @@
+{
+  "domain": "oceanography",
+  "evidence": [
+    "hasira-page.json",
+    "evidence/hasira.json",
+    "notes.wiki"
+  ],
+  "guidance": "Use hasira for dissolved salt content in water; briefly explain the quantity. Distinguish temperature and the unrelated anger gloss.",
+  "id": "TM-20261226-hasira-oceanography-19",
+  "problem": "Salinity can be confused with heat or a homonymous gloss.",
+  "promoted_at": "2026-12-26T02:12:09.082758+00:00",
+  "reviewed_vocabulary_sha256": "221a219f80ef77c65f4f9e58dcdd8b92dd6ca78a8397cdc78c91c6c2cb2546a9",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-19",
+  "source_language": "en",
+  "source_memory_sha256": "8a95ea20235929ba18126a2c22b2fc721c67fc9b2a0322ab74fc4ccf199ec5f3",
+  "source_sections": [
+    "00-lead"
+  ],
+  "status": "reviewed",
+  "target_language": "mg",
+  "term_candidates": [
+    {
+      "expression": "hasira",
+      "index": 1,
+      "sense": "Sea, lead L7, L9: dissolved salt content",
+      "status": "descriptive",
+      "term": "salinity"
+    }
+  ],
+  "vocabulary_indices": [
+    1
+  ],
+  "vocabulary_sha256": "221a219f80ef77c65f4f9e58dcdd8b92dd6ca78a8397cdc78c91c6c2cb2546a9"
+}

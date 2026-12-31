@@ -1,0 +1,21 @@
+{
+  "domain": "politics",
+  "evidence": [
+    "notes.wiki",
+    "term-style-decisions.md"
+  ],
+  "guidance": "For action without violence use tsy fampiasana herisetra; for active resistance use fanoherana tsy mampiasa herisetra. Keep passive resistance distinct.",
+  "id": "TM-20261227-fr-nonviolence-action",
+  "problem": "Non-violence can describe active resistance, not inactivity.",
+  "promoted_at": "2026-12-27T01:34:56.847189+00:00",
+  "scope": "general",
+  "source_job": "cron10-20261226-q1001",
+  "source_language": "fr",
+  "source_memory_sha256": "ac9f5ab9622c14ed658f76d44a522986f1e41f0c2ba40aa5108b44bba946e20e",
+  "source_sections": [
+    "00-lead",
+    "35-satyagraha"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

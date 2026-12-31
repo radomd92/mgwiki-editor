@@ -1,0 +1,18 @@
+{
+  "domain": "sport",
+  "evidence": [
+    "term-style-decisions.md",
+    "source.wiki"
+  ],
+  "guidance": "Distinguish a prescribed sequence of movements from fitness; describe the sequence rather than translating as appearance.",
+  "id": "TM-20261226-fr-sport-forme-contexte",
+  "problem": "Forme can refer to an exercise sequence or physical condition.",
+  "promoted_at": "2026-12-26T08:45:12.763732+00:00",
+  "scope": "general",
+  "source_job": "cron26-q11417",
+  "source_language": "fr",
+  "source_memory_sha256": "8bb20d27bdcd2ff8fe073022e3c779e264169ab959721871de2878c84b558cd7",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

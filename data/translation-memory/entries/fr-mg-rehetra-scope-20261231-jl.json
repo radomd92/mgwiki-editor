@@ -1,0 +1,15 @@
+{
+  "domain": "grammar",
+  "evidence": [],
+  "guidance": "Place rehetra after the noun phrase quantified in the source; check it has not moved to the cause or instrument when fronting that phrase.",
+  "id": "fr-mg-rehetra-scope-20261231-jl",
+  "problem": "Quantifier scope after Malagasy clause reordering",
+  "promoted_at": "2026-12-31T16:35:12.548888+00:00",
+  "scope": "general",
+  "source_job": "d20-42",
+  "source_language": "fr",
+  "source_memory_sha256": "cc1f8c42abfee59d35824b2a079f51205eb80c88bc1e7e1f138d7f36ca363c5a",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

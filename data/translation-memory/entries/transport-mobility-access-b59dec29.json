@@ -1,0 +1,19 @@
+{
+  "domain": "transport",
+  "evidence": [
+    "source.wiki",
+    "evidence/fr-mobilité.json",
+    "term-style-decisions.md"
+  ],
+  "guidance": "For access to travel use fahafahana mivezivezy; distinguish fitaterana (carriage) and fifamoivoizana (traffic). Check whether cost and usability are part of the sense.",
+  "id": "transport-mobility-access-b59dec29",
+  "problem": "Mobility may concern access to transport services rather than bodily movement.",
+  "promoted_at": "2026-12-29T17:44:30.869071+00:00",
+  "scope": "general",
+  "source_job": "b59dec29-12",
+  "source_language": "en",
+  "source_memory_sha256": "dfcc0fb7fa8724fa9fcead65eec3b2dcadeb8f0aa683cc81e85217f104ba92ea",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

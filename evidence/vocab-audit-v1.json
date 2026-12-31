@@ -1,0 +1,24 @@
+{
+  "database_path": "data/vocabulary/kajy-mathematics.sqlite",
+  "database_sha256": "18a4d18291dcda388b27183b9722e57d57d430f110b784d81b699ff22b307804",
+  "draft_path": "runs/budget-expand-20261223/damaskosy/draft.wiki",
+  "draft_sha256": "1a96049ec82cd47d506b5d9af720aab2fa5eed86659bf182d9a096e5014e433c",
+  "limits": "Possible French matches only; not proof of untranslated text or full coverage. Review English/other terms, plurals, templates, tables, galleries, file captions, unlabelled links and protected quotations separately. No automatic replacements. Keep source attribution, inspect qualifiers/flags and select the intended sense.",
+  "match_count": 0,
+  "matches": [],
+  "schema": 1,
+  "source": {
+    "author": "teny malagasy",
+    "authority": "User-requested blog glossary; candidates, not verified dictionary entries.",
+    "content_sha256": "f9b28ab27022b4b44f97f52985aea2a58ff5a451f96f28d814e5253fd8eb3ab8",
+    "feed_sha256": "0c9d2395b4761dd2c8672e29353b5b30ff2d3cfac037f2aa6f7a5bbd217426df",
+    "post_id": "tag:blogger.com,1999:blog-7429401142448269532.post-2307042205075419731",
+    "published_at": "2011-04-19T08:52:00.000-07:00",
+    "retrieval_url": "https://kajy.blogspot.com/feeds/posts/default/2307042205075419731?alt=json",
+    "retrieved_at": "2026-11-08T23:32:02.955548+00:00",
+    "rights": "No reuse license verified. Terminology evidence, not article prose.",
+    "title": "ireo voambolana matematika malagasy",
+    "updated_at": "2011-04-19T08:52:08.081-07:00",
+    "url": "https://kajy.blogspot.com/2011/04/ireo-voambolana-matematika-malagasy.html?m=1"
+  }
+}

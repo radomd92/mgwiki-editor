@@ -1,0 +1,22 @@
+{
+  "domain": "legislature",
+  "evidence": [
+    "cache/bicameral.json",
+    "cache/antenimiera.json",
+    "term-style-decisions.md"
+  ],
+  "guidance": "For a parliament with two legislative bodies use antenimiera roa. Do not describe the number of meeting rooms.",
+  "id": "TM-20261226-bicameral-assemblies-51",
+  "problem": "Bicameral can refer to legislative bodies, physical compartments or writing systems.",
+  "promoted_at": "2026-12-26T04:42:35.647861+00:00",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-51",
+  "source_language": "en",
+  "source_memory_sha256": "64ce4e646a6d659ecb77c448e2e0ea5341465ada3e320f7748836281e7f8f007",
+  "source_sections": [
+    "00-box",
+    "01-lead"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

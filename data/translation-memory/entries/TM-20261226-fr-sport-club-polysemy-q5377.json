@@ -1,0 +1,22 @@
+{
+  "domain": "sport",
+  "evidence": [
+    "term-style-decisions.md",
+    "notes.wiki"
+  ],
+  "guidance": "Check local verbs: use fikambanana for membership or governance, tehina for the implement used to strike a ball. Preserve official names.",
+  "id": "TM-20261226-fr-sport-club-polysemy-q5377",
+  "problem": "Club may mean an association or an implement in sports prose.",
+  "promoted_at": "2026-12-26T09:01:01.851482+00:00",
+  "scope": "general",
+  "source_job": "cron26-q5377",
+  "source_language": "fr",
+  "source_memory_sha256": "25c43adaa6d78f09be4ed52fea65497c00bb254a02441a71cded6055205c7a16",
+  "source_sections": [
+    "00",
+    "02",
+    "06"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

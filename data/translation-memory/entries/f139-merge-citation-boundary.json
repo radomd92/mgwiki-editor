@@ -1,0 +1,17 @@
+{
+  "domain": "geography",
+  "evidence": [
+    "sections/lead/notes.wiki"
+  ],
+  "guidance": "Keep a reference adjacent to its translated claim. Put additional local facts in separate sentences outside that citation's scope.",
+  "id": "f139-merge-citation-boundary",
+  "problem": "Local details can accidentally inherit a translated reference.",
+  "promoted_at": "2026-12-27T08:32:16.087854+00:00",
+  "scope": "general",
+  "source_job": "firenena-12500-20261226-F139",
+  "source_language": "en",
+  "source_memory_sha256": "3295d586d0c9931d4aca69837d22e251ecec9d5584f5969a8428ceb6d5bdaa93",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

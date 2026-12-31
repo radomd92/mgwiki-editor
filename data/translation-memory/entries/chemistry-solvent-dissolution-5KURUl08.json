@@ -1,0 +1,32 @@
+{
+  "domain": "chemistry",
+  "evidence": [
+    "term-style-decisions.md",
+    "vocabulary.json"
+  ],
+  "guidance": "Use mpandevona for a substance in which another dissolves; distinguish dissolution from heat-induced melting.",
+  "id": "chemistry-solvent-dissolution-5KURUl08",
+  "problem": "Solvent in solution chemistry vs melting.",
+  "promoted_at": "2026-12-26T01:18:31.165790+00:00",
+  "reviewed_vocabulary_sha256": "bc7ceb1e7fad08b71fae354c73eb4975969467ef32ade1bdbbb183d5e2a5a527",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-08",
+  "source_language": "en",
+  "source_memory_sha256": "4b6cace0f0c2decad1b07553fecf0891602f773d719c8986070b401a386eaa49",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg",
+  "term_candidates": [
+    {
+      "expression": "mpandevona",
+      "index": 2,
+      "sense": "solution",
+      "status": "descriptive",
+      "term": "solvent"
+    }
+  ],
+  "vocabulary_indices": [
+    2
+  ],
+  "vocabulary_sha256": "bc7ceb1e7fad08b71fae354c73eb4975969467ef32ade1bdbbb183d5e2a5a527"
+}

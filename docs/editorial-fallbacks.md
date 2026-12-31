@@ -93,7 +93,8 @@ names may remain Latin where appropriate. Source/source-topic ambiguity remains
 a real issue; do not confuse it with absence of a local article.
 
 For the sandbox article itself, prefer a verified same-topic Malagasy title and
-merge existing same-topic mainspace or sandbox work. If bounded discovery finds
+merge existing same-topic mainspace or sandbox work, except sandbox replacement
+for published article edits (edition protocol §2). If bounded discovery finds
 no such page and the source topic is clear, choose a faithful literal or concise
 descriptive Malagasy title. Check the exact mainspace and sandbox destinations
 using guarded snapshots (reuse `init` snapshots); a missing langlink alone does

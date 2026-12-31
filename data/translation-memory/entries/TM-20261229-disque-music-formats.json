@@ -1,0 +1,18 @@
+{
+  "domain": "music",
+  "evidence": [
+    "term-style-decisions.md",
+    "evidence/tenymalagasy/en-record.json"
+  ],
+  "guidance": "Use kapila for a physical disc, rakipeo for a sound recording and rakikira for an album. Distinguish the recording process (fandraketam-peo).",
+  "id": "TM-20261229-disque-music-formats",
+  "problem": "Disque can denote a physical record or recorded sound, not video.",
+  "promoted_at": "2026-12-30T16:28:55.858140+00:00",
+  "scope": "general",
+  "source_job": "samba-mozika-rework-20261229",
+  "source_language": "fr",
+  "source_memory_sha256": "84dc4536f9107142cf51e0e621c366fe7cc117715d9ae73d22451a709f6bdfb5",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

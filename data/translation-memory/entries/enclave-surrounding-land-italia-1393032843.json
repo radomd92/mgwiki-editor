@@ -1,0 +1,18 @@
+{
+  "domain": "geography",
+  "evidence": [
+    "source.wiki#109",
+    "term-style-decisions.md"
+  ],
+  "guidance": "Describe the enclosing territory with voahodidina and explicit surrounding land. Do not imply that the enclosed state is governed by its neighbour.",
+  "id": "enclave-surrounding-land-italia-1393032843",
+  "problem": "Enclave as geographical relation between sovereign countries.",
+  "promoted_at": "2026-12-26T01:40:46.991170+00:00",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-15",
+  "source_language": "en",
+  "source_memory_sha256": "41dfee89fe295ebd7a80e3a69b2306f0a51132f621993e05562b496c33120b69",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

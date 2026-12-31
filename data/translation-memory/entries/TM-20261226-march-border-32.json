@@ -1,0 +1,19 @@
+{
+  "domain": "medieval history",
+  "evidence": [
+    "source.wiki#121",
+    "t-march.json",
+    "term-style-decisions.md"
+  ],
+  "guidance": "For a medieval frontier march, describe the territory's border-defence role in Malagasy. Distinguish the territory from the rank of its ruler. Month-name glosses are irrelevant.",
+  "id": "TM-20261226-march-border-32",
+  "problem": "March may denote a frontier territory, not a calendar month or movement of troops.",
+  "promoted_at": "2026-12-26T03:03:22.195933+00:00",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-32",
+  "source_language": "en",
+  "source_memory_sha256": "98ff41f85d28c0a1c3b4cad08a926ded7b43e86f2ed907746a0b56556c8babf6",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

@@ -1,0 +1,34 @@
+{
+  "domain": "history",
+  "evidence": [
+    "evidence/t25.json",
+    "notes.wiki"
+  ],
+  "guidance": "For archery equipment use tranon-jana-tsipìka, not a verb for shaking.",
+  "id": "TM-20261226-history-archers-quiver",
+  "problem": "Quiver can mean trembling or a container for arrows.",
+  "promoted_at": "2026-12-26T09:17:21.844390+00:00",
+  "reviewed_vocabulary_sha256": "079c45b669690922dc7fd1298ec992401521e4519e7fa11c230dc3f55c8fa121",
+  "scope": "general",
+  "source_job": "cron26-q12557",
+  "source_language": "en",
+  "source_memory_sha256": "9677a9105650594acc34f79458ad476cc12989a3c3adc7dab557d8e9f18745bb",
+  "source_sections": [
+    "06-military"
+  ],
+  "status": "reviewed",
+  "target_language": "mg",
+  "term_candidates": [
+    {
+      "expression": "tranon-jana-tsipìka",
+      "index": 25,
+      "sense": "Container for arrows.",
+      "status": "descriptive",
+      "term": "quiver"
+    }
+  ],
+  "vocabulary_indices": [
+    25
+  ],
+  "vocabulary_sha256": "079c45b669690922dc7fd1298ec992401521e4519e7fa11c230dc3f55c8fa121"
+}

@@ -1,0 +1,19 @@
+{
+  "domain": "medicine",
+  "evidence": [
+    "sections/12-horses/notes.wiki"
+  ],
+  "guidance": "Identify the starting point and phase before translating a negative. Distinguish direct entry from arrival via another branch; spell out both routes when the source does.",
+  "id": "TM-20261230-respiratory-flow-scope",
+  "problem": "A negative about the direction of flow may appear to exclude later flow through the same passage.",
+  "promoted_at": "2026-12-30T16:48:54.330594+00:00",
+  "scope": "general",
+  "source_job": "respiratory",
+  "source_language": "en",
+  "source_memory_sha256": "f930cfdafae275102e85e804c9f7187d5fa9f8ba8ed408eaac818863b9d02191",
+  "source_sections": [
+    "12-horses"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

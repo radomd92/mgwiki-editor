@@ -1,0 +1,33 @@
+{
+  "domain": "climatology",
+  "evidence": [
+    "evidence/cache/en-precipitation.json",
+    "existing.wiki",
+    "evidence/review.md"
+  ],
+  "guidance": "Keep rotsa-drano for precipitation including solid forms. Use orana only for rain; do not silently narrow polar precipitation.",
+  "id": "geography-precipitation-forms-b59dec29-41",
+  "problem": "Rain and precipitation may alternate within a paragraph on polar or arid climates.",
+  "promoted_at": "2026-12-29T22:41:02.258536+00:00",
+  "reviewed_vocabulary_sha256": "bb0b29ddfa96ba7a1e65c9d3fe65260b19d89d7a86ec6b68193963a5b64f0b92",
+  "scope": "general",
+  "source_job": "b59dec29-41",
+  "source_language": "en",
+  "source_memory_sha256": "4f848b1e018906b4dd333b784e583a40db17f135f0c7c65f7fdf35c6036a6a9a",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg",
+  "term_candidates": [
+    {
+      "expression": "rotsa-drano",
+      "index": 4,
+      "sense": "water reaching ground from atmosphere, including annual amount",
+      "status": "descriptive",
+      "term": "precipitation"
+    }
+  ],
+  "vocabulary_indices": [
+    4
+  ],
+  "vocabulary_sha256": "bb0b29ddfa96ba7a1e65c9d3fe65260b19d89d7a86ec6b68193963a5b64f0b92"
+}

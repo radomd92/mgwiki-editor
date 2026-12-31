@@ -1,0 +1,19 @@
+{
+  "domain": "zoology",
+  "evidence": [
+    "term-style-decisions.md",
+    "sections/01-vertebrates/notes.wiki",
+    "sections/02-invertebrates/notes.wiki"
+  ],
+  "guidance": "Distinguish similarity of structure (mitovitovy firafitra), functional analogy (mitovy asa) and common evolutionary origin (mitovy fiaviana ara-pivoarana). Preserve qualifications about evidence and independent evolution.",
+  "id": "TM-20261229-ZNyzg6-zoology-homology",
+  "problem": "Comparative zoology uses similar, analogous and homologous for different relationships.",
+  "promoted_at": "2026-12-29T20:58:56.479603+00:00",
+  "scope": "general",
+  "source_job": "penis",
+  "source_language": "en",
+  "source_memory_sha256": "81d239128c111740308b2050bb68365eef9a8d00940846e8800d0bf7069fd671",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

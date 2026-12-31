@@ -1,0 +1,19 @@
+{
+  "domain": "physics",
+  "evidence": [
+    "source.wiki#L62",
+    "prior/teny/vapor.json",
+    "term-style-decisions.md"
+  ],
+  "guidance": "When the distinction matters, specify the subcritical condition for vapour in Malagasy. French gaz and vapeur can clarify the contrast without replacing the explanation.",
+  "id": "TM-20261228-Q11430-gas-vapour-gloss",
+  "problem": "Gás and vapor can both map to etona.",
+  "promoted_at": "2026-12-28T18:25:12.282723+00:00",
+  "scope": "general",
+  "source_job": "grammar6-20261228-q11430",
+  "source_language": "pt",
+  "source_memory_sha256": "c52539c5d5bb7c6dcb83b9ee7cb39f26161edfbd3d587cb3ddfcaf4c33a94257",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

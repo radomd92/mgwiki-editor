@@ -1,0 +1,40 @@
+{
+  "domain": "biology",
+  "evidence": [
+    "source.wiki",
+    "term-style-decisions.md"
+  ],
+  "guidance": "State both negatives for the unaffected partner using sady tsy ... no tsy ... . Mutualism benefits both partners.",
+  "id": "biology-commensalism-d20-59",
+  "problem": "Commensalism vs mutualism",
+  "promoted_at": "2026-12-31T18:07:42.478656+00:00",
+  "reviewed_vocabulary_sha256": "6f653cd24a41a64ff51fa65609de27b8e3f9a6b7f861aa47ab2f0a3eed9edd58",
+  "scope": "general",
+  "source_job": "d20-59",
+  "source_language": "en",
+  "source_memory_sha256": "bb1c05df231a0b19132cc3fc6ba2d5c609b3f39540cd0eaffa2aaf0deff04e62",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg",
+  "term_candidates": [
+    {
+      "expression": "ny iray mahazo tombony fa ny iray sady tsy mahazo tombony no tsy miharam-pahavoazana",
+      "index": 7,
+      "sense": "one-sided benefit without harm",
+      "status": "descriptive",
+      "term": "commensalism"
+    },
+    {
+      "expression": "samy mahazo tombony",
+      "index": 8,
+      "sense": "reciprocal benefit",
+      "status": "descriptive",
+      "term": "mutualism"
+    }
+  ],
+  "vocabulary_indices": [
+    7,
+    8
+  ],
+  "vocabulary_sha256": "6f653cd24a41a64ff51fa65609de27b8e3f9a6b7f861aa47ab2f0a3eed9edd58"
+}

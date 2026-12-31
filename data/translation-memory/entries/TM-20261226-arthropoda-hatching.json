@@ -1,0 +1,20 @@
+{
+  "domain": "zoology",
+  "evidence": [
+    "source.wiki",
+    "term-style-decisions.md"
+  ],
+  "guidance": "Keep mechanisms distinct: name where eggs hatch; do not infer viviparity solely from live young.",
+  "id": "TM-20261226-arthropoda-hatching",
+  "problem": "Live birth may describe internal egg hatching or genuine viviparity.",
+  "promoted_at": "2026-12-26T01:15:27.810780+00:00",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-09",
+  "source_language": "en",
+  "source_memory_sha256": "a0686c9496a8084afcf42127c2ad27d14e220c407e813bb8a163c9d485891aab",
+  "source_sections": [
+    "00-lead"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

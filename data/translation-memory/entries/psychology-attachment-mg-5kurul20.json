@@ -1,0 +1,29 @@
+{
+  "domain": "psychology",
+  "evidence": [
+    "existing.wiki",
+    "source.wiki",
+    "term-style-decisions.md"
+  ],
+  "guidance": "Emotional bond: firaiketam-po. Reject email-file sense for interpersonal attachment.",
+  "id": "psychology-attachment-mg-5kurul20",
+  "preferred_terms": [
+    {
+      "avoid": [
+        "rakitra ampiarahina"
+      ],
+      "expression": "firaiketam-po",
+      "sense": "emotional bond",
+      "term": "attachment"
+    }
+  ],
+  "problem": "attachment",
+  "promoted_at": "2026-12-26T01:58:53.681068+00:00",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-20",
+  "source_language": "en",
+  "source_memory_sha256": "9ac2b74b9d0105c1cc26e629dae135adc754a4e9d560cbc9e5bf426dde59dad7",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

@@ -1,0 +1,19 @@
+{
+  "domain": "astronomy",
+  "evidence": [
+    "ev/t1.json",
+    "ev/003-en-4fa1a13ac468ac49.json",
+    "term-style-decisions.md"
+  ],
+  "guidance": "For a circuit use fihodinana iray manodidina, inflected for the actor. For a path distinguish the route from the time to complete it. Do not select taola-maso for astronomical movement.",
+  "id": "astronomy-orbit-sense-taona-20261226",
+  "problem": "Orbit can mean a path, one circuit, or the act of revolving; an anatomical gloss is unrelated.",
+  "promoted_at": "2026-12-30T16:28:55.833014+00:00",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-05",
+  "source_language": "en",
+  "source_memory_sha256": "8daad852a053ae49e05603caed836a4b42adc2dcabfc9d912cdce03106c55b66",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

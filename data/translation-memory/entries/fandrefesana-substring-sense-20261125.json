@@ -1,0 +1,21 @@
+{
+  "domain": "mathematics vocabulary",
+  "evidence": [
+    "sections/04-units-and-systems/notes.wiki",
+    "editorial-review-20261125.md"
+  ],
+  "guidance": "Read full labels, qualifiers and flags. Metre/diameter, mile/family and physical power/exponentiation collisions require explicit rejection; a hit is not a verified contextual equivalent.",
+  "id": "fandrefesana-substring-sense-20261125",
+  "problem": "Substring wordlist hits can belong to unrelated qualified concepts.",
+  "promoted_at": "2026-12-30T16:28:55.836492+00:00",
+  "scope": "general",
+  "source_job": "fandrefesana-rework-20261124",
+  "source_language": "fr",
+  "source_memory_sha256": "266cd10bff09fa3c73df2c0bb7a8384b4aeeb4864505210e59edd35480bb5f47",
+  "source_sections": [
+    "03-standardisation-of-measurement-units",
+    "04-units-and-systems"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

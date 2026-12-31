@@ -6,7 +6,15 @@ import re
 import tempfile
 from pathlib import Path
 
-from .core import ACCOUNT, GuardError, Wiki, job_path, sandbox_title, title
+from .core import (
+    ACCOUNT,
+    GuardError,
+    Wiki,
+    job_path,
+    require_translation_language,
+    sandbox_title,
+    title,
+)
 
 
 def signal(data: dict) -> None:
@@ -99,6 +107,7 @@ def destination_status(wiki: Wiki, target: str) -> dict:
 
 def preflight(wiki: Wiki, language: str, source: str, qid: str) -> dict:
     """Follow source-wiki article redirects; keep the original QID for queue tracking."""
+    require_translation_language(language)
     data = (
         wiki.site(language)
         .simple_request(

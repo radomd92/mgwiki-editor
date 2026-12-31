@@ -28,6 +28,7 @@ from .network import (
 )
 
 ACCOUNT = "Bot-Jagwar"
+TRANSLATION_LANGUAGES = ("en", "fr", "es")
 PREFIX = f"Mpikambana:{ACCOUNT}/"
 DICTIONARY_URL = "http://192.168.1.155:8000"
 PYWIKIBOT_DIR = "/home/jagwar/.pywikibot"
@@ -419,7 +420,9 @@ class Wiki:
 
         return pywikibot.Page(self.site(language), page_title)
 
-    def snapshot(self, language: str, page_title: str, *, sandbox: bool = False) -> dict[str, Any]:
+    def snapshot(
+        self, language: str, page_title: str, *, sandbox: bool = False, raw_sandbox: bool = False
+    ) -> dict[str, Any]:
         """Read exact current text/revision without silently following redirects."""
         from pywikibot.exceptions import IsRedirectPageError, NoPageError
 
@@ -440,7 +443,11 @@ class Wiki:
         elif int(page.namespace()) != 0:
             raise GuardError("Source/existing article must be mainspace.")
         try:
-            text = page.get(force=True)
+            # get_redirect returns the redirect's own wikitext, never its target.
+            if sandbox and raw_sandbox:
+                text = page.get(force=True, get_redirect=True)
+            else:
+                text = page.get(force=True)
             revision = page.latest_revision
             revision_id = revision.revid
             timestamp = str(revision.timestamp)
@@ -804,7 +811,7 @@ class Wiki:
         if int(page.namespace()) != 2 or page.title(with_ns=False) != destination.split(":", 1)[1]:
             raise GuardError("Resolved write target is not the exact permitted sandbox.")
         # Recheck immediately before save. The server-side guards close the remaining race.
-        assert_snapshot(base, self.snapshot("mg", destination, sandbox=True))
+        assert_snapshot(base, sandbox_snapshot(self, destination, base.get("replace", False)))
         guards: dict[str, Any] = {"createonly": True}
         if base["revision_id"] is not None:
             guards = {
@@ -899,6 +906,26 @@ def character_budget(state: dict[str, Any], text: str) -> dict[str, Any]:
     }
 
 
+def sandbox_snapshot(wiki: Wiki, destination: str, replace: bool) -> dict[str, Any]:
+    """Keep raw redirect reads scoped to the pinned replacement destination."""
+    if replace:
+        return wiki.snapshot("mg", destination, sandbox=True, raw_sandbox=True)
+    return wiki.snapshot("mg", destination, sandbox=True)
+
+
+def draft_base(state: dict[str, Any]) -> dict[str, Any]:
+    sandbox = state["sandbox"]
+    if sandbox.get("replace") or sandbox["revision_id"] is None:
+        return state["existing"]
+    return sandbox
+
+
+def require_translation_language(language: str) -> None:
+    """Limit translation jobs without restricting dictionary or historical reads."""
+    if language not in TRANSLATION_LANGUAGES:
+        raise GuardError("Translation source must be English (en), French (fr) or Spanish (es).")
+
+
 def initialize(
     wiki: Wiki,
     job: Path,
@@ -907,6 +934,7 @@ def initialize(
     article_title: str,
     existing_title: str | None = None,
     *,
+    replace_sandbox: bool = False,
     max_growth: int | None = None,
     max_chars: int | None = None,
     max_size_increase: int | None = None,
@@ -918,10 +946,11 @@ def initialize(
     job = job_path(job)
     if job.exists():
         raise GuardError("Job already exists; choose a new directory to preserve evidence.")
-    if source_language == "mg":
-        raise GuardError("Translation source must be a non-Malagasy Wikipedia.")
+    require_translation_language(source_language)
     source_title, article_title = title(source_title), title(article_title)
     destination = sandbox_title(article_title)
+    if replace_sandbox and os.getenv("MGWIKI_BACKLOG_JOB"):
+        raise GuardError("Sandbox replacement is unavailable for backlog jobs.")
     limits = {
         key: value
         for key, value in (
@@ -937,6 +966,10 @@ def initialize(
     source = (wiki.budget_source if limits else wiki.snapshot)(source_language, source_title)
     if source["revision_id"] is None:
         raise GuardError("Source article does not exist.")
+    if replace_sandbox:
+        if existing_title is not None and title(existing_title) != article_title:
+            raise GuardError("Sandbox replacement requires the same published article title.")
+        existing_title = article_title
     existing_title = (
         title(existing_title)
         if existing_title
@@ -947,7 +980,11 @@ def initialize(
         )
     )
     existing = wiki.snapshot("mg", existing_title)
-    sandbox = wiki.snapshot("mg", destination, sandbox=True)
+    if replace_sandbox and existing["revision_id"] is None:
+        raise GuardError("Sandbox replacement requires a published article.")
+    sandbox = sandbox_snapshot(wiki, destination, replace_sandbox)
+    if replace_sandbox:
+        sandbox = {**sandbox, "replace": True}
     state = {
         "schema": 1,
         "created_at": now(),
@@ -963,7 +1000,7 @@ def initialize(
     write_json(job / "job.json", state)
     for name in ("source", "existing", "sandbox"):
         (job / f"{name}.wiki").write_bytes(state[name]["text"].encode("utf-8"))
-    initial = sandbox["text"] if sandbox["revision_id"] is not None else existing["text"]
+    initial = draft_base(state)["text"]
     (job / "draft.wiki").write_bytes(initial.encode("utf-8"))
     (job / "notes.wiki").write_text("# Edition notes\n", encoding="utf-8")
     (job / "source-issues.md").write_text(
@@ -1058,6 +1095,12 @@ def check_state(state: dict[str, Any]) -> None:
         or state["sandbox"]["requested_title"] != destination
     ):
         raise GuardError("Invalid job snapshot identities.")
+    if "replace" in state["sandbox"] and (
+        state["sandbox"]["replace"] is not True
+        or state["existing"]["revision_id"] is None
+        or sandbox_title(state["existing"]["requested_title"]) != destination
+    ):
+        raise GuardError("Invalid published article for sandbox replacement.")
     for name in ("source", "existing", "sandbox"):
         snapshot = state[name]
         if snapshot["sha256"] != digest(snapshot["text"].encode("utf-8")):
@@ -1070,8 +1113,10 @@ def check_live(wiki: Wiki, state: dict[str, Any]) -> None:
         old = state[name]
         if name == "source" and old.get("scope") == "lead" and "character_limits" in state:
             new = wiki.budget_source(old["language"], old["requested_title"])
+        elif name == "sandbox":
+            new = sandbox_snapshot(wiki, old["requested_title"], old.get("replace", False))
         else:
-            new = wiki.snapshot(old["language"], old["requested_title"], sandbox=name == "sandbox")
+            new = wiki.snapshot(old["language"], old["requested_title"])
         assert_snapshot(old, new)
 
 
@@ -1103,7 +1148,7 @@ def checked_draft(job: Path, *, expected: dict[str, str] | None = None) -> str:
     if "character_limits" in state:
         from .budget import empty_headings
 
-        base = state["sandbox"] if state["sandbox"]["revision_id"] else state["existing"]
+        base = draft_base(state)
         if empty_headings(text) - empty_headings(base["text"]):
             raise GuardError("New empty section; add meaningful content or omit its heading.")
         sections = review.get("translated_sections")
@@ -1152,6 +1197,7 @@ def prepare(wiki: Wiki, job: Path) -> dict[str, Any]:
         raise GuardError("Job has a save attempt; reconcile it and use a fresh job.")
     before = artifact_hashes(job)
     state = json.loads(_artifact_text(job, "job.json", before))
+    require_translation_language(state["source"]["language"])
     check_state(state)
     text = checked_draft(job, expected=before)
     check_live(wiki, state)
@@ -1206,6 +1252,7 @@ def publish(wiki: Wiki, job: Path, approval: str | None = None) -> dict[str, Any
         if digest((job / name).read_bytes()) != proposal[key]:
             raise GuardError("Review artifact changed after preparation.")
     state = json.loads(_artifact_text(job, "job.json", proposal["artifacts"]))
+    require_translation_language(state["source"]["language"])
     check_state(state)
     if state["destination"] != proposal["destination"]:
         raise GuardError("Proposal destination does not match job.")

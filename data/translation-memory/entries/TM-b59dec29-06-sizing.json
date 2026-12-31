@@ -1,0 +1,18 @@
+{
+  "domain": "papermaking",
+  "evidence": [
+    "source.wiki",
+    "term-style-decisions.md"
+  ],
+  "guidance": "Describe sizing as treatment limiting liquid absorption; reserve habe for dimensions.",
+  "id": "TM-b59dec29-06-sizing",
+  "problem": "Sizing and paper size can occur side by side.",
+  "promoted_at": "2026-12-30T16:28:55.803248+00:00",
+  "scope": "general",
+  "source_job": "b59dec29-06",
+  "source_language": "en",
+  "source_memory_sha256": "78cce13ee1989e0580d77858e1b1fb175f7e9bec9e482ff7549b1e9effa47d36",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

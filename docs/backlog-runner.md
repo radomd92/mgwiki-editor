@@ -82,15 +82,16 @@ on unattended scheduling. Model availability does not establish editorial qualit
 Each row uses the `Largest Articles` cell. Only these source languages are
 considered, in this tie-break order:
 
-`en`, `fr`, `es`, `pt`, `de` (English, French, Spanish, Portuguese, German).
+`en`, `fr`, `es` (English, French, Spanish).
 
 The preferred source is the one with the largest character count. The order above
 only breaks equal-size ties. Rows with none of those languages in the cell are
 marked `unsupported` and skipped; they are not guessed from another column.
 Counts depend on the input table and language list; inspect them with `status`
-after `init`. Existing CSV source selections are cached: changing the language
-list alone does not refresh them. Rebuilding the binary and rerunning `init`
-refreshes source selections; it does not rerun article jobs.
+after `init`. After `make backlog`, `status` previews replacement sources for
+unattempted pending rows with disallowed languages. `./bin/mgwiki-backlog refresh-sources`
+persists these changes and priorities under the queue lock without starting jobs.
+`run` also refreshes before selection. Jobs with a disallowed source cannot resume.
 
 ## Priority: absent.txt first
 
@@ -142,7 +143,8 @@ review. `qid` identifies the queue row; `source_qid` identifies the final page
 when available.
 It checks the linked Malagasy page and exact sandbox. The cron-scoped `init`
 also checks the selected destination, including when there was no langlink.
-Exact sandbox redirects count as finished without following or overwriting them.
+For cron only, exact sandbox redirects count as finished without following or
+overwriting them. Explicit later edits use `docs/edition-protocol.md` §2.
 Check up to 50 Bot-Jagwar revisions per existing title for a translation summary
 with source permalink, including moved page history. These dispositions record
 the reason and historical revision, never a new receipt. Non-transient preflight

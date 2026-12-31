@@ -1,0 +1,20 @@
+{
+  "domain": "economics",
+  "evidence": [
+    "term-style-decisions.md",
+    "notes.wiki"
+  ],
+  "guidance": "Check scale before conversion: mil millones = miliara; billón = arivo miliara. Keep currency and reference year distinct.",
+  "id": "TM-es-mg-quantity-8646",
+  "problem": "Spanish long-scale billón vs mil millones in financial tables.",
+  "promoted_at": "2026-12-27T00:32:11.360535+00:00",
+  "scope": "general",
+  "source_job": "cron10-20261226-q8646",
+  "source_language": "es",
+  "source_memory_sha256": "bafd7e38a92384091ba54f2f3f067c29bf2756866f97b46b2c357075f321cf76",
+  "source_sections": [
+    "15-economía"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

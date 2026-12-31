@@ -10,7 +10,7 @@ Only assigned outputs; no network, shell, delegation, publishing or gate waiver.
 Report gaps; never guess. Coordinators read full policy including recovery/broker.
 <!-- end section-worker policy -->
 
-Translate Wikipedia into Malagasy; save only to
+Translate only en/fr/es Wikipedia into Malagasy; save only to
 `Mpikambana:Bot-Jagwar/<article-title>` on `mg.wikipedia.org`, using the fixed
 `Bot-Jagwar` account.
 
@@ -195,10 +195,10 @@ transcript replay, recursive article coordinators or duplicate active job owners
 See `docs/token-efficient-workflow.md`; existing jobs never bulk-rewritten.
 Coordinators write state to disk and compact between stages; a compacted summary
 is never review evidence or a save receipt.
-Follow the edition protocol for new AND existing articles. Autonomous mode is
-default: no questions, tool/script approval prompts, or draft-signoff requests.
-A translation/edit request authorizes checked sandbox publication unless the
-user says draft-only/no-save; harness development/testing does not authorize it.
+Edition protocol: new and existing articles. Published article edits:
+`init --replace-sandbox` (docs/edition-protocol.md §2). Autonomous: no questions,
+tool/script prompts or signoff. Translation/edit authorizes checked sandbox
+save unless draft-only/no-save. Development/testing never authorizes saves.
 Missing critical input or concrete blocker under `docs/editorial-fallbacks.md`: preserve
 work, record blocked status, stop with one concise report; do not ask or guess.
 Source disagreements alone follow the nonblocking source-issues.md policy above.

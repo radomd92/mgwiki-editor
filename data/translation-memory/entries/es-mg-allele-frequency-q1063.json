@@ -1,0 +1,18 @@
+{
+  "domain": "biology",
+  "evidence": [
+    "evidence/fr-taux.json",
+    "sections/s12/source.wiki"
+  ],
+  "guidance": "Use taha for a proportion. Distinguish copies of an allele from individuals carrying it; specify denominator before comparing.",
+  "id": "es-mg-allele-frequency-q1063",
+  "problem": "Frecuencia de un alelo vs frecuencia de portadores",
+  "promoted_at": "2026-12-26T10:52:16.684961+00:00",
+  "scope": "general",
+  "source_job": "cron26-q1063",
+  "source_language": "es",
+  "source_memory_sha256": "1779542b0454bbe216fb3d7f55e7888973dafd004cee9fc92aeca426a34cfbf1",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

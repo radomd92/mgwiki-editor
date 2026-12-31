@@ -1,0 +1,34 @@
+{
+  "domain": "biology",
+  "evidence": [
+    "source.wiki",
+    "ev/t12.json",
+    "ev/en-f7786e1f40e8a578.json",
+    "ev/mg-f69a1341b9ccc085.json"
+  ],
+  "guidance": "For organisms living together use vondrona, possessive vondron' ny, not territorial zanatany. Specify how members interact.",
+  "id": "biology-colony-d20-05",
+  "problem": "Biological colony vs overseas territory",
+  "promoted_at": "2026-12-31T12:56:48.435795+00:00",
+  "reviewed_vocabulary_sha256": "5b6ca03f4721aefb0fa4ac406fa80465141a96585df3206d3b60d404650d347b",
+  "scope": "general",
+  "source_job": "d20-05",
+  "source_language": "en",
+  "source_memory_sha256": "0d6e5af7df3fe4400c6ba3d01b4ff56d680fd9358e4bdb187702d5644e884bd4",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg",
+  "term_candidates": [
+    {
+      "expression": "vondrona",
+      "index": 3,
+      "sense": "social group",
+      "status": "descriptive",
+      "term": "colony"
+    }
+  ],
+  "vocabulary_indices": [
+    3
+  ],
+  "vocabulary_sha256": "5b6ca03f4721aefb0fa4ac406fa80465141a96585df3206d3b60d404650d347b"
+}

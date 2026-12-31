@@ -1,0 +1,19 @@
+{
+  "domain": "hydrology",
+  "evidence": [
+    "source.wiki",
+    "existing.wiki",
+    "term-style-decisions.md"
+  ],
+  "guidance": "For m³/s describe water volume per unit time, not velocity. Preserve station and statistic; do not infer station from adjacent mouth coordinates.",
+  "id": "hydrology-flow-units-20261229-hh",
+  "problem": "River discharge vs current speed",
+  "promoted_at": "2026-12-30T16:28:55.806869+00:00",
+  "scope": "general",
+  "source_job": "b59dec29-07",
+  "source_language": "en",
+  "source_memory_sha256": "62ee90adcc07937bb929e2f20fc3346813ab84384000614ce24cd2d70600c2f3",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

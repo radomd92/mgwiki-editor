@@ -1,0 +1,21 @@
+{
+  "domain": "translation-presentation",
+  "evidence": [
+    "evidence/formatting-v4-review.md"
+  ],
+  "guidance": "Review displayed native references separately. Italicize original work titles through markup around literal title/label, preserving title characters, URLs, author/year/page identity and citation attachment. Distinguish section locators from work titles.",
+  "id": "citation-typography-protect-literal-metadata",
+  "problem": "Native reference conversion can preserve title data yet leave work titles visually unformatted.",
+  "promoted_at": "2026-12-30T16:28:55.862528+00:00",
+  "scope": "general",
+  "source_job": "serasera-20261203",
+  "source_language": "en",
+  "source_memory_sha256": "3549863a500a71df7c446016c6f2f71f505d02cacbe5c214cec8cb8632f0f9cc",
+  "source_sections": [
+    "01-definitions",
+    "02-models-of-communication",
+    "06-interpersonal"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

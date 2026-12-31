@@ -1,0 +1,24 @@
+{
+  "domain": "history",
+  "evidence": [
+    "source.wiki",
+    "term-style-decisions.md"
+  ],
+  "example": {
+    "source": "immédiateté impériale",
+    "translation": "fiankinana mivantana amin' ny emperora"
+  },
+  "guidance": "Check who answers to whom. Describe direct authority without an intermediate lord; distinguish it from both speed and full independence.",
+  "id": "fr-hist-12548-immediatete-v1",
+  "problem": "Immédiateté in feudal law can look temporal.",
+  "promoted_at": "2026-12-26T23:57:13.974405+00:00",
+  "scope": "general",
+  "source_job": "cron10-20261226-q12548",
+  "source_language": "fr",
+  "source_memory_sha256": "864c8e5f6f28b772236bbd8457a299aba9c4e78cd5993512533f704a13101677",
+  "source_sections": [
+    "Les membres de la Diète d'Empire"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

@@ -1,0 +1,64 @@
+{
+  "domain": "papermaking",
+  "evidence": [
+    "vocabulary.json",
+    "draft.wiki"
+  ],
+  "guidance": "Use tsiraka for a fiber and feta anaovana taratasy for pulp. Specify dispersion in water for slurry.",
+  "id": "TM-20261230-en-papermaking-terms",
+  "problem": "Fiber, pulp and slurry refer to different materials during papermaking.",
+  "promoted_at": "2026-12-30T16:28:55.906973+00:00",
+  "reviewed_vocabulary_sha256": "e0a53b78eff238699ca73d8874e9b0cd1bf4d0bc6180f65aabe6aa44ae84e058",
+  "scope": "general",
+  "source_job": "b59dec29-06",
+  "source_language": "en",
+  "source_memory_sha256": "132a912d75b69f686bdb091483225c1761e24311cdef68fff1265b5ac2360d93",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg",
+  "term_candidates": [
+    {
+      "expression": "tsiraka",
+      "index": 1,
+      "sense": "physical strand",
+      "status": "descriptive",
+      "term": "fiber"
+    },
+    {
+      "expression": "feta anaovana taratasy",
+      "index": 4,
+      "sense": "processed fibrous mass",
+      "status": "descriptive",
+      "term": "pulp"
+    },
+    {
+      "expression": "fangaro misy tsiraka miely anaty rano",
+      "index": 5,
+      "sense": "aqueous suspension",
+      "status": "descriptive",
+      "term": "slurry"
+    },
+    {
+      "expression": "fikarakarana azy mba hampihenana ny fandraisany ranoka",
+      "index": 6,
+      "sense": "absorption control",
+      "status": "descriptive",
+      "term": "sizing"
+    },
+    {
+      "expression": "sosona ivelany",
+      "index": 7,
+      "sense": "surface layer",
+      "status": "descriptive",
+      "term": "coating"
+    }
+  ],
+  "vocabulary_indices": [
+    1,
+    4,
+    5,
+    6,
+    7
+  ],
+  "vocabulary_sha256": "e0a53b78eff238699ca73d8874e9b0cd1bf4d0bc6180f65aabe6aa44ae84e058"
+}

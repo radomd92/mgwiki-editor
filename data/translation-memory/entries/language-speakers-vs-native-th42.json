@@ -1,0 +1,19 @@
+{
+  "domain": "demography",
+  "evidence": [
+    "source.wiki",
+    "existing.wiki",
+    "budget-section-10.wiki"
+  ],
+  "guidance": "For speakers use miteny plus language. Reserve teny nibeazana for explicit first-language evidence; keep ethnic identification separate.",
+  "id": "language-speakers-vs-native-th42",
+  "problem": "Language ability reported as mother tongue",
+  "promoted_at": "2026-12-26T03:43:18.366229+00:00",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-42",
+  "source_language": "en",
+  "source_memory_sha256": "91e21ed82d0ef58d8ccbfdd745aaf20c9c151d659e1733de4c4abad2953470ea",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

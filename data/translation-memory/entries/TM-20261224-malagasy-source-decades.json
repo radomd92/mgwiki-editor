@@ -1,0 +1,23 @@
+{
+  "domain": "style",
+  "evidence": [
+    "notes.wiki",
+    "source-issues.md"
+  ],
+  "guidance": "Use taompolo YYYY for source decades (1910s, 1950s, 1980s, 1990s, 2020s) and reserve taona YYYY for single years; adjust grammar naturally.",
+  "id": "TM-20261224-malagasy-source-decades",
+  "problem": "English decade forms YYYYs are sometimes rendered as single-year taona YYYY in Malagasy.",
+  "promoted_at": "2026-12-24T11:07:51.233587+00:00",
+  "scope": "general",
+  "source_job": "backlog-q11425-animation-20261224-a1",
+  "source_language": "en",
+  "source_memory_sha256": "4f124f18c713dfe214925fd445fc22c5b2a3bef056481152788e90894d7d72fc",
+  "source_sections": [
+    "00-lead",
+    "03-history----animated-cartoon-redirects-here",
+    "04-economic-status",
+    "09-techniques"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

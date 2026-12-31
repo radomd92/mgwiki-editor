@@ -1,0 +1,20 @@
+{
+  "domain": "translation",
+  "evidence": [
+    "sections/00-lead/source.wiki",
+    "sections/00-lead/section.wiki"
+  ],
+  "guidance": "Attribute derivation to the actual source-language word. Name that word explicitly when translating with a different Malagasy expression.",
+  "id": "pt-etymon-mg-headword-20261217",
+  "problem": "Transferred etymology implies Malagasy headword has source-language ancestry.",
+  "promoted_at": "2026-12-30T16:28:55.847634+00:00",
+  "scope": "general",
+  "source_job": "hery-misintona-pt-rework",
+  "source_language": "pt",
+  "source_memory_sha256": "b37c85da8f0000226cc6351c8a98b4da098d3d8699800863a60060ff8de15ea6",
+  "source_sections": [
+    "00-lead"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

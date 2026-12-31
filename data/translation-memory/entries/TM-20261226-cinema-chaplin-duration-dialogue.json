@@ -1,0 +1,19 @@
+{
+  "domain": "cinema",
+  "evidence": [
+    "source.wiki",
+    "term-style-decisions.md",
+    "vocabulary.json"
+  ],
+  "guidance": "Use sarimihetsika lava for full-length films, not praise. Use sarimihetsika mangina for silent cinema; if only dialogue is absent, state that explicitly without ruling out music or sound effects.",
+  "id": "TM-20261226-cinema-chaplin-duration-dialogue",
+  "problem": "Feature length and recorded dialogue describe different aspects of films.",
+  "promoted_at": "2026-12-26T00:55:34.997361+00:00",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-06",
+  "source_language": "en",
+  "source_memory_sha256": "dd9006278da47a55caf07eb641d7411cb9ee3631ab9cae624f68ec93a9c6a51b",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

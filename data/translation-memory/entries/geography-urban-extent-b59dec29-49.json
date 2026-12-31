@@ -1,0 +1,21 @@
+{
+  "domain": "geography",
+  "evidence": [
+    "source.wiki",
+    "term-style-decisions.md",
+    "vocabulary.json"
+  ],
+  "guidance": "Distinguish functional ties to a city from continuity of the built-up area. Explain economic and social connections for the former; use faritra an-tanàn-dehibe with physical context for the latter. Neither necessarily follows administrative lines.",
+  "id": "geography-urban-extent-b59dec29-49",
+  "problem": "Metropolitan area vs urban area in a paired comparison",
+  "promoted_at": "2026-12-29T23:44:01.166520+00:00",
+  "scope": "general",
+  "source_job": "b59dec29-49",
+  "source_language": "en",
+  "source_memory_sha256": "22f0bec7f3748e1fba00ce90d98b630078708eb425e8d9076a54903114b8901a",
+  "source_sections": [
+    "00-lead"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

@@ -1,0 +1,18 @@
+{
+  "domain": "architecture",
+  "evidence": [
+    "sections/23-bundeshauptstadt/source.wiki",
+    "sections/23-bundeshauptstadt/section.wiki"
+  ],
+  "guidance": "For dreigeschossig, make three levels inclusive of ground floor explicit (rihana telo raha isaina ny ambany rihana). Do not add a fourth level. Check stated basement or attic qualifications separately.",
+  "id": "de-geschosse-ground-floor-q64",
+  "problem": "German Geschosse in building descriptions count levels rather than just floors above ground.",
+  "promoted_at": "2026-12-27T00:08:19.971776+00:00",
+  "scope": "general",
+  "source_job": "cron10-20261226-q64",
+  "source_language": "de",
+  "source_memory_sha256": "3e5add041ec65949a22e8f6b430da90769f9a0b9b53268408a495e056759defc",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

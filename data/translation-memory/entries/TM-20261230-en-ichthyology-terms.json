@@ -1,0 +1,48 @@
+{
+  "domain": "ichthyology",
+  "evidence": [
+    "vocabulary.json",
+    "draft.wiki"
+  ],
+  "guidance": "Use fay for a batoid fish. Keep the broader group trondro taola-malemy distinct from sharks alone.",
+  "id": "TM-20261230-en-ichthyology-terms",
+  "problem": "Ray can name a fish or a beam.",
+  "promoted_at": "2026-12-30T16:28:56.279922+00:00",
+  "reviewed_vocabulary_sha256": "bdfd21254106a8582733cb126427ec97486d77134e87eac5a7768c75c81d5b20",
+  "scope": "general",
+  "source_job": "b59dec29-34",
+  "source_language": "en",
+  "source_memory_sha256": "5a5251388ebd7e95c4d7d3536980672a8eafb8ba8ebae3bb05cdc2c376f8c0f9",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg",
+  "term_candidates": [
+    {
+      "expression": "akio",
+      "index": 0,
+      "sense": "Selachii; also a broader informal name.",
+      "status": "descriptive",
+      "term": "shark"
+    },
+    {
+      "expression": "trondro taola-malemy",
+      "index": 6,
+      "sense": "Fish belonging to Chondrichthyes.",
+      "status": "descriptive",
+      "term": "cartilaginous fish"
+    },
+    {
+      "expression": "fay",
+      "index": 9,
+      "sense": "Batoid fish, not a beam or line.",
+      "status": "descriptive",
+      "term": "ray"
+    }
+  ],
+  "vocabulary_indices": [
+    0,
+    6,
+    9
+  ],
+  "vocabulary_sha256": "bdfd21254106a8582733cb126427ec97486d77134e87eac5a7768c75c81d5b20"
+}

@@ -1,0 +1,20 @@
+{
+  "domain": "printing",
+  "evidence": [
+    "sections/08-經濟/source.wiki",
+    "sections/08-經濟/section.wiki"
+  ],
+  "guidance": "Retain characters beside italicized jianben; describe 監本 by issuing institution and 建本 by place of printing. Do not merge solely on romanization.",
+  "id": "TM-20261220-zh-print-homographs",
+  "problem": "Toneless Pinyin jianben conflates 監本 and 建本 in historical bibliographies.",
+  "promoted_at": "2026-12-30T16:28:55.866732+00:00",
+  "scope": "general",
+  "source_job": "song-zh-1219-r1",
+  "source_language": "zh",
+  "source_memory_sha256": "9c3015d42f5fecae24222b2328382c0e5452ee69af9a8a3858cd6cce9fab4908",
+  "source_sections": [
+    "08-經濟"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

@@ -1,0 +1,18 @@
+{
+  "domain": "timekeeping",
+  "evidence": [
+    "budget-section-16.wiki",
+    "sections/formats/notes.wiki"
+  ],
+  "guidance": "For all seven named days use anaran' ny andro ao anatin' ny herinandro. Reserve andro fiasana for a working-day sense.",
+  "id": "TM-20261226-weekday-calendar-grid-59",
+  "problem": "Weekday can identify a position in a seven-day display or contrast workdays with weekends.",
+  "promoted_at": "2026-12-26T05:20:28.672393+00:00",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-59",
+  "source_language": "en",
+  "source_memory_sha256": "0d7227274312f7b3c882191a2e17ac749260fd11bd5a817169befd074ced4ad5",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

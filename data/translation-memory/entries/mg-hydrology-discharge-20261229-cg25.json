@@ -1,0 +1,21 @@
+{
+  "domain": "hydrology",
+  "evidence": [
+    "evidence/fr-débit.json",
+    "term-style-decisions.md"
+  ],
+  "guidance": "Use habetsahan' ny rano mikoriana with explicit time basis in prose or units. Distinguish salan' ny (mean) from range and single observations.",
+  "id": "mg-hydrology-discharge-20261229-cg25",
+  "problem": "River discharge is volume per unit time, not velocity.",
+  "promoted_at": "2026-12-29T20:13:28.181503+00:00",
+  "scope": "general",
+  "source_job": "b59dec29-25",
+  "source_language": "en",
+  "source_memory_sha256": "8ee8993028dcefa40be7deceb6b47306b7e71bb9ae5fef9f7f0420f1da441042",
+  "source_sections": [
+    "00-box",
+    "01-lead"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

@@ -1,0 +1,18 @@
+{
+  "domain": "Islamic history",
+  "evidence": [
+    "https://mg.wikipedia.org/w/index.php?oldid=1131677",
+    "https://en.wikipedia.org/w/index.php?oldid=1393864547"
+  ],
+  "guidance": "Use kalifa for the ruler and kalifata for the state. Distinguish holding the title from wielding political power, especially where a titular caliph serves under a sultan.",
+  "id": "islamic-history-caliph-state-20261229-b59-19",
+  "problem": "Caliph versus caliphate: person, state or office?",
+  "promoted_at": "2026-12-29T19:12:45.881078+00:00",
+  "scope": "general",
+  "source_job": "rebase",
+  "source_language": "en",
+  "source_memory_sha256": "22a9c4fa3debbc8acaa6a43ec3db1c03ebae6c7e69fd8e17cc5fe92abdcb021c",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

@@ -1,0 +1,23 @@
+{
+  "domain": "citations",
+  "evidence": [
+    "whole-article-review.md",
+    "notes.wiki"
+  ],
+  "guidance": "After archive-copy cleanup, remove leftover url-status fields from citations while keeping original URL, metadata and access date; rendered preview must be checked for CS1 maintenance messages.",
+  "id": "TM-20261230-archive-cleanup-url-status",
+  "problem": "Removing archive-copy URLs/fields via sections-assemble --clean-archives can leave url-status fields that trigger visible CS1 maintenance comments in rendered preview.",
+  "promoted_at": "2026-12-30T14:20:00.553722+00:00",
+  "scope": "general",
+  "source_job": "backlog-q956-beijing-20261230-a1",
+  "source_language": "en",
+  "source_memory_sha256": "242a7be537ad982fd310bf2028774db969a48da4c703318f4c0dfdad48c48dd8",
+  "source_sections": [
+    "00-lead",
+    "02-history",
+    "04-geography",
+    "14-international-relations"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

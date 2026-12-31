@@ -1,0 +1,34 @@
+{
+  "domain": "finance",
+  "evidence": [
+    "term-style-decisions.md",
+    "notes.wiki"
+  ],
+  "guidance": "For borrowing to expand lending capacity, describe use of borrowed funds: mampiasa vola nindramina. Do not reuse mechanics term sandrin-kery.",
+  "id": "TM-20261226-finance-leverage-loans",
+  "problem": "Leverage in financing vs mechanical lever arm.",
+  "promoted_at": "2026-12-26T01:30:53.073804+00:00",
+  "reviewed_vocabulary_sha256": "4217691e3a7e7b2d36b4b073761c22ee6afb001ca9cb6ee6e2b237f167bfc89c",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-13",
+  "source_language": "en",
+  "source_memory_sha256": "e39dcd2106f4efa5caf5961e8afbbaa69d96cc7ea6cdb96e57c84596caa9b33e",
+  "source_sections": [
+    "00-lead"
+  ],
+  "status": "reviewed",
+  "target_language": "mg",
+  "term_candidates": [
+    {
+      "expression": "mampiasa vola nindramina",
+      "index": 0,
+      "sense": "funding loans",
+      "status": "descriptive",
+      "term": "leverage"
+    }
+  ],
+  "vocabulary_indices": [
+    0
+  ],
+  "vocabulary_sha256": "4217691e3a7e7b2d36b4b073761c22ee6afb001ca9cb6ee6e2b237f167bfc89c"
+}

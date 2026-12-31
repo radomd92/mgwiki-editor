@@ -1,0 +1,18 @@
+{
+  "domain": "history",
+  "evidence": [
+    "source-issues.md#CY-01",
+    "sections/01-conquests/notes.wiki"
+  ],
+  "guidance": "Keep last dated attestation, inferred death date and attributed narrative distinct. Do not turn a dated record into an exact day of death.",
+  "id": "history-regnal-dates-vs-events-mg-20261229",
+  "problem": "Regnal records and reported deaths can disagree.",
+  "promoted_at": "2026-12-29T22:41:11.375783+00:00",
+  "scope": "general",
+  "source_job": "b59dec29-40",
+  "source_language": "en",
+  "source_memory_sha256": "79d01346bd88c216ac8939d6b3cdb5c3c9d2502a00ac53acd8a6537d04b70a4a",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

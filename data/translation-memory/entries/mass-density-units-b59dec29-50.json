@@ -1,0 +1,21 @@
+{
+  "domain": "physics",
+  "evidence": [
+    "evidence/fr-density.json",
+    "evidence/mg-density.json",
+    "term-style-decisions.md"
+  ],
+  "guidance": "For g/cm³ use hakitroka with mass per unit volume explained. Search the French index under masse volumique; do not add a comparison with water or air unless the source specifies one.",
+  "id": "mass-density-units-b59dec29-50",
+  "problem": "Density can mean mass per unit volume or a dimensionless relative density.",
+  "promoted_at": "2026-12-29T23:39:15.502941+00:00",
+  "scope": "general",
+  "source_job": "b59dec29-50",
+  "source_language": "en",
+  "source_memory_sha256": "773a5fa1b0cd259f1d0b57679dc24ab9744a414fdfd537be4858bf9c3a1e5159",
+  "source_sections": [
+    "01-bulk"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

@@ -1,0 +1,21 @@
+{
+  "domain": "economics",
+  "evidence": [
+    "source.wiki",
+    "links.json",
+    "notes.wiki"
+  ],
+  "guidance": "Retain the place name as label but translate Economy of X as a separate economic topic. Do not silently substitute the place article or imply sovereignty.",
+  "id": "TM-20261229-economy-links-ka088",
+  "problem": "Place name labels can conceal links to distinct economy articles.",
+  "promoted_at": "2026-12-29T18:39:14.478616+00:00",
+  "scope": "general",
+  "source_job": "ka20-088",
+  "source_language": "en",
+  "source_memory_sha256": "0510969019602c5d2a0f92a43e47573f9a844147a3266a78fe21f13c93fadae1",
+  "source_sections": [
+    "lead"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

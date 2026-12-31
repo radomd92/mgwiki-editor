@@ -1,0 +1,21 @@
+{
+  "domain": "religion translation",
+  "evidence": [
+    "sections/00-lead/notes.wiki",
+    "sections/22-inuit/notes.wiki"
+  ],
+  "guidance": "Compare quantifier scope and every omission marker against pinned source separately from fluency review; retain belief attribution and labelled translated quotations.",
+  "id": "religious-scope-and-omission-markers",
+  "problem": "Fluent inherited translation can change some/most scope or lose quotation omission markers.",
+  "promoted_at": "2026-12-30T16:28:55.854829+00:00",
+  "scope": "general",
+  "source_job": "reinkarnasiona-rework-20261121",
+  "source_language": "en",
+  "source_memory_sha256": "10446af27c94214222dc0057fb82be8d8c0684464817997da8bcf91240fa230c",
+  "source_sections": [
+    "00-lead",
+    "22-inuit"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

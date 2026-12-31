@@ -1,0 +1,20 @@
+{
+  "domain": "hydraulics",
+  "evidence": [
+    "sections/06-hidráulica-dos-canais/source.wiki",
+    "sections/06-hidráulica-dos-canais/notes.wiki"
+  ],
+  "guidance": "Specify miova ara-potoana for variation in time, miova arakaraka ny toerana for variation along a reach. Keep temporal and spatial tests independent.",
+  "id": "TM-20261228-pt-flow-variation-q12284",
+  "problem": "Portuguese escoamento variável and escoamento variado contrast separate kinds of change.",
+  "promoted_at": "2026-12-30T16:28:55.784149+00:00",
+  "scope": "general",
+  "source_job": "abs20-20261228-q12284",
+  "source_language": "pt",
+  "source_memory_sha256": "b3022ed1a52c1925c90d61510ea2567bafc041fd08bb771e15add04cc6e2c5f2",
+  "source_sections": [
+    "06-hidráulica-dos-canais"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

@@ -1,0 +1,21 @@
+{
+  "domain": "geography",
+  "evidence": [
+    "evidence/fr-débit.json",
+    "term-style-decisions.md"
+  ],
+  "guidance": "Check units first. For m³/s describe water volume passing per second, not linear speed. Avoid adding an averaging period when none is given.",
+  "id": "TM-20261229-river-discharge-units-28",
+  "problem": "Discharge can be confused with river speed.",
+  "promoted_at": "2026-12-29T20:43:01.445987+00:00",
+  "scope": "general",
+  "source_job": "b59dec29-28",
+  "source_language": "en",
+  "source_memory_sha256": "048e0485eb3c0b2872a457fa16cc83f292cc791dd01b8e24efa1815875048ae2",
+  "source_sections": [
+    "00-box",
+    "02-local"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

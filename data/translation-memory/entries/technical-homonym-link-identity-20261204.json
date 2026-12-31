@@ -1,0 +1,20 @@
+{
+  "domain": "mathematics terminology",
+  "evidence": [
+    "evidence/targets-mg.json",
+    "evidence/kajy-073.json"
+  ],
+  "guidance": "Verify destination topic identity, not merely page existence or lexical spelling. A glossary-supported mathematical word may also name a plant; retain accurate technical wording but do not link it to the unrelated article. A verified local scientific article may support a shorter established expression while its exact title and running-prose spelling remain separate choices.",
+  "id": "technical-homonym-link-identity-20261204",
+  "problem": "A supported technical word can name an unrelated existing Malagasy article.",
+  "promoted_at": "2026-12-30T16:28:55.809420+00:00",
+  "scope": "general",
+  "source_job": "classical-mechanics-en-20261204",
+  "source_language": "en",
+  "source_memory_sha256": "6f75fc27525634e80303353b3a6a016506a4207edd33865c3747a575ed455aaf",
+  "source_sections": [
+    "03-newtonian-mechanics"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

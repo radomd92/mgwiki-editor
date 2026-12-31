@@ -1,0 +1,64 @@
+{
+  "domain": "meteorology",
+  "evidence": [
+    "vocabulary.json",
+    "draft.wiki"
+  ],
+  "guidance": "Use hamandoan' ny rivotra for air moisture and rotsa-drano for precipitation reaching the surface.",
+  "id": "TM-20261230-en-meteorology-terms",
+  "problem": "Humidity and precipitation describe different atmospheric water measurements.",
+  "promoted_at": "2026-12-30T16:28:55.931952+00:00",
+  "reviewed_vocabulary_sha256": "59c25220234c7b9d0162335639b79196c3f2367b4915e2ca07fa7b94de2550f5",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-03",
+  "source_language": "en",
+  "source_memory_sha256": "724e5cf350dafe2499dd2d72581251d85860fab68917c4c4ff07378b5c15df9f",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg",
+  "term_candidates": [
+    {
+      "expression": "toetrandro",
+      "index": 1,
+      "sense": "short-term atmospheric conditions",
+      "status": "descriptive",
+      "term": "weather"
+    },
+    {
+      "expression": "hamandoan' ny rivotra",
+      "index": 6,
+      "sense": "air moisture",
+      "status": "descriptive",
+      "term": "humidity"
+    },
+    {
+      "expression": "tsindrin' ny atmôsfera",
+      "index": 7,
+      "sense": "pressure exerted by the atmosphere",
+      "status": "descriptive",
+      "term": "atmospheric pressure"
+    },
+    {
+      "expression": "rotsa-drano",
+      "index": 8,
+      "sense": "falling water reaching the surface",
+      "status": "descriptive",
+      "term": "precipitation"
+    },
+    {
+      "expression": "vondron-drivotra",
+      "index": 16,
+      "sense": "large body of air",
+      "status": "descriptive",
+      "term": "air mass"
+    }
+  ],
+  "vocabulary_indices": [
+    1,
+    6,
+    7,
+    8,
+    16
+  ],
+  "vocabulary_sha256": "59c25220234c7b9d0162335639b79196c3f2367b4915e2ca07fa7b94de2550f5"
+}

@@ -1,0 +1,18 @@
+{
+  "domain": "military history",
+  "evidence": [
+    "notes.wiki",
+    "source.wiki"
+  ],
+  "guidance": "Check local definition and table heading separately. Use miaramila nafoy for general personnel losses, maty only for deaths.",
+  "id": "TM-20261226-de-military-loss-scope",
+  "problem": "Verluste may include wounded, prisoners and missing personnel.",
+  "promoted_at": "2026-12-26T10:49:08.497993+00:00",
+  "scope": "general",
+  "source_job": "cron26-q361",
+  "source_language": "de",
+  "source_memory_sha256": "79a267498b25c98f34378bd1864e8f6793a50e9e508afeecaee9d2e58b3a6506",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

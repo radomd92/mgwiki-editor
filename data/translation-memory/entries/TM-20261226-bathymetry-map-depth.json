@@ -1,0 +1,20 @@
+{
+  "domain": "geography",
+  "evidence": [
+    "notes.wiki",
+    "term-style-decisions.md"
+  ],
+  "guidance": "For mapped water depth use halalin' ny rano; reserve fandrefesana for the act of measuring. Distinguish adjoining land elevation.",
+  "id": "TM-20261226-bathymetry-map-depth",
+  "problem": "Bathymetry in map captions can refer to the depicted depths rather than measurement activity.",
+  "promoted_at": "2026-12-26T02:25:53.478474+00:00",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-23",
+  "source_language": "en",
+  "source_memory_sha256": "08318e0b2d4526a5a15bc0dfd52ed54e011179dcefbfe8c221b288edcb5043ed",
+  "source_sections": [
+    "00-lead"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

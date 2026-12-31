@@ -1,0 +1,20 @@
+{
+  "domain": "historical linguistics",
+  "evidence": [
+    "budget-section-1.wiki",
+    "source-issues.md"
+  ],
+  "guidance": "Identify the word and language explicitly. Attach the date to the documented sense, not to the coinage or discovery of its referent.",
+  "id": "TM-20261230-en-attested-sense-b59dec29-58",
+  "problem": "First recorded sense can postdate the earliest attested use of a word.",
+  "promoted_at": "2026-12-30T10:11:49.847814+00:00",
+  "scope": "general",
+  "source_job": "b59dec29-58",
+  "source_language": "en",
+  "source_memory_sha256": "34841a13ba0a00acaebe3d75f6adcfc2d70ed1c3a7496cf5b19e022ea42e0e96",
+  "source_sections": [
+    "00-lead"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

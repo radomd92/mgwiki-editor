@@ -63,7 +63,7 @@ def activate(config: Path, *, check_only: bool = False) -> dict:
     _shape(
         spec["manifest"],
         {"intent", "source_language", "source_title", "article_title"},
-        {"existing_title"},
+        {"existing_title", "replace_sandbox"},
     )
     if spec["manifest"]["intent"] not in {"development", "draft_only", "sandbox_edit"}:
         raise StateError("Activation requires an explicit original run intent.")

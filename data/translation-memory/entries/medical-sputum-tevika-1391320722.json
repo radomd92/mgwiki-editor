@@ -1,0 +1,18 @@
+{
+  "domain": "medicine",
+  "evidence": [
+    "source.wiki",
+    "term-style-decisions.md"
+  ],
+  "guidance": "Use kohaka misy rehoka for productive cough. Distinguish sputum (rehoka) from saliva (rora).",
+  "id": "medical-sputum-tevika-1391320722",
+  "problem": "Productive cough and sputum confused with production or saliva alone",
+  "promoted_at": "2026-12-26T05:17:26.826724+00:00",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-58",
+  "source_language": "en",
+  "source_memory_sha256": "b1753348d8c92b7954ab214450deb5dba2e4dfb95264f9372fcb82a685af835d",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

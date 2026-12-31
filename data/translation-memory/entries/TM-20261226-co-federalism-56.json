@@ -1,0 +1,34 @@
+{
+  "domain": "government",
+  "evidence": [
+    "notes.wiki",
+    "vocabulary.json"
+  ],
+  "guidance": "For shared constitutional authority, explain federalisma by naming both levels that share power. Do not infer federalism from the existence of departments.",
+  "id": "TM-20261226-co-federalism-56",
+  "problem": "Federalism can be confused with simple administrative subdivision.",
+  "promoted_at": "2026-12-26T05:05:24.651873+00:00",
+  "reviewed_vocabulary_sha256": "95bf4ae644788d5340f414b629eabbda57694ff5a65646e9c6705932ed53a310",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-56",
+  "source_language": "en",
+  "source_memory_sha256": "61896e5f0d718f0a88af6dbea55d695427e9693561b413afe6521cf3aa13656b",
+  "source_sections": [
+    "02-history"
+  ],
+  "status": "reviewed",
+  "target_language": "mg",
+  "term_candidates": [
+    {
+      "expression": "federalisma",
+      "index": 7,
+      "sense": "division of authority",
+      "status": "descriptive",
+      "term": "federalism"
+    }
+  ],
+  "vocabulary_indices": [
+    7
+  ],
+  "vocabulary_sha256": "95bf4ae644788d5340f414b629eabbda57694ff5a65646e9c6705932ed53a310"
+}

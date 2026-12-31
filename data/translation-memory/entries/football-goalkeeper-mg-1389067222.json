@@ -1,0 +1,33 @@
+{
+  "domain": "football",
+  "evidence": [
+    "source.wiki",
+    "review.md",
+    "vocabulary.json"
+  ],
+  "guidance": "Use mpiandry tsatokazo for player guarding goal; distinguish from vavahady for goal frame.",
+  "id": "football-goalkeeper-mg-1389067222",
+  "problem": "Distinguish goalkeeper from physical goal.",
+  "promoted_at": "2026-12-26T04:16:13.038729+00:00",
+  "reviewed_vocabulary_sha256": "455780fc65fe6b5fc21279a3608a38432ff2f3218513159ac40f71486c0532f4",
+  "scope": "general",
+  "source_job": "expand60-5KURUl-48",
+  "source_language": "en",
+  "source_memory_sha256": "fd16c5d58c7a2c721a18903e00690ae8b5979c895d92019a6ddd8c3b50046e88",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg",
+  "term_candidates": [
+    {
+      "expression": "mpiandry tsatokazo",
+      "index": 1,
+      "sense": "playing position",
+      "status": "descriptive",
+      "term": "goalkeeper"
+    }
+  ],
+  "vocabulary_indices": [
+    1
+  ],
+  "vocabulary_sha256": "455780fc65fe6b5fc21279a3608a38432ff2f3218513159ac40f71486c0532f4"
+}

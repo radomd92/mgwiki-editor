@@ -1,0 +1,19 @@
+{
+  "domain": "geography",
+  "evidence": [
+    "evidence/t-strait.json",
+    "sections/00-lead/source.wiki",
+    "sections/00-lead/section.wiki"
+  ],
+  "guidance": "For a narrow marine passage use andilan-dranomasina. Reject anguish glosses such as fahaterena in that sense.",
+  "id": "marine-strait-sense-q37660",
+  "problem": "Strait can mean distress rather than a water passage.",
+  "promoted_at": "2026-12-26T10:26:36.391072+00:00",
+  "scope": "general",
+  "source_job": "cron26-q37660",
+  "source_language": "en",
+  "source_memory_sha256": "ac65caec70ddefd22a61f4b9f62795a775a5b7cc8429e55a5968bdf311e820a3",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

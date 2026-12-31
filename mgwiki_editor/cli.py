@@ -15,6 +15,7 @@ from .budget import execution_report, source_section
 from .citations import citation_audit
 from .core import (
     SIZE_OPTIONS,
+    TRANSLATION_LANGUAGES,
     Wiki,
     country_names,
     digest,
@@ -61,10 +62,14 @@ def parser() -> argparse.ArgumentParser:
         "init",
         help="Pin source, existing article, and sandbox; no live writes",
     )
-    init.add_argument("--source-lang", required=True)
+    init.add_argument("--source-lang", required=True, choices=TRANSLATION_LANGUAGES)
     init.add_argument("--source-title", required=True)
     init.add_argument("--article-title", required=True)
     init.add_argument("--existing-title")
+    init.add_argument(
+        "--replace-sandbox", action="store_true",
+        help="Draft from the published article; replace its exact sandbox, including redirects.",
+    )
     init.add_argument("--job", type=Path, required=True)
     for key, help_text, aliases in (
         ("max_size_increase", "Hard maximum growth over mg mainspace", ["--max-growth"]),
@@ -645,6 +650,7 @@ def main(argv: list[str] | None = None) -> int:
                 args.source_title,
                 args.article_title,
                 args.existing_title,
+                replace_sandbox=args.replace_sandbox,
                 **limits,
             )
             result = {
@@ -914,6 +920,8 @@ def _broker_dispatch(args, socket: Path, capfile: Path) -> int:
         }
         if args.existing_title is not None:
             manifest["existing_title"] = args.existing_title
+        if args.replace_sandbox:
+            manifest["replace_sandbox"] = True
         parameters = {"expected_manifest": manifest}
     elif args.command == "read":
         parameters = {"language": args.lang, "title": args.title, "sandbox": args.sandbox}

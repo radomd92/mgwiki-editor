@@ -1,0 +1,70 @@
+{
+  "retry_count": 0,
+  "review_count": 1,
+  "sections": [
+    {
+      "accepted_structure": [
+        "e0f1c42efae5-1",
+        "e0f1c42efae5-2",
+        "e0f1c42efae5-3",
+        "e0f1c42efae5-4",
+        "e0f1c42efae5-5",
+        "e0f1c42efae5-6",
+        "e0f1c42efae5-7",
+        "e0f1c42efae5-8",
+        "e0f1c42efae5-9",
+        "e0f1c42efae5-10",
+        "e0f1c42efae5-11",
+        "e0f1c42efae5-12",
+        "e0f1c42efae5-13",
+        "e0f1c42efae5-14",
+        "e0f1c42efae5-15",
+        "e0f1c42efae5-16",
+        "e0f1c42efae5-17",
+        "e0f1c42efae5-18",
+        "e0f1c42efae5-19",
+        "e0f1c42efae5-20"
+      ],
+      "adjacent": [
+        1,
+        3
+      ],
+      "changed": [
+        2
+      ],
+      "plan_sha256": "e520e39724598e375056caac68e6c779e085cb79ad14859d78bfd2c0f55a91f7",
+      "response_sha256": "3c0dcb85c97c0e877ab93bea24ef1326d430ce3b125dacc6663e3babb1588f88",
+      "retry": {},
+      "review": {
+        "e0f1c42efae5-9": [
+          "numbers"
+        ]
+      },
+      "section": "03-fashion-industry",
+      "total": 20,
+      "unit_sha256": {
+        "e0f1c42efae5-1": "b8a14c78f15685ff0613e4f2ffcb3e011a9ed02be7957043fe79726275f7b0ae",
+        "e0f1c42efae5-10": "470270402b8b13a247ce904f5dcb11e92d3c04010d417c028025d99968220926",
+        "e0f1c42efae5-11": "1fc1902ffde6a3be64f4622238fe7cefd9440533e90c9730ef11a11e885667ea",
+        "e0f1c42efae5-12": "69a7e020a38230f0db7554bc697a46b7aca0dd88b1e2e9a0ed3de2085ca8b966",
+        "e0f1c42efae5-13": "dd27401a944753707d619b4804ba4478b039e2f52b44252868a8508e340ddf25",
+        "e0f1c42efae5-14": "df5133313284f7b1855d09d9082da19b55fd04bd2451bd14c7cf44e29e62c6dc",
+        "e0f1c42efae5-15": "eb6bd89f0b7824a081110513df92fdf8accdad6fee4aacecdabc76918b5781b1",
+        "e0f1c42efae5-16": "04936f4386ee2181d4ef0e363d97603f91b68c510d6c63da73b1e838d2a6d48f",
+        "e0f1c42efae5-17": "b060da3cfe48e28b8ed782b3f91e472dec07e410f4cd97f61095cc55e9e201b3",
+        "e0f1c42efae5-18": "d191b8f7b34e9c9022747f0e8c793ce91e6874eaa9446e585b408ca18e818c92",
+        "e0f1c42efae5-19": "0a44f94c7babafa41993a1a66e20a2aa4fb30b20b83026451c2d978507b6a024",
+        "e0f1c42efae5-2": "c0463ed021b25b5b69d5c2e77e81f5d90dd359cc57767e0b60e3c3927e8afe53",
+        "e0f1c42efae5-20": "4dd3603ed137021f0c9fbd9e35c65b5ccb476234eb4562579e662c36d247b751",
+        "e0f1c42efae5-3": "d0f50f55c4b4916c4731e6686d1f28a4b78ea34c8bc0dfa8ca43592c0e670dd5",
+        "e0f1c42efae5-4": "11c9faff30914e153582f04707ca310ce5f5621fcff728b5982e083a7fa3f6e5",
+        "e0f1c42efae5-5": "81bdc11c088a0bdd0174177dc4aed1646012dae4086822c72ab502c98dec4c79",
+        "e0f1c42efae5-6": "acd488d4370d172989b353fb3bcc3f0dd113215e1e610a30bd471f7bfe148915",
+        "e0f1c42efae5-7": "ff6884c146df4ab3c4cd1e8b9b3ea232f28fa123e9c2ac288a32e0a667fad698",
+        "e0f1c42efae5-8": "6d021c2ca0f0d848676ed5e2154aeab837145fbc9ec88a43bd1df1b9f290e5ea",
+        "e0f1c42efae5-9": "39dc6e5c8290362071edfb2cc6270567d2edd3be37f32ae201a312a2e77d3fe0"
+      }
+    }
+  ],
+  "status": "editorial_review_required"
+}

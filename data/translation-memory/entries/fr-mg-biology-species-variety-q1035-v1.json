@@ -1,0 +1,19 @@
+{
+  "domain": "biology",
+  "evidence": [
+    "term-review.md",
+    "evidence/species.json",
+    "sections/04-début-de-la-théorie-de-l-évolution-de-darwin/source.wiki"
+  ],
+  "guidance": "Distinguish karazana from the subordinate karazany ao anatin' ny karazana iray when classification is explicit. Do not infer formal rank from general variation.",
+  "id": "fr-mg-biology-species-variety-q1035-v1",
+  "problem": "Espèce vs variété when both occur in one biological comparison.",
+  "promoted_at": "2026-12-27T00:52:24.796954+00:00",
+  "scope": "general",
+  "source_job": "cron10-20261226-q1035",
+  "source_language": "fr",
+  "source_memory_sha256": "b959de08acb96b8d6b99e8230e119fd76daa321c1929f67d7db6b3bdf763983f",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

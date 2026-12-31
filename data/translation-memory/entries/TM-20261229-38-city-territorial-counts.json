@@ -1,0 +1,23 @@
+{
+  "domain": "geography",
+  "evidence": [
+    "source.wiki",
+    "term-style-decisions.md",
+    "evidence/teny-census.json",
+    "notes.wiki"
+  ],
+  "guidance": "Label each count by the actual named territory. Keep dated fanisam-bahoaka distinct from tombanana; do not extend the census date to an undated estimate.",
+  "id": "TM-20261229-38-city-territorial-counts",
+  "problem": "A metro population field explicitly names an administrative region while the lead gives a rounded city estimate.",
+  "promoted_at": "2026-12-29T22:35:36.812446+00:00",
+  "scope": "general",
+  "source_job": "b59dec29-38",
+  "source_language": "en",
+  "source_memory_sha256": "e96d2043159a2a4b7cca9b3114d8fa45d2f7e6af212b4945e026f41a9fa69f93",
+  "source_sections": [
+    "00-box",
+    "01-lead"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

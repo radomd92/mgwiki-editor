@@ -32,7 +32,7 @@ SOURCE AND TITLE
 - Use the exact source language and source title above. The guarded CLI `init`
   must pin the complete source revision. Resolve redirects and verify the pinned
   page is the intended topic; record the resolved title and revision in the job.
-- The source may be English, French, Spanish, Portuguese or German.
+- The source must be English, French or Spanish.
   Translate from that pinned source; do not substitute a
   different source page merely because an English article is more convenient.
 - Follow the article-title fallback in `docs/editorial-fallbacks.md`. Prefer a

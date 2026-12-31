@@ -1,0 +1,22 @@
+{
+  "domain": "measurement translation",
+  "evidence": [
+    "sections/02-methodology/notes.wiki",
+    "editorial-review-20261125.md"
+  ],
+  "guidance": "Explain accuracy as result-to-true-value proximity; precision as repeated-results proximity. Significant-digit display detail is separate. Choose by source sense, not surface synonym.",
+  "id": "fandrefesana-accuracy-precision-20261125",
+  "problem": "One vague Malagasy accuracy label can erase distinct source comparisons.",
+  "promoted_at": "2026-12-30T16:28:55.836171+00:00",
+  "scope": "general",
+  "source_job": "fandrefesana-rework-20261124",
+  "source_language": "en",
+  "source_memory_sha256": "266cd10bff09fa3c73df2c0bb7a8384b4aeeb4864505210e59edd35480bb5f47",
+  "source_sections": [
+    "02-methodology",
+    "04-units-and-systems",
+    "05-difficulties"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

@@ -1,0 +1,21 @@
+{
+  "domain": "editing",
+  "evidence": [
+    "box.json",
+    "deps.json",
+    "notes.wiki"
+  ],
+  "guidance": "Trace each image parameter to its rendered use. When it only controls tracking, preserve the source file with its own caption and check for automatic images in preview.",
+  "id": "TM-20261231-image-parameter-role",
+  "problem": "Image parameters in local templates may affect maintenance categories without displaying a file.",
+  "promoted_at": "2026-12-31T20:38:03.464115+00:00",
+  "scope": "general",
+  "source_job": "e24-19",
+  "source_language": "en",
+  "source_memory_sha256": "1c277fa170493073ed8a006874720a15f2df39f92779c4aaa22f732673eb43c2",
+  "source_sections": [
+    "00-lead"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

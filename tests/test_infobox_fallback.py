@@ -6,7 +6,9 @@ from pathlib import Path
 
 import pytest
 
+from mgwiki_editor import cli, core
 from mgwiki_editor.core import lint_wikitext
+from mgwiki_editor.infoboxes import candidate, uses_candidate
 
 ROOT = Path(__file__).resolve().parents[1]
 SNIPPET = (
@@ -51,3 +53,55 @@ def test_canonical_snippet_has_required_styles() -> None:
 
 def test_canonical_snippet_is_valid_wikitext() -> None:
     assert lint_wikitext(SNIPPET) == []
+
+
+@pytest.mark.parametrize(
+    "source, existing, expected",
+    [
+        ("{{Infobox country|name=Singapore}}", "{{Infobox Pays}}", "Infobox firenena"),
+        ("{{Ficha de país}}", "", "Infobox firenena"),
+        ("", "{{Infobox_pays}}", "Infobox firenena"),
+        ("{{Infobox langue}}", "", "Infobox fiteny"),
+        ("{{Infobox scientist}}", "", "Infobox olona"),
+        ("{{Ficha de ciudad}}", "", "Infobox tanàna"),
+        ("{{Infobox former country}}", "", None),
+        ("<!-- {{Infobox country}} -->\n== Example ==\n{{Infobox country}}", "", None),
+    ],
+)
+def test_local_infobox_selection(source, existing, expected):
+    assert candidate(source, existing) == expected
+
+
+def test_singaporo_fallback_needs_direct_check(tmp_path, monkeypatch):
+    monkeypatch.chdir(tmp_path)
+    job = tmp_path / "runs" / "singaporo"
+    wiki = core.Wiki()
+
+    def snapshot(lang, title, *, sandbox=False):
+        text = "" if sandbox else "{{Infobox country}}" if lang == "en" else "{{Infobox Pays}}"
+        return {"text": text, "revision_id": 1 if text else None}
+
+    monkeypatch.setattr(wiki, "snapshot", snapshot)
+    state = core.initialize(wiki, job, "en", "Singapore", "Singaporo", "Singaporo")
+    assert state["infobox_candidate"] == "Infobox firenena"
+    core.write_json(job / "review.json", dict.fromkeys(core.GATES, True))
+    (job / "notes.wiki").write_text("# Review\nInfobox Pays: redirect.\n")
+    (job / "draft.wiki").write_text(SNIPPET)
+    with pytest.raises(core.GuardError, match="Endrika:Infobox firenena"):
+        core.checked_draft(job)
+    (job / "notes.wiki").write_text("# Review\nInfobox firenena: missing in template.json\n")
+    assert core.checked_draft(job) == SNIPPET
+    (job / "notes.wiki").write_text("# Review\nVerified rendered local fields.\n")
+    local = "{{infobox_firenena|anarana=Singaporo}}\n'''Singaporo''' dia firenena."
+    (job / "draft.wiki").write_text(local)
+    assert core.checked_draft(job) == local
+    assert not uses_candidate("<!-- {{Infobox firenena}} -->", "Infobox firenena")
+
+
+def test_template_info_cli(tmp_path, monkeypatch):
+    titles = ["Endrika:Infobox firenena", "Endrika:Infobox Pays"]
+    monkeypatch.setattr(core.Wiki, "template_metadata", lambda self, names: {"titles": names})
+    output = tmp_path / "templates.json"
+    args = ["template-info", "--title", titles[0], "--title", titles[1], "--output", str(output)]
+    assert cli.main(args) == 0
+    assert core.read_json(output)["titles"] == titles

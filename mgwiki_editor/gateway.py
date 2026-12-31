@@ -790,6 +790,7 @@ class Gateway:
                 "destination": result["destination"],
                 "status": "pinned",
                 "intake_evidence": inherited,
+                "infobox_candidate": result.get("infobox_candidate"),
             }
         if command == "service-probe":
             _shape(args, {"service"})

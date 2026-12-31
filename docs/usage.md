@@ -135,6 +135,15 @@ the source guides per article. New Malagasy text uses amin' ny / an' Andriamanit
 amin' izao spacing; foreign acronyms have Malagasy parenthetical translations;
 retained foreign terms, full foreign agency names and book/movie/paper titles
 use MediaWiki italics. Full agency names also have Malagasy parenthetical glosses.
+Check `init`'s `infobox_candidate` and topic-specific alternatives before deciding.
+For a country, check the Malagasy template directly, even with a legacy alias:
+
+```sh
+python3 -m mgwiki_editor template-info --title 'Endrika:Infobox firenena' --title 'Endrika:Infobox Pays' --output runs/example/infobox.json
+```
+
+Inspect the pinned parameters and verify the rendering. If skipping the suggested
+template, record `<candidate>: <evidence and reason>` in `notes.wiki` (§2).
 If no verified local infobox template exists, use a native table at 30% width,
 floated right, 5px text spacing, 75% font size, centered image.
 Names retain original order, explicitly including Chinese/Japanese/Korean/

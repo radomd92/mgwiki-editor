@@ -49,6 +49,7 @@ def test_template_metadata_pins_exact_revision_and_missing_records(monkeypatch):
     result = wiki.template_metadata(["Template:Flag", "Template:Absent"])
     assert result["response"] is response
     assert calls[0]["rvprop"] == "ids|timestamp|sha1|content"
+    assert "rvlimit" not in calls[0]  # Multi-title queries require current-revision mode.
     assert calls[0]["rvslots"] == "main" and "redirects" not in calls[0]
     assert result["requested_to_canonical"]["Template:Flag"] == "Endrika:Flag"
 

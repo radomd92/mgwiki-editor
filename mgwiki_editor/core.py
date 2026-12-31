@@ -19,6 +19,8 @@ import mwparserfromhell
 
 from . import observations
 from .dictionary_retries import DictionaryRetries
+from .infoboxes import candidate as infobox_candidate
+from .infoboxes import uses_candidate
 from .network import (
     NetworkPolicyError,
     dictionary_open,
@@ -682,7 +684,8 @@ class Wiki:
                 prop="revisions",
                 rvprop="ids|timestamp|sha1|content",
                 rvslots="main",
-                rvlimit=1,
+                # Default: current revision per title. rvlimit selects history
+                # mode, invalid for batches and paginated even for one title.
                 formatversion=2,
             )
             .submit()
@@ -993,6 +996,9 @@ def initialize(
         "existing": existing,
         "sandbox": sandbox,
     }
+    candidate = infobox_candidate(source["text"], existing["text"])
+    if candidate:
+        state["infobox_candidate"] = candidate
     if limits:
         state["character_limits"] = limits
         character_budget(state, existing["text"])
@@ -1185,8 +1191,16 @@ def checked_draft(job: Path, *, expected: dict[str, str] | None = None) -> str:
         for item in vocab
     ):
         raise GuardError("Vocabulary memo contains unresolved or invalid entries.")
-    if len(_artifact_text(job, "notes.wiki", expected).strip().splitlines()) < 2:
+    notes = _artifact_text(job, "notes.wiki", expected)
+    if len(notes.strip().splitlines()) < 2:
         raise GuardError("Record section coverage and review evidence in notes.wiki.")
+    candidate = state.get("infobox_candidate")
+    if candidate and not uses_candidate(text, candidate):
+        if not re.search(rf"(?im)^{re.escape(candidate)}:[ \t]*\S", notes):
+            raise GuardError(
+                f"Check Endrika:{candidate} directly. If unsuitable, record "
+                f"'{candidate}: <evidence and reason>' in notes.wiki."
+            )
     return text
 
 

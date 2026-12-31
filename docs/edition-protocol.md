@@ -185,6 +185,32 @@ Classify in local editorial notes:
 Keep pinned source URL/revision, existing revision, and sandbox revision.
 Do not refresh snapshots under an already prepared proposal.
 
+### Infobox selection
+
+Before assigning the lead, identify the topic and check the existing Malagasy
+infobox and relevant local alternatives. Do this for new articles, revisions
+and budgeted lead edits, including when the source has no box. `init` suggests
+`infobox_candidate` for recognized calls. A missing suggestion says nothing
+about local availability. For countries (including city-states like Singaporo)
+check `Endrika:Infobox firenena` directly, even when `Infobox Pays` redirects,
+is missing or fails. Check `Infobox olona`, `Infobox fiteny` and `Infobox tanàna`
+for people, languages and cities respectively, subject to topic fit.
+
+Use `template-info` (see docs/usage.md) or equivalent pinned local evidence.
+Inspect the actual template body, dependencies, supported parameter names and
+local examples. Give workers the verified field mapping. Prefer the appropriate
+working local template over a hand-built table. Preserve sourced facts, dates,
+references, links, media and captions; move unsupported details into prose.
+Check rendered fields, images, categories and references in the preview.
+
+If a candidate is unsuitable, unavailable after direct checking, or outside
+the requested scope, record the evidence and reason on one line in `notes.wiki`,
+e.g. `Infobox firenena: <evidence path/revision and concrete reason>`.
+Use the exact candidate name reported by `init`. Preparation checks this
+explanation when the suggested template is absent. A lookup error for a
+different name alone never justifies switching to a table. Use the §5 fallback
+when no suitable local template can be verified; never invent parameters.
+
 ### Post-publication edits
 
 For an explicit edit to a published article outside backlog cron, verify the

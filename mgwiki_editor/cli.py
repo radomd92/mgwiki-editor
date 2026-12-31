@@ -339,6 +339,9 @@ def parser() -> argparse.ArgumentParser:
     citations.add_argument("--job", type=Path, required=True)
     citations.add_argument("--draft", default="draft.wiki", help="Job-relative draft path")
     citations.add_argument("--output", type=Path)
+    templates = commands.add_parser("template-info", help="Pin current mgwiki template bodies")
+    templates.add_argument("--title", action="append", required=True, dest="titles")
+    templates.add_argument("--output", type=Path)
     metadata = commands.add_parser(
         "metadata-audit",
         help="Offline file/template evidence gaps; no license approval",
@@ -507,6 +510,7 @@ def parser() -> argparse.ArgumentParser:
         usage,
         batch,
         audit_bundle,
+        templates,
         pin,
         slice_view,
     ):
@@ -609,6 +613,7 @@ def main(argv: list[str] | None = None) -> int:
                 "dictionary-index",
                 "vocabulary-report",
                 "citation-audit",
+                "template-info",
                 "metadata-audit",
                 "license-report",
                 "license-evidence",
@@ -624,6 +629,7 @@ def main(argv: list[str] | None = None) -> int:
             "publish",
             "license-evidence",
             "publication-candidates",
+            "template-info",
         }
         wiki = Wiki() if args.command in remote_commands else None
         cron_job = os.getenv("MGWIKI_BACKLOG_JOB")
@@ -658,6 +664,7 @@ def main(argv: list[str] | None = None) -> int:
                 "destination": result["destination"],
                 "status": "draft_only",
                 "source_url": result["source"]["url"],
+                "infobox_candidate": result.get("infobox_candidate"),
             }
             if limits:
                 result["budget"] = execution_report(args.job)
@@ -756,6 +763,8 @@ def main(argv: list[str] | None = None) -> int:
             result = coverage_report(args.job, args.draft)
         elif args.command == "citation-audit":
             result = citation_audit(args.job, args.draft)
+        elif args.command == "template-info":
+            result = wiki.template_metadata(args.titles)
         elif args.command == "metadata-audit":
             result = metadata_audit(args.job, args.evidence, args.draft)
         elif args.command == "license-report":
@@ -957,6 +966,8 @@ def _broker_dispatch(args, socket: Path, capfile: Path) -> int:
         }
     elif args.command == "citation-audit":
         parameters = {"draft": args.draft}
+    elif args.command == "template-info":
+        parameters = {"titles": args.titles}
     elif args.command == "metadata-audit":
         parameters = {"draft": args.draft, "evidence": args.evidence}
     elif args.command == "license-report":

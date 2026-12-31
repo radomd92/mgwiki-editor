@@ -77,8 +77,8 @@ Use `docs/editorial-fallbacks.md` for label/page gaps.
 Source images and internal links: include those from every source section within
 the requested scope, including infoboxes, galleries, tables, and captions; do not
 silently reduce the translation to plain text. Keep Commons filenames unchanged
-and translate captions/alt text. Infoboxes use a verified local template when one
-exists; otherwise use a native table at 30% width, floated right, with 5px text
+and translate captions/alt text. Check local infoboxes (countries: Infobox firenena).
+Use verified template; else native table at 30% width, floated right, with 5px text
 spacing and 75% font size, and center the image. Retain supported fields only.
 Links: same-topic local targets or faithful translated red links; translated labels/anchors.
 Never link to a different topic or copy unusable/non-free foreign-local

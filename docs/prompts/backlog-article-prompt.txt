@@ -82,6 +82,8 @@ REQUIRED WORKFLOW
 5. Run units-check where applicable. Repair only failing IDs with same worker;
    inspect advisory findings. Save full reports on disk; use --previous on retry.
    Use sections-assemble --clean-archives locally.
+   Check relevant Malagasy templates directly (countries: Infobox firenena).
+   Follow edition protocol §2 before choosing an infobox fallback.
    Reconcile cross-section terminology, anchors, links, images, infoboxes,
    categories, hatnotes, references and protected metadata. Follow every
    mandatory audit and whole-article review gate.

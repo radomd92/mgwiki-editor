@@ -1,0 +1,19 @@
+{
+  "domain": "geography",
+  "evidence": [
+    "source-issues.md",
+    "lang.json",
+    "targets.json"
+  ],
+  "guidance": "Compare the local redirect target with the source langlink and geographic definition; pipe the verified target while retaining the appropriate label.",
+  "id": "TM-20270101-ocean-direction-links-g2531",
+  "problem": "Directional geography aliases may redirect to the opposite region.",
+  "promoted_at": "2027-01-01T19:09:45.437446+00:00",
+  "scope": "general",
+  "source_job": "g25-31",
+  "source_language": "en",
+  "source_memory_sha256": "6c4fb41a845af1408004bf7f52d44eec33dabb547f4086992ac6e0530ae2810e",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

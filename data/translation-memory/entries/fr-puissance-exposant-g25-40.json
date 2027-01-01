@@ -1,0 +1,19 @@
+{
+  "domain": "mathematics",
+  "evidence": [
+    "source.wiki",
+    "lex/a3k.json",
+    "term-style-decisions.md"
+  ],
+  "guidance": "Check b^y=x: distinguish y (tondro) from the result x (toraka). Describe the operation separately. Descriptive choices, not dictionary verification.",
+  "id": "fr-puissance-exposant-g25-40",
+  "problem": "Puissance may denote a power or the exponent requested in a logarithm question.",
+  "promoted_at": "2027-01-01T19:58:10.952408+00:00",
+  "scope": "general",
+  "source_job": "g25-40",
+  "source_language": "fr",
+  "source_memory_sha256": "6ab0a268efd692f3a67fa7ce1a88f8f697d1904320283d223276e859e3630369",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

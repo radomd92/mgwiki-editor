@@ -1,0 +1,21 @@
+{
+  "domain": "linguistics",
+  "evidence": [
+    "source-issues.md",
+    "sections/06-geo/notes.wiki"
+  ],
+  "guidance": "Distinguish mother tongue, second language and fluency; keep date ranges and attribution attached to each estimate. Do not equate fluency with native acquisition.",
+  "id": "TM-g25-37-linguistics-speaker-basis",
+  "problem": "Speaker estimates can describe different populations even when the numbers match.",
+  "promoted_at": "2027-01-01T19:32:32.493567+00:00",
+  "scope": "general",
+  "source_job": "g25-37",
+  "source_language": "en",
+  "source_memory_sha256": "9da64615461d23e13c9fb473c640dff3bac5ddf78b634548b7119d30d3b2082e",
+  "source_sections": [
+    "00-lead",
+    "06-geo"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

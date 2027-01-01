@@ -44,7 +44,8 @@ SOURCE AND TITLE
   solely because no established Malagasy title or langlink was found.
 - Preserve the source's facts, names, numbers, dates, units, citations, images,
   links, tables, quotations, uncertainty and attributions. Translate the complete
-  article, not a summary.
+  article, not a summary. Put inline citations in <ref>…</ref> at the claim,
+  without parentheses. Preserve named references, groups and page locators.
 - If preflight reports an existing Bot-Jagwar translation or exact sandbox
   redirect, stop immediately. Cron records completion without a new edit.
 - Ambiguous wording: compare the pinned sentence, adjacent text, source and

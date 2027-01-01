@@ -38,13 +38,18 @@ Without `--check-only`, launches host-approved isolated complete tool process.
 Protected config contract/examples: docs/broker-deployment.md. No self-issued
 authority, service setup, account verification or proven full-tool integration.
 
-## Citation antecedents
+## Citation placement and antecedents
 
 ```sh
 python3 -m mgwiki_editor citation-audit --job runs/example --output runs/example/citation-audit-01.json
 ```
 
-Purelocal: exact source.wiki/default draft.wiki hashes, scoped optional --draft,
+`parenthetical_citations` reports likely author/year, page or source labels
+in prose. Check each in context; convert citations to `<ref>…</ref>` while
+retaining ordinary dates and explanations. The audit does not rewrite text.
+Lint rejects parentheses around standalone reference calls.
+
+Local checks: exact source.wiki/default draft.wiki hashes, scoped optional --draft,
 decoded reference groups/names, dangling/conflicting definitions, op.cit./loc.cit./
 ibid. and plain author/page shortrefs. Searches explicit local bibliography/ref
 entries for author-label candidates. Same surname/page overlap is **not an identified

@@ -9,6 +9,31 @@ from typing import Any
 import mwparserfromhell as mw
 
 
+def parenthesized_refs(code) -> bool:
+    """Detect parentheses containing only live footnote calls, outside literal markup."""
+    opened = has_ref = False
+    for node in code.nodes:
+        if isinstance(node, mw.nodes.Text):
+            text = str(node).strip()
+            if not text:
+                continue
+            if has_ref and text.startswith(")"):
+                return True
+            opened, has_ref = text.endswith("("), False
+            continue
+        if isinstance(node, mw.nodes.Tag):
+            tag = str(node.tag).strip().casefold()
+            if tag == "ref" and opened:
+                has_ref = True
+                continue
+            if tag in {"p", "span", "div", "table", "tr", "td", "th", "caption", "li"} and (
+                parenthesized_refs(node.contents)
+            ):
+                return True
+        opened = has_ref = False
+    return False
+
+
 def reference_nodes(text: str) -> tuple[list[dict[str, Any]], list[str]]:
     """Expose native/delayed references once; dynamic attributes need real parsing."""
     nodes, errors = [], []

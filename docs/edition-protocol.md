@@ -401,6 +401,17 @@ and archive-copy removal. Do not claim to have read them. Only an explicit user 
 authorizes that external research. Required Pywikibot CLI operations and
 read-only dictionary lookups remain part of this workflow.
 
+For translations and revisions, put inline source citations in `<ref>…</ref>`
+immediately after the supported claim, including in captions and tables.
+Convert parenthetical citations such as `(Rakoto, 2020, p. 12)` to
+`<ref>Rakoto, 2020, p. 12.</ref>` and retain the corresponding bibliography
+entry. Keep exact source details, page numbers, names and groups. Reuse an
+identical named citation with `<ref name="rakoto12" />`. Never wrap footnote
+calls in parentheses. Include `<references />` under `== Loharano ==` and a
+matching renderer for each named group. Review `citation-audit` parenthetical
+matches in context. Preserve ordinary dates, explanatory parentheses, quoted
+text, original titles and bibliography formatting. Never guess missing details.
+
 Never include archive.org, web.archive.org, archive.today, archive.is, archive.fo,
 archive.ph, archive.li, archive.md, archive.vn, ghostarchive.org or any archive.*
 alias in saved article output or citations. Remove archive-copy URLs and archive-specific

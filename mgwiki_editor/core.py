@@ -372,8 +372,10 @@ def lint_wikitext(text: str) -> list[str]:
             errors.append("Foreign source category must be removed or kept inert.")
         if re.match(r"^[a-z]{2,3}(?:-[a-z0-9]+)*:", target):
             errors.append("Live interwiki link is not permitted in the sandbox.")
-    from .references import reference_inventory
+    from .references import parenthesized_refs, reference_inventory
 
+    if parenthesized_refs(code):
+        errors.append("Place <ref> citations directly after the claim without parentheses.")
     references = reference_inventory(text)
     errors.extend(references["errors"])
     if references["undefined"]:

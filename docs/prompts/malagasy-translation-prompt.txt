@@ -32,7 +32,7 @@ OUTPUT
 - Preserve images and their filenames; do not invent file availability or licensing.
 - Use Malagasy internal-link targets only when supplied or verified. Otherwise retain translated wording as plain text rather than inventing a target.
 - Do not invent template names or parameters. Preserve information using native wikitext when template support is unknown.
-- Preserve citation definitions, named-reference reuses, and reference groups.
+- Cite claims directly with <ref>…</ref>, never parenthetical citations or parentheses around ref calls. Preserve citation definitions, named-reference reuses, and reference groups.
 - Do not invent categories. Make supplied category links inert by adding a leading colon.
 - Check completeness, grammar, terminology, numbers, and references before responding.
 - If critical meaning remains unresolved, report the exact passage and uncertainty instead of guessing.

@@ -11,6 +11,44 @@ from mgwiki_editor.references import reference_inventory
 from mgwiki_editor.rendering import rendering_report
 
 
+@pytest.mark.parametrize(
+    "text",
+    [
+        "Filazana. (<ref>Boky</ref>)",
+        'Filazana. ( <ref name="a">Boky</ref> <ref name="a" /> )',
+        "<span>Filazana. (<ref>Boky</ref>)</span>",
+    ],
+)
+def test_parentheses_around_footnote_calls_fail_lint(text):
+    assert any("without parentheses" in e for e in lint_wikitext(text + "<references />"))
+
+
+def test_inline_sources_keep_ordinary_parentheses():
+    text = (
+        "Filazana (tombana 2025).<ref>Rakoto (2020), p. 12.</ref> "
+        "(fanazavana<ref>Rakoto, p. 15.</ref>) <references />"
+        "<nowiki>(<ref>Example</ref>)</nowiki>"
+    )
+    assert lint_wikitext(text) == []
+
+
+def test_parenthetical_citation_audit_preserves_evidence(tmp_path):
+    source = "Filazana (Rakoto, 2020, p. 12). (Smith et al. 2019) (Loharano: OMS)"
+    draft = (
+        "Filazana (tombana 2025).<ref>Rakoto (2020), p. 12. (Smith, 2019)</ref>"
+        "<references /> <!-- (Rakoto 2020) --> <nowiki>(Source: Example)</nowiki>"
+        "[[Lahatsoratra (Rakoto, 2020)]]"
+    )
+    (tmp_path / "source.wiki").write_text(source)
+    (tmp_path / "draft.wiki").write_text(draft)
+    report = citation_audit(tmp_path)
+    assert [r["text"] for r in report["source"]["parenthetical_citations"]] == [
+        "(Rakoto, 2020, p. 12)", "(Smith et al. 2019)", "(Loharano: OMS)"
+    ]
+    assert report["draft"]["parenthetical_citations"] == []
+    assert (tmp_path / "draft.wiki").read_text() == draft
+
+
 def test_delayed_note_retains_inner_default_reference_and_requires_both_renderers():
     text = '{{#tag:ref|Note <ref name="book">Book</ref>|group=note}}'
     report = reference_inventory(text)

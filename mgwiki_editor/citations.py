@@ -13,6 +13,32 @@ from .references import reference_inventory, reference_nodes
 
 SHORT = re.compile(r"\b(?:op\.?\s*cit|loc\.?\s*cit|ibid)\b\.?", re.IGNORECASE)
 LOCATOR = re.compile(r"^\s*([^\n:;]{1,100}?),?\s+pp?\.\s*\d[\d\s,–—.\-]*$", re.IGNORECASE)
+_PARENTHESES = re.compile(r"\(([^()\n]{1,300})\)")
+_AUTHOR_YEAR = re.compile(
+    r"^[A-ZÀ-ÖØ-Þ][\w’'-]*(?:[ ,&]+(?:[A-ZÀ-ÖØ-Þ][\w’'-]*|et al\.?|and|sy|et|y)){0,5}"
+    r",?\s+(?:[12]\d{3}[a-z]?\b|pp?\.\s*\d)"
+)
+
+
+def parenthetical_citations(code) -> list[dict[str, str]]:
+    """Find likely prose citations; keep ref bodies, titles and literal markup opaque."""
+    findings = []
+    for node in code.nodes:
+        if isinstance(node, mw.nodes.Text):
+            for match in _PARENTHESES.finditer(str(node)):
+                body = match[1].strip()
+                if re.match(r"(?i)^(?:loharano|sources?|fuente)\s*:", body):
+                    kind = "source_label"
+                elif _AUTHOR_YEAR.match(body):
+                    kind = "author_year_or_page"
+                else:
+                    continue
+                findings.append({"kind": kind, "text": match[0]})
+        elif isinstance(node, mw.nodes.Tag) and str(node.tag).casefold() in {
+            "p", "span", "div", "table", "tr", "td", "th", "caption", "li",
+        }:
+            findings.extend(parenthetical_citations(node.contents))
+    return findings
 
 
 def _inspect(text: str) -> dict:
@@ -80,6 +106,7 @@ def _inspect(text: str) -> dict:
         "empty": not text.strip(),
         "references": reference_inventory(text),
         "short_citations": short,
+        "parenthetical_citations": parenthetical_citations(mw.parse(text)),
     }
 
 
@@ -96,8 +123,8 @@ def citation_audit(job: Path, draft: str = "draft.wiki") -> dict:
         "status": "review_required",
         "inputs": inputs,
         **results,
-        "limits": "Literal native/core #tag references and explicit bibliography entries "
-        "only. Surname matches are candidates, never identified works, editions "
+        "limits": "Parenthetical prose matches need review; dates may be incidental. "
+        "Surname matches are candidates, never identified works, editions "
         "or quotation antecedents. No repair, external lookup, source-disagreement "
         "classification, citation-gate clearance or publication authorization.",
     }

@@ -1,0 +1,19 @@
+{
+  "domain": "mathematics",
+  "evidence": [
+    "term-style-decisions.md",
+    "e/terms3.json",
+    "e/cache/terms3en.json"
+  ],
+  "guidance": "For premises supporting a conclusion use tohan-kevitra. Do not apply Kajy row 160 Hantona from the angle sense.",
+  "id": "TM-20270101-logic-argument-sense",
+  "problem": "Argument can refer to an inference or to a complex number's angle.",
+  "promoted_at": "2027-01-01T20:21:22.408186+00:00",
+  "scope": "general",
+  "source_job": "g25-44",
+  "source_language": "en",
+  "source_memory_sha256": "1cf691e39e8f26aa29ab0fb658910c19e8e616b5d82f6c09adecad0bc0ebd022",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

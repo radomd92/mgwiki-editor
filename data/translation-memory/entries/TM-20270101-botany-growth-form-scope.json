@@ -1,0 +1,20 @@
+{
+  "domain": "botany",
+  "evidence": [
+    "notes.wiki",
+    "deps.json"
+  ],
+  "guidance": "Check whether a term describes growth habit rather than taxonomic rank before mapping infobox fields. Do not assign a common genus or lineage to a habit.",
+  "id": "TM-20270101-botany-growth-form-scope",
+  "problem": "Growth forms occur across unrelated lineages; taxonomic infobox can imply a single clade.",
+  "promoted_at": "2027-01-01T20:14:58.742816+00:00",
+  "scope": "general",
+  "source_job": "g25-41",
+  "source_language": "en",
+  "source_memory_sha256": "c2954e5963a466fcd9787d1489249e229a54af80243ead463d1a8b90055d020e",
+  "source_sections": [
+    "00-lead"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

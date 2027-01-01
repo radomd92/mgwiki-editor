@@ -1,0 +1,18 @@
+{
+  "domain": "art",
+  "evidence": [
+    "term-style-decisions.md",
+    "budget-section-14.wiki"
+  ],
+  "guidance": "For the printed image explain the acid-etched metal plate at first use. Prefer takela-metaly over takela-by when metal unspecified; use takela-barahina only for copper.",
+  "id": "art-printmaking-plate-mg-20270101",
+  "problem": "Etching may denote a print rather than a process or sculpture.",
+  "promoted_at": "2027-01-01T17:02:22.881845+00:00",
+  "scope": "general",
+  "source_job": "g25-16",
+  "source_language": "en",
+  "source_memory_sha256": "2ac93e8399c4e22f309e6b6a30a48bfb3526953c03dd81cb43875bdaad8ef6c6",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

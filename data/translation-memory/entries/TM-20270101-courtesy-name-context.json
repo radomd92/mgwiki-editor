@@ -1,0 +1,20 @@
+{
+  "domain": "Chinese names",
+  "evidence": [
+    "sections/01-name/notes.wiki",
+    "budget-section-1.wiki"
+  ],
+  "guidance": "Describe as anarana fanajana; distinguish from family and given names. Mention coming-of-age context only when supported.",
+  "id": "TM-20270101-courtesy-name-context",
+  "problem": "Courtesy name may be confused with a birth name or a title.",
+  "promoted_at": "2027-01-01T18:51:30.126305+00:00",
+  "scope": "general",
+  "source_job": "g25-30",
+  "source_language": "en",
+  "source_memory_sha256": "3507b76f21533cff80d4d950d9b707c37261a2e982bfc2bf6bb1ed578b3caf9c",
+  "source_sections": [
+    "01-name"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

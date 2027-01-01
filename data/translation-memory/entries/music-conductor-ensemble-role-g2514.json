@@ -1,0 +1,19 @@
+{
+  "domain": "music",
+  "evidence": [
+    "t-conductor.json",
+    "budget-section-2.wiki",
+    "term-style-decisions.md"
+  ],
+  "guidance": "For a person directing an orchestra, use mpitarika orkestra; use mitarika ny orkestra for the act. Reject lightning conductor gloss.",
+  "id": "music-conductor-ensemble-role-g2514",
+  "problem": "Conductor gloss can refer to an electrical device.",
+  "promoted_at": "2027-01-01T16:42:40.383401+00:00",
+  "scope": "general",
+  "source_job": "g25-14",
+  "source_language": "en",
+  "source_memory_sha256": "6a47aca81b8d6750f1af9e6045ea27fc1dcc1acf08c85612171842d5069bb568",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

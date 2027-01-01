@@ -1,0 +1,20 @@
+{
+  "domain": "medicine",
+  "evidence": [
+    "cache/en-vaccination.json",
+    "cache/en-vaccine.json",
+    "existing.wiki",
+    "term-style-decisions.md"
+  ],
+  "guidance": "Vaksiny names product; fanaovana vaksiny names administration. Do not equate administration with guaranteed immunity.",
+  "id": "g25-10-vaccine-product-action",
+  "problem": "Vaccine vs vaccination",
+  "promoted_at": "2027-01-01T16:28:00.559677+00:00",
+  "scope": "general",
+  "source_job": "g25-10",
+  "source_language": "en",
+  "source_memory_sha256": "3204d887f61ec6107a89987af0f356bee72614a50279dfededb10e327848512b",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

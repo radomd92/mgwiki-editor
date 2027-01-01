@@ -1,0 +1,18 @@
+{
+  "domain": "trade",
+  "evidence": [
+    "budget-section-9.wiki",
+    "term-style-decisions.md"
+  ],
+  "guidance": "Distinguish equal treatment across trading partners from treatment no less favourable than domestic goods once imports enter a market. Preserve exceptions and scope.",
+  "id": "trade-treatment-distinction-g25-50",
+  "problem": "Most favoured nation vs national treatment",
+  "promoted_at": "2027-01-01T21:02:38.770964+00:00",
+  "scope": "general",
+  "source_job": "g25-50",
+  "source_language": "en",
+  "source_memory_sha256": "775630e693af244cad0569f76929f7f8b54c27bda32a11932c651f5880339782",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

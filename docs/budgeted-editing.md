@@ -48,7 +48,11 @@ Finish necessary citation, merge and validation work before handoff.
    validated terminology and prior reviewed evidence for unchanged material.
    Preserve accurate relevant facts, useful links, categories, existing
    citations and local phrasing. Compare meanings before proposing additions.
-2. Fill missing lead information first. Translate the complete lead when
+2. Before assigning the lead, follow **Infobox selection** in `docs/edition-protocol.md`
+   even for a manual table or absent hint. Check `Endrika:Infobox firenena` directly
+   for countries including Singaporo. Prefer verified local templates, count their
+   fields in the budget and document any fallback in `notes.wiki`.
+   Fill missing lead information first. Translate the complete lead when
    possible, counting already present equivalent information as covered.
    If a measured complete lead exceeds a hard limit, retain essential missing
    facts, context and citations in fluent Malagasy. Record the full candidate's

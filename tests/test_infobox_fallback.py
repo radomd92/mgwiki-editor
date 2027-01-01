@@ -61,6 +61,8 @@ def test_canonical_snippet_is_valid_wikitext() -> None:
         ("{{Infobox country|name=Singapore}}", "{{Infobox Pays}}", "Infobox firenena"),
         ("{{Ficha de país}}", "", "Infobox firenena"),
         ("", "{{Infobox_pays}}", "Infobox firenena"),
+        ("{{Infobox city}}", "{{Infobox Pays}}", "Infobox firenena"),
+        ("", "{{Infobox other}}\n{{Infobox fiteny}}", "Infobox fiteny"),
         ("{{Infobox langue}}", "", "Infobox fiteny"),
         ("{{Infobox scientist}}", "", "Infobox olona"),
         ("{{Ficha de ciudad}}", "", "Infobox tanàna"),
@@ -72,13 +74,18 @@ def test_local_infobox_selection(source, existing, expected):
     assert candidate(source, existing) == expected
 
 
-def test_singaporo_fallback_needs_direct_check(tmp_path, monkeypatch):
+@pytest.mark.parametrize("source,existing", [
+    ("{{Infobox country}}", "{{Infobox Pays}}"),
+    ("{{Infobox city}}", SNIPPET),
+    ("Singapore", SNIPPET),
+])
+def test_singaporo_fallback_needs_direct_check(tmp_path, monkeypatch, source, existing):
     monkeypatch.chdir(tmp_path)
     job = tmp_path / "runs" / "singaporo"
     wiki = core.Wiki()
 
     def snapshot(lang, title, *, sandbox=False):
-        text = "" if sandbox else "{{Infobox country}}" if lang == "en" else "{{Infobox Pays}}"
+        text = "" if sandbox else source if lang == "en" else existing
         return {"text": text, "revision_id": 1 if text else None}
 
     monkeypatch.setattr(wiki, "snapshot", snapshot)

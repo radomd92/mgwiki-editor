@@ -996,7 +996,7 @@ def initialize(
         "existing": existing,
         "sandbox": sandbox,
     }
-    candidate = infobox_candidate(source["text"], existing["text"])
+    candidate = infobox_candidate(source["text"], existing["text"], article_title=article_title)
     if candidate:
         state["infobox_candidate"] = candidate
     if limits:

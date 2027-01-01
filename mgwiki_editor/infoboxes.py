@@ -23,16 +23,23 @@ def _lead_names(text: str):
         yield re.sub(r"^(?:template|endrika|modèle|plantilla)\s*:\s*", "", name, flags=re.I)
 
 
-def candidate(source: str, existing: str) -> str | None:
+def candidate(source: str, existing: str, *, article_title: str = "") -> str | None:
     """Prefer a recognized subject; retain other local infobox names as lookup hints."""
+    # City-states can have a city box or only a hand-built table in both leads.
+    if article_title in {"Singaporo", "Mônakô", "Vatikàna"}:
+        return "Infobox firenena"
+    recognized = fallback = None
     for text, local in ((source, False), (existing, True)):
         for name in _lead_names(text):
             key = " ".join(name.casefold().split())
-            if key in _BY_ALIAS:
-                return _BY_ALIAS[key]
+            mapped = _BY_ALIAS.get(key)
+            if mapped == "Infobox firenena":
+                return mapped
+            if mapped:
+                recognized = recognized or mapped
             if local and re.fullmatch(r"infobox [\w '’()-]{1,80}", name, re.I):
-                return name
-    return None
+                fallback = fallback or name
+    return recognized or fallback
 
 
 def uses_candidate(text: str, name: str) -> bool:

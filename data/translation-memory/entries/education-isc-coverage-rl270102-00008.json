@@ -1,0 +1,19 @@
+{
+  "domain": "education",
+  "evidence": [
+    "context.json",
+    "budget-section-1.wiki",
+    "f-éducation de base.json"
+  ],
+  "guidance": "Check levels before linking. Where basic education includes lower secondary, distinguish fampianarana ambaratonga voalohany (primary) from fanabeazana fototra (broader); preserve local title and clarify display.",
+  "id": "education-isc-coverage-rl270102-00008",
+  "problem": "Primary education and basic education can share a Malagasy label despite different coverage.",
+  "promoted_at": "2027-01-02T01:37:56.466457+00:00",
+  "scope": "general",
+  "source_job": "rl270102-00008",
+  "source_language": "en",
+  "source_memory_sha256": "87412f820fabe1dca3ebe3162b846e7964a7c1323fbf670835aee9019e0cdb72",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

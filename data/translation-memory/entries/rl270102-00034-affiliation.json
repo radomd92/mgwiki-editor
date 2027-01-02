@@ -1,0 +1,20 @@
+{
+  "domain": "sociology",
+  "evidence": [
+    "context.json",
+    "rl34check.json",
+    "dict/en-78d733c8223cae0a.json",
+    "source.wiki"
+  ],
+  "guidance": "Distinguish social affiliation (fiaviana ara-poko) from collective (vondrom-poko). Do not imply biological ancestry or legal citizenship without context.",
+  "id": "rl270102-00034-affiliation",
+  "problem": "Ethnicity can mean affiliation or the collective itself.",
+  "promoted_at": "2027-01-02T06:33:26.518350+00:00",
+  "scope": "general",
+  "source_job": "rl270102-00034",
+  "source_language": "en",
+  "source_memory_sha256": "f11891404b0f1defd0adc361fedc77df737c85da25024a4f49868e07b39adc31",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

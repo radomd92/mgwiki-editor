@@ -1,0 +1,19 @@
+{
+  "domain": "education",
+  "evidence": [
+    "context-excerpt.json",
+    "source.wiki",
+    "term-style-decisions.md"
+  ],
+  "guidance": "Use fandaharam-pianarana for the plan. Explain the scope explicitly when unstated learning or the whole experience is included; do not reduce it to a timetable.",
+  "id": "education-curriculum-rl270102-25",
+  "problem": "Curriculum may mean a plan or the wider experience of schooling.",
+  "promoted_at": "2027-01-02T05:05:37.851070+00:00",
+  "scope": "general",
+  "source_job": "rl270102-00025",
+  "source_language": "en",
+  "source_memory_sha256": "cd892b8554eff0c8497281108735dc02750a16e22dd70669e36a4f25ea1a7edc",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

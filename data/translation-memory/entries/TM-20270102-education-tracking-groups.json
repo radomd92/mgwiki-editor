@@ -1,0 +1,19 @@
+{
+  "domain": "education",
+  "evidence": [
+    "en-tracking.json",
+    "t-tracking.json",
+    "source.wiki"
+  ],
+  "guidance": "When pupils are placed in separate instructional groups by perceived ability, describe the grouping and its criterion; avoid the sense of following a trail.",
+  "id": "TM-20270102-education-tracking-groups",
+  "problem": "Tracking can refer to grouping pupils, not monitoring them.",
+  "promoted_at": "2027-01-02T04:49:59.122077+00:00",
+  "scope": "general",
+  "source_job": "rl270102-00024",
+  "source_language": "en",
+  "source_memory_sha256": "5f057c657b93eafe8d17ff170a60aca480d7a7e3609d8ee9567f163ce9a728e1",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

@@ -1,0 +1,19 @@
+{
+  "domain": "education",
+  "evidence": [
+    "sections/01-grades/input.wiki",
+    "sections/01-grades/section.wiki",
+    "body.md"
+  ],
+  "guidance": "Describe the grader not knowing the student's identity. Keep this distinct from an unidentified teacher or an ungraded test.",
+  "id": "rl270102-00032-anonymous-marking",
+  "problem": "Anonymous marking: whose identity is hidden?",
+  "promoted_at": "2027-01-02T06:20:10.706867+00:00",
+  "scope": "general",
+  "source_job": "rl270102-00032",
+  "source_language": "en",
+  "source_memory_sha256": "9355fa1779e9a386505f0e863e16a61ea0ae9d636c666058c0a360684f3244e7",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

@@ -1,0 +1,19 @@
+{
+  "domain": "psychology",
+  "evidence": [
+    "link.md",
+    "source.wiki",
+    "cached/en-intelligence.json"
+  ],
+  "guidance": "Distinguish mental capacity (faharanitan-tsaina) from a test index (tondro fandrefesana ny faharanitan-tsaina). Do not apply to information gathering.",
+  "id": "psychology-rl30-intelligence-score",
+  "problem": "Intelligence and IQ conflated in education prose.",
+  "promoted_at": "2027-01-02T05:45:23.414969+00:00",
+  "scope": "general",
+  "source_job": "rl270102-00030",
+  "source_language": "en",
+  "source_memory_sha256": "e3ad297a2c55850122333bc156c3057c1da89fb7d60c183b9ba4021fa6d6c1d6",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

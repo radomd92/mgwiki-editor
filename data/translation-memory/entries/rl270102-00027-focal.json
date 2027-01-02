@@ -1,0 +1,18 @@
+{
+  "domain": "international relations",
+  "evidence": [
+    "reuse/en-d4d6e838c48edcbd.json",
+    "kajy-reviewed.json"
+  ],
+  "guidance": "Describe a salient choice parties can converge on independently. Reject optical focus.",
+  "id": "rl270102-00027-focal",
+  "problem": "Focal point in strategic coordination",
+  "promoted_at": "2027-01-02T05:34:35.830593+00:00",
+  "scope": "general",
+  "source_job": "rl270102-00027",
+  "source_language": "en",
+  "source_memory_sha256": "df00bf577a03f31caa59198dd16cfb062c669cc903ecad8cab004b623ee96ea8",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

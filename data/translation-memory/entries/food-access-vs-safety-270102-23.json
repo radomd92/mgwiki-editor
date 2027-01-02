@@ -1,0 +1,21 @@
+{
+  "domain": "food policy",
+  "evidence": [
+    "cache-en8.json",
+    "sections/02/source.wiki",
+    "sections/02/notes.wiki"
+  ],
+  "guidance": "Distinguish reliable access to enough food (fahazoana sakafo ampy) from protection against food-related harm (fiarovana ny sakafo mba tsy hanimba ny fahasalamana). Avoid one ambiguous label for both.",
+  "id": "food-access-vs-safety-270102-23",
+  "problem": "Food security vs food safety in food policy lists",
+  "promoted_at": "2027-01-02T04:34:01.869021+00:00",
+  "scope": "general",
+  "source_job": "rl270102-00023",
+  "source_language": "en",
+  "source_memory_sha256": "338bde8da63ad806d8788de6a0dada8d78835e650d7947b7d895da6f9d751eed",
+  "source_sections": [
+    "United Nations list"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

@@ -1,0 +1,18 @@
+{
+  "domain": "law",
+  "evidence": [
+    "https://mg.wikipedia.org/w/index.php?oldid=1107487",
+    "https://fr.wikipedia.org/w/index.php?oldid=242709421"
+  ],
+  "guidance": "For explicit contrasts use olom-pirenena for the person, maha olom-pirenena for civic status, zom-pirenena for nationality. Check intended legal sense before applying.",
+  "id": "fr-civic-person-status-rl22",
+  "problem": "citoyen, citoyenneté and nationalité contrasted in civic rights contexts",
+  "promoted_at": "2027-01-02T04:38:15.037961+00:00",
+  "scope": "general",
+  "source_job": "rl270102-00022",
+  "source_language": "fr",
+  "source_memory_sha256": "8addc6df0b46a6e64718966e90ddf21f73511eb4801438125caa46ce86cf9981",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

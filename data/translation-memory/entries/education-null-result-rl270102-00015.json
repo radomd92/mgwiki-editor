@@ -1,0 +1,22 @@
+{
+  "domain": "education",
+  "evidence": [
+    "budget-section-11.wiki",
+    "sections/11/notes.wiki"
+  ],
+  "example": {
+    "source": "no evidence of the expected effect was found",
+    "translation": "tsy nahitana porofo momba ny vokatra nantenaina"
+  },
+  "guidance": "Describe lack of sufficient evidence for the effect sought. Do not equate it with proof that no effect exists or say the study produced no results.",
+  "id": "education-null-result-rl270102-00015",
+  "problem": "Null result in an empirical study",
+  "promoted_at": "2027-01-02T03:12:00.526392+00:00",
+  "scope": "general",
+  "source_job": "rl270102-00015",
+  "source_language": "en",
+  "source_memory_sha256": "df54229a4b809563c8ee878f5c03f3075fd673fdba60d8da80d8052f1f4e724f",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

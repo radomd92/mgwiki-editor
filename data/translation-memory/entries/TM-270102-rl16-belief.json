@@ -1,0 +1,20 @@
+{
+  "domain": "education",
+  "evidence": [
+    "budget-section-5.wiki",
+    "term-style-decisions.md"
+  ],
+  "guidance": "For a proposition held true, use hevitra inoana or a verbal construction with inoana. Keep truth and justification distinct.",
+  "id": "TM-270102-rl16-belief",
+  "problem": "Belief in discussions of knowledge may be mistaken for religious faith.",
+  "promoted_at": "2027-01-02T03:07:25.027458+00:00",
+  "scope": "general",
+  "source_job": "rl270102-00016",
+  "source_language": "en",
+  "source_memory_sha256": "5c7942b3edcc619404c32bdf8e18c2b33ad5d3f5be64592b9829569865b81eed",
+  "source_sections": [
+    "Epistemic"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

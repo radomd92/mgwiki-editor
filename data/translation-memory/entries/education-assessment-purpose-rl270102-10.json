@@ -1,0 +1,19 @@
+{
+  "domain": "education",
+  "evidence": [
+    "budget-section-2.wiki",
+    "body-style.md",
+    "sections/01-body/vocabulary.json"
+  ],
+  "guidance": "Describe assessment for improvement during learning separately from end-point evaluation. Use fanombanana rather than implying fanadinana unless an exam is specified.",
+  "id": "education-assessment-purpose-rl270102-10",
+  "problem": "Formative vs summative assessment; assessment need not be an exam.",
+  "promoted_at": "2027-01-02T02:30:38.043010+00:00",
+  "scope": "general",
+  "source_job": "rl270102-00010",
+  "source_language": "en",
+  "source_memory_sha256": "08805b4d2d6c906d71015c082568f3239dd7de16564fe04109476dc0654ceeb8",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

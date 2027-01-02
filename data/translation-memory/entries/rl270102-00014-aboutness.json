@@ -1,0 +1,19 @@
+{
+  "domain": "philosophy",
+  "evidence": [
+    "d-en-intentionality.json",
+    "d-mg-fikasana.json",
+    "source.wiki"
+  ],
+  "guidance": "For aboutness use fitodihan' ny saina amin-javatra or the verbal mitodika amin-javatra; fikasana refers to a plan to act, not this relation.",
+  "id": "rl270102-00014-aboutness",
+  "problem": "Intentionality in philosophy of mind versus intention to act.",
+  "promoted_at": "2027-01-02T02:39:31.154475+00:00",
+  "scope": "general",
+  "source_job": "rl270102-00014",
+  "source_language": "en",
+  "source_memory_sha256": "9c58624f3b25a1a4073b26b41ca896022561a9b70b8831c32af7f52a81c24519",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

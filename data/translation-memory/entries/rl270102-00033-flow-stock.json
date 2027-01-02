@@ -1,0 +1,19 @@
+{
+  "domain": "sociology",
+  "evidence": [
+    "source.wiki",
+    "t-income.json",
+    "term-style-decisions.md"
+  ],
+  "guidance": "Distinguish fidiram-bola (flow) from harena (stock). Fivelomana may mean livelihood rather than measured income.",
+  "id": "rl270102-00033-flow-stock",
+  "problem": "Income versus wealth in social ranking",
+  "promoted_at": "2027-01-02T06:02:02.521315+00:00",
+  "scope": "general",
+  "source_job": "rl270102-00033",
+  "source_language": "en",
+  "source_memory_sha256": "4e9fb3ef665785135125f54de85b826cab52f07c13df7a298ae68dce1893adc7",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

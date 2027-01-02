@@ -1,0 +1,21 @@
+{
+  "domain": "education",
+  "evidence": [
+    "term-style-decisions.md",
+    "reuse/en-cd42404d52ad55cc.json",
+    "reuse/007-mg-cb05eb7e9a4ffecc.json"
+  ],
+  "guidance": "For moral principles guiding conduct, use soatoavina rather than vidy or numerical sanda.",
+  "id": "TM-rl270102-00020-value",
+  "problem": "Value can mean a principle or a price.",
+  "promoted_at": "2027-01-02T03:43:20.709913+00:00",
+  "scope": "general",
+  "source_job": "rl270102-00020",
+  "source_language": "en",
+  "source_memory_sha256": "fc414539f61040f1ac777bd2ad609144fcf9aaf64a4a35a54841781d08088935",
+  "source_sections": [
+    "00-lead"
+  ],
+  "status": "reviewed",
+  "target_language": "mg"
+}

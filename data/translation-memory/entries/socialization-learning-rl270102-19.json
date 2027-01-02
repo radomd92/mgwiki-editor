@@ -1,0 +1,20 @@
+{
+  "domain": "sociology",
+  "evidence": [
+    "source.wiki",
+    "context.json",
+    "term-style-decisions.md",
+    "budget-section-1.wiki"
+  ],
+  "guidance": "For learning a society's ways, describe fanazarana ny olona hiaina eo anivon' ny fiarahamonina; reserve fifaneraserana for interaction itself. Do not equate the process with sociability.",
+  "id": "socialization-learning-rl270102-19",
+  "problem": "Socialization can mean learning shared norms or simply interacting with others.",
+  "promoted_at": "2027-01-02T03:56:40.695727+00:00",
+  "scope": "general",
+  "source_job": "rl270102-00019",
+  "source_language": "en",
+  "source_memory_sha256": "3e4b183e203462f57a46413b0ad1117faba89f9f9c32b76b9eee16e5978aa3c0",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

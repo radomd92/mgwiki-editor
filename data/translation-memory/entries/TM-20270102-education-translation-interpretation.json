@@ -1,0 +1,18 @@
+{
+  "domain": "education",
+  "evidence": [
+    "budget-section-1.wiki",
+    "sections/background/notes.wiki"
+  ],
+  "guidance": "Distinguish fandikan-teny an-tsoratra from fandikan-teny am-bava when the contrast is written versus spoken. Do not use the explanatory sense of interpretation.",
+  "id": "TM-20270102-education-translation-interpretation",
+  "problem": "Translation and interpretation appear together as language services.",
+  "promoted_at": "2027-01-02T01:51:42.906144+00:00",
+  "scope": "general",
+  "source_job": "rl270102-00012",
+  "source_language": "en",
+  "source_memory_sha256": "8c2fe39886e2c9925f54c8db40e2361f9d39a856004ff0bbefb1a37117998bdc",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}

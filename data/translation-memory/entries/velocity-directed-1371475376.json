@@ -1,0 +1,20 @@
+{
+  "domain": "physics",
+  "evidence": [
+    "source.wiki",
+    "budget-section-1.wiki",
+    "budget-section-6.wiki",
+    "term-style-decisions.md"
+  ],
+  "guidance": "Distinguish scalar magnitude from directed motion. Compare average speed with the magnitude of average velocity, not with a vector. Clarify orientation when using signed components.",
+  "id": "velocity-directed-1371475376",
+  "problem": "Speed versus velocity in kinematics",
+  "promoted_at": "2027-01-02T01:50:08.349549+00:00",
+  "scope": "general",
+  "source_job": "h25-12",
+  "source_language": "en",
+  "source_memory_sha256": "6fc6df55c36361d6071d800478b6704ad0cefb35c387e34cfa57a4036a4c9d18",
+  "source_sections": [],
+  "status": "reviewed",
+  "target_language": "mg"
+}
